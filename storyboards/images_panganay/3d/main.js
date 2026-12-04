@@ -105,7 +105,7 @@ async function run() {
     await buildShot(sh, W, H, c);
   }
   if (sh.sepia) document.getElementById('grain').style.opacity = .35;
-  document.getElementById('cap').textContent = sh.cap || '';
+  // captions off (user request): no burned-in text
   window.DONE = true;
 }
 run().catch(e => { document.title = 'ERR ' + e.message; console.error(e); window.DONE = 'err'; });

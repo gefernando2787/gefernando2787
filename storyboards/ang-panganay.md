@@ -1,6 +1,6 @@
 # Ang Panganay 💼 (Storyboard, 2:00)
 
-**Format:** 9:16 · 1080×1920 · 30 fps (3,600 frames) · may narration · word-by-word captions · 2D bean characters sa 3D na mundo
+**Format:** 9:16 · 1080×1920 · 30 fps (3,600 frames) · may narration · walang captions (narration lang) · 2D bean characters sa 3D na mundo
 **Style:** sumusunod sa `reference/STYLE_BIBLE.md` (characters, ilaw, camera, captions, FX)
 **Narration script:** `storyboards/ang-panganay_narration.txt`
 **Images:** `storyboards/images_panganay/page1.jpg` – `page4.jpg` (v2 3D: totoong 3D sets + 2D bean characters, gawa sa `images_panganay/3d/`, isa-isang shot sa `3d/out/`). Lumang 2D sketch: `storyboard_sketch.html`.
