@@ -6,6 +6,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { SETS, addChar, phone, moon, sun, box, cyl, sph, plane, M, B, TX, rng, svgImage, canvas, chatScreen, glowSprite } from './world.js';
 import { charSVG, CAST } from './chars.js';
 import { SHOTS } from './shots.js';
+import { DETAILS } from './details.js';
 
 const W = 540, H = 960;
 
@@ -70,6 +71,7 @@ async function buildShot(sh, w, h, el) {
   const cam = new THREE.PerspectiveCamera(sh.cam.fov || 50, w / h, .01, 1500);
   cam.position.set(...sh.cam.p); if (sh.cam.up) cam.up.set(...sh.cam.up); cam.lookAt(...sh.cam.t); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
   await SETS[sh.set](scene, { ...(sh.setOpt || {}) });
+  if (DETAILS[sh.set]) await DETAILS[sh.set](scene, { ...(sh.setOpt || {}) });
   const meshes = [];
   for (const c of sh.chars || []) meshes.push(await addChar(scene, c.who, c.o || {}, c, cam));
   scene.updateMatrixWorld(true);
