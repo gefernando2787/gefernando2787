@@ -2,8 +2,9 @@
 # Encode rendered frames (FRAMES/<shot>/%05d.jpg) + mix.wav into ang-panganay.mp4 (1080x1920, 30 fps, H.264 + AAC).
 set -e
 FRAMES=${1:?frames dir}; OUT=${2:-ang-panganay.mp4}; SEG=$(mktemp -d)
-IDS=$(python3 -c "import json;print(' '.join(s['id'] for s in json.load(open('timeline.json'))['shots']))")
-TOTAL=$(python3 -c "import json;print(json.load(open('timeline.json'))['total'])")
+TL=${TL:-timeline.json}; MIX=${MIX:-mix.wav}
+IDS=$(python3 -c "import json;print(' '.join(s['id'] for s in json.load(open('$TL'))['shots']))")
+TOTAL=$(python3 -c "import json;print(json.load(open('$TL'))['total'])")
 : > $SEG/list.txt
 for id in $IDS; do
   n=$(ls $FRAMES/$id | wc -l); d=$(python3 -c "print($n/30)")
@@ -18,5 +19,5 @@ for id in $IDS; do
   ffmpeg -loglevel error -y -framerate 30 -i $FRAMES/$id/%05d.jpg -vf "$vf" -c:v libx264 -preset medium -crf 18 -r 30 $SEG/$id.mp4
   echo "file '$SEG/$id.mp4'" >> $SEG/list.txt
 done
-ffmpeg -loglevel error -y -f concat -safe 0 -i $SEG/list.txt -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -t $TOTAL -movflags +faststart $OUT
+ffmpeg -loglevel error -y -f concat -safe 0 -i $SEG/list.txt -i $MIX -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -t $TOTAL -movflags +faststart $OUT
 rm -rf $SEG; ls -la $OUT

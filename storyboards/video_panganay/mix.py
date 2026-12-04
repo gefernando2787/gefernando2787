@@ -1,10 +1,12 @@
 # Audio mix for "Ang Panganay": narration (audio/<shot>.wav) + synthesized ambient score + simple SFX -> mix.wav (48 kHz stereo).
-import json, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
-SR = 24000
-tl = json.load(open('timeline.json')); T = tl['total']; N = int(T * SR) + SR
+import json, sys, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
+# usage: python mix.py [timeline.json] [audio_dir] [out.wav]
+TL, AUD, OUT = (sys.argv[1:] + ['timeline.json', 'audio', 'mix.wav'][len(sys.argv) - 1:])[:3]
+SR = 48000
+tl = json.load(open(TL)); T = tl['total']; N = int(T * SR) + SR
 voice = np.zeros(N); start = {}
 for s in tl['shots']:
-    sr, y = wf.read(f"audio/{s['id']}.wav"); y = y.astype(np.float64) / 32768; i = int(s['start'] * SR); voice[i:i + len(y)] += y; start[s['id']] = s
+    sr, y = wf.read(f"{AUD}/{s['id']}.wav"); y = y.astype(np.float64) / 32768; y = ss.resample_poly(y, SR, sr) if sr != SR else y; i = int(s['start'] * SR); voice[i:i + len(y)] += y; start[s['id']] = s
 t = np.arange(N) / SR
 def note(f, dur, a=.2, att=.8, rel=1.2):
     n = int(dur * SR); tt = np.arange(n) / SR
@@ -48,5 +50,5 @@ mix = voice * 1.0 + music * .9 + sfx * .8
 # fade out at the end
 fo = int(1.5 * SR); end = int(T * SR); mix[end - fo:end] *= np.linspace(1, 0, fo); mix = mix[:end]
 mix = mix / np.abs(mix).max() * .9
-y = ss.resample_poly(mix, 2, 1); st = np.stack([y, y], 1)
-wf.write('mix.wav', 48000, (st * 32767).astype(np.int16)); print('mix', round(len(mix) / SR, 2), 's')
+st = np.stack([mix, mix], 1)
+wf.write(OUT, 48000, (st * 32767).astype(np.int16)); print('mix', round(len(mix) / SR, 2), 's')
