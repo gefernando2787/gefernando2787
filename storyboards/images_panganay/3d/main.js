@@ -62,52 +62,64 @@ const EXTRAS = {
   },
 };
 
-async function buildShot(sh, w, h, el) {
+async function buildShot(sh, w, h, el, pr = 1) {
   const renderer = new THREE.WebGLRenderer({ canvas: el, antialias: true, preserveDrawingBuffer: true });
-  renderer.setPixelRatio(1); renderer.setSize(w, h, false);
+  renderer.setPixelRatio(pr); renderer.setSize(w, h, false);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = sh.exposure ?? 1.0;
   const scene = new THREE.Scene();
   const cam = new THREE.PerspectiveCamera(sh.cam.fov || 50, w / h, .01, 1500);
   cam.position.set(...sh.cam.p); if (sh.cam.up) cam.up.set(...sh.cam.up); cam.lookAt(...sh.cam.t); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
+  scene.add(cam);
   await SETS[sh.set](scene, { ...(sh.setOpt || {}) });
   if (DETAILS[sh.set]) await DETAILS[sh.set](scene, { ...(sh.setOpt || {}) });
   const meshes = [];
-  for (const c of sh.chars || []) meshes.push(await addChar(scene, c.who, c.o || {}, c, cam));
+  for (const c of sh.chars || []) { const m = await addChar(scene, c.who, c.o || {}, c, cam); m.userData.c = c; meshes.push(m); }
   scene.updateMatrixWorld(true);
   const align = (a, fn) => { const c = sh.chars[a.char]; const hh = c.h ?? 1.8; const pt = meshes[a.char].localToWorld(new THREE.Vector3((a.local[0] - 100) / 200 * (hh / 2), (400 - a.local[1]) / 400 * hh, 0)); fn(scene, alongRay(cam, pt, a.dist).toArray(), a.r); };
   if (sh.moonAlign) align(sh.moonAlign, moon);
   if (sh.sunAlign) align(sh.sunAlign, sun);
+  const phones = [];
   for (const p of sh.phones || []) {
     const scr = await p.screen();
     const pos = p.at ? p.at : ndcPoint(cam, p.ndc, p.dist).toArray();
     const g = phone(scene, scr, pos, [0, 0, 0], p.scale || 1);
     if (p.at) g.rotation.set(...p.rot); else { g.lookAt(cam.position); if (p.rot) { g.rotateX(p.rot[0]); g.rotateY(p.rot[1]); g.rotateZ(p.rot[2]); } }
+    if (!p.at) { g.updateMatrixWorld(true); g.applyMatrix4(cam.matrixWorld.clone().invert()); cam.add(g); } // hand-held: rides with the camera
+    phones.push({ g, def: p, tex: g.children[1].material.map });
   }
   for (const l of sh.lights || []) { const pl = new THREE.PointLight(l.color, l.i, l.d, 2); pl.position.set(...l.at); scene.add(pl); }
   if (sh.extra) await EXTRAS[sh.extra](scene, cam);
   const composer = new EffectComposer(renderer);
-  composer.setPixelRatio(1); composer.setSize(w, h);
+  composer.setPixelRatio(pr); composer.setSize(w, h);
   composer.addPass(new RenderPass(scene, cam));
-  composer.addPass(new UnrealBloomPass(new THREE.Vector2(w, h), sh.bloom ?? .5, .5, .88));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(w * pr, h * pr), sh.bloom ?? .5, .5, .88));
   composer.addPass(new OutputPass());
-  composer.render();
+  const ctx = { sh, scene, cam, meshes, phones, renderer, composer, base: { p: [...sh.cam.p], t: [...sh.cam.t], fov: sh.cam.fov || 50, up: sh.cam.up ? [...sh.cam.up] : [0, 1, 0] } };
+  ctx.render = () => composer.render();
+  return ctx;
 }
 
 async function run() {
-  const id = new URLSearchParams(location.search).get('shot');
+  const q = new URLSearchParams(location.search);
+  const id = q.get('shot'), animMode = q.has('anim');
   const sh = SHOTS[id];
   const stage = document.getElementById('stage');
+  const pr = animMode ? window.devicePixelRatio : 1;
+  const ctxs = [];
   if (sh.split) {
-    for (const sub of sh.split) { const c = document.createElement('canvas'); c.width = W; c.height = H / 2; c.style.height = (H / 2) + 'px'; stage.appendChild(c); await buildShot(SHOTS[sub], W, H / 2, c); }
+    for (const sub of sh.split) { const c = document.createElement('canvas'); c.style.height = (H / 2) + 'px'; stage.appendChild(c); const cx = await buildShot(SHOTS[sub], W, H / 2, c, pr); cx.id = sub; ctxs.push(cx); }
     const line = document.createElement('div'); line.className = 'split'; stage.appendChild(line);
   } else {
-    const c = document.createElement('canvas'); c.width = W; c.height = H; stage.appendChild(c);
+    const c = document.createElement('canvas'); stage.appendChild(c);
     if (sh.sepia) c.style.filter = 'sepia(.85) contrast(1.05) brightness(1.02)';
-    await buildShot(sh, W, H, c);
+    const cx = await buildShot(sh, W, H, c, pr); cx.id = id; ctxs.push(cx);
   }
   if (sh.sepia) document.getElementById('grain').style.opacity = .35;
-  // captions off (user request): no burned-in text
+  if (!animMode) { ctxs.forEach(c => c.render()); document.getElementById('cap').textContent = ''; window.DONE = true; return; }
+  const { animate } = await import('./anim.js');
+  window.ANIM_CTX = ctxs;
+  window.frame = async (t, dur, env) => { for (const c of ctxs) await animate(c, t, dur, env, id); for (const c of ctxs) c.render(); const g = document.getElementById('grain'); g.style.backgroundPosition = `${(t * 997) % 200}px ${(t * 613) % 200}px`; return true; };
   window.DONE = true;
 }
 run().catch(e => { document.title = 'ERR ' + e.message; console.error(e); window.DONE = 'err'; });

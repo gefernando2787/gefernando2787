@@ -1,0 +1,167 @@
+{
+ "total": 130.35,
+ "shots": [
+  {
+   "id": "1a",
+   "start": 0,
+   "dur": 3.5,
+   "speech": 2.73
+  },
+  {
+   "id": "1b",
+   "start": 3.5,
+   "dur": 3.88,
+   "speech": 3.38
+  },
+  {
+   "id": "2a",
+   "start": 7.38,
+   "dur": 4,
+   "speech": 2.69
+  },
+  {
+   "id": "2b",
+   "start": 11.38,
+   "dur": 5.79,
+   "speech": 5.29
+  },
+  {
+   "id": "3a",
+   "start": 17.17,
+   "dur": 5.03,
+   "speech": 4.53
+  },
+  {
+   "id": "3b",
+   "start": 22.2,
+   "dur": 5,
+   "speech": 3.78
+  },
+  {
+   "id": "4a",
+   "start": 27.2,
+   "dur": 6.98,
+   "speech": 6.48
+  },
+  {
+   "id": "4b",
+   "start": 34.18,
+   "dur": 4.08,
+   "speech": 3.58
+  },
+  {
+   "id": "5a",
+   "start": 38.26,
+   "dur": 4,
+   "speech": 2.21
+  },
+  {
+   "id": "5b",
+   "start": 42.26,
+   "dur": 4,
+   "speech": 2.99
+  },
+  {
+   "id": "6a",
+   "start": 46.26,
+   "dur": 5,
+   "speech": 3.76
+  },
+  {
+   "id": "6b",
+   "start": 51.26,
+   "dur": 5.12,
+   "speech": 4.62
+  },
+  {
+   "id": "7a",
+   "start": 56.38,
+   "dur": 4,
+   "speech": 3.28
+  },
+  {
+   "id": "7b",
+   "start": 60.38,
+   "dur": 4.18,
+   "speech": 3.68
+  },
+  {
+   "id": "8a",
+   "start": 64.56,
+   "dur": 4,
+   "speech": 1.1
+  },
+  {
+   "id": "8b",
+   "start": 68.56,
+   "dur": 7.15,
+   "speech": 6.65
+  },
+  {
+   "id": "9a",
+   "start": 75.71,
+   "dur": 3,
+   "speech": 1.16
+  },
+  {
+   "id": "9b",
+   "start": 78.71,
+   "dur": 6,
+   "speech": 4.28
+  },
+  {
+   "id": "10a",
+   "start": 84.71,
+   "dur": 4.5,
+   "speech": 3.87
+  },
+  {
+   "id": "10b",
+   "start": 89.21,
+   "dur": 4.5,
+   "speech": 3.39
+  },
+  {
+   "id": "11a",
+   "start": 93.71,
+   "dur": 5,
+   "speech": 3.26
+  },
+  {
+   "id": "11b",
+   "start": 98.71,
+   "dur": 5.5,
+   "speech": 5.0
+  },
+  {
+   "id": "12a",
+   "start": 104.21,
+   "dur": 5,
+   "speech": 4.42
+  },
+  {
+   "id": "12b",
+   "start": 109.21,
+   "dur": 6.72,
+   "speech": 6.22
+  },
+  {
+   "id": "13a",
+   "start": 115.93,
+   "dur": 4,
+   "speech": 1.62
+  },
+  {
+   "id": "13b",
+   "start": 119.93,
+   "dur": 4.42,
+   "speech": 3.92
+  },
+  {
+   "id": "14",
+   "start": 124.35,
+   "dur": 6,
+   "speech": 4.74
+  }
+ ]
+}

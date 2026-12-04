@@ -134,6 +134,10 @@ function face(ex, x, y, r, o) {
     case 'squint': s = m(`M${e1 - r * .15} ${ey - r * .1} l${r * .16} ${r * .1} l-${r * .16} ${r * .1} M${e2 + r * .15} ${ey - r * .1} l-${r * .16} ${r * .1} l${r * .16} ${r * .1}`) + E(mx, my, r * .13, r * .09, '#5a1b1b', `stroke="${INK}" stroke-width="${lw * .6}"`); fx.push('tear'); break;
     case 'soft': s = half() + brow(r * .06) + m(`M${mx - r * .14} ${my} q${r * .14} ${r * .08} ${r * .28} 0`); break;
   }
+  // animation overlays: blink (eyes shut) and talk (mouth open 0..1), painted over the expression
+  const skin = '#f0e9df';
+  if (o.blink && !['closed', 'happy', 'tired', 'smirk', 'soft', 'squint'].includes(ex)) { const er = ex === 'shock' ? r * .25 : r * .14; s += E(e1, ey, er, er, skin) + E(e2, ey, er, er, skin) + m(`M${e1 - r * .15} ${ey} q${r * .15} ${r * .1} ${r * .3} 0 M${e2 - r * .15} ${ey} q${r * .15} ${r * .1} ${r * .3} 0`); }
+  if (o.talk) { const k = Math.max(.15, Math.min(1, o.talk)); s += E(mx, my + r * .02, r * .26, r * .17, skin) + E(mx, my + r * .03, r * (ex === 'angry' ? .2 : .13), r * (.03 + .11 * k), '#5a1b1b', `stroke="${INK}" stroke-width="${lw * .8}"`); }
   s += E(x - r * .56, y + r * .4, r * .17, r * .075, '#e0a99f', 'opacity=".55"') + E(x + r * .56, y + r * .4, r * .17, r * .075, '#e0a99f', 'opacity=".55"');
   if (o.glasses) s += C(e1, ey, r * .24, 'none', `stroke="${o.glasses}" stroke-width="${lw * .6}"`) + C(e2, ey, r * .24, 'none', `stroke="${o.glasses}" stroke-width="${lw * .6}"`) + S(`M${e1 + r * .24} ${ey} q${r * .09} -${r * .06} ${(e2 - e1) - r * .48} 0`, o.glasses, lw * .5) + L(e2 - r * .08, ey - r * .1, e2 + r * .02, ey - r * .16, '#fff', lw * .5);
   if (o.mustache) s += P(`M${mx - r * .25} ${my - r * .12} q${r * .25} -${r * .14} ${r * .5} 0 q-${r * .25} ${r * .06} -${r * .5} 0z`, INK);
@@ -207,7 +211,7 @@ export function charSVG(spec, o = {}) {
   // head
   s += C(x, y, r, `url(#${hg})`) + C(x, y, r, 'none', `stroke="${INK}" stroke-width="${lw}"`);
   s += hairFront(spec.hair, x, y, r);
-  s += face(o.ex || 'neutral', x, y, r, { ...o, glasses: spec.glasses, mustache: spec.mustache });
+  s += face(o.ex || 'neutral', x, y, r, { ...o, hg, glasses: spec.glasses, mustache: spec.mustache });
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${CW * 2}" height="${CH * 2}" viewBox="0 0 ${CW} ${CH}">${s}</svg>`;
 }
 
