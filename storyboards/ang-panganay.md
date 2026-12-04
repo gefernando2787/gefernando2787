@@ -3,6 +3,7 @@
 **Format:** 9:16 · 1080×1920 · 30 fps (3,600 frames) · may narration · word-by-word captions · 2D bean characters sa 3D na mundo
 **Style:** sumusunod sa `reference/STYLE_BIBLE.md` (characters, ilaw, camera, captions, FX)
 **Narration script:** `storyboards/ang-panganay_narration.txt`
+**Images:** `storyboards/images_panganay/page1.jpg` – `page4.jpg` (sketch/peg lang, 27 shots; hindi pa final render)
 **Tono:** drama na may tanong sa dulo. Mas mabagal ang camera kaysa sa comedy reference pero **hindi kailanman static**. Ang mga pause sa VO ay "breathing shots."
 
 Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at set · ✨ FX · 🎙️ VO · ➡️ transition · **F** = frame (30 fps)
