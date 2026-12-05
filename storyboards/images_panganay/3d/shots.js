@@ -84,4 +84,10 @@ export const SHOTS = {
     phones: [{ screen: () => chatScreen('Carla', [{ who: 'Carla', text: 'Ma, mahal ko kayo. Pero gusto ko rin pong mabuhay.' }], { draft: 'Anak… |' }), ndc: [0.5, -0.1], dist: 0.38, rot: [0, -0.25, 0] }] },
 };
 
+// Thumbnail (9:16): Carla crying on the rooftop, moon halo behind her head, Nanay angry on the video call.
+SHOTS.thumb = { set: 'rooftop', setOpt: { moonDir: [-1, 1.3, -2.2] }, cam: { p: [0.1, 1.28, 0.95], t: [0, 1.22, -1], fov: 44 }, bloom: .28,
+  chars: [{ who: 'carlaH', o: { ex: 'cry', pose: 'hands' }, at: [0, 0, -1] }],
+  moonAlign: { char: 0, local: [100, 74], dist: 2.6, r: .375 },
+  phones: [{ screen: () => videoScreen('nanay', { ex: 'angry', pose: { l: [16, 150, 6, 112], r: [160, 214] } }), ndc: [0.5, -0.5], dist: 0.55, rot: [0, -0.35, 0.12], scale: 1.0 }] };
+
 export const ORDER = ['1a', '1b', '2a', '2b', '3a', '3b', '4a', '4b', '5a', '5b', '6a', '6b', '7a', '7b', '8a', '8b', '9a', '9b', '10a', '10b', '11a', '11b', '12a', '12b', '13a', '13b', '14'];
