@@ -3,15 +3,15 @@
 # Shots in SILENT get no narration (pure pause); EXTRA adds held silence after a line.
 import json, re, difflib, subprocess, os, numpy as np, scipy.io.wavfile as wf
 ANCHORS = [('1a', 'ikatlong gabi ng burol'), ('1b', 'alas onse na'), ('1c', 'kasama ang isang batang'), ('2a', 'si mara trenta'),
- ('2b', 'si paolo bente'), ('3a', 'si tatay ramon truck'), ('3b', 'biyaheng maynila bicol'), ('4a', 'pag uwi niya'), ('4b', 'ikaw ang panganay ko'),
+ ('2b', 'si paolo bente'), ('3a', 'si tatay ramon truck'), ('3b', 'biyaheng maynila bicol'), ('4a', 'pag uwi niya'), ('4b', 'ikawang panganay ko'),
  ('5a', 'isang martes ng'), ('5b', 'atake sa puso'), ('6a', 'ang naiwan niya'), ('7a', 'ikatlong gabi puno'), ('7b', 'hanggang bumukas ang'),
  ('8a', 'tahimik silang naglakad'), ('8b', 'papa'), ('9b', 'walang nagsalita'), ('10a', 'sino kayo'), ('10b', 'bago pa lumala'),
- ('11a', 'ako si lorna'), ('11b', 'siyam na taon siyam na'), ('12a', 'umalis na kayo'), ('13a', 'kabit pala'), ('13b', 'sa group chat'),
+ ('11a', 'ako si lorna'), ('11b', 'na taon shyam na'), ('12a', 'umalis na kayo'), ('13a', 'kabit pala'), ('13b', 'sa group chat'),
  ('14a', 'at gaya ng dati'), ('15a', 'nang gabing iyon'), ('15b', 'ang huling tawag'), ('16a', 'at may isang mensahe'), ('16b', 'anak patawarin mo'),
  ('17a', 'kinabukasan pumunta si'), ('17b', 'sa dingding puro'), ('18a', 'birthday ko po'), ('18b', 'ikaw po si ate'), ('19a', 'alam ko matagal'),
- ('19b', 'pinili kong manahimik'), ('20a', 'sa libing nasa'), ('20b', 'pero lumakad si'), ('21a', 'hindi sila tiningnan'), ('22a', 'ang kasalanan ng')]
+ ('19b', 'pinili kong manahimik'), ('20a', 'salibing nasa gate'), ('20b', 'pero lumakad si'), ('21a', 'hindi sila tiningnan'), ('22a', 'ang kasalanan ng')]
 SILENT = {'9a': ('8b', 3.6)}          # shot inserted after another, seconds
-EXTRA = {'1c': .4, '4b': .5, '6a': .6, '12a': .5, '16b': .8, '19b': .6, '21a': .4}
+EXTRA = {'8b': 1.6, '9b': .8, '7b': .5, '1c': .4, '4b': .5, '6a': .6, '12a': .5, '16b': .8, '19b': .6, '21a': .4}
 TAIL = 3.0
 words = json.load(open('vo/words.json'))
 norm = lambda s: re.sub(r'[^a-z0-9 ]', ' ', s.lower().replace('ñ', 'n')).split()
