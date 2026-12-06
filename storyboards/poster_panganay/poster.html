@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- 9:16 movie poster for "Ang Panganay". Layers: posterA.png (Carla, Dubai night) over posterB.png (Nanay, home),
+     both 3D renders from images_panganay/3d (shots posterA / posterB). Fonts: Cinzel, Cormorant Garamond, Oswald (OFL). -->
+<html><head><meta charset="utf-8"><style>
+  @font-face{font-family:Cinzel;font-weight:400;src:url(fonts/cinzel-latin-400-normal.woff2)}
+  @font-face{font-family:Cinzel;font-weight:700;src:url(fonts/cinzel-latin-700-normal.woff2)}
+  @font-face{font-family:Cinzel;font-weight:900;src:url(fonts/cinzel-latin-900-normal.woff2)}
+  @font-face{font-family:Cormorant;font-style:italic;font-weight:500;src:url(fonts/cormorant-garamond-latin-500-italic.woff2)}
+  @font-face{font-family:Cormorant;font-style:italic;font-weight:600;src:url(fonts/cormorant-garamond-latin-600-italic.woff2)}
+  @font-face{font-family:Oswald;font-weight:300;src:url(fonts/oswald-latin-300-normal.woff2)}
+  @font-face{font-family:Oswald;font-weight:400;src:url(fonts/oswald-latin-400-normal.woff2)}
+  @font-face{font-family:Oswald;font-weight:500;src:url(fonts/oswald-latin-500-normal.woff2)}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+  #p{position:relative;width:1080px;height:1920px;overflow:hidden;background:#05070d}
+  .layer{position:absolute;left:0;top:0;width:1080px;height:1920px;background-size:cover;background-position:center}
+  #a{background-image:url(posterA.png);-webkit-mask-image:linear-gradient(#000 0 47%,#0000 61%)}
+  #b{background-image:url(posterB.png);-webkit-mask-image:linear-gradient(#0000 0 49%,#000 63%)}
+  .grade{position:absolute;inset:0;mix-blend-mode:soft-light;background:linear-gradient(#1b3a8a 0%,#2a4a9a 38%,#000 52%,#a0521c 70%,#5a2408 100%)}
+  .seam{position:absolute;left:0;right:0;top:880px;height:420px;background:linear-gradient(#0000,#000d 45%,#000d 55%,#0000)}
+  .flare{position:absolute;left:-10%;right:-10%;top:1084px;height:3px;background:linear-gradient(90deg,#0000,#ffd58a 30%,#fff6dc 50%,#ffd58a 70%,#0000);filter:blur(1px);opacity:.75}
+  .flare2{position:absolute;left:20%;right:20%;top:1060px;height:52px;background:radial-gradient(ellipse at center,#ffcf7a55,#0000 70%)}
+  .vig{position:absolute;inset:0;background:radial-gradient(ellipse 85% 75% at 50% 45%,#0000 50%,#000c 100%)}
+  .top{position:absolute;left:0;right:0;top:0;height:260px;background:linear-gradient(#000c,#0000)}
+  .bot{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(#0000,#000e 55%,#000)}
+  .grain{position:absolute;inset:0;opacity:.13;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+  .c{position:absolute;left:0;right:0;text-align:center;color:#f3ead8}
+  .tag{top:70px;font:italic 500 46px/1.15 Cormorant,serif;letter-spacing:.5px;text-shadow:0 3px 12px #000}
+  .tag b{font-weight:600;color:#ffd58a}
+  .ang{top:1000px;font:700 40px Cinzel,serif;letter-spacing:22px;color:#e9d3a4;text-shadow:0 2px 10px #000}
+  .ang:before,.ang:after{content:"";display:inline-block;width:120px;height:2px;background:linear-gradient(90deg,#0000,#e9d3a4);vertical-align:middle;margin:0 18px 8px}
+  .ang:after{background:linear-gradient(90deg,#e9d3a4,#0000)}
+  .title{top:1050px;font:900 136px/1 Cinzel,serif;letter-spacing:6px;background:linear-gradient(#fff6dc 0%,#f2cf86 45%,#b9822f 60%,#f7dea0 80%,#8a5a1f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 10px #000) drop-shadow(0 0 22px #ffb34a44)}
+  .sub{top:1210px;font:italic 500 50px Cormorant,serif;color:#f3ead8;text-shadow:0 3px 12px #000}
+  .soon{top:1590px;font:700 46px Cinzel,serif;letter-spacing:14px;color:#f2cf86;text-shadow:0 2px 10px #000}
+  .bill{top:1662px;padding:0 60px;font:300 25px/1.22 Oswald,sans-serif;letter-spacing:1.6px;color:#bdb6a8;text-transform:uppercase;transform:scaleY(1.25);transform-origin:top}
+  .bill b{font-weight:500;color:#e8e0cf}
+  .hash{top:1835px;font:400 30px Oswald,sans-serif;letter-spacing:4px;color:#8f887a}
+</style></head><body><div id="p">
+  <div class="layer" id="b"></div><div class="layer" id="a"></div>
+  <div class="grade"></div><div class="seam"></div><div class="flare2"></div><div class="flare"></div>
+  <div class="top"></div><div class="bot"></div><div class="vig"></div><div class="grain"></div>
+  <div class="c tag">Sampung taon niyang binuhay ang buong pamilya.<br><b>Ngayon, siya naman.</b></div>
+  <div class="c ang">ANG</div>
+  <div class="c title">PANGANAY</div>
+  <div class="c sub">Kailan naman siya mabubuhay para sa sarili?</div>
+  <div class="c soon">MALAPIT NA</div>
+  <div class="c bill"><b>Isang orihinal na kwento</b> para sa lahat ng panganay<br>tampok sina <b>Carla · Nanay · Tatay · Jun · Bea · Miko</b><br>mula Dubai hanggang probinsya &nbsp;·&nbsp; musika at tunog &nbsp;·&nbsp; kwento at direksyon</div>
+  <div class="c hash">#ANGPANGANAY</div>
+</div></body></html>

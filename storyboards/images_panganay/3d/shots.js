@@ -90,4 +90,11 @@ SHOTS.thumb = { set: 'rooftop', setOpt: { moonDir: [-1, 1.3, -2.2] }, cam: { p: 
   moonAlign: { char: 0, local: [100, 74], dist: 2.6, r: .375 },
   phones: [{ screen: () => videoScreen('nanay', { ex: 'angry', pose: { l: [16, 150, 6, 112], r: [160, 214] } }), ndc: [0.5, -0.5], dist: 0.55, rot: [0, -0.35, 0.12], scale: 1.0 }] };
 
+// Movie poster (9:16): top = Carla in Dubai, cool moonlight with halo; bottom = Nanay at home, warm bulb light.
+SHOTS.posterA = { set: 'rooftop', cam: { p: [0.18, 1.5, 0.75], t: [0, 1.25, -1], fov: 40 }, bloom: .28, exposure: .95,
+  chars: [{ who: 'carlaH', o: { ex: 'sad', fx: ['tear'], look: -1, pose: 'down' }, at: [0, 0, -1] }],
+  moonAlign: { char: 0, local: [100, 78], dist: 2.6, r: .4 } };
+SHOTS.posterB = { set: 'sala', setOpt: { bulb: 7 }, cam: { p: [0.8, 0.9, 0.8], t: [-0.55, 1.9, -2.15], fov: 42 }, bloom: .35,
+  chars: [{ who: 'nanay', o: { ex: 'sad', fx: ['tear'], look: 1, pose: 'hands', hold: 'photo', legs: 'sit' }, at: [-0.6, SIT, -2.15] }] };
+
 export const ORDER = ['1a', '1b', '2a', '2b', '3a', '3b', '4a', '4b', '5a', '5b', '6a', '6b', '7a', '7b', '8a', '8b', '9a', '9b', '10a', '10b', '11a', '11b', '12a', '12b', '13a', '13b', '14'];
