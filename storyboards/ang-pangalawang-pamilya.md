@@ -4,7 +4,7 @@
 **Style:** flat **2D cartoon** (parehong animation style ng "Ang Ninang na Nagtago"): bilog na ulo, makapal na itim na outline, flat na layered na background, gabi na asul na may mainit na glow, **sepia** sa flashback. Sinusunod pa rin ang `reference/STYLE_BIBLE.md` sa pacing, ekspresyon, props at crew checklist.
 **Narration script:** `storyboards/ang-pangalawang-pamilya_narration.txt`
 **Images:** `storyboards/images_pangalawa/page1.jpg` – `page5.jpg`; isa-isang frame sa `images_pangalawa/2d/out/<shot>.png` (gawa sa `images_pangalawa/2d/`, `node render.js`)
-**Tono:** tahimik na drama → tanong sa dulo. Walang kontrabida: lahat may sugat. Ang camera ay laging may galaw (push, pan, parallax), maliban sa **9b** na sadyang static.
+**Tono:** tahimik na drama → aral sa dulo. Walang kontrabida: lahat may sugat. Ang camera ay laging may galaw (push, pan, parallax), maliban sa **9b** na sadyang static.
 
 Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at set · ✨ FX · 🎙️ VO / dialogue · 🔊 SFX at musika · ➡️ transition · **F** = frame (30 fps)
 **Color script:** BUROL / GABI = malalim na asul + dilaw na string bulbs · OSPITAL = malamig na puti · FLASHBACK = **sepia + grain** · KWARTO NI ELLA = mainit na kahel · LIBING = maliwanag na tanghali → **golden hour** sa dulo
@@ -875,7 +875,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | F6946 | 3:51.5 | Nanay, lingon palayo |
 
 
-## SEQUENCE 11 · ANG TANONG (3:53–4:00)
+## SEQUENCE 11 · ANG ARAL (3:53–4:00)
 
 ### 22a · 3:53.0–4:00.0 (F6991–F7200)
 
@@ -887,7 +887,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Si Mara at Ella sa bangko, magkatabi ang dalawang truck. Si Nanay, malayo, nakatingin
 - 🧰 Dalawang truck, bangko, nitso
 - ✨ Dust motes, flare
-- 🎙️ "Ikaw, kung ikaw si Mara… tatanggapin mo ba ang kapatid mo sa labas? Comment 1 kung oo, 2 kung hindi."
+- 🎙️ "Ang kasalanan ng magulang… hindi dapat pasanin ng anak. At minsan, ang tunay na tapang… ay ang pagtanggap."
 - 🔊 Theme resolve
 - ➡️ **End frame** hold 1 s
 
@@ -913,4 +913,4 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - [x] Bawat panig may dahilan: Paolo (galit), Nanay (lihim), Lorna (hiya), Ella (inosente)
 - [x] Mainit vs malamig: burol asul, flashback sepia, Ella kahel, dulo golden hour
 - [x] Walang captions
-- [x] Ang dulo ay tanong sa manonood (comment 1 / 2)
+- [x] Ang dulo ay aral: hindi kasalanan ng anak ang kasalanan ng magulang; ang tunay na tapang ay ang pagtanggap
