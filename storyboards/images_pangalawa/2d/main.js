@@ -56,4 +56,4 @@ async function run() {
   } else await renderShot(g, sh);
   window.DONE = true;
 }
-run().catch(e => { document.title = 'ERR ' + e.message; console.error(e); window.DONE = 'err'; });
+if (new URLSearchParams(location.search).has('shot') || new URLSearchParams(location.search).has('video')) run().catch(e => { document.title = 'ERR ' + e.message; console.error(e); window.DONE = 'err'; });
