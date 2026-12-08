@@ -29,13 +29,13 @@ export function tex(w, h, draw) { const c = document.createElement('canvas'); c.
 // spec: body colour, bottom colour, pattern, hair kind/colour, accessories. kid:true = child proportions.
 export const CAST = {
   // --- Seen Zone ---
-  mark: { body: '#c0392b', bottom: '#3d5a80', pattern: 'knit', collar: 'round', hair: 'short', hairCol: '#1e1a1a' },
-  markWork: { body: '#f4f4f0', bottom: '#2c2c36', collar: 'v', hair: 'short', hairCol: '#1e1a1a', lanyard: true },
-  markCollege: { body: '#fbfbf7', bottom: '#3d4250', collar: 'v', hair: 'short', hairCol: '#1e1a1a' },
-  ellaG: { body: '#b39ddb', bottom: '#f4f1ea', pattern: 'knit', collar: 'round', hair: 'long', hairCol: '#2a1e1a', clip: '#f2c94c' },
-  ellaCollege: { body: '#fbfbf7', bottom: '#3d4250', collar: 'round', hair: 'long', hairCol: '#2a1e1a', clip: '#f2c94c', tieBow: '#c0392b' },
-  ellaSick: { body: '#cfe3ee', bottom: '#cfe3ee', pattern: 'eyelet', collar: 'round', hair: 'beanie', capCol: '#e8a0b8', capBand: '#d98aa6', pom: '#fbfbf7' },
-  bea: { body: '#5fae6e', bottom: '#3d4250', collar: 'round', hair: 'bob', hairCol: '#1e1a1a', clip: '#f2c94c' },
+  mark: { body: '#c0392b', bottom: '#3d5a80', pattern: 'knit', collar: 'round', hair: 'short', hairCol: '#1e1a1a' , tuft: true },
+  markWork: { body: '#f4f4f0', bottom: '#2c2c36', collar: 'v', hair: 'short', hairCol: '#1e1a1a', lanyard: true , tuft: true },
+  markCollege: { body: '#fbfbf7', bottom: '#3d4250', collar: 'v', hair: 'short', hairCol: '#1e1a1a' , tuft: true },
+  ellaG: { body: '#b39ddb', bottom: '#f4f1ea', pattern: 'knit', collar: 'round', hair: 'long', hairCol: '#2a1e1a', clip: '#f2c94c' , lashes: true, bangs: true },
+  ellaCollege: { body: '#fbfbf7', bottom: '#3d4250', collar: 'round', hair: 'long', hairCol: '#2a1e1a', clip: '#f2c94c', tieBow: '#c0392b' , lashes: true, bangs: true },
+  ellaSick: { body: '#cfe3ee', bottom: '#cfe3ee', pattern: 'eyelet', collar: 'round', hair: 'beanie', capCol: '#e8a0b8', capBand: '#d98aa6', pom: '#fbfbf7' , lashes: true },
+  bea: { body: '#5fae6e', bottom: '#3d4250', collar: 'round', hair: 'bob', hairCol: '#1e1a1a', clip: '#f2c94c' , lashes: true },
   jun: { body: '#e8742c', bottom: '#3d4250', collar: 'v', hair: 'short', hairCol: '#1e1a1a', glasses: '#333', stubble: true },
   // --- Ang Huling Voice Message ---
   jessa: { body: '#e9a23b', bottom: '#e9a23b', pattern: 'floral', hair: 'clip', hairCol: '#2a1e1a', earrings: false },
@@ -130,10 +130,10 @@ function hairFront(g, sp, R) {
   switch (sp.hair) {
     case 'pony': capShape(g, R, c); strands(g, R); circ(g, R * .6, -R * .7, R * .12, sp.tie || '#e05a7a', INK, R * .04); break;
     case 'bob': capShape(g, R, c); strands(g, R); if (sp.clip) rect(g, R * .35, -R * .72, R * .32, R * .1, sp.clip, INK, R * .03, 3); break;
-    case 'short': capShape(g, R, c); strands(g, R); break;
+    case 'short': capShape(g, R, c); strands(g, R); if (sp.tuft) { g.beginPath(); g.moveTo(-R * .12, -R * .96); g.quadraticCurveTo(-R * .02, -R * 1.32, R * .2, -R * 1.22); g.quadraticCurveTo(R * .04, -R * 1.12, R * .1, -R * .97); g.closePath(); fillStroke(g, c, INK, R * .06); } break;
     case 'bun': capShape(g, R, c); strands(g, R); break;
     case 'spiky': { g.beginPath(); g.moveTo(-R, R * .05); for (let i = 0; i <= 8; i++) { const a = Math.PI * (1.03 + i / 8 * .94); const rr = i % 2 ? R * 1.0 : R * 1.2; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.lineTo(R * .93, -R * .12); g.quadraticCurveTo(R * .2, -R * .55, -R, R * .05); g.closePath(); fillStroke(g, c, INK, R * .085); strands(g, R); break; }
-    case 'long': { capShape(g, R, c); line(g, R * .1, -R * .98, R * .02, -R * .5, 'rgba(255,255,255,.35)', R * .03); if (sp.clip) rect(g, R * .3, -R * .74, R * .36, R * .12, sp.clip, INK, R * .03, 4); break; }
+    case 'long': { capShape(g, R, c); if (sp.bangs) { g.beginPath(); g.moveTo(-R * .95, -R * .05); g.quadraticCurveTo(-R * .55, -R * .45, R * .05, -R * .5); g.quadraticCurveTo(-R * .45, -R * .2, -R * .7, R * .22); g.closePath(); fillStroke(g, c, INK, R * .06); } line(g, R * .1, -R * .98, R * .02, -R * .5, 'rgba(255,255,255,.35)', R * .03); if (sp.clip) rect(g, R * .3, -R * .74, R * .36, R * .12, sp.clip, INK, R * .03, 4); break; }
     case 'perm': { for (let i = 0; i < 9; i++) { const a = Math.PI * (1.02 + i / 8 * .96); circ(g, Math.cos(a) * R * .9, Math.sin(a) * R * .88, R * .27, c, INK, R * .06); } capShape(g, R, c); for (let i = 0; i < 6; i++) { const a = Math.PI * (1.15 + i / 5 * .7); curve(g, [[Math.cos(a) * R * .6, Math.sin(a) * R * .6], [Math.cos(a + .1) * R * .78, Math.sin(a + .1) * R * .8], [Math.cos(a + .2) * R * .62, Math.sin(a + .2) * R * .66]], 'rgba(255,255,255,.5)', R * .03); } break; }
     case 'clip': capShape(g, R, c); strands(g, R); rect(g, R * .52, -R * .78, R * .4, R * .16, '#c0392b', INK, R * .035, R * .05); break;
     case 'beanie': { g.beginPath(); g.moveTo(-R * 1.0, -R * .12); g.arc(0, -R * .12, R * 1.0, Math.PI, 0); g.closePath(); fillStroke(g, sp.capCol || '#2c3e66', INK, R * .085); for (let i = -3; i <= 3; i++) line(g, i * R * .24, -R * .25, i * R * .2, -R * .95, 'rgba(0,0,0,.18)', R * .04); rect(g, -R * 1.03, -R * .32, R * 2.06, R * .3, sp.capBand || '#33497a', INK, R * .07, R * .1); circ(g, 0, -R * 1.18, R * .14, sp.pom || '#e8742c', INK, R * .05); break; }
@@ -153,13 +153,18 @@ function hairFront(g, sp, R) {
 function face(g, sp, ex, R, o) {
   const lk = (o.look || 0) * R * .12, e1 = -R * .34 + lk, e2 = R * .34 + lk, ey = R * .1, mx = lk * .8, my = R * .5, lw = R * .075;
   const brow = (a, dy = 0) => { line(g, e1 - R * .17, ey - R * .33 + dy, e1 + R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); line(g, e2 + R * .17, ey - R * .33 + dy, e2 - R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); };
-  const dots = (k = 1) => { for (const e of [e1, e2]) { circ(g, e, ey, R * .1 * k, INK); circ(g, e + R * .035, ey - R * .035, R * .03, '#fff'); } };
-  const arcs = (up = true) => { for (const e of [e1, e2]) curve(g, up ? [[e - R * .15, ey + R * .04], [e, ey - R * .16], [e + R * .15, ey + R * .04]] : [[e - R * .15, ey], [e, ey + R * .1], [e + R * .15, ey]], INK, lw); };
+  const wet = ['cry', 'sob', 'sad', 'closedSad'].includes(ex) || (o.fx || []).includes('tear1');
+  const lash = (e, side) => { if (!sp.lashes) return; const ox = e + side * R * .1; line(g, ox, ey - R * .06, ox + side * R * .07, ey - R * .11, INK, lw * .55); line(g, ox + side * R * .01, ey - R * .01, ox + side * R * .08, ey - R * .03, INK, lw * .5); };
+  const dots = (k = 1) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => { circ(g, e, ey, R * .115 * k, INK); circ(g, e + R * .04 * k, ey - R * .04 * k, R * .038 * k, '#fff'); circ(g, e - R * .035 * k, ey + R * .045 * k, R * .017 * k, 'rgba(255,255,255,.85)'); if (wet) curve(g, [[e - R * .1, ey + R * .14], [e, ey + R * .17], [e + R * .1, ey + R * .14]], 'rgba(120,190,235,.75)', lw * .45); lash(e, side); }); };
+  const arcs = (up = true) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => { curve(g, up ? [[e - R * .15, ey + R * .04], [e, ey - R * .16], [e + R * .15, ey + R * .04]] : [[e - R * .15, ey], [e, ey + R * .1], [e + R * .15, ey]], INK, lw); if (sp.lashes && !up) line(g, e + side * R * .15, ey, e + side * R * .21, ey - R * .04, INK, lw * .55); }); };
   const mouthLine = (w = .12) => line(g, mx - R * w, my, mx + R * w, my, INK, lw);
   const frown = () => curve(g, [[mx - R * .16, my + R * .07], [mx, my - R * .08], [mx + R * .16, my + R * .07]], INK, lw);
   const smile = (w = .2) => curve(g, [[mx - R * w, my - R * .05], [mx, my + R * .13], [mx + R * w, my - R * .05]], INK, lw);
   const openMouth = (w = .26, h = .34) => { g.beginPath(); g.moveTo(mx - R * w, my - R * .06); g.quadraticCurveTo(mx, my + R * h, mx + R * w, my - R * .06); g.closePath(); fillStroke(g, '#c0302e', INK, lw); g.save(); g.clip(); ell(g, mx, my + R * h * .55, R * w * .6, R * .1, '#f07a7a'); g.restore(); };
-  const tear = (x, big = 1) => { g.beginPath(); const y0 = ey + R * .17; g.moveTo(x, y0); g.bezierCurveTo(x + R * .13 * big, y0 + R * .2 * big, x + R * .1 * big, y0 + R * .36 * big, x, y0 + R * .36 * big); g.bezierCurveTo(x - R * .1 * big, y0 + R * .36 * big, x - R * .13 * big, y0 + R * .2 * big, x, y0); fillStroke(g, '#5fb0e8', INK, lw * .5); circ(g, x - R * .03 * big, y0 + R * .25 * big, R * .025 * big, '#e8f6ff'); };
+  // small tear: a thin wet streak from the lower lid plus a small drop on the cheek
+  const tear = (x, big = 1) => { const y0 = ey + R * .14, len = R * .24 * big, tx = x + R * .02;
+    curve(g, [[x, y0], [tx + R * .015, y0 + len * .5], [tx, y0 + len]], 'rgba(150,205,240,.8)', R * .04);
+    const dy = y0 + len, dw = R * .055 * big, dh = R * .11 * big; g.beginPath(); g.moveTo(tx, dy - dh * .55); g.bezierCurveTo(tx + dw, dy, tx + dw, dy + dh * .45, tx, dy + dh * .45); g.bezierCurveTo(tx - dw, dy + dh * .45, tx - dw, dy, tx, dy - dh * .55); fillStroke(g, '#7cc4ee', '#3f7fae', lw * .3); circ(g, tx - dw * .3, dy, dw * .28, 'rgba(255,255,255,.9)'); };
   const fx = new Set(o.fx || []);
   switch (ex) {
     case 'neutral': dots(); brow(0); mouthLine(); break;
@@ -169,7 +174,7 @@ function face(g, sp, ex, R, o) {
     case 'laughcry': arcs(); brow(R * .1, -R * .04); openMouth(); tear(e1); tear(e2); break;
     case 'sad': dots(); brow(R * .11); frown(); break;
     case 'cry': dots(); brow(R * .13); frown(); tear(e1); tear(e2); break;
-    case 'sob': arcs(false); brow(R * .14); curve(g, [[mx - R * .2, my + R * .05], [mx - R * .1, my - R * .05], [mx, my + R * .05], [mx + R * .1, my - R * .05], [mx + R * .2, my + R * .05]], INK, lw); tear(e1, 1.3); tear(e2, 1.3); break;
+    case 'sob': arcs(false); brow(R * .14); curve(g, [[mx - R * .2, my + R * .05], [mx - R * .1, my - R * .05], [mx, my + R * .05], [mx + R * .1, my - R * .05], [mx + R * .2, my + R * .05]], INK, lw); tear(e1, 1.25); tear(e2, 1.25); break;
     case 'shock': for (const e of [e1, e2]) { circ(g, e, ey, R * .21, '#fff', INK, lw * .8); circ(g, e, ey, R * .06, INK); } ell(g, mx, my + R * .05, R * .1, R * .15, '#5a1b1b', INK, lw * .7); if (!o.noTicks) fx.add('ticks'); break;
     case 'stunned': for (const e of [e1, e2]) { circ(g, e, ey, R * .17, '#fff', INK, lw * .7); circ(g, e, ey, R * .05, INK); } mouthLine(.08); break;
     case 'angry': dots(); brow(-R * .14); rect(g, mx - R * .22, my - R * .08, R * .44, R * .18, '#fff', INK, lw * .8, R * .04); line(g, mx - R * .22, my + R * .01, mx + R * .22, my + R * .01, INK, lw * .5); fx.add('vein'); break;
@@ -183,7 +188,7 @@ function face(g, sp, ex, R, o) {
     case 'hopeful': dots(1.1); brow(R * .1); smile(.12); break;
   }
   if (sp.lips && !['happy', 'laughcry', 'shock', 'shout'].includes(ex)) ell(g, mx, my + R * .01, R * .09, R * .04, '#c0302e');
-  ell(g, -R * .58, R * .38, R * .17, R * .08, 'rgba(232,130,140,.45)'); ell(g, R * .58, R * .38, R * .17, R * .08, 'rgba(232,130,140,.45)');
+  for (const bx of [-R * .6, R * .6]) { g.save(); g.fillStyle = radgrad(g, bx, R * .36, R * .19, [[0, 'rgba(240,130,145,.55)'], [1, 'rgba(240,130,145,0)']]); g.fillRect(bx - R * .2, R * .17, R * .4, R * .38); g.restore(); }
   if (sp.bags || o.bags) for (const e of [e1, e2]) curve(g, [[e - R * .13, ey + R * .2], [e, ey + R * .27], [e + R * .13, ey + R * .2]], '#9b9590', lw * .5);
   if (sp.mole) circ(g, mx + R * .3, my + R * .2, R * .035, '#3a2a26');
   if (sp.glasses) { for (const e of [e1, e2]) circ(g, e, ey, R * .25, null, sp.glasses, lw * .6); curve(g, [[e1 + R * .25, ey], [(e1 + e2) / 2, ey - R * .06], [e2 - R * .25, ey]], sp.glasses, lw * .5); line(g, e2 - R * .06, ey - R * .12, e2 + R * .04, ey - R * .17, 'rgba(255,255,255,.9)', lw * .5); }
@@ -192,7 +197,7 @@ function face(g, sp, ex, R, o) {
   if (fx.has('ticks')) for (const [sx, sy] of [[-1, -.62], [-1.05, -.3], [1, -.62], [1.05, -.3]]) line(g, sx * R * 1.15, sy * R, sx * R * 1.42, sy * R - R * .14, INK, lw * .7);
   if (fx.has('sweat')) { g.beginPath(); const x = R * .84, y = -R * .5; g.moveTo(x, y); g.bezierCurveTo(x + R * .14, y + R * .2, x + R * .1, y + R * .34, x, y + R * .34); g.bezierCurveTo(x - R * .1, y + R * .34, x - R * .14, y + R * .2, x, y); fillStroke(g, '#8fd0f0', INK, lw * .45); }
   if (fx.has('vein')) { const vx = R * .5, vy = -R * .56, v = R * .12; g.strokeStyle = '#d62828'; g.lineWidth = lw * .8; for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { g.beginPath(); g.moveTo(vx + a * v, vy + b * v); g.quadraticCurveTo(vx + a * v * .1, vy + b * v * .1, vx + a * v * .1, vy + b * v); g.stroke(); } }
-  if (fx.has('tear1')) tear(e2, 1.1);
+  if (fx.has('tear1')) tear(e2, 1);
 }
 
 function bodyPattern(g, sp, x0, y0, w, h) {
