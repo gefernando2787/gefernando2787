@@ -401,7 +401,7 @@ let NOISE = null;
 export function finish(g, o = {}) {
   if (o.tint) { g.save(); g.globalCompositeOperation = 'multiply'; g.fillStyle = o.tint; g.fillRect(0, 0, W, H); g.restore(); }
   if (o.warm) { g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = o.warm; g.fillRect(0, 0, W, H); g.restore(); }
-  if (o.rain) { const r = rng(9); g.save(); g.strokeStyle = 'rgba(200,220,255,.35)'; g.lineWidth = 2; for (let i = 0; i < 260; i++) { const x = r() * W, y = r() * H; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 8, y + 46); g.stroke(); } g.restore(); }
+  if (o.rain) { const r = rng(o.rainSeed || 9); g.save(); g.strokeStyle = 'rgba(200,220,255,.35)'; g.lineWidth = 2; for (let i = 0; i < 260; i++) { const x = r() * W, y = r() * H; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 8, y + 46); g.stroke(); } g.restore(); }
   if (o.dust) { const r = rng(21); g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < 60; i++) { const x = r() * W, y = r() * H * .8; g.globalAlpha = .15 + r() * .35; circ(g, x, y, 1.5 + r() * 3, o.dust); } g.restore(); }
   const v = o.vignette ?? .5; g.fillStyle = radgrad(g, W / 2, H * .45, H * .75, [[0, 'rgba(0,0,0,0)'], [.62, 'rgba(0,0,0,0)'], [1, `rgba(0,0,0,${v})`]]); g.fillRect(0, 0, W, H);
   if (!NOISE) NOISE = tex(256, 256, (n, w, h) => { const d = n.createImageData(w, h); const r = rng(5); for (let i = 0; i < d.data.length; i += 4) { const v = 128 + (r() - .5) * 90; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } n.putImageData(d, 0, 0); });

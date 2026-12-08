@@ -28,7 +28,7 @@ export async function renderShot(g, sh) {
   if (sh.lights) withCam(g, cam, 1, () => sh.lights(g, cam));
   if (sh.ui) for (const u of sh.ui) phoneUI(g, u.x, u.y, u.w, u.rot, u.screen, u);
   if (sh.overlay) sh.overlay(g);
-  finish(g, { rain: sh.rain, dust: sh.dust, vignette: sh.vignette ?? .55, grain: sh.sepia ? .3 : .12 });
+  finish(g, { rain: sh.rain, rainSeed: sh.rainSeed, dust: sh.dust, vignette: sh.vignette ?? .55, grain: sh.sepia ? .3 : .12 });
   if (sh.sepia) { const c2 = document.createElement('canvas'); c2.width = W; c2.height = H; const g2 = c2.getContext('2d'); g2.filter = 'sepia(.85) contrast(1.05) brightness(1.04)'; g2.drawImage(g.canvas, 0, 0); g.clearRect(0, 0, W, H); g.drawImage(c2, 0, 0); }
 }
 
