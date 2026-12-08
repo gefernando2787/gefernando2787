@@ -2,16 +2,16 @@
 # find each shot's first words, cut in the silence just before them -> audio/<shot>.wav + timeline.json.
 # Shots in SILENT get no narration (pure pause); EXTRA adds held silence after a line.
 import json, re, difflib, subprocess, os, numpy as np, scipy.io.wavfile as wf
-ANCHORS = [('1a', 'alas onse singkwenta'), ('1b', 'biglang tumunog ang'), ('1c', 'voice message galing'), ('2a', 'si paolo seaman'),
- ('2b', 'pag uwi ni papa'), ('3a', 'sa gitna ng dagat'), ('3b', 'jess naririnig mo'), ('3c', 'isang gabi bago dumating'),
- ('4a', 'pero hindi na siya nakauwi'), ('4b', 'isang umaga tumawag'), ('4c', 'hindi pao'), ('5a', 'umuwi nga si paolo'),
- ('5b', 'ma gigising pa'), ('6a', 'mag isang itinaguyod'), ('6b', 'gabi gabi kinakausap'), ('6c', 'sa unang birthday'),
- ('7a', 'hatinggabi may dumating'), ('7b', 'happy birthday anak'), ('7c', 'hindi alam ni jessa'), ('8a', 'ikalimang birthday ikaanim'),
- ('8b', 'ngayong taon sa wakas'), ('9a', 'kinabukasan dumating si'), ('9b', 'isang gabi bago ang bagyo'), ('9c', 'sabi niya pare'),
- ('10a', 'labinlimang voice message'), ('10b', 'pinindot niya ang'), ('11a', 'jess kung naririnig'), ('11b', 'hihintayin ko kayo'),
+ANCHORS = [('1a', 'alas 11 59'), ('1b', 'biglang tumunog ang'), ('1c', 'voice message galing'), ('2a', 'si paolo siman'),
+ ('2b', 'pag uini papa'), ('3a', 'sagit na nang dagat'), ('3b', 'jess naririnig mo'), ('3c', 'isang gabi bago dumating'),
+ ('4a', 'pero hindi na siya nakauwi'), ('4b', 'isang umaga tumawag'), ('4c', 'hindi pao'), ('5a', 'umuwi nga si paollo'),
+ ('5b', 'ma digising pa'), ('6a', 'mag isang itinaguyod'), ('6b', 'gabi gabe kinakausap'), ('6c', 'sa unang birthday'),
+ ('7a', 'hating gabi may dumating'), ('7b', 'happy birthday anak'), ('7c', 'hindi alam ni jessa'), ('8a', 'ikalimang birthday ikaanim'),
+ ('8b', 'mayong taon sa wakas'), ('9a', 'kinabukasan dumating si'), ('9b', 'isang gabi bago ang bagyo nag'), ('9c', 'sabi niya pare'),
+ ('10a', 'labin limang voice message'), ('10b', 'pinindot niya ang'), ('11a', 'jess kung narinig'), ('11b', 'hintahin ko kayo'),
  ('11c', 'ang tunay na pagmamahal')]
 SILENT = {'8c': ('8b', 5.0)}          # chat reply read by the viewer, no narration
-EXTRA = {'1c': .5, '3c': .4, '4a': .6, '5a': .5, '5b': .6, '7c': .4, '9c': .5, '10b': .6, '11b': .4}
+EXTRA = {'1c': .5, '3c': .4, '4a': 1.4, '4c': 1.0, '5a': .5, '5b': .6, '7c': .4, '9c': .5, '10b': .6, '11b': .4}
 TAIL = 3.0
 words = json.load(open('vo/words.json'))
 norm = lambda s: re.sub(r'[^a-z0-9 ]', ' ', s.lower().replace('ñ', 'n')).split()
