@@ -451,7 +451,7 @@ HEADER = """# Seen Zone 👁️ (Storyboard, 5:00)
 
 **Format:** 9:16 · 1080×1920 · 30 fps (9,000 frames) · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng "Ang Huling Voice Message" at "Ang Ninang na Nagtago": bilog na ulo, makapal na outline, flat na layered na background; sepia ang flashback. Sinusunod ang `reference/STYLE_BIBLE.md` sa pacing, ekspresyon, props at crew checklist.
-**Mga boses (hiwalay na file bawat isa):** Narrator `seen-zone_narration.txt` · Mark `seen-zone_mark.txt` · Ella `seen-zone_ella.txt` · Bea `seen-zone_bea.txt` · Jun `seen-zone_jun.txt`
+**Narration (may label ng speaker):** `storyboards/seen-zone_narration.txt` (NARRATOR / MARK / ELLA / BEA / JUN) · CSV para sa multi-speaker import: `storyboards/seen-zone_dialogue.csv`
 **Images:** `storyboards/images_seen/page1.jpg` – `page4.jpg`; isa-isang frame sa `images_seen/2d/out/<shot>.png` (gawa sa `images_seen/2d/`, `node render.js`)
 **Hook:** "Pitong taon silang magkasama. Natapos ang lahat sa isang 'Seen.'"
 **Tono:** relate ng Gen Z at millennials (Seen, typing…, block, LDR), may **plot twist** sa 3:05.
@@ -507,7 +507,7 @@ FOOTER = """
 - **Mga boses sa phone** (Bea sa 6b–6c): bahagyang phone-speaker EQ.
 - **Katahimikan:** 6d (high-pitched ring), 7c (flatline sa malayo → wala).
 - **SFX:** tik-tak (1b, 4c, 5e), ulan at jeep (2b), alon (2c, 8c), airport announcements (2e, 7a), ubo (3e), backspace (4d), bote at tawanan (5d), ringtone (6a), beep ng monitor (6e).
-- **Mga boses:** 5 magkakaibang boses: Narrator (mahinahon, storyteller), MARK (lalaki, 20s, malambing → galit → wasak), ELLA (babae, 20s, malambing at mahina sa ospital), BEA (batang babae, umiiyak), JUN (lalaki, maingay at mapang-asar). Bawat character, hiwalay na mp3; ilalagay sa tamang shot ayon sa 🎙️ ng bawat shot.
+- **Mga boses:** 5 magkakaibang boses: Narrator (mahinahon, storyteller), MARK (lalaki, 20s, malambing → galit → wasak), ELLA (babae, 20s, malambing at mahina sa ospital), BEA (batang babae, umiiyak), JUN (lalaki, maingay at mapang-asar). Bawat linya sa script ay may label ng speaker para sa ElevenLabs.
 
 ## ✅ Crew check
 - [x] Hook sa unang 19 s: \"Seen\" → Block
