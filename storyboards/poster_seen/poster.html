@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+  @font-face{font-family:Corm;font-style:italic;font-weight:600;src:url(../poster_voicemsg/fonts/cormorant-garamond-latin-600-italic.woff2)}
+  html,body{margin:0;background:#000}
+  #p{position:relative;width:1080px;height:1920px;overflow:hidden}
+  canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+  .fade{position:absolute;left:0;right:0;bottom:0;height:620px;background:linear-gradient(rgba(8,12,24,0),rgba(8,12,24,.86) 48%,#05070e)}
+  .top{position:absolute;left:0;right:0;top:0;height:330px;background:linear-gradient(rgba(6,8,20,.85),rgba(6,8,20,0))}
+  .t{position:absolute;left:0;right:0;text-align:center}
+  .tag{top:64px;font:italic 600 50px/1.18 Corm,serif;color:#eef2ff;text-shadow:0 3px 14px rgba(0,0,0,.9)}
+  .title{bottom:150px;font:400 250px/1 Bebas,sans-serif;letter-spacing:10px;color:#f4f6ff;text-shadow:0 6px 18px #000,0 0 40px rgba(110,160,255,.45)}
+  .title b{font-weight:400;color:#7fb0ff}
+  .seen{bottom:105px;font:600 34px Inter,Arial,sans-serif;letter-spacing:6px;color:#ffb38a;text-shadow:0 2px 8px #000}
+  .bill{bottom:46px;font:400 30px Bebas,sans-serif;letter-spacing:8px;color:rgba(220,228,255,.55)}
+</style></head>
+<body><div id="p"><canvas id="c" width="1080" height="1920"></canvas><div class="fade"></div><div class="top"></div>
+<div class="t tag">Bago ka magalit sa katahimikan,<br>alamin mo muna kung bakit.</div>
+<div class="t title">SEEN <b>ZONE</b></div>
+<div class="t seen">ISANG MENSAHENG HINDI NAIPADALA</div>
+<div class="t bill">MANILA · CEBU · PITONG TAON</div>
+</div>
+<script type="module" src="poster.js"></script></body></html>
