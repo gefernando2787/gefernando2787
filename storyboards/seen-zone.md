@@ -2,7 +2,7 @@
 
 **Format:** 9:16 · 1080×1920 · 30 fps (9,000 frames) · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng "Ang Huling Voice Message" at "Ang Ninang na Nagtago": bilog na ulo, makapal na outline, flat na layered na background; sepia ang flashback. Sinusunod ang `reference/STYLE_BIBLE.md` sa pacing, ekspresyon, props at crew checklist.
-**Narration script:** `storyboards/seen-zone_narration.txt`
+**Mga boses (hiwalay na file bawat isa):** Narrator `seen-zone_narration.txt` · Mark `seen-zone_mark.txt` · Ella `seen-zone_ella.txt` · Bea `seen-zone_bea.txt` · Jun `seen-zone_jun.txt`
 **Images:** `storyboards/images_seen/page1.jpg` – `page4.jpg`; isa-isang frame sa `images_seen/2d/out/<shot>.png` (gawa sa `images_seen/2d/`, `node render.js`)
 **Hook:** "Pitong taon silang magkasama. Natapos ang lahat sa isang 'Seen.'"
 **Tono:** relate ng Gen Z at millennials (Seen, typing…, block, LDR), may **plot twist** sa 3:05.
@@ -410,7 +410,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Ang mahabang anniversary message → **Seen 9:42 PM**
 - 🧰 Phone UI
 - ✨ —
-- 🎙️ "'Happy 7th anniversary, mahal ko. Mahal na mahal kita.' At ang sagot… 'Seen.'"
+- 🎙️ MARK: "Happy 7th anniversary, mahal ko. Pitong taon na tayo. Mahal na mahal kita." · NARRATOR: "At ang sagot… 'Seen.'"
 - 🔊 Ding; tahimik
 - ➡️ **Cut**
 
@@ -862,7 +862,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Na-unblock si Ella. Mark: **"Mahal din kita. Sorry kung hindi ako nagtanong."** → "Sent ✓" lang. **Walang Seen.**
 - 🧰 Phone UI
 - ✨ Kumikislap na cursor
-- 🎙️ "Ngayon, si Mark naman ang naghihintay ng 'Seen'… na hindi na darating."
+- 🎙️ MARK: "Mahal din kita. Sorry kung hindi ako nagtanong." · NARRATOR: "Ngayon, si Mark naman ang naghihintay ng 'Seen'… na hindi na darating."
 - 🔊 Whoosh ng send; katahimikan
 - ➡️ **Dissolve** sa dagat
 
@@ -901,7 +901,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Mga boses sa phone** (Bea sa 6b–6c): bahagyang phone-speaker EQ.
 - **Katahimikan:** 6d (high-pitched ring), 7c (flatline sa malayo → wala).
 - **SFX:** tik-tak (1b, 4c, 5e), ulan at jeep (2b), alon (2c, 8c), airport announcements (2e, 7a), ubo (3e), backspace (4d), bote at tawanan (5d), ringtone (6a), beep ng monitor (6e).
-- **Mga boses:** Narrator + MARK, ELLA, BEA, JUN.
+- **Mga boses:** 5 magkakaibang boses: Narrator (mahinahon, storyteller), MARK (lalaki, 20s, malambing → galit → wasak), ELLA (babae, 20s, malambing at mahina sa ospital), BEA (batang babae, umiiyak), JUN (lalaki, maingay at mapang-asar). Bawat character, hiwalay na mp3; ilalagay sa tamang shot ayon sa 🎙️ ng bawat shot.
 
 ## ✅ Crew check
 - [x] Hook sa unang 19 s: "Seen" → Block
