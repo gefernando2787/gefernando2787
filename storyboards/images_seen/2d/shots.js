@@ -36,10 +36,11 @@ const chat = (rows, o = {}) => SCREENS.msgr('Ella Reyes', rows, o);
 export const SHOTS = {
   // ---------- SEQ 1 · HOOK ----------
   '1a': { set: 'bokeh', o: { seed: 4, cols: ['#7fa8ff', '#ff9f80', '#b39ddb'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.03, screen: chat([...ANNIV.slice(0, 2), { seen: 'Seen 9:42 PM', red: true }], { sub: 'Active now' }) }],
-    overlay: (g) => { g.save(); g.strokeStyle = '#e74c3c'; g.lineWidth = 8; g.beginPath(); g.ellipse(728, 790, 120, 40, -.03, 0, Math.PI * 2); g.stroke(); g.restore(); } },
+    overlayAt: .45, overlay: (g) => { g.save(); g.strokeStyle = '#e74c3c'; g.lineWidth = 8; g.beginPath(); g.ellipse(728, 790, 120, 40, -.03, 0, Math.PI * 2); g.stroke(); g.restore(); } },
   '1b': { set: 'condo', o: { hh: 9, mm: 43 }, cam: { x: -560, y: -560, z: 2.3 }, chars: [
     { who: 'mark', x: -560, y: -120, s: 640, ex: 'sad', legs: 'sit', pose: 'phoneFace', hold: 'phone2', fx: ['tear1'] } ], lights: phoneGlow(-560, -520, 320) },
-  '1c': { set: 'bokeh', o: { seed: 7, cols: ['#ff6a6a', '#7fa8ff', '#ff9f80'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: SCREENS.dialog(chat(ANNIV), 'Block Ella Reyes?', "Hindi ka na niya mama-message o matatawagan sa Messenger.", 'Block', { press: true }) }] },
+  '1c': { set: 'bokeh', o: { seed: 7, cols: ['#ff6a6a', '#7fa8ff', '#ff9f80'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: SCREENS.dialog(chat(ANNIV), 'Block Ella Reyes?', "Hindi ka na niya mama-message o matatawagan sa Messenger.", 'Block', { press: true }) }],
+    uiBefore: { at: .55, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: SCREENS.dialog(chat(ANNIV), 'Block Ella Reyes?', "Hindi ka na niya mama-message o matatawagan sa Messenger.", 'Block') }] } },
 
   // ---------- SEQ 2 · PITONG TAON (sepia) ----------
   '2a': { set: 'campus', o: {}, sepia: true, cam: { x: 0, y: -520, z: 1.15 }, dust: '#fff2c0', chars: [
@@ -79,7 +80,8 @@ export const SHOTS = {
   '4b': { set: 'bokeh', o: { seed: 4, cols: ['#7fa8ff', '#ff9f80', '#b39ddb'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: chat(ANNIV, { sub: 'Active now' }) }] },
   '4c': { set: 'condo', o: { ring: true, ringOpen: true, hh: 1, mm: 15 }, cam: { x: -480, y: -620, z: 1.7 }, chars: [
     { who: 'mark', x: -560, y: -120, s: 640, ex: 'hopeful', legs: 'sit', pose: 'phoneFace', hold: 'phone2' } ], lights: phoneGlow(-560, -520, 300),
-    ui: [{ x: 800, y: 1250, w: 330, rot: .05, screen: chat(ANNIV, { typing: true, sub: 'Active now' }) }] },
+    ui: [{ x: 800, y: 1250, w: 330, rot: .05, screen: chat(ANNIV, { typing: true, sub: 'Active now' }) }],
+    uiBlink: { every: 1.3, ui: [{ x: 800, y: 1250, w: 330, rot: .05, screen: chat(ANNIV, { sub: 'Active now' }) }] } },
   '4d': { set: 'bokeh', o: { seed: 23, stops: [[0, '#140d1c'], [1, '#0a0810']], cols: ['#ffb3c8', '#b39ddb', '#7fa8ff'] }, cam: {}, ui: [{ x: 540, y: 900, w: 640, rot: -.02, screen: SCREENS.msgr('Mark ❤', ANNIV.map(r => r.me ? { text: r.text } : r.seen ? { meta: 'Nakita mo · 9:42 PM' } : r), { dark: true, av: '#c0392b', avTxt: 'M', sub: 'Active now', draft: 'Mark, may kailangan kang malam|' }) }],
     overlay: (g) => { screenTears([[420, 700, 30], [640, 980, 22], [360, 1240, 26]])(g); thumb(760, 1650)(g); } },
   '4e': { set: 'condo', o: { ring: true, hh: 1, mm: 30 }, cam: { x: -700, y: -700, z: 1.15 }, chars: [
