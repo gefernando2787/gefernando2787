@@ -13,6 +13,7 @@ const STYLE = {
 const root = document.getElementById('p').style;
 for (const k of ['d', 'tc', 'ac', 'gl', 'grad']) root.setProperty('--' + k, STYLE[k]);
 document.getElementById('tag').innerHTML = STYLE.tag;
+if (v === 1) document.getElementById('p').classList.add('f1');
 const voice = (seed = 1, played = 4) => SCREENS.voice('Paolo Santos', [{ meta: 'MAR 14 · 12:00 AM' }, { voice: '0:42', seed, hi: true, played }]);
 const ring = (g, x, y, n = 4, col = '255,255,255', a0 = -Math.PI * .35, a1 = Math.PI * .35) => { for (let i = 0; i < n; i++) { g.beginPath(); g.arc(x, y, 60 + i * 42, a0, a1); g.strokeStyle = `rgba(${col},${.7 - i * .15})`; g.lineWidth = 8; g.lineCap = 'round'; g.stroke(); } };
 
@@ -33,7 +34,7 @@ const POSTERS = {
     g.save(); g.globalCompositeOperation = 'lighter'; glow(g, 860, 300, 420, '#9fc4ff', .35);
     g.beginPath(); [[880, 120], [820, 260], [870, 270], [790, 430], [840, 440], [760, 600]].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.strokeStyle = '#eef4ff'; g.lineWidth = 9; g.stroke(); g.restore();
     // calling screen floating over the seam
-    phoneUI(g, 840, 1240, 210, .1, (s, w, h) => { s.fillStyle = lingrad(s, 0, 0, 0, h, [[0, '#2b3a55'], [1, '#121826']]); s.fillRect(0, 0, w, h); circ(s, w / 2, h * .28, w * .17, '#c9d3e0'); text(s, '⚓', w / 2, h * .28, w * .16, '#24436e'); text(s, 'Pao ❤', w / 2, h * .45, w * .09, '#fff', { w: 800 }); text(s, 'Tumatawag…', w / 2, h * .51, w * .055, '#b8c4d6', { w: 600 }); text(s, 'Walang sumasagot', w / 2, h * .6, w * .05, '#ff8a8a', { w: 700 }); circ(s, w / 2, h * .84, w * .11, '#e74c3c'); });
+    phoneUI(g, 840, 1240, 210, .1, (s, w, h) => { s.fillStyle = lingrad(s, 0, 0, 0, h, [[0, '#2b3a55'], [1, '#121826']]); s.fillRect(0, 0, w, h); circ(s, w / 2, h * .28, w * .17, '#c9d3e0'); text(s, '⚓', w / 2, h * .28, w * .16, '#24436e'); text(s, 'Pao ❤', w / 2, h * .45, w * .09, '#fff', { w: 800 }); text(s, 'Tumatawag…', w / 2, h * .51, w * .055, '#b8c4d6', { w: 600 }); text(s, 'Walang sumasagot', w / 2, h * .6, w * .042, '#ff8a8a', { w: 700 }); circ(s, w / 2, h * .84, w * .11, '#e74c3c'); });
     ring(g, 840, 1240, 3, '190,215,255', -Math.PI * .3, Math.PI * .3); ring(g, 840, 1240, 3, '190,215,255', Math.PI * .7, Math.PI * 1.3);
   },
   // 2 · Migo close-up hugging the PAO box, boat and phone on top, candle-lit kitchen behind
