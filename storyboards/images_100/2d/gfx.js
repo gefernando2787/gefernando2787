@@ -193,6 +193,14 @@ function face(g, sp, ex, R, o) {
     case 'closedSad': arcs(false); brow(R * .13); frown(); break;
     case 'tired': for (const e of [e1, e2]) { g.beginPath(); g.moveTo(e - R * .15, ey); g.arc(e, ey, R * .15, 0, Math.PI); g.closePath(); fillStroke(g, INK); line(g, e - R * .19, ey, e + R * .19, ey, INK, lw); } brow(0); mouthLine(); break;
     case 'gossip': for (const e of [e1, e2]) { g.beginPath(); g.moveTo(e - R * .15, ey); g.arc(e, ey, R * .15, 0, Math.PI); g.closePath(); fillStroke(g, INK); line(g, e - R * .19, ey, e + R * .19, ey, INK, lw); } line(g, e1 - R * .17, ey - R * .3, e1 + R * .15, ey - R * .3, INK, lw * 1.25); line(g, e2 - R * .15, ey - R * .42, e2 + R * .17, ey - R * .48, INK, lw * 1.25); curve(g, [[mx - R * .16, my], [mx + R * .02, my + R * .1], [mx + R * .2, my - R * .08]], INK, lw); break;
+    case 'wacky': { // wink + one huge goofy eye, crooked brows, big grin with the tongue out
+      line(g, e1 - R * .16, ey - R * .1, e1 + R * .12, ey, INK, lw * 1.1); line(g, e1 - R * .16, ey + R * .1, e1 + R * .12, ey, INK, lw * 1.1);
+      circ(g, e2, ey - R * .02, R * .23, '#fff', INK, lw * .8); circ(g, e2 - R * .07, ey + R * .03, R * .085, INK); circ(g, e2 - R * .04, ey, R * .03, '#fff');
+      line(g, e1 - R * .18, ey - R * .24, e1 + R * .14, ey - R * .3, INK, lw * 1.25); curve(g, [[e2 - R * .18, ey - R * .4], [e2, ey - R * .52], [e2 + R * .2, ey - R * .42]], INK, lw * 1.25);
+      g.beginPath(); g.moveTo(mx - R * .3, my - R * .08); g.quadraticCurveTo(mx, my + R * .42, mx + R * .3, my - R * .08); g.closePath(); fillStroke(g, '#7a1e22', INK, lw);
+      g.save(); g.clip(); rect(g, mx - R * .3, my - R * .12, R * .6, R * .1, '#fff'); g.restore();
+      g.save(); g.translate(mx + R * .1, my + R * .14); g.rotate(-.25); g.beginPath(); g.moveTo(-R * .11, 0); g.lineTo(-R * .11, R * .16); g.arc(0, R * .16, R * .11, Math.PI, 0, true); g.lineTo(R * .11, 0); fillStroke(g, '#f06a7a', INK, lw * .8); line(g, 0, R * .04, 0, R * .2, 'rgba(120,20,40,.45)', lw * .5); g.restore();
+      break; }
     case 'hopeful': dots(1.1); brow(R * .1); smile(.12); break;
   }
   if (sp.lips && !['happy', 'laughcry', 'shock', 'shout'].includes(ex)) ell(g, mx, my + R * .01, R * .09, R * .04, '#c0302e');
