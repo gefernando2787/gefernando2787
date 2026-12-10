@@ -5,12 +5,12 @@ import json, os, subprocess, numpy as np, scipy.io.wavfile as wf
 SR = 48000
 x = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', 'vo/raw.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(np.float64)
 CLIPS = {  # shot: list of (start, end) in raw.mp3 seconds, or a number = silent shot length
- '1a': [(0.24, 1.38)], '1b': [(2.2, 5.18)],
+ '1a': [(0.24, 1.38)], '1b': [(44.74, 47.22)],
  '2a': [(6.12, 7.5), (7.94, 9.36), (9.84, 11.7), (12.22, 14.62)], '2b': [(15.0, 15.64), (48.72, 51.34)],
- '2c': [(51.74, 53.0), (53.5, 54.56)], '2d': [(54.98, 57.06)], '2e': 4.5, '2f': 5.0,
- '3a': [(57.56, 62.5)], '3b': [(36.64, 37.82)], '3c': 5.0, '3d': 4.0,
+ '2c': [(51.74, 53.0), (53.5, 54.56)], '2d': [(54.98, 57.06)], '2e': 2.2, '2f': 2.4,
+ '3a': [(57.56, 62.5)], '3b': [(36.64, 37.82)], '3c': 2.6, '3d': 1.8,
  '3e': [(141.46, 145.8)], '3f': [(157.56, 158.2), (158.66, 159.14)],
- '4a': [(149.84, 151.66)], '4b': [(188.0, 189.64), (190.06, 191.92)], '4c': [(202.7, 207.22)],
+ '4a': [(149.84, 151.66)], '4b': 2.2, '4c': [(202.7, 207.22)],
  '4d': [(208.18, 210.3), (211.34, 212.4), (213.08, 213.78)], '4e': [(214.5, 215.38), (216.2, 217.02)],
  '4f': [(217.66, 219.36), (220.32, 221.36), (222.04, 224.46), (225.06, 226.8)],
  '5a': [(227.44, 229.48)], '5b': [(230.12, 231.76)], '5c': [(232.38, 233.66), (234.18, 235.34)],
@@ -19,14 +19,28 @@ CLIPS = {  # shot: list of (start, end) in raw.mp3 seconds, or a number = silent
  '7a': [(260.24, 262.54), (263.08, 263.78), (264.26, 265.78)], '7b': [(266.36, 267.94)],
  '7c': [(268.54, 270.24), (270.64, 272.36), (272.88, 275.0), (275.6, 277.22), (277.68, 278.46), (278.96, 280.18)],
 }
-LEAD, GAP_MAX, TAIL_PAD = .35, .55, .6           # silence before a shot's first line, max pause kept between lines, after the last
-EXTRA = {'1a': .7, '3b': .7, '4a': .3, '5b': .3, '1b': .8, '2a': .3, '3a': .4, '3f': .8, '4c': .6, '4e': 1.0, '4f': .8, '5c': .6, '6b': .8, '6c': 1.0, '7b': .8}
-TAIL = 4.0
+LEAD, GAP_MAX, TAIL_PAD = .12, .4, .25           # silence before a shot's first line, max pause kept between lines, after the last
+EXTRA = {'1a': .5, '1b': .4, '3b': .5, '3f': .5, '4c': .4, '4e': .6, '4f': .4, '6b': .5, '6c': .6, '7b': .4}
+TAIL = 3.0
 fr = int(.02 * SR); e = np.sqrt(np.convolve(x ** 2, np.ones(fr) / fr, 'same'))
 def snap(t):
     a, b = int((t - .15) * SR), int((t + .15) * SR); return (a + int(np.argmin(e[a:b]))) / SR
 def piece(a, b):
-    a, b = snap(a - .05), snap(b + .05); y = x[int(a * SR):int(b * SR)].copy(); f = int(.01 * SR); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f); return y, a, b
+    a, b = snap(a - .05), snap(b + .05); y = x[int(a * SR):int(b * SR)].copy(); f = int(.01 * SR); y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f); return squeeze(y), a, b
+def squeeze(y, keep=.32, longest=.5):   # shorten pauses inside a take (dead air) to `keep` seconds
+    ee = np.sqrt(np.convolve(y ** 2, np.ones(fr) / fr, 'same')); quiet = ee < 10 ** (-42 / 20); out = []; i = 0; n = len(y)
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]: j += 1
+            if (j - i) / SR > longest and i > 0 and j < n: out.append(y[i:i + int(keep / 2 * SR)]); out.append(y[j - int(keep / 2 * SR):j])
+            else: out.append(y[i:j])
+            i = j
+        else:
+            j = i
+            while j < n and not quiet[j]: j += 1
+            out.append(y[i:j]); i = j
+    return np.concatenate(out)
 os.makedirs('audio', exist_ok=True); shots = []; t = 0.0; full = []
 for sid, c in CLIPS.items():
     if isinstance(c, (int, float)): seg = np.zeros(int(c * SR))

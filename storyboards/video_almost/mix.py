@@ -16,10 +16,11 @@ def put(buf, y, x):
 def bed(t0, t1, src0, fin=1.0, fout=1.5, gain=1.0):
     n = int((t1 - t0) * SR); a = int(src0 * SR); y = song[a:a + n].copy(); n = len(y); tt = np.arange(n) / SR
     y *= np.minimum(1, tt / fin) * np.minimum(1, (n / SR - tt) / fout).clip(0) * gain; put(music, y, t0)
-bed(0, st('4c') + .4, 0, fin=.3, fout=.25)                         # intro, chorus at the playlist, hopeful build; cuts on "Sinagot ko na si Paulo"
-bed(st('5a'), st('6b') + 1.2, 36, fin=2.0, fout=1.2, gain=.85)     # quiet section: Wala na, the party
+bed(0, st('4c') + .4, 0, fin=.3, fout=.25)                         # intro, chorus at the playlist, hopeful build; stops on "Sinagot ko na si Paulo"
+bed(st('4d'), st('6b') + .4, 36, fin=2.5, fout=.3, gain=.8)        # back in softly after the silence beat; louder section lands on the party
+bed(st('6c'), st('7a') + .5, 40, fin=1.5, fout=1.0, gain=.7)       # after "Ang tagal mo": quiet piano under the breakdown
 i0, i1 = int(st('7a') * SR), int(en('7a') * SR)
-bed(st('7a'), T, SL - (T - st('7a')), fin=1.5, fout=3.0)           # last chorus from his earphones (7a), then full to the end
+bed(st('7a'), T, SL - (T - st('7a')), fin=1.0, fout=3.0)           # last chorus from his earphones (7a), then full to the end
 music[i0:i1] = ss.lfilter(*ss.butter(2, 1800 / (SR / 2)), music[i0:i1]) * 1.2
 env = np.convolve(np.abs(voice), np.ones(int(.3 * SR)) / int(.3 * SR), 'same'); env /= env.max() + 1e-9
 music *= .55 * (1 - .6 * np.clip(env * 4, 0, 1))
