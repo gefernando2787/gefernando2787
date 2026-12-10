@@ -17,6 +17,9 @@ const hearts = (pts) => (g) => { for (const [x, y, s] of pts) text(g, '❤', x, 
 const cupT = (x, y) => (g) => { rect(g, x - 26, y - 52, 52, 52, '#fbfbf7', INK, 4, 7); curve(g, [[x + 26, y - 42], [x + 44, y - 34], [x + 26, y - 16]], INK, 4); ell(g, x, y - 52, 26, 7, '#6a3a1a', INK, 3); };
 // memory "ghost" of Jana (world space)
 const ghost = (c) => (g) => { g.save(); g.filter = 'sepia(1) brightness(1.15)'; drawChar(g, { ...c, shadow: false, alpha: c.alpha ?? .3 }); g.restore(); };
+// bench / chair seat under a sitting character with feet at (x, y), height s (world space)
+const seat = (x, y, s, w = 260, col = '#8a5a2b') => (g) => { const top = y - s * .2; rect(g, x - w / 2, top, w, 30, col, INK, 5, 8); for (const dx of [-w / 2 + 25, w / 2 - 25]) line(g, x + dx, top + 30, x + dx, y, INK, 9); };
+const towel = (x, y, w = 620) => (g) => { rect(g, x - w / 2, y - 30, w, 60, '#e86a8a', INK, 5, 10); for (let i = 1; i < 6; i++) line(g, x - w / 2 + i * w / 6, y - 30, x - w / 2 + i * w / 6, y + 30, 'rgba(255,255,255,.5)', 6); };
 const phoneGlow = (x, y, r = 260) => (g) => glow(g, x, y, r, '#bcd8ff', .55);
 // Spotify-like playlist screen
 const playlist = (o = {}) => (g, w, h) => { g.fillStyle = lingrad(g, 0, 0, 0, h, [[0, '#6a4fa0'], [.45, '#1b1424'], [1, '#121212']]); g.fillRect(0, 0, w, h);
@@ -42,13 +45,13 @@ export const SHOTS = {
   // ---------- SEQ 2 · ANG SIMULA ----------
   '2a': { set: 'campus', o: {}, cam: { x: 0, y: -520, z: 1.25 }, chars: [
     { who: 'migs', x: -200, y: 80, s: 620, ex: 'stunned', legs: 'sit', look: 1 }, { who: 'jana', x: 170, y: 80, s: 580, ex: 'happy', legs: 'sit', look: -1, pose: 'give' } ],
-    props: [{ y: 100, d: (g) => { rect(g, -460, -250, 900, 34, '#8a5a2b', INK, 5, 6); for (const x of [-430, 410]) line(g, x, -216, x, 90, INK, 10); } }], extra: notes([[300, -800, 60], [380, -900, 44, '#e86a8a']]) },
-  '2b': { set: 'campus', o: {}, cam: { x: -10, y: -440, z: 2.3 }, chars: [
+    props: [{ y: 79, d: seat(-200, 80, 620) }, { y: 79, d: seat(170, 80, 580) }, { y: 100, d: (g) => { rect(g, -460, -250, 900, 34, '#8a5a2b', INK, 5, 6); for (const x of [-430, 410]) line(g, x, -216, x, 90, INK, 10); } }], extra: notes([[300, -800, 60], [380, -900, 44, '#e86a8a']]) },
+  '2b': { set: 'campus', o: {}, cam: { x: -10, y: -440, z: 2.3 }, props: [{ y: 79, d: seat(-150, 80, 620) }, { y: 79, d: seat(140, 80, 580) }], chars: [
     { who: 'migs', x: -150, y: 80, s: 620, ex: 'smile', legs: 'sit', look: 1 }, { who: 'jana', x: 140, y: 80, s: 580, ex: 'happy', legs: 'sit', look: -1 } ],
     extra: (g) => { cable(-90, -470, 80, -440)(g); notes([[-10, -820, 54], [60, -880, 40, '#e86a8a']])(g); } },
   '2c': { set: 'kapihan', o: {}, cam: { x: 0, y: -500, z: 1.25 }, chars: [
     { who: 'migs', x: -330, y: 80, s: 620, ex: 'happy', legs: 'sit', look: 1 }, { who: 'jana', x: 320, y: 80, s: 580, ex: 'happy', legs: 'sit', look: -1, pose: 'handMouth' } ],
-    props: [{ y: 60, d: (g) => { cupT(-90, -360)(g); cupT(110, -360)(g); } }] },
+    props: [{ y: 79, d: seat(-330, 80, 620, 220, '#7a5232') }, { y: 79, d: seat(320, 80, 580, 220, '#7a5232') }, { y: 60, d: (g) => { cupT(-90, -360)(g); cupT(110, -360)(g); } }] },
   '2d': { set: 'street', o: { gate: false, trike: false, lampX: 600 }, cam: { x: 160, y: -500, z: 1.2 }, chars: [
     { who: 'migs', x: 250, y: -140, s: 560, ex: 'happy', legs: 'sit', look: 1 }, { who: 'jana', x: 450, y: -140, s: 530, ex: 'happy', legs: 'sit', look: -1, pose: 'waveBoth' } ],
     props: [{ y: -300, d: car(-100, 120) }], extra: notes([[300, -820, 54, '#fff2b0']]) },
@@ -64,9 +67,9 @@ export const SHOTS = {
   '3b': { set: 'dagat', o: { bangka: false, sunX: 260 }, cam: { x: 400, y: -500, z: 2.3 }, chars: [
     { who: 'migs', x: 400, y: 160, s: 610, ex: 'soft', look: 1 } ] },
   '3c': { set: 'bokeh', o: { seed: 9, cols: ['#7fa8ff', '#9a8fd0', '#5a7bd0'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: J([{ meta: 'MAR 3 · 1:12 AM' }, { text: 'goodnight migs 🌙' }, { me: true, text: 'goodnight jana' }], { draft: 'Jana, gusto kita|' }) }] },
-  '3d': { set: 'dagat', o: { bangka: false, sunX: 0 }, cam: { x: 0, y: -460, z: 1.25 }, chars: [
+  '3d': { set: 'dagat', o: { bangka: false, sunX: 0 }, cam: { x: 0, y: -460, z: 1.25 }, props: [{ y: 150, d: towel(0, 170, 720) }, { y: 159, d: seat(-130, 160, 560, 520, '#9a7048') }], chars: [
     { who: 'migs', x: -150, y: 160, s: 560, ex: 'worried', legs: 'sit', look: 1 }, { who: 'jana', x: 130, y: 160, s: 530, ex: 'smile', legs: 'sit', look: -.3 } ] },
-  '3e': { set: 'dagat', o: { bangka: false, sunX: 0 }, cam: { x: 0, y: -560, z: 1.7 }, chars: [
+  '3e': { set: 'dagat', o: { bangka: false, sunX: 0 }, cam: { x: 0, y: -560, z: 1.7 }, props: [{ y: 150, d: towel(0, 170, 720) }, { y: 159, d: seat(-130, 160, 560, 520, '#9a7048') }], chars: [
     { who: 'migs', x: -110, y: 160, s: 560, ex: 'stunned', legs: 'sit', look: 1 }, { who: 'jana', x: 80, y: 160, s: 530, ex: 'happy', legs: 'sit', look: -1, pose: 'hug', rot: -.12 } ],
     extra: hearts([[40, -760, 44]]) },
   '3f': { set: 'dagat', o: { bangka: false, sunX: 0 }, cam: { x: -130, y: -420, z: 2.6 }, chars: [
@@ -86,7 +89,7 @@ export const SHOTS = {
   // ---------- SEQ 5 · WALA NA ----------
   '5a': { set: 'kapihan', o: {}, cam: { x: 0, y: -500, z: 1.25 }, tint: '#c0b0b0', chars: [
     { who: 'migs', x: -330, y: 80, s: 620, ex: 'sad', legs: 'sit', look: 1 } ],
-    props: [{ y: 60, d: (g) => { cupT(-90, -360)(g); } }, { y: 70, d: (g) => { line(g, 330, -280, 330, 70, INK, 8); rect(g, 230, -300, 200, 30, '#7a5232', INK, 4, 6); rect(g, 400, -620, 30, 320, '#7a5232', INK, 4); } }] },
+    props: [{ y: 79, d: seat(-330, 80, 620, 220, '#7a5232') }, { y: 60, d: (g) => { cupT(-90, -360)(g); } }, { y: 70, d: (g) => { line(g, 330, -280, 330, 70, INK, 8); rect(g, 230, -300, 200, 30, '#7a5232', INK, 4, 6); rect(g, 400, -620, 30, 320, '#7a5232', INK, 4); } }] },
   '5b': { set: 'campus', o: {}, cam: { x: 100, y: -480, z: 1.05 }, chars: [
     { who: 'pauloJ', x: 260, y: 120, s: 640, ex: 'happy', look: -1 }, { who: 'jana', x: 30, y: 120, s: 580, ex: 'happy', look: 1, pose: 'reach' },
     { who: 'migs', x: -380, y: 40, s: 560, ex: 'sad', look: 1 } ], extra: hearts([[150, -820, 40]]) },

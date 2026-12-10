@@ -7,6 +7,12 @@ const BLINKABLE = new Set(['neutral', 'smile', 'soft', 'sad', 'worried', 'firm',
 // cam: start camera (partial; missing keys = end value). mv: { charIndex: [dx, dy] } start offset, character travels to its storyboard spot.
 // o: option tweens { key: [from, to] }. fn(sh, t, sec): custom changes.
 export const ANIM = {
+  '1b': { cam: { z: 1.15 } }, '2a': { cam: { x: -200 } }, '2b': { cam: { z: 2.0 } }, '2c': { cam: { x: 160 } }, '2d': { cam: { z: 1.05 } },
+  '3a': { cam: { x: -200 } }, '3b': { cam: { z: 2.0 } }, '3d': { cam: { z: 1.1 } }, '3e': { cam: { z: 1.45 } }, '3f': { cam: { z: 2.4 } },
+  '4b': { cam: { z: 1.65 } }, '4d': { cam: { z: 2.1 } }, '4f': { cam: { z: 1.75 }, },
+  '5a': { cam: { z: 1.1 } }, '5b': { cam: { x: -100 } }, '5c': { cam: { z: 1.05 } },
+  '6a': { cam: { x: 200 } }, '6b': { cam: { z: 1.6 } }, '6c': { cam: { z: 2.6 } },
+  '7a': { cam: { z: 1.55 } }, '7c': { cam: { z: .6, y: -700 }, end: 1 },
 };
 
 export function animShot(sh, id, t, sec) {
