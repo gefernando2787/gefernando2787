@@ -1,4 +1,4 @@
-# Audio mix for "Kaibigan": narration (audio/<shot>.wav) + sad piano bed (music/bgm.mp3, 44 s, quiet 0-20.5 s, fuller 21-43.7 s,
+# Audio mix for "Kaibigan": narration (audio/<shot>.wav) + original sad piano score (score.wav from compose.py: sparse part A 1-30 s, fuller part B 30-59 s,
 # looped with crossfades) + soft SFX -> mix.wav. No music from Tita's call to "Hindi ko na kaya"-adjacent beats where noted.
 import json, subprocess, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
 SR = 48000
@@ -7,8 +7,8 @@ voice = np.zeros(N); S = {}
 for s in tl['shots']:
     sr, y = wf.read(f"audio/{s['id']}.wav"); y = y.astype(np.float64) / 32768; i = int(s['start'] * SR); voice[i:i + len(y)] += y; S[s['id']] = s
 st = lambda k: S[k]['start']; en = lambda k: S[k]['start'] + S[k]['dur']
-song = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', 'music/bgm.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(np.float64)
-SOFT, FULL = (0.0, 20.5), (21.0, 43.6)
+sr, song = wf.read('score.wav'); song = song.mean(1).astype(np.float64) / 32768   # original score from compose.py
+SOFT, FULL = (1.0, 30.0), (30.1, 59.0)
 def tile(part, n, start=0.0, xf=1.0):
     a, b = int(part[0] * SR), int(part[1] * SR); chunk = song[a:b]; f = int(xf * SR); out = np.zeros(n + len(chunk)); pos = -int((start - part[0]) * SR) if start > part[0] else 0
     ramp = np.linspace(0, 1, f)
@@ -25,9 +25,9 @@ def bed(t0, t1, part, start=None, fin=1.0, fout=1.5, gain=1.0):
     n = int((t1 - t0) * SR); y = tile(part, n, part[0] if start is None else start); tt = np.arange(n) / SR
     y *= np.minimum(1, tt / fin) * np.minimum(1, (n / SR - tt) / fout).clip(0) * gain; put(music, y, t0)
 bed(0, st('3a') + .3, SOFT, fin=.5, fout=2.0, gain=1.0)              # hook, memories of Rica, the tired nights
-bed(st('3a'), en('4c'), SOFT, start=8, fin=2.0, fout=1.0, gain=.45)   # that night, the morning, the calls: thin and tense
+bed(st('3a'), en('4c'), SOFT, start=15, fin=2.0, fout=1.0, gain=.45)   # that night, the morning, the calls: thin and tense
 #   4d-5a: no music (Tita's call, the shock)
-bed(st('5b'), en('5e'), SOFT, start=2, fin=2.5, fout=2.0, gain=.7)    # the memory in the hallway, missed calls, the last message, crying
+bed(st('5b'), en('5e'), SOFT, start=9, fin=2.5, fout=2.0, gain=.7)    # the memory in the hallway, missed calls, the last message, crying
 bed(st('6a'), T, FULL, fin=2.5, fout=4.0, gain=.9)                     # after: flowers, 2 AM again, the lesson, helpline card
 env = np.convolve(np.abs(voice), np.ones(int(.3 * SR)) / int(.3 * SR), 'same'); env /= env.max() + 1e-9
 music *= .22 / (np.abs(song).max() + 1e-9) * (1 - .7 * np.clip(env * 4, 0, 1))
