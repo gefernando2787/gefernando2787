@@ -11,7 +11,24 @@ const FONTS = {
   chewy: { a: '400 200px Chewy', b: '400 250px Chewy', c: '400 62px Chewy', happy: 'Happy', friday: 'Friday!', ya: 340, yb: 615 },
 };
 const W = 1080, H = 1350, BG = '#bfe0f7', BLUE = '#1e8bfe', NAVY = '#091730';
+// Isang Daang Araw quote cards: a 1080x1350 crop of a storyboard frame (1080x1920) + a quote panel on top
+const CARDS = {
+  card1: { img: '1a', y0: 570, q: ['"Parang panaginip ka."'], sub: 'Lagi niyang sinasabi habang sumasayaw kami.' },
+  card2: { img: '2e', y0: 540, q: ['Sa harap ng lahat,', 'pinili ka niya.'], sub: 'Hanggang sa huling araw. 💍' },
+  card3: { img: '4a', y0: 470, q: ['"Sunog na naman?', 'Ulit tayo bukas, chef!"'], sub: 'Day 1 ng 100 na pagtuturo niya sa akin. 🍳' },
+  card4: { img: '7c', y0: 570, fs: 68, q: ['"Hindi ako nawala.', 'Panaginip lang ako', 'na puwede mong balikan."'], sub: '— Carla 🤍' },
+};
+async function card(g, c, n) {
+  const img = new Image(); img.src = `../images_100/2d/out/${c.img}.png`; await img.decode(); g.drawImage(img, 0, c.y0, 1080, 1350, 0, 0, W, H);
+  const lines = c.q.length, ph = 150 + lines * 92 + 70;
+  g.save(); g.shadowColor = 'rgba(0,0,0,.25)'; g.shadowBlur = 30; g.fillStyle = 'rgba(255,255,255,.92)'; g.beginPath(); g.roundRect(70, 60, W - 140, ph, 40); g.fill(); g.restore();
+  g.textAlign = 'center'; g.fillStyle = NAVY; g.font = `700 ${c.fs || 78}px Fredoka`; c.q.forEach((l, i) => g.fillText(l, 540, 180 + i * 92));
+  g.font = '600 40px Fredoka'; g.fillStyle = '#5a6a80'; g.fillText(c.sub, 540, 180 + lines * 92 + 20);
+  g.font = '600 32px Fredoka'; g.fillStyle = '#ffffff'; g.save(); g.fillStyle = 'rgba(9,23,48,.75)'; g.beginPath(); g.roundRect(330, H - 100, 420, 64, 32); g.fill(); g.restore();
+  g.fillText(`Isang Daang Araw · ${n}/4`, 540, H - 56);
+}
 const POSTS = {
+  card1: (g) => card(g, CARDS.card1, 1), card2: (g) => card(g, CARDS.card2, 2), card3: (g) => card(g, CARDS.card3, 3), card4: (g) => card(g, CARDS.card4, 4),
   friday(g) {
     g.fillStyle = BG; g.fillRect(0, 0, W, H);
     g.save(); g.translate(540, 520); for (let i = 0; i < 24; i++) { g.rotate(Math.PI / 12); if (i % 2) { g.beginPath(); g.moveTo(0, 0); g.lineTo(1400, -150); g.lineTo(1400, 150); g.closePath(); g.fillStyle = 'rgba(255,255,255,.2)'; g.fill(); } } g.restore();
@@ -40,5 +57,5 @@ const POSTS = {
     drawChar(g, { who: 'pao', x: 760, y: 1930, s: 1060, ex: 'wacky', pose: 'waveBoth', look: -.35, rot: .05, shadow: false });
   },
 };
-(async () => { await document.fonts.load('400 100px Bebas'); await document.fonts.load('700 100px Fredoka'); await document.fonts.load('600 50px Fredoka'); for (const f of ['Pacifico', 'Bangers', 'Lilita', 'Chewy']) await document.fonts.load(`400 100px ${f}`); const p = new URLSearchParams(location.search).get('p') || 'friday'; POSTS[p](document.getElementById('c').getContext('2d')); window.DONE = true; })()
+(async () => { await document.fonts.load('400 100px Bebas'); await document.fonts.load('700 100px Fredoka'); await document.fonts.load('600 50px Fredoka'); for (const f of ['Pacifico', 'Bangers', 'Lilita', 'Chewy']) await document.fonts.load(`400 100px ${f}`); const p = new URLSearchParams(location.search).get('p') || 'friday'; await POSTS[p](document.getElementById('c').getContext('2d')); window.DONE = true; })()
   .catch(e => { document.title = 'ERR ' + e.message; window.DONE = 'err'; });
