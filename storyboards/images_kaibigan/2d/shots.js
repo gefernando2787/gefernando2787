@@ -118,7 +118,7 @@ export const SHOTS = {
     { who: 'mikaSchool', x: -420, y: 260, s: 680, ex: 'stunned', look: 1 } ], extra: ghost({ who: 'lexaSchool', x: 380, y: -40, s: 470, ex: 'happy', look: -1, alpha: .35 }) },
   '5c': { set: 'bokeh', o: { seed: 15, stops: [[0, '#1a1420'], [1, '#0c0a12']], cols: ['#e0392b', '#7fa8ff'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: missed([['Rica 🌻', '2:21 AM'], ['Rica 🌻', '2:24 AM'], ['Rica 🌻', '2:30 AM'], ['Rica 🌻', '2:31 AM']]) }] },
   '5d': { set: 'bokeh', o: { seed: 17, stops: [[0, '#1a1420'], [1, '#0c0a12']], cols: ['#7fa8ff', '#9a8fd0'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: L([
-    { meta: '2:15 AM' }, { me: true, text: 'Good night, best! 😴' }, { text: 'Good night din, best. 🤍' }, { meta: '2:33 AM' }, { text: 'Hindi ko na kaya.', hi: true }], { sub: 'Active 9h ago' }) }] },
+    { meta: '2:15 AM' }, { me: true, text: 'Good night, best! 😴' }, { text: 'Good night din, best. 🤍' }, { meta: '2:33 AM' }, { text: 'Hindi ko na kaya.', hi: true }], { sub: 'Active 9h ago' }) }], uiBefore: { at: .6, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: L([{ meta: '2:15 AM' }, { me: true, text: 'Good night, best! 😴' }, { text: 'Good night din, best. 🤍' }], { sub: 'Active 9h ago' }) }] } },
   '5e': { set: 'hallway', o: {}, cam: { x: 0, y: -380, z: 1.6 }, tint: '#9aa0b0', chars: [
     { who: 'mikaSchool', x: 0, y: 80, s: 600, ex: 'sob', legs: 'sit', pose: 'hug', look: 0 } ] },
 
