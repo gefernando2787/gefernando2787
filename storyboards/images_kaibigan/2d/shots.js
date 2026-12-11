@@ -41,8 +41,8 @@ const notebook = (g, x, y, rot, closed = false) => { g.save(); g.translate(x, y)
   [['1. Graduate — 2019 ✓', '#3a3a8a'], ['2. First job — 2020 ✓', '#3a3a8a'], ['3. Ipon para sa bahay', '#3a3a8a'], ['4. Aso! (si Mochi) 🐶', '#3a3a8a'], ['5. KASAL SA 30 💍', '#c0392b']].forEach(([t, c], i) => text(g, t, -260, -350 + i * 128, 46, c, { w: i === 4 ? 900 : 600, align: 'left' }));
   text(g, '— JM & Trish', 120, 360, 40, '#8a3a2a', { w: 600 }); text(g, '❤', 300, 440, 60, '#e86a8a'); g.restore(); };
 // ----- phone screens -----
-const L = (rows, o = {}) => SCREENS.msgr('Lexa 🌻', rows, { av: '#f2a03c', avTxt: 'L', sub: 'Active now', ...o });
-const JO = (rows, o = {}) => SCREENS.msgr('Jo', rows, { av: '#5fae6e', avTxt: 'J', sub: 'Active now', ...o });
+const L = (rows, o = {}) => SCREENS.msgr('Rica 🌻', rows, { av: '#f2a03c', avTxt: 'R', sub: 'Active now', ...o });
+const JO = (rows, o = {}) => SCREENS.msgr('Ken', rows, { av: '#5fae6e', avTxt: 'K', sub: 'Active now', ...o });
 // lock screen with one notification
 const lockN = (time, date, from, msg) => (g, w, h) => { g.fillStyle = lingrad(g, 0, 0, 0, h, [[0, '#1b1a3a'], [1, '#3a2a5a']]); g.fillRect(0, 0, w, h);
   text(g, date, w / 2, h * .1, w * .05, '#fff', { w: 600 }); text(g, time, w / 2, h * .2, w * .22, '#fff', { w: 700 });
@@ -50,7 +50,7 @@ const lockN = (time, date, from, msg) => (g, w, h) => { g.fillStyle = lingrad(g,
   text(g, from, w * .1, h * .375, w * .045, '#111', { w: 800, align: 'left' }); text(g, msg, w * .1, h * .41, w * .04, '#222', { w: 500, align: 'left', maxW: w * .8 }); };
 // missed calls list
 const missed = (rows) => (g, w, h) => { rect(g, 0, 0, w, h, '#fff'); text(g, 'Recents', w * .06, h * .06, w * .08, '#111', { w: 800, align: 'left' }); line(g, 0, h * .1, w, h * .1, '#e4e6eb', 3);
-  rows.forEach(([n, t], i) => { const y = h * .15 + i * h * .085; circ(g, w * .12, y, w * .055, '#f2a03c'); text(g, 'L', w * .12, y, w * .05, '#fff', { w: 800 }); text(g, n, w * .22, y - h * .012, w * .05, '#e0392b', { w: 800, align: 'left' });
+  rows.forEach(([n, t], i) => { const y = h * .15 + i * h * .085; circ(g, w * .12, y, w * .055, '#f2a03c'); text(g, 'R', w * .12, y, w * .05, '#fff', { w: 800 }); text(g, n, w * .22, y - h * .012, w * .05, '#e0392b', { w: 800, align: 'left' });
     text(g, '✆ Missed call', w * .22, y + h * .022, w * .036, '#8a8d91', { w: 500, align: 'left' }); text(g, t, w * .94, y, w * .038, '#8a8d91', { w: 600, align: 'right' }); line(g, w * .22, y + h * .045, w, y + h * .045, '#eee', 2); }); };
 // four photobooth frames
 const strip = (g) => { g.save(); g.translate(540, 960); g.rotate(-.05); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; rect(g, -260, -800, 520, 1600, '#fbfbf7', null, 0, 10); g.shadowBlur = 0;
@@ -67,11 +67,11 @@ const NIGHT = { hair: false };
 
 export const SHOTS = {
   // ---------- SEQ 1 · HOOK ----------
-  '1a': { set: 'bokeh', o: { seed: 4, stops: [[0, '#0b0f24'], [1, '#1b1a3a']], cols: ['#7fa8ff', '#b39ddb', '#f2a03c'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.03, screen: lockN('2:03', 'Martes, Setyembre 10', 'Lexa 🌻', 'Best, gising ka pa ba? Need ko ng kausap ngayon.') }] },
+  '1a': { set: 'bokeh', o: { seed: 4, stops: [[0, '#0b0f24'], [1, '#1b1a3a']], cols: ['#7fa8ff', '#b39ddb', '#f2a03c'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.03, screen: lockN('2:03', 'Martes, Setyembre 10', 'Rica 🌻', 'Best, gising ka pa ba? Need ko ng kausap ngayon.') }] },
   '1b': { set: 'kwarto', o: { ...NIGHT }, cam: { x: -1130, y: -480, z: 1.7 }, tint: '#7f88c0', chars: [
     { who: 'mikaHome', x: -820, y: -440, s: 540, ex: 'tired', rot: -Math.PI / 2, pose: 'phoneFace', hold: 'phone', shadow: false } ], extra: phoneGlow(-1180, -600, 260) },
 
-  // ---------- SEQ 2 · SI LEXA ----------
+  // ---------- SEQ 2 · SI RICA ----------
   '2a': { set: 'campus', o: {}, cam: { x: 1000, y: -480, z: 1.35 }, chars: [
     { who: 'mikaSchool', x: 860, y: -10, s: 600, ex: 'laughcry', legs: 'sit', look: 1 }, { who: 'lexaSchool', x: 1130, y: -10, s: 590, ex: 'laughcry', legs: 'sit', look: -1, pose: 'waveBoth' } ] },
   '2b': { set: 'kapihan', o: {}, cam: { x: 0, y: -500, z: 1.4 }, chars: [
@@ -105,7 +105,7 @@ export const SHOTS = {
     { who: 'mikaSchool', x: 470, y: 260, s: 560, ex: 'worried', legs: 'sit', look: -.6 }, { who: 'jo', x: 350, y: 0, s: 540, ex: 'neutral', legs: 'sit', look: -.3 }, { who: 'carlo', x: 1000, y: 0, s: 540, ex: 'neutral', legs: 'sit', look: -.3 }, { who: 'bea', x: -180, y: 260, s: 540, ex: 'neutral', legs: 'sit', look: .3 } ] },
   '4b': { set: 'hallway', o: {}, cam: { x: 0, y: -540, z: 1.5 }, chars: [
     { who: 'mikaSchool', x: 0, y: 80, s: 620, ex: 'worried', pose: 'phoneEar', hold: 'phone', look: .3 } ] },
-  '4c': { set: 'bokeh', o: { seed: 13, cols: ['#7fa8ff', '#f2a03c'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: SCREENS.call('Lexa 🌻', 'Calling…', { icon: '🌻' }) }] },
+  '4c': { set: 'bokeh', o: { seed: 13, cols: ['#7fa8ff', '#f2a03c'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: SCREENS.call('Rica 🌻', 'Calling…', { icon: '🌻' }) }] },
   '4d': { split: ['4dTop', '4dBot'] },
   '4dTop': { set: 'hallway', o: {}, cam: { x: 0, y: -380, z: 1.9 }, chars: [{ who: 'mikaSchool', x: 0, y: 80, s: 620, ex: 'worried', pose: 'phoneEar', hold: 'phone', look: .3 }] },
   '4dBot': { set: 'unit', o: { photo: false, sofaX: 0 }, cam: { x: 0, y: -380, z: 1.9 }, tint: '#9aa0b8', chars: [{ who: 'titaL', x: 0, y: 60, s: 600, ex: 'cry', legs: 'sit', pose: 'phoneEar', hold: 'phone', look: -.3 }] },
@@ -116,14 +116,14 @@ export const SHOTS = {
     { who: 'mikaSchool', x: 0, y: 80, s: 620, ex: 'stunned', pose: 'down', look: 0 } ], props: [{ y: 120, d: (g) => { g.save(); g.translate(160, 100); g.rotate(.4); rect(g, -45, -22, 90, 44, '#151515', INK, 3, 8); g.restore(); } }] },
   '5b': { set: 'hallway', o: {}, cam: { x: 0, y: -560, z: 1.0 }, tint: '#c0c4cc', chars: [
     { who: 'mikaSchool', x: -420, y: 260, s: 680, ex: 'stunned', look: 1 } ], extra: ghost({ who: 'lexaSchool', x: 380, y: -40, s: 470, ex: 'happy', look: -1, alpha: .35 }) },
-  '5c': { set: 'bokeh', o: { seed: 15, stops: [[0, '#1a1420'], [1, '#0c0a12']], cols: ['#e0392b', '#7fa8ff'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: missed([['Lexa 🌻', '2:21 AM'], ['Lexa 🌻', '2:24 AM'], ['Lexa 🌻', '2:30 AM'], ['Lexa 🌻', '2:31 AM']]) }] },
+  '5c': { set: 'bokeh', o: { seed: 15, stops: [[0, '#1a1420'], [1, '#0c0a12']], cols: ['#e0392b', '#7fa8ff'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: missed([['Rica 🌻', '2:21 AM'], ['Rica 🌻', '2:24 AM'], ['Rica 🌻', '2:30 AM'], ['Rica 🌻', '2:31 AM']]) }] },
   '5d': { set: 'bokeh', o: { seed: 17, stops: [[0, '#1a1420'], [1, '#0c0a12']], cols: ['#7fa8ff', '#9a8fd0'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: L([
     { meta: '2:15 AM' }, { me: true, text: 'Good night, best! 😴' }, { text: 'Good night din, best. 🤍' }, { meta: '2:33 AM' }, { text: 'Hindi ko na kaya.', hi: true }], { sub: 'Active 9h ago' }) }] },
   '5e': { set: 'hallway', o: {}, cam: { x: 0, y: -380, z: 1.6 }, tint: '#9aa0b0', chars: [
     { who: 'mikaSchool', x: 0, y: 80, s: 600, ex: 'sob', legs: 'sit', pose: 'hug', look: 0 } ] },
 
   // ---------- SEQ 6 · PAGKATAPOS ----------
-  '6a': { set: 'classroom', o: { flowers: 6, board: 'Lexa 🌻', board2: 'Mahal ka namin.' }, cam: { x: -620, y: -600, z: 1.15 }, tint: '#d0ccc0', chars: [
+  '6a': { set: 'classroom', o: { flowers: 6, board: 'Rica 🌻', board2: 'Mahal ka namin.' }, cam: { x: -620, y: -600, z: 1.15 }, tint: '#d0ccc0', chars: [
     { who: 'mikaSchool', x: -380, y: 300, s: 560, ex: 'sad', pose: 'give', hold: 'flower', look: -1 } ] },
   '6b': { set: 'kwarto', o: { ...NIGHT }, cam: { x: -1130, y: -480, z: 1.6 }, tint: '#7f88c0', chars: [
     { who: 'mikaHome', x: -820, y: -440, s: 540, ex: 'soft', rot: -Math.PI / 2, pose: 'phoneFace', hold: 'phone', shadow: false } ], extra: phoneGlow(-1180, -600, 260) },

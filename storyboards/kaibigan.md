@@ -4,14 +4,14 @@
 
 **Format:** 9:16 · 1080×1920 · 30 fps · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng mga naunang video. Sinusunod ang `reference/STYLE_BIBLE.md`.
-**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/kaibigan_narration.txt` (MIKA bilang narrator, first person / LEXA / TITA) · mga 340 na salita ≈ 3:00
+**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/kaibigan_narration.txt` (KAYE bilang narrator, first person / RICA / TITA) · mga 340 na salita ≈ 3:00
 **Images:** `storyboards/images_kaibigan/page1.jpg` – `page3.jpg`; isa-isang frame sa `images_kaibigan/2d/out/<shot>.png`
 **Hook:** "Alas dos ng umaga… nang mag-message ang best friend ko."
 **Twist:** Apat na missed call at isang huling message, "Hindi ko na kaya.", habang mahimbing siyang natutulog.
 **Aral:** Hindi drama ang paghingi ng tulong. Kung may kaibigan kang laging nagkukwento ng bigat, pakinggan mo siya. At kung ikaw ang may pinagdadaanan, magsabi ka. Hindi ka nag-iisa.
 
 Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at set · ✨ FX · 🎙️ VO / dialogue · 🔊 musika at SFX · ➡️ transition
-**Color script:** HOOK = madilim na asul · SI LEXA = maliwanag at masaya → kupas · ANG GABI = asul at malamig · KINAUMAGAHAN = maliwanag pero tahimik → kupas · PAGKATAPOS = mahinang liwanag · DULO = mainit na liwanag ng pag-asa
+**Color script:** HOOK = madilim na asul · SI RICA = maliwanag at masaya → kupas · ANG GABI = asul at malamig · KINAUMAGAHAN = maliwanag pero tahimik → kupas · PAGKATAPOS = mahinang liwanag · DULO = mainit na liwanag ng pag-asa
 
 ---
 
@@ -19,25 +19,25 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Karakter | Itsura (signature **naka-bold**) | Ekspresyon |
 |---|---|---|
-| **MIKA** (narrator) | **Bob na buhok**, dilaw na clip. Bahay: lavender na pajama. School: puting uniform, navy na ribbon | Masaya → pagod at inis → gulat → nagsisisi → mapag-aruga |
-| **LEXA** | **Ponytail na may pink na ribbon**. Orange na knit; school uniform | Masayahin at wacky → tahimik at malungkot |
-| **TITA** | Nanay ni Lexa, **floral na damit**, bun | Umiiyak |
-| **JO** | Kaklase, berdeng polo | Malungkot → gumagaan ang loob |
+| **KAYE** (narrator) | **Bob na buhok**, dilaw na clip. Bahay: lavender na pajama. School: puting uniform, navy na ribbon | Masaya → pagod at inis → gulat → nagsisisi → mapag-aruga |
+| **RICA** | **Ponytail na may pink na ribbon**. Orange na knit; school uniform | Masayahin at wacky → tahimik at malungkot |
+| **TITA** | Nanay ni Rica, **floral na damit**, bun | Umiiyak |
+| **KEN** | Kaklase, berdeng polo | Malungkot → gumagaan ang loob |
 
 ## 🌍 Mga set
 | Set | Detalye |
 |---|---|
-| **Kwarto ni Mika** | Kama, fairy lights, corkboard na "BEST", litrato nila ni Lexa (1b, 2f, 3b, 3e, 6b) |
+| **Kwarto ni Kaye** | Kama, fairy lights, corkboard na "BEST", litrato nila ni Rica (1b, 2f, 3b, 3e, 6b) |
 | **Campus** | Bench sa damuhan (2a, 2d, 7a) |
 | **Kapihan** | (2b) |
-| **Classroom** | Pisara, mga armchair; bulaklak sa upuan ni Lexa (4a, 6a) |
+| **Classroom** | Pisara, mga armchair; bulaklak sa upuan ni Rica (4a, 6a) |
 | **Hallway** | Asul na lockers (4b, 4d, 5a, 5b, 5e) |
-| **Bahay nina Lexa** | Madilim na sala (4d, 4e) |
+| **Bahay nina Rica** | Madilim na sala (4d, 4e) |
 
 ## 🎞️ 2D animation notes
-- **Plant at payoff:** umiilaw na phone habang tulog (3e) → 4 na missed call (5c); "Gising ka pa ba?" (1a) → sumasagot na si Mika (6c).
+- **Plant at payoff:** umiilaw na phone habang tulog (3e) → 4 na missed call (5c); "Gising ka pa ba?" (1a) → sumasagot na si Kaye (6c).
 - **Phone UI = pangalawang bida:** lock screen, Messenger, call, missed calls. Hawak nang 2–3 s para mabasa.
-- **Alaala ni Lexa** sa 5b: 35% opacity, walang anumang nakakatakot na itsura.
+- **Alaala ni Rica** sa 5b: 35% opacity, walang anumang nakakatakot na itsura.
 - **Ligtas na pagkukuwento:** walang eksena, salita o simbolo ng paraan; walang kabaong o detalye ng pagkamatay; nakatuon sa pakikinig at paghingi ng tulong.
 - **Walang captions**: text lang na bahagi ng phone, pisara at end card.
 
@@ -53,10 +53,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · Lock screen 2:03 AM
 - 🎥 **Slow push** sa phone
 - 💡 Madilim, asul na bokeh
-- 🎬 Lock screen: **Martes, Setyembre 10 · 2:03**. Notification mula kay **Lexa 🌻**: "Best, gising ka pa ba? Need ko ng kausap ngayon."
+- 🎬 Lock screen: **Martes, Setyembre 10 · 2:03**. Notification mula kay **Rica 🌻**: "Best, gising ka pa ba? Need ko ng kausap ngayon."
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "Alas dos ng umaga… nang mag-message ang best friend ko."
+- 🎙️ KAYE: "Alas dos ng umaga… nang mag-message ang best friend ko."
 - 🔊 Mahinang piano, ticking ng orasan
 - ➡️ **Cut**
 
@@ -69,13 +69,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![1b](images_kaibigan/2d/out/1b.png)
 
-- **Shot:** MS · Si Mika sa kama
+- **Shot:** MS · Si Kaye sa kama
 - 🎥 **Push-in** sa mukha
 - 💡 Gabi, ilaw lang ng phone
-- 🎬 Nakahiga si **Mika** (lavender na pajama), pagod ang mukha, hawak ang phone
+- 🎬 Nakahiga si **Kaye** (lavender na pajama), pagod ang mukha, hawak ang phone
 - 🧰 Kwarto, fairy lights, corkboard na "BEST"
 - ✨ Ilaw ng phone sa mukha
-- 🎙️ MIKA: "Hindi ko alam… iyon na pala ang huling beses."
+- 🎙️ KAYE: "Hindi ko alam… iyon na pala ang huling beses."
 - 🔊 Piano
 - ➡️ **Flash** pabalik
 
@@ -85,7 +85,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | F271 | 0:09.0 | Gitna |
 
 
-## SEQUENCE 2 · SI LEXA (0:12–0:50)
+## SEQUENCE 2 · SI RICA (0:12–0:50)
 
 ### 2a · 0:12.0–0:19.0 (F361–F570)
 
@@ -94,10 +94,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** WS · Magkaibigan sa campus
 - 🎥 **Truck right**
 - 💡 Maliwanag na umaga
-- 🎬 Nakaupo sa bench sina **Mika** at **Lexa** (pony, pink na ribbon), tawa nang tawa. Kumakaway si Lexa
+- 🎬 Nakaupo sa bench sina **Kaye** at **Rica** (pony, pink na ribbon), tawa nang tawa. Kumakaway si Rica
 - 🧰 Campus, bench
 - ✨ —
-- 🎙️ MIKA: "Si Lexa. Best friend ko mula high school…"
+- 🎙️ KAYE: "Si Rica. Best friend ko mula high school…"
 - 🔊 Masiglang gitara
 - ➡️ **Cut**
 
@@ -113,10 +113,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** MS · Kulitan sa kapihan
 - 🎥 **Slow push-in**
 - 💡 Mainit na kapihan
-- 🎬 Nag-wacky face si Lexa, natatawang tinatakpan ni Mika ang bibig
+- 🎬 Nag-wacky face si Rica, natatawang tinatakpan ni Kaye ang bibig
 - 🧰 Kapihan, dalawang tasa
 - ✨ —
-- 🎙️ MIKA: "Siya ang pinakamaingay sa barkada… laging may wacky na mukha sa bawat litrato."
+- 🎙️ KAYE: "Siya ang pinakamaingay sa barkada… laging may wacky na mukha sa bawat litrato."
 - 🔊 Gitara
 - ➡️ **Cut** sa beat
 
@@ -135,7 +135,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Apat na frame: nakangiti, wacky, nakangiti, wacky. "BEST FRIENDS ✌"
 - 🧰 Photobooth strip sa mesa
 - ✨ —
-- 🎙️ MIKA: "Kahit saan kami pumunta… kami lang dalawa."
+- 🎙️ KAYE: "Kahit saan kami pumunta… kami lang dalawa."
 - 🔊 Gitara humihina
 - ➡️ **Dissolve**
 
@@ -148,13 +148,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![2d](images_kaibigan/2d/out/2d.png)
 
-- **Shot:** WS · Nag-iisa si Lexa
-- 🎥 **Slow push-in** kay Lexa
+- **Shot:** WS · Nag-iisa si Rica
+- 🎥 **Slow push-in** kay Rica
 - 💡 Kupas na kulay
-- 🎬 Nakaupong mag-isa si Lexa, nakayuko. Nag-aalalang nakatingin si Mika mula sa malayo
+- 🎬 Nakaupong mag-isa si Rica, nakayuko. Nag-aalalang nakatingin si Kaye mula sa malayo
 - 🧰 Campus, bench
 - ✨ —
-- 🎙️ MIKA: "Pero nitong mga nakaraang buwan… nagbago siya. Naging tahimik. Madalas mag-isa."
+- 🎙️ KAYE: "Pero nitong mga nakaraang buwan… nagbago siya. Naging tahimik. Madalas mag-isa."
 - 🔊 Gitara tumigil; mahinang piano
 - ➡️ **Cut**
 
@@ -170,10 +170,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · Mga late-night chat
 - 🎥 **Scroll** pababa
 - 💡 Madilim na bokeh
-- 🎬 Messenger: "Best, ang bigat ng pakiramdam ko 😔" (1:12 AM), "Sorry ha, ako na naman." (1:47 AM), "Gising ka pa? 🥺" (2:30 AM). Maiikling reply ni Mika: "huy bakit na naman", "matulog ka na lang best"
+- 🎬 Messenger: "Best, ang bigat ng pakiramdam ko 😔" (1:12 AM), "Sorry ha, ako na naman." (1:47 AM), "Gising ka pa? 🥺" (2:30 AM). Maiikling reply ni Kaye: "huy bakit na naman", "matulog ka na lang best"
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "Halos gabi-gabi, nagme-message siya… Sorry daw, siya na naman."
+- 🎙️ KAYE: "Halos gabi-gabi, nagme-message siya… Sorry daw, siya na naman."
 - 🔊 Messenger pop
 - ➡️ **Cut**
 
@@ -189,10 +189,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** MS · Unan sa mukha
 - 🎥 **Static**, bahagyang push
 - 💡 Gabi
-- 🎬 Tinakpan ni Mika ng unan ang mukha niya
+- 🎬 Tinakpan ni Kaye ng unan ang mukha niya
 - 🧰 Kwarto
 - ✨ —
-- 🎙️ MIKA: "Ayoko mang aminin… napapagod na ako."
+- 🎙️ KAYE: "Ayoko mang aminin… napapagod na ako."
 - 🔊 Buntong-hininga
 - ➡️ **Cut** sa itim
 
@@ -211,10 +211,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · "Nandiyan ka pa ba?"
 - 🎥 **Push-in**
 - 💡 Madilim
-- 🎬 Dalawang message ni Lexa, may typing indicator
+- 🎬 Dalawang message ni Rica, may typing indicator
 - 🧰 Phone
 - ✨ —
-- 🎙️ LEXA: "Best, gising ka pa ba?… Nandiyan ka pa ba? Gusto ko lang mailabas lahat ng sama ng loob ko ngayon."
+- 🎙️ RICA: "Best, gising ka pa ba?… Nandiyan ka pa ba? Gusto ko lang mailabas lahat ng sama ng loob ko ngayon."
 - 🔊 Halos tahimik; ticking
 - ➡️ **Cut**
 
@@ -227,13 +227,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![3b](images_kaibigan/2d/out/3b.png)
 
-- **Shot:** CU · Inis na nagta-type si Mika
+- **Shot:** CU · Inis na nagta-type si Kaye
 - 🎥 **Push-in** sa mukha
 - 💡 Ilaw ng phone
-- 🎬 Nakakunot ang noo ni Mika habang mabilis na nagta-type
+- 🎬 Nakakunot ang noo ni Kaye habang mabilis na nagta-type
 - 🧰 Kwarto
 - ✨ —
-- 🎙️ MIKA: "Alas dos na ng umaga… Tama na muna drama, okay? Itulog mo na lang 'yan."
+- 🎙️ KAYE: "Alas dos na ng umaga… Tama na muna drama, okay? Itulog mo na lang 'yan."
 - 🔊 Typing SFX
 - ➡️ **Cut**
 
@@ -252,7 +252,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Naipadala ang reply. **Seen 2:06 AM**. Walang sagot
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "Seen. Hindi na siya nag-reply. Napangiti pa ako… mabuti."
+- 🎙️ KAYE: "Seen. Hindi na siya nag-reply. Napangiti pa ako… mabuti."
 - 🔊 Katahimikan
 - ➡️ **Cut**
 
@@ -271,7 +271,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 "Good night, best! 😴" / "Good night din, best. 🤍"
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "Nag-good night ako. Nag-good night din siya."
+- 🎙️ KAYE: "Nag-good night ako. Nag-good night din siya."
 - 🔊 Messenger pop
 - ➡️ **Cut**
 
@@ -287,10 +287,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** WS · Mahimbing na tulog
 - 🎥 **Slow pull-out**
 - 💡 Asul na gabi
-- 🎬 Tulog si Mika. Sa tabi niya, nakataob ang phone na **umiilaw at nagba-vibrate**, at hindi niya naririnig
+- 🎬 Tulog si Kaye. Sa tabi niya, nakataob ang phone na **umiilaw at nagba-vibrate**, at hindi niya naririnig
 - 🧰 Kwarto
 - ✨ Ilaw ng phone
-- 🎙️ MIKA: "At mahimbing akong nakatulog."
+- 🎙️ KAYE: "At mahimbing akong nakatulog."
 - 🔊 Mahinang vibrate (**plant**)
 - ➡️ **Fade** sa itim
 
@@ -309,10 +309,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** WS · Unit test
 - 🎥 **Slow push** sa bakanteng upuan
 - 💡 Maliwanag na classroom
-- 🎬 Nasa pisara ang **UNIT TEST · Psych 101 · 1:00 PM**. Nag-aalalang lumilingon si Mika sa **bakanteng upuan** ni Lexa
+- 🎬 Nasa pisara ang **UNIT TEST · Psych 101 · 1:00 PM**. Nag-aalalang lumilingon si Kaye sa **bakanteng upuan** ni Rica
 - 🧰 Classroom
 - ✨ —
-- 🎙️ MIKA: "Kinaumagahan, may unit test kami. Tanghali na… wala pa rin si Lexa."
+- 🎙️ KAYE: "Kinaumagahan, may unit test kami. Tanghali na… wala pa rin si Rica."
 - 🔊 Ingay ng klase
 - ➡️ **Cut**
 
@@ -325,13 +325,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![4b](images_kaibigan/2d/out/4b.png)
 
-- **Shot:** MS · Tumatawag si Mika
+- **Shot:** MS · Tumatawag si Kaye
 - 🎥 **Truck left**
 - 💡 Hallway
-- 🎬 Nasa hallway si Mika, nakadikit ang phone sa tainga
+- 🎬 Nasa hallway si Kaye, nakadikit ang phone sa tainga
 - 🧰 Hallway, lockers
 - ✨ —
-- 🎙️ MIKA: "Tinawagan ko siya. Ring lang nang ring."
+- 🎙️ KAYE: "Tinawagan ko siya. Ring lang nang ring."
 - 🔊 Ring tone
 - ➡️ **Cut**
 
@@ -344,13 +344,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![4c](images_kaibigan/2d/out/4c.png)
 
-- **Shot:** Insert · Calling Lexa 🌻
+- **Shot:** Insert · Calling Rica 🌻
 - 🎥 **Static**
 - 💡 —
-- 🎬 Call screen: "Lexa 🌻 · Calling…"
+- 🎬 Call screen: "Rica 🌻 · Calling…"
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "Hanggang may sumagot."
+- 🎙️ KAYE: "Hanggang may sumagot."
 - 🔊 Ring tumigil
 - ➡️ **Cut**
 
@@ -363,13 +363,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![4d](images_kaibigan/2d/out/4d.png)
 
-- **Shot:** Split · Mika / Tita
+- **Shot:** Split · Kaye / Tita
 - 🎥 **Static**, bahagyang push
 - 💡 Hallway / madilim na sala
-- 🎬 Itaas: si Mika, nag-aalala. Ibaba: si **Tita** (nanay ni Lexa), namumugto ang mata
+- 🎬 Itaas: si Kaye, nag-aalala. Ibaba: si **Tita** (nanay ni Rica), namumugto ang mata
 - 🧰 Hallway / bahay
 - ✨ —
-- 🎙️ TITA: "Hello… sino 'to?" MIKA: "Tita? Nandiyan po ba si Lexa? May unit test po kasi kami."
+- 🎙️ TITA: "Hello… sino 'to?" KAYE: "Tita? Nandiyan po ba si Rica? May unit test po kasi kami."
 - 🔊 Katahimikan
 - ➡️ **Cut**
 
@@ -404,13 +404,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![5a](images_kaibigan/2d/out/5a.png)
 
-- **Shot:** CU · Natulala si Mika
+- **Shot:** CU · Natulala si Kaye
 - 🎥 **Static**
 - 💡 Kupas
-- 🎬 Tulala si Mika. Nahulog ang phone sa sahig
+- 🎬 Tulala si Kaye. Nahulog ang phone sa sahig
 - 🧰 Hallway
 - ✨ —
-- 🎙️ MIKA: "Hindi ko na narinig ang sumunod."
+- 🎙️ KAYE: "Hindi ko na narinig ang sumunod."
 - 🔊 High-pitched ring (tinnitus), malabo
 - ➡️ **Cut**
 
@@ -423,13 +423,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![5b](images_kaibigan/2d/out/5b.png)
 
-- **Shot:** WS · Alaala ni Lexa
+- **Shot:** WS · Alaala ni Rica
 - 🎥 **Slow push**
 - 💡 Kupas, malabong liwanag
-- 🎬 Sa dulo ng hallway, malabong **alaala ni Lexa** (35% opacity) na nakangiti kay Mika, tapos tumalikod at naglaho
+- 🎬 Sa dulo ng hallway, malabong **alaala ni Rica** (35% opacity) na nakangiti kay Kaye, tapos tumalikod at naglaho
 - 🧰 Hallway
 - ✨ Ghost fade
-- 🎙️ MIKA: "Parang nakita ko siya sa dulo ng hallway… nakangiti. Tapos tumalikod siya… at nawala."
+- 🎙️ KAYE: "Parang nakita ko siya sa dulo ng hallway… nakangiti. Tapos tumalikod siya… at nawala."
 - 🔊 Mahinang piano
 - ➡️ **Dissolve**
 
@@ -445,10 +445,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · Missed calls
 - 🎥 **Scroll**
 - 💡 Madilim na pula
-- 🎬 **4 missed calls** mula kay Lexa 🌻: 2:21, 2:24, 2:30, 2:31 AM
+- 🎬 **4 missed calls** mula kay Rica 🌻: 2:21, 2:24, 2:30, 2:31 AM
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "Apat na missed call… habang mahimbing akong natutulog."
+- 🎙️ KAYE: "Apat na missed call… habang mahimbing akong natutulog."
 - 🔊 Vibrate (payoff sa 3e)
 - ➡️ **Cut**
 
@@ -467,7 +467,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Pagkatapos ng good night, isa pang message (2:33 AM): **"Hindi ko na kaya."**
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "At ang huli niyang message… hindi lang pala good night." (mahabang hinto)
+- 🎙️ KAYE: "At ang huli niyang message… hindi lang pala good night." (mahabang hinto)
 - 🔊 Katahimikan
 - ➡️ **Cut**
 
@@ -483,7 +483,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** MS · Umiiyak sa sahig
 - 🎥 **Slow pull-out**
 - 💡 Malamig na liwanag
-- 🎬 Nakaupo si Mika sa sahig ng hallway, yakap ang tuhod, humahagulgol
+- 🎬 Nakaupo si Kaye sa sahig ng hallway, yakap ang tuhod, humahagulgol
 - 🧰 Hallway
 - ✨ Luha
 - 🎙️ (Walang salita)
@@ -505,10 +505,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** WS · Bulaklak sa upuan
 - 🎥 **Slow push**
 - 💡 Mahinang liwanag ng hapon
-- 🎬 Sa upuan ni Lexa: bulaklak at litrato niya. Sa pisara: "Lexa 🌻 · Mahal ka namin." Naglagay si Mika ng isang bulaklak
+- 🎬 Sa upuan ni Rica: bulaklak at litrato niya. Sa pisara: "Rica 🌻 · Mahal ka namin." Naglagay si Kaye ng isang bulaklak
 - 🧰 Classroom
 - ✨ —
-- 🎙️ MIKA: "Hindi 'yon drama. Baka iyon na ang pinakamatapang niyang ginawa… ang humingi ng tulong. At hindi ako nakinig."
+- 🎙️ KAYE: "Hindi 'yon drama. Baka iyon na ang pinakamatapang niyang ginawa… ang humingi ng tulong. At hindi ako nakinig."
 - 🔊 Piano
 - ➡️ **Cut**
 
@@ -524,10 +524,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** MS · 2 AM ulit
 - 🎥 **Push-in**
 - 💡 Gabi, ilaw ng phone
-- 🎬 Gising si Mika sa kama, may binabasa sa phone
+- 🎬 Gising si Kaye sa kama, may binabasa sa phone
 - 🧰 Kwarto
 - ✨ —
-- 🎙️ MIKA: "Hanggang ngayon, gising pa rin ako tuwing alas dos."
+- 🎙️ KAYE: "Hanggang ngayon, gising pa rin ako tuwing alas dos."
 - 🔊 Piano
 - ➡️ **Cut**
 
@@ -543,10 +543,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · Sumagot na siya
 - 🎥 **Slow push**
 - 💡 Mainit na bokeh
-- 🎬 Message ni **Jo** (2:07 AM): "gising ka pa? ang bigat lang ng araw ko". Sagot ni Mika: "Gising pa ako. 🤍 Kwentuhan tayo? Tawag ako?"
+- 🎬 Message ni **Ken** (2:07 AM): "gising ka pa? ang bigat lang ng araw ko". Sagot ni Kaye: "Gising pa ako. 🤍 Kwentuhan tayo? Tawag ako?"
 - 🧰 Phone
 - ✨ —
-- 🎙️ MIKA: "At kapag may nag-message na 'Gising ka pa ba?'… sumasagot na ako. 'Oo. Nandito ako.'"
+- 🎙️ KAYE: "At kapag may nag-message na 'Gising ka pa ba?'… sumasagot na ako. 'Oo. Nandito ako.'"
 - 🔊 Piano umaangat
 - ➡️ **Cut**
 
@@ -562,13 +562,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![7a](images_kaibigan/2d/out/7a.png)
 
-- **Shot:** WS · Nakikinig si Mika
+- **Shot:** WS · Nakikinig si Kaye
 - 🎥 **Slow pull-out**
 - 💡 Umaga, mainit
-- 🎬 Sa bench, nakikinig si Mika kay **Jo**, hawak ang balikat niya
+- 🎬 Sa bench, nakikinig si Kaye kay **Ken**, hawak ang balikat niya
 - 🧰 Campus, bench
 - ✨ —
-- 🎙️ MIKA: "Kung may kaibigan kang laging nagkukwento ng bigat… pakinggan mo siya. Kahit pagod ka. Kahit alas dos na."
+- 🎙️ KAYE: "Kung may kaibigan kang laging nagkukwento ng bigat… pakinggan mo siya. Kahit pagod ka. Kahit alas dos na."
 - 🔊 Piano
 - ➡️ **Fade** sa card
 
@@ -587,7 +587,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 **Hindi ka nag-iisa.** NCMH Crisis Hotline 24/7: **1553** · 0917-899-8727 · 0908-639-2672
 - 🧰 —
 - ✨ —
-- 🎙️ MIKA: "At kung ikaw ang may mabigat na pinagdadaanan… magsabi ka. May makikinig sa'yo. Hindi ka nag-iisa."
+- 🎙️ KAYE: "At kung ikaw ang may mabigat na pinagdadaanan… magsabi ka. May makikinig sa'yo. Hindi ka nag-iisa."
 - 🔊 Piano, huling nota
 - ➡️ **Fade out**
 
