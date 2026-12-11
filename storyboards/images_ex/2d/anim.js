@@ -7,6 +7,11 @@ const BLINKABLE = new Set(['neutral', 'smile', 'soft', 'sad', 'worried', 'firm',
 // cam: start camera (partial; missing keys = end value). mv: { charIndex: [dx, dy] } start offset, character travels to its storyboard spot.
 // o: option tweens { key: [from, to] }. fn(sh, t, sec): custom changes.
 export const ANIM = {
+  '1b': { cam: { z: 1.4 } }, '2a': { cam: { x: -150 } }, '2b': { cam: { z: 2.0 } }, '2c': { cam: { x: 150 } }, '2d': { cam: { y: -380 } },
+  '3a': { cam: { x: 560, z: .85 } }, '3b': { cam: { z: 1.6 } }, '3d': { cam: { z: 1.2 }, end: 0 }, '3e': { cam: { x: 300, z: 1.0 } }, '3f': { cam: { z: 1.45 } },
+  '4a': { cam: { z: 1.4 } }, '4c': { cam: { y: -680 } },
+  '5a': { cam: { y: -1100 } }, '5b': { cam: { z: .85 }, mv: { 1: [0, -260] } }, '5c': { cam: { z: 1.8 } }, '5d': { cam: { z: 2.15 }, nod: [0, .68, .84] },
+  '5e': { cam: { z: 2.25 }, nod: [0, .86, .98] }, '5f': { cam: { z: 1.35 } }, '6b': { cam: { z: 1.35 } }, '7a': { cam: { y: -380, z: 1.15 } },
 };
 
 export function animShot(sh, id, t, sec) {
@@ -32,6 +37,7 @@ export function animShot(sh, id, t, sec) {
     const bt = (sec + ph) % 3.2;
     if (bt < .1 && BLINKABLE.has(c.ex || 'neutral') && !c.ghost) c.ex = 'closed';
     c._breath = Math.sin((sec + ph) * 2.2) * .012;
+    if (a.nod && a.nod[0] === i && t > a.nod[1] && t < a.nod[2]) { c.y += c.s * .03 * Math.sin(Math.PI * (t - a.nod[1]) / (a.nod[2] - a.nod[1])); if (c.ex === 'closed') c.ex = c0.ex; }
     return c;
   });
   // phone UI: slow push (screen space), timed switches and blinking alternates
@@ -39,6 +45,7 @@ export function animShot(sh, id, t, sec) {
   if (sh.uiBefore && t < sh.uiBefore.at) ui = sh.uiBefore.ui;
   if (sh.uiBlink && Math.floor(sec / sh.uiBlink.every) % 2) ui = sh.uiBlink.ui;
   if (ui && sh.set === 'bokeh') ui = ui.map(u => ({ ...u, w: u.w * (.94 + .06 * e) }));
-  const overlay = sh.overlayAt != null && t < sh.overlayAt ? null : sh.overlay;
+  let overlay = sh.overlayAt != null && t < sh.overlayAt ? null : sh.overlay;
+  if (overlay && sh.set === 'bokeh') { const ov = overlay, k = 1 + .07 * e; overlay = (g) => { g.save(); g.translate(540, 960); g.scale(k, k); g.translate(-540, -960); ov(g); g.restore(); }; }
   return { ...sh, cam, o, chars, ui, overlay, rainSeed: 9 + Math.floor(sec * 15) };
 }
