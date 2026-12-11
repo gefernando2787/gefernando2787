@@ -24,8 +24,6 @@ async function card(g, c, n) {
   g.save(); g.shadowColor = 'rgba(0,0,0,.25)'; g.shadowBlur = 30; g.fillStyle = 'rgba(255,255,255,.92)'; g.beginPath(); g.roundRect(70, 60, W - 140, ph, 40); g.fill(); g.restore();
   g.textAlign = 'center'; g.fillStyle = NAVY; g.font = `700 ${c.fs || 78}px Fredoka`; c.q.forEach((l, i) => g.fillText(l, 540, 180 + i * 92));
   g.font = '600 40px Fredoka'; g.fillStyle = '#5a6a80'; g.fillText(c.sub, 540, 180 + lines * 92 + 20);
-  g.font = '600 32px Fredoka'; g.fillStyle = '#ffffff'; g.save(); g.fillStyle = 'rgba(9,23,48,.75)'; g.beginPath(); g.roundRect(330, H - 100, 420, 64, 32); g.fill(); g.restore();
-  g.fillText(`Isang Daang Araw · ${n}/4`, 540, H - 56);
 }
 const POSTS = {
   card1: (g) => card(g, CARDS.card1, 1), card2: (g) => card(g, CARDS.card2, 2), card3: (g) => card(g, CARDS.card3, 3), card4: (g) => card(g, CARDS.card4, 4),
