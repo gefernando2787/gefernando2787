@@ -30,7 +30,7 @@ bed(st('3a'), en('4c'), SOFT, start=8, fin=2.0, fout=1.0, gain=.45)   # that nig
 bed(st('5b'), en('5e'), SOFT, start=2, fin=2.5, fout=2.0, gain=.7)    # the memory in the hallway, missed calls, the last message, crying
 bed(st('6a'), T, FULL, fin=2.5, fout=4.0, gain=.9)                     # after: flowers, 2 AM again, the lesson, helpline card
 env = np.convolve(np.abs(voice), np.ones(int(.3 * SR)) / int(.3 * SR), 'same'); env /= env.max() + 1e-9
-music *= .5 / (np.abs(song).max() + 1e-9) * (1 - .55 * np.clip(env * 4, 0, 1))
+music *= .22 / (np.abs(song).max() + 1e-9) * (1 - .7 * np.clip(env * 4, 0, 1))
 # --- SFX
 def noise(d, lo, hi, a, decay=0.0, seed=0):
     n = int(d * SR); w = np.random.default_rng(seed).normal(0, 1, n); w = ss.lfilter(*ss.butter(2, [lo / (SR / 2), hi / (SR / 2)], 'band'), w)
