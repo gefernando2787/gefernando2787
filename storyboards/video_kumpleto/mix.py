@@ -1,5 +1,5 @@
-# Audio mix for "Kumpleto": narration (audio/<shot>.wav) + original Christmas score (score.wav from compose.py: A warm music box,
-# B sad, C hopeful; looped with crossfades, ducked under the voice) + SFX (timer beeps, shutter, chime, monitor, paper) -> mix.wav
+# Audio mix for "Kumpleto": narration (audio/<shot>.wav) + user-supplied background track (music/bgm.mp3, not in git;
+# mix_score.py = the original-score version), ducked under the voice + SFX (timer beeps, shutter, chime, monitor, paper) -> mix.wav
 import json, subprocess, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
 SR = 48000
 tl = json.load(open('timeline.json')); T = tl['total']; N = int(T * SR) + SR
@@ -7,8 +7,8 @@ voice = np.zeros(N); S = {}
 for s in tl['shots']:
     sr, y = wf.read(f"audio/{s['id']}.wav"); y = y.astype(np.float64) / 32768; i = int(s['start'] * SR); voice[i:i + len(y)] += y; S[s['id']] = s
 st = lambda k: S[k]['start']; en = lambda k: S[k]['start'] + S[k]['dur']
-sr, song = wf.read('score.wav'); song = song.mean(1).astype(np.float64) / 32768   # original score from compose.py
-A, B, C = (1.0, 27.6), (27.7, 54.2), (54.3, 81.0)
+song = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', 'music/bgm.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(np.float64)   # user-supplied track (music/bgm.mp3, not in git)
+SONG = (0.0, len(song) / SR - .05)
 music = np.zeros(N); sfx = np.zeros(N)
 def tile(part, n, start=None, xf=1.0):
     a, b = int(part[0] * SR), int(part[1] * SR); chunk = song[a:b]; f = int(xf * SR); out = np.zeros(n + len(chunk)); ramp = np.linspace(0, 1, f)
@@ -23,12 +23,9 @@ def put(buf, y, x):
 def bed(t0, t1, part, start=None, fin=1.0, fout=1.5, gain=1.0):
     n = int((t1 - t0) * SR); y = tile(part, n, start); tt = np.arange(n) / SR
     y *= np.minimum(1, tt / fin) * np.clip((n / SR - tt) / fout, 0, 1) * gain; put(music, y, t0)
-bed(0, st('2a') + .5, B, start=27.7, fin=.8, fout=1.5, gain=.7)        # hook: 6 vs 3, the empty sofa: sad
-bed(st('2a'), en('3b'), A, fin=1.5, fout=1.5, gain=1.0)               # Pasko 1996 to 2003: warm music box nostalgia
-bed(st('3c'), en('3h'), B, fin=2.0, fout=2.0, gain=.8)                # Lola's chair, the years, Nanay, video call, hospital
+bed(0, en('3h'), SONG, start=0.0, fin=.8, fout=2.0, gain=1.0)                    # the hook through the years to the hospital
 #   3i (empty sala), 4a (no one wants to sit): no music
-bed(st('4b'), en('4c'), B, start=41.0, fin=2.5, fout=1.0, gain=.55)   # the envelope, Tatay's letter
-bed(st('4c') + (en('4c') - st('4c')) * .6, T, C, fin=4.0, fout=4.0, gain=1.0)  # rises at the end of the letter, hug, photo 2026, the lesson
+bed(st('4b'), T, SONG, start=80 - (st('4g') - st('4b')), fin=3.0, fout=4.0, gain=1.0)   # envelope, letter; the fuller part (~80 s) lands on the 2026 photo
 env = np.convolve(np.abs(voice), np.ones(int(.3 * SR)) / int(.3 * SR), 'same'); env /= env.max() + 1e-9
 music *= .22 / (np.abs(song).max() + 1e-9) * (1 - .7 * np.clip(env * 4, 0, 1))
 # --- SFX
