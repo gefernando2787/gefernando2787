@@ -2,12 +2,12 @@
 
 **Format:** 9:16 · 1080×1920 · 30 fps · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng mga naunang video. Sinusunod ang `reference/STYLE_BIBLE.md`.
-**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/dalawang-mukha_narration.txt` (si PAOLO ang narrator, first person; may linya si CARLO) · mga 310 na salita + mga hinto ≈ 3:00
+**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/dalawang-mukha_narration.txt` (si PAOLO ang narrator, first person; may linya si CARLO) · mga 340 na salita + mga hinto ≈ 3:00
 **Images:** `storyboards/images_alter/page1.jpg` – `page2.jpg`; isa-isang frame sa `images_alter/2d/out/<shot>.png`
-**Hook:** "Sa work profile niya, Employee of the Year siya. Sa X… ibang tao."
+**Hook:** "Sa work profile niya, Employee of the Year siya. Sa X… nagbebenta siya ng maseselang video ng sarili niya."
 **Curiosity:** "Ako lang ang nakakaalam. At muntik ko na ’yong ipagkalat." Sinasagot sa 4a–4c.
-**Twist:** Hindi ipinagkalat ni Paolo ang screenshot. Siya pala ang anonymous na nag-reply, at siya ang unang nagtanong kay Carlo ng "’yung totoo."
-**Aral:** Kumustahin mo ang tropa mong laging okay. Minsan, sila ang pinakapagod. Okay lang sa lalaki ang hindi maging okay.
+**Twist:** Hindi ipinagkalat ni Paolo ang screenshot. Si Carlo mismo ang kinausap niya, at nalaman niyang ginagawa ito ni Carlo para sa dialysis ng nanay niya.
+**Aral:** Bago ka mag-share ng screenshot ng ibang tao, isipin mo muna: may buhay, may pamilya, may pinagdadaanan. Ang pagpapakalat ng maseselang video ng iba ay krimen.
 
 Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at set · ✨ FX · 🎙️ VO / dialogue · 🔊 musika at SFX · ➡️ transition
 **Color script:** OPISINA = maliwanag at malamig · GABI/X = madilim na asul · ALAALA = sepia · ROOFTOP = golden hour (init at pag-asa)
@@ -33,8 +33,9 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | **Phone inserts** | Generic na work profile at madilim na X-style feed (**walang brand logo**) |
 
 ## 🎞️ 2D animation notes
-- **Plant at payoff:** mug na "Employee of the Year" (2a) → nasa litrato ng anonymous account (3c); kape (2a) → kape ni Paolo para kay Carlo (5a); "’yung totoo" (5b) → bagong post ni Carlo (5d).
-- **Sensitibong tema:** mental health ng mga lalaki. Walang self-harm na binanggit o ipinakita. May helpline card sa dulo.
+- **Plant at payoff:** mug na "Employee of the Year" (2a) → nasa litrato ng alter account (3c); kape (2a) → kape ni Paolo para kay Carlo (5a); screenshot sa GC (4a) → "Bago ka mag-share" (6b).
+- **Sensitibong tema:** alter account na nagbebenta ng maselang content. **Walang anumang maselang larawan:** walang mukha ang account, at naka-lock at malabo ang lahat ng tile. Walang hubad o sekswal na eksena.
+- **Hindi hinuhusgahan si Carlo:** ipinapakita ang dahilan (dialysis ni Mama) at ang tulong (HR medical loan, ibang raket).
 - **Walang captions**: ang tanging text ay ang mga phone screen, orasan at end card.
 
 ---
@@ -49,10 +50,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · Dalawang phone: work profile at X
 - 🎥 **Slow push-in** sa pagitan ng dalawang phone
 - 💡 Madilim na bokeh, liwanag lang ng screen
-- 🎬 Kaliwa: work-profile post ni **Carlo**, "Employee of the Year ulit ngayong 2025! 🏆". Kanan: madilim na feed ng anonymous na account, "Ngumiti na naman ako buong araw. Pagod na pagod na ako."
+- 🎬 Kaliwa: work-profile post ni **Carlo**, "Employee of the Year ulit ngayong 2025! 🏆". Kanan: madilim na feed ng alter account na walang mukha, "Bagong upload mamaya 🔒 DM for rates." May naka-lock at malabong tile (walang ipinapakitang anumang maselang larawan).
 - 🧰 Dalawang phone (walang brand logo)
 - ✨ —
-- 🎙️ PAOLO: "Sa work profile niya, Employee of the Year siya. Sa X… ibang tao."
+- 🎙️ PAOLO: "Sa work profile niya, Employee of the Year siya. Sa X… nagbebenta siya ng maseselang video ng sarili niya."
 - 🔊 Mahinang piano, notification ping
 - ➡️ **Cut**
 
@@ -191,7 +192,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Nakaupo si Paolo sa sofa (orange na shirt), nag-i-scroll sa X.
 - 🧰 Sofa, phone
 - ✨ —
-- 🎙️ PAOLO: "Isang gabi, nag-i-scroll ako sa X. May lumabas na anonymous account."
+- 🎙️ PAOLO: "Isang gabi, nag-i-scroll ako sa X."
 - 🔊 Ticking ng orasan, scroll
 - ➡️ **Cut**
 
@@ -204,13 +205,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![3b](images_alter/2d/out/3b.png)
 
-- **Shot:** Insert · Post ng anonymous account
+- **Shot:** Insert · Post ng alter account
 - 🎥 **Slow scroll** pababa
 - 💡 Madilim na feed
-- 🎬 "3AM na. Gising pa rin. Bukas, ngingiti ulit ako na parang walang nangyari." May litrato ng mesa at isang mug.
-- 🧰 @pagodnangumiti (anonymous)
+- 🎬 "Late night ulit. 🌙 Bagong set mamaya, subscribers lang." Ang kasamang litrato: isang mesa at mug lang.
+- 🧰 @latenight.m (alter, walang mukha)
 - ✨ —
-- 🎙️ PAOLO (binabasa): "Alas tres na. Gising pa rin… May litrato. Isang mesa… at isang mug."
+- 🎙️ PAOLO: "Isang gabi… may lumabas na alter account. Walang mukha. Naka-lock ang mga video. ‘Late night ulit. Bagong set mamaya, subscribers lang.’ Pero sa isang litrato, may mesa… at isang mug."
 - 🔊 Mahinang drone
 - ➡️ **Cut**
 
@@ -264,10 +265,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** Insert · Iba pang post
 - 🎥 **Slow scroll** pababa sa tatlong post
 - 💡 Madilim na feed
-- 🎬 "Sabi nila, lalaki ka, dapat matatag ka." / "Walang nagtatanong kung okay ako. Kasi mukha raw akong laging okay." / "Pagod na pagod na ako. Pero bawal mapagod."
-- 🧰 Feed
+- 🎬 "Hindi ko ’to gusto. Pero kailangan." / "Dialysis ni Mama, tatlong beses isang linggo. Hindi sapat ang sweldo." / "Walang nakakaalam. Sana walang makaalam."
+- 🧰 Messenger
 - ✨ —
-- 🎙️ PAOLO: "Binasa ko lahat ng post niya. ‘Sabi nila, lalaki ka, dapat matatag ka.’ ‘Walang nagtatanong kung okay ako…’"
+- 🎙️ PAOLO: "Binasa ko ang iba pa niyang post. ‘Hindi ko ’to gusto. Pero kailangan.’ ‘Dialysis ni Mama… Hindi sapat ang sweldo.’"
 - 🔊 Malungkot na piano
 - ➡️ **Dissolve** sa alaala
 
@@ -280,13 +281,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![3f](images_alter/2d/out/3f.png)
 
-- **Shot:** MS · Alaala: mag-isang nagla-lunch
+- **Shot:** MS · Alaala: tawag tuwing lunch
 - 🎥 **Slow pan**
 - 💡 Sepia
-- 🎬 Mag-isang kumakain si Carlo sa desk, malungkot ang mukha.
+- 🎬 Nakaupo si Carlo sa desk tuwing lunch, may kausap sa phone, nag-aalala ang mukha.
 - 🧰 Lunch
 - ✨ —
-- 🎙️ PAOLO: "Bigla kong naalala… lagi pala siyang mag-isang kumakain ng lunch."
+- 🎙️ PAOLO: "Bigla kong naalala… tuwing lunch, lagi siyang may kausap sa phone. Tungkol sa ospital."
 - 🔊 Piano
 - ➡️ **Cut**
 
@@ -327,7 +328,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Nasa GC na "Tropa 12F 🍻" ang screenshot. Naka-type: "Uy, si Carlo ba ’to? 😂", hindi pa naipapadala.
 - 🧰 Group chat
 - ✨ —
-- 🎙️ PAOLO: "Kinuhanan ko ng screenshot. Ipapadala ko na sana sa GC ng tropa. ‘Uy, si Carlo ba ’to?’"
+- 🎙️ PAOLO: "Kinuhanan ko ng screenshot. Naka-type na sa GC ng tropa: ‘Uy, si Carlo ba ’to?’"
 - 🔊 Typing
 - ➡️ **Cut**
 
@@ -346,7 +347,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Nag-aalinlangan si Paolo, tapos binura ang mensahe at ang screenshot.
 - 🧰 Phone
 - ✨ —
-- 🎙️ PAOLO: "Pero hindi ko ginawa. Binura ko."
+- 🎙️ PAOLO: "Pero naisip ko… isang pindot lang, sira ang trabaho niya. Sira ang pangalan niya. At ang Mama niya, sino na ang magbabayad? Binura ko."
 - 🔊 Backspace, tahimik
 - ➡️ **Cut**
 
@@ -359,13 +360,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![4c](images_alter/2d/out/4c.png)
 
-- **Shot:** Insert · Ang anonymous na reply
+- **Shot:** Insert · Message kay Carlo
 - 🎥 **Slow scroll** sa reply
 - 💡 Madilim na feed, mainit na highlight
-- 🎬 Sumagot si Paolo sa post ni Carlo gamit ang account na hindi kilala ni Carlo: "Pare, hindi ka nag-iisa. 🤍 Kung gusto mo ng kausap, nandito lang ako."
-- 🧰 Feed
+- 🎬 Sa halip na sa GC, si Carlo mismo ang minessage ni Paolo: "Pare, gising ka pa?" / "Kape tayo bukas? Libre ko. ☕" / "May gusto lang akong sabihin. Walang masama, promise. 🤍"
+- 🧰 Messenger
 - ✨ —
-- 🎙️ PAOLO: "Sa halip, nag-reply ako… ‘Pare, hindi ka nag-iisa. Kung gusto mo ng kausap, nandito lang ako.’"
+- 🎙️ PAOLO: "Sa halip, si Carlo mismo ang minessage ko. ‘Pare, kape tayo bukas? Libre ko.’"
 - 🔊 Send whoosh, bumabalik ang piano
 - ➡️ **Cut**
 
@@ -381,7 +382,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** MS · Si Carlo sa condo
 - 🎥 **Slow push-in**
 - 💡 Hatinggabi, liwanag ng laptop at phone
-- 🎬 Nakaupo si Carlo (gray na knit) sa harap ng laptop, binabasa ang reply. May luha, pero may maliit na ngiti.
+- 🎬 Nakaupo si Carlo (gray na knit) sa harap ng laptop, binabasa ang message ni Paolo. Kinakabahan, may luha.
 - 🧰 Condo, laptop
 - ✨ —
 - 🎙️ (walang VO, musika lang)
@@ -422,10 +423,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - **Shot:** WS · Rooftop, golden hour
 - 🎥 **Slow dolly** papalapit
 - 💡 Golden hour, mainit
-- 🎬 Magkatabi sa railing ng rooftop, may hawak na kape. Tanong ni Paolo: "Kumusta ka, pare? ’Yung totoo."
+- 🎬 Magkatabi sa railing ng rooftop, may hawak na kape. Sinabi ni Paolo ang totoo, at natigilan si Carlo.
 - 🧰 Rooftop, siyudad
 - ✨ —
-- 🎙️ PAOLO: "Umakyat kami sa rooftop. Tinanong ko siya… ’yung totoo. Kumusta ka, pare? ’Yung totoo."
+- 🎙️ PAOLO: "Sa rooftop, sinabi ko ang totoo. Pare… nakita ko ’yung account. Wala akong pinagsabihan. Wala akong pagsasabihan."
 - 🔊 Hangin, malambot na piano
 - ➡️ **Cut**
 
@@ -444,7 +445,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Umiiyak si Carlo. Tinapik siya ni Paolo sa balikat.
 - 🧰 Rooftop
 - ✨ —
-- 🎙️ CARLO: "Pagod na ako, pare. Pero bawal, eh. Lalaki tayo." / PAOLO: "Okay lang hindi maging okay, pare. Nandito lang ako."
+- 🎙️ CARLO: "Hindi ko gusto ’yon, pare. Pero wala akong ibang paraan." / PAOLO: "Hindi kita huhusgahan. Pero hindi mo kailangang buhatin ’to mag-isa."
 - 🔊 Piano + strings
 - ➡️ **Cut**
 
@@ -457,13 +458,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![5d](images_alter/2d/out/5d.png)
 
-- **Shot:** Insert · Bagong post
+- **Shot:** Insert · Huling post
 - 🎥 **Slow zoom**
 - 💡 Madilim na feed na may mainit na bokeh
-- 🎬 "May nagtanong sa akin kanina kung okay ako. ’Yung totoo. Unang beses ulit. 🤍"
-- 🧰 Feed
+- 🎬 "Huling post. Salamat sa taong hindi ako hinusgahan. 🤍 Paalam, alter."
+- 🧰 Messenger
 - ✨ —
-- 🎙️ PAOLO: "Nang gabing ’yon, nag-post ulit siya. ‘May nagtanong sa akin kanina kung okay ako…’"
+- 🎙️ PAOLO: "Sinamahan ko siya sa HR para sa medical loan… Pagkalipas ng isang buwan, nag-post siya sa huling beses. ‘Salamat sa taong hindi ako hinusgahan. Paalam, alter.’"
 - 🔊 Piano, mainit
 - ➡️ **Cut**
 
@@ -485,7 +486,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 - 🎬 Nagtatawanan sina Paolo, Carlo at dalawang kaopisina, may kape.
 - 🧰 Rooftop
 - ✨ —
-- 🎙️ PAOLO: "Kaya kumustahin mo ang tropa mong laging okay. Minsan, sila pala ang pinakapagod."
+- 🎙️ PAOLO: "Bago ka mag-share ng screenshot ng ibang tao… isipin mo muna. May buhay ’yan. May pamilya. May pinagdadaanan."
 - 🔊 Buong piano
 - ➡️ **Dissolve**
 
@@ -498,13 +499,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 ![6b](images_alter/2d/out/6b.png)
 
-- **Shot:** End card · Kumustahin mo
+- **Shot:** End card · Bago ka mag-share
 - 🎥 **Static**
 - 💡 Navy na may mainit na glow
-- 🎬 "Kumustahin mo ang tropa mong laging okay." + NCMH Crisis Hotline 1553 · 0917-899-8727 · 0908-639-2672
+- 🎬 "Bago ka mag-share, isipin mo muna." + "Ang pagpapakalat ng maseselang video ng iba nang walang pahintulot ay krimen." (RA 9995)
 - 🧰 Card
 - ✨ —
-- 🎙️ PAOLO: "At kung ikaw ’yon… magsabi ka. Hindi ka mag-isa."
+- 🎙️ PAOLO: "At ang pagpapakalat ng maseselang video ng iba, hindi biro. Krimen ’yan."
 - 🔊 Piano fade out
 - ➡️ **Fade out**
 
@@ -517,19 +518,19 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 ---
 
 ## 🔊 Musika at audio
-- **Musika:** malambot na piano. Magaan sa opisina, tumitigil sa 2e, madilim at mabagal sa ALTER, tahimik sa 3d at 4b, bumabalik sa reply (4c), at mainit sa rooftop hanggang sa dulo.
+- **Musika:** malambot na piano. Magaan sa opisina, tumitigil sa 2e, madilim at mabagal sa ALTER, tahimik sa 3d at 4b, bumabalik sa message (4c), at mainit sa rooftop hanggang sa dulo.
 - **Ducking:** hihina ang musika tuwing may salita.
-- **SFX:** notification ping (1a), palakpakan (2c), scroll at heartbeat (3b–3d), typing at backspace (4a–4b), send whoosh (4c), hangin sa rooftop (5b–6a).
+- **SFX:** notification ping (1a), palakpakan (2c), scroll at heartbeat (3b–3d), typing at backspace (4a–4b), Messenger send (4c), hangin sa rooftop (5b–6a).
 
 ## 📣 Para sa pag-post
 - **Title:** "Nakita ko ang alter account ng officemate ko" o "Dalawang Mukha"
-- **Caption:** "Sa opisina, siya ang laging okay. Sa X, ibang tao. 📱 Kumustahin mo ang tropa mong laging okay. Minsan, sila ang pinakapagod. 🤍 #DalawangMukha #MentalHealthMatters #KwentongPinoy"
-- **Comment bait:** "May tropa ka bang laging ‘okay’? I-tag mo at kumustahin mo. 👇"
+- **Caption:** "Employee of the Year sa opisina. Sa X, ibang mukha. 📱 Bago ka mag-share ng screenshot ng iba, isipin mo muna. May buhay, may pamilya, may pinagdadaanan. 🤍 #DalawangMukha #IsipinMoMuna #KwentongPinoy"
+- **Comment bait:** "Kung ikaw si Paolo, ano ang gagawin mo? 1️⃣ I-share sa GC 2️⃣ Kausapin si Carlo 👇"
 
 ## ✅ Crew check
 - [x] Hook sa unang 7 s: dalawang phone, dalawang mukha
 - [x] Curiosity sa 1b, sagot sa 4a–4c
 - [x] Relatable sa Gen Z at millennials: alter account, GC ng tropa, burnout sa opisina
-- [x] Walang brand logo; walang self-harm na ipinakita
+- [x] Walang brand logo; walang maselang larawan
 - [x] Walang captions
-- [x] Aral + helpline sa dulo
+- [x] Aral + paalala sa batas sa dulo

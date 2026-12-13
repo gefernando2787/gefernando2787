@@ -28,8 +28,8 @@ def D(id, seq, t0, t1, shot, cam, light, act, props, fx, vo, music, trans, frame
 S = [
  D('1a', 1, 0, 7, 'Insert · Dalawang phone: work profile at X',
    cam='**Slow push-in** sa pagitan ng dalawang phone', light='Madilim na bokeh, liwanag lang ng screen',
-   act='Kaliwa: work-profile post ni **Carlo**, "Employee of the Year ulit ngayong 2025! 🏆". Kanan: madilim na feed ng anonymous na account, "Ngumiti na naman ako buong araw. Pagod na pagod na ako."', props='Dalawang phone (walang brand logo)',
-   fx='—', vo='PAOLO: "Sa work profile niya, Employee of the Year siya. Sa X… ibang tao."',
+   act='Kaliwa: work-profile post ni **Carlo**, "Employee of the Year ulit ngayong 2025! 🏆". Kanan: madilim na feed ng alter account na walang mukha, "Bagong upload mamaya 🔒 DM for rates." May naka-lock at malabong tile (walang ipinapakitang anumang maselang larawan).', props='Dalawang phone (walang brand logo)',
+   fx='—', vo='PAOLO: "Sa work profile niya, Employee of the Year siya. Sa X… nagbebenta siya ng maseselang video ng sarili niya."',
    music='Mahinang piano, notification ping', trans='**Cut**',
    frames=[(0, 'Simula'), (3.5, 'Gitna')]),
  D('1b', 1, 7, 14, 'MS · Opisina, magkatapat ang cubicle',
@@ -71,13 +71,13 @@ S = [
  D('3a', 3, 50, 57, 'MS · Gabi, nag-i-scroll sa sofa',
    cam='**Slow push-in**', light='Madilim, asul na glow ng phone',
    act='Nakaupo si Paolo sa sofa (orange na shirt), nag-i-scroll sa X.', props='Sofa, phone',
-   fx='—', vo='PAOLO: "Isang gabi, nag-i-scroll ako sa X. May lumabas na anonymous account."',
+   fx='—', vo='PAOLO: "Isang gabi, nag-i-scroll ako sa X."',
    music='Ticking ng orasan, scroll', trans='**Cut**',
    frames=[(50, 'Simula'), (53.5, 'Gitna')]),
- D('3b', 3, 57, 65, 'Insert · Post ng anonymous account',
+ D('3b', 3, 57, 65, 'Insert · Post ng alter account',
    cam='**Slow scroll** pababa', light='Madilim na feed',
-   act='"3AM na. Gising pa rin. Bukas, ngingiti ulit ako na parang walang nangyari." May litrato ng mesa at isang mug.', props='@pagodnangumiti (anonymous)',
-   fx='—', vo='PAOLO (binabasa): "Alas tres na. Gising pa rin… May litrato. Isang mesa… at isang mug."',
+   act='"Late night ulit. 🌙 Bagong set mamaya, subscribers lang." Ang kasamang litrato: isang mesa at mug lang.', props='@latenight.m (alter, walang mukha)',
+   fx='—', vo='PAOLO: "Isang gabi… may lumabas na alter account. Walang mukha. Naka-lock ang mga video. ‘Late night ulit. Bagong set mamaya, subscribers lang.’ Pero sa isang litrato, may mesa… at isang mug."',
    music='Mahinang drone', trans='**Cut**',
    frames=[(57, 'Simula'), (61.0, 'Gitna')]),
  D('3c', 3, 65, 71, 'ECU · Ang mug',
@@ -94,14 +94,14 @@ S = [
    frames=[(71, 'Simula'), (73.5, 'Gitna')]),
  D('3e', 3, 76, 86, 'Insert · Iba pang post',
    cam='**Slow scroll** pababa sa tatlong post', light='Madilim na feed',
-   act='"Sabi nila, lalaki ka, dapat matatag ka." / "Walang nagtatanong kung okay ako. Kasi mukha raw akong laging okay." / "Pagod na pagod na ako. Pero bawal mapagod."', props='Feed',
-   fx='—', vo='PAOLO: "Binasa ko lahat ng post niya. ‘Sabi nila, lalaki ka, dapat matatag ka.’ ‘Walang nagtatanong kung okay ako…’"',
+   act='"Hindi ko ’to gusto. Pero kailangan." / "Dialysis ni Mama, tatlong beses isang linggo. Hindi sapat ang sweldo." / "Walang nakakaalam. Sana walang makaalam."', props='Messenger',
+   fx='—', vo='PAOLO: "Binasa ko ang iba pa niyang post. ‘Hindi ko ’to gusto. Pero kailangan.’ ‘Dialysis ni Mama… Hindi sapat ang sweldo.’"',
    music='Malungkot na piano', trans='**Dissolve** sa alaala',
    frames=[(76, 'Simula'), (81.0, 'Gitna')]),
- D('3f', 3, 86, 93, 'MS · Alaala: mag-isang nagla-lunch',
+ D('3f', 3, 86, 93, 'MS · Alaala: tawag tuwing lunch',
    cam='**Slow pan**', light='Sepia',
-   act='Mag-isang kumakain si Carlo sa desk, malungkot ang mukha.', props='Lunch',
-   fx='—', vo='PAOLO: "Bigla kong naalala… lagi pala siyang mag-isang kumakain ng lunch."',
+   act='Nakaupo si Carlo sa desk tuwing lunch, may kausap sa phone, nag-aalala ang mukha.', props='Lunch',
+   fx='—', vo='PAOLO: "Bigla kong naalala… tuwing lunch, lagi siyang may kausap sa phone. Tungkol sa ospital."',
    music='Piano', trans='**Cut**',
    frames=[(86, 'Simula'), (89.5, 'Gitna')], fb=True),
  D('3g', 3, 93, 101, 'WS · Alaala: nakatitig sa bintana',
@@ -113,24 +113,24 @@ S = [
  D('4a', 4, 101, 109, 'Insert · Screenshot sa GC',
    cam='**Static**, kumikislap ang cursor', light='Liwanag ng screen',
    act='Nasa GC na "Tropa 12F 🍻" ang screenshot. Naka-type: "Uy, si Carlo ba ’to? 😂", hindi pa naipapadala.', props='Group chat',
-   fx='—', vo='PAOLO: "Kinuhanan ko ng screenshot. Ipapadala ko na sana sa GC ng tropa. ‘Uy, si Carlo ba ’to?’"',
+   fx='—', vo='PAOLO: "Kinuhanan ko ng screenshot. Naka-type na sa GC ng tropa: ‘Uy, si Carlo ba ’to?’"',
    music='Typing', trans='**Cut**',
    frames=[(101, 'Simula'), (105.0, 'Gitna')]),
  D('4b', 4, 109, 115, 'CU · Hindi itinuloy',
    cam='**Slow push-in**', light='Asul na glow',
    act='Nag-aalinlangan si Paolo, tapos binura ang mensahe at ang screenshot.', props='Phone',
-   fx='—', vo='PAOLO: "Pero hindi ko ginawa. Binura ko."',
+   fx='—', vo='PAOLO: "Pero naisip ko… isang pindot lang, sira ang trabaho niya. Sira ang pangalan niya. At ang Mama niya, sino na ang magbabayad? Binura ko."',
    music='Backspace, tahimik', trans='**Cut**',
    frames=[(109, 'Simula'), (112.0, 'Gitna')]),
- D('4c', 4, 115, 123, 'Insert · Ang anonymous na reply',
+ D('4c', 4, 115, 123, 'Insert · Message kay Carlo',
    cam='**Slow scroll** sa reply', light='Madilim na feed, mainit na highlight',
-   act='Sumagot si Paolo sa post ni Carlo gamit ang account na hindi kilala ni Carlo: "Pare, hindi ka nag-iisa. 🤍 Kung gusto mo ng kausap, nandito lang ako."', props='Feed',
-   fx='—', vo='PAOLO: "Sa halip, nag-reply ako… ‘Pare, hindi ka nag-iisa. Kung gusto mo ng kausap, nandito lang ako.’"',
+   act='Sa halip na sa GC, si Carlo mismo ang minessage ni Paolo: "Pare, gising ka pa?" / "Kape tayo bukas? Libre ko. ☕" / "May gusto lang akong sabihin. Walang masama, promise. 🤍"', props='Messenger',
+   fx='—', vo='PAOLO: "Sa halip, si Carlo mismo ang minessage ko. ‘Pare, kape tayo bukas? Libre ko.’"',
    music='Send whoosh, bumabalik ang piano', trans='**Cut**',
    frames=[(115, 'Simula'), (119.0, 'Gitna')]),
  D('4d', 4, 123, 129, 'MS · Si Carlo sa condo',
    cam='**Slow push-in**', light='Hatinggabi, liwanag ng laptop at phone',
-   act='Nakaupo si Carlo (gray na knit) sa harap ng laptop, binabasa ang reply. May luha, pero may maliit na ngiti.', props='Condo, laptop',
+   act='Nakaupo si Carlo (gray na knit) sa harap ng laptop, binabasa ang message ni Paolo. Kinakabahan, may luha.', props='Condo, laptop',
    fx='—', vo='(walang VO, musika lang)',
    music='Piano melody', trans='**Dip to white**',
    frames=[(123, 'Simula'), (126.0, 'Gitna')]),
@@ -142,32 +142,32 @@ S = [
    frames=[(129, 'Simula'), (132.5, 'Gitna')]),
  D('5b', 5, 136, 144, 'WS · Rooftop, golden hour',
    cam='**Slow dolly** papalapit', light='Golden hour, mainit',
-   act='Magkatabi sa railing ng rooftop, may hawak na kape. Tanong ni Paolo: "Kumusta ka, pare? ’Yung totoo."', props='Rooftop, siyudad',
-   fx='—', vo='PAOLO: "Umakyat kami sa rooftop. Tinanong ko siya… ’yung totoo. Kumusta ka, pare? ’Yung totoo."',
+   act='Magkatabi sa railing ng rooftop, may hawak na kape. Sinabi ni Paolo ang totoo, at natigilan si Carlo.', props='Rooftop, siyudad',
+   fx='—', vo='PAOLO: "Sa rooftop, sinabi ko ang totoo. Pare… nakita ko ’yung account. Wala akong pinagsabihan. Wala akong pagsasabihan."',
    music='Hangin, malambot na piano', trans='**Cut**',
    frames=[(136, 'Simula'), (140.0, 'Gitna')]),
  D('5c', 5, 144, 156, 'MS · Nagbukas si Carlo',
    cam='**Slow push-in** sa dalawa', light='Golden hour',
    act='Umiiyak si Carlo. Tinapik siya ni Paolo sa balikat.', props='Rooftop',
-   fx='—', vo='CARLO: "Pagod na ako, pare. Pero bawal, eh. Lalaki tayo." / PAOLO: "Okay lang hindi maging okay, pare. Nandito lang ako."',
+   fx='—', vo='CARLO: "Hindi ko gusto ’yon, pare. Pero wala akong ibang paraan." / PAOLO: "Hindi kita huhusgahan. Pero hindi mo kailangang buhatin ’to mag-isa."',
    music='Piano + strings', trans='**Cut**',
    frames=[(144, 'Simula'), (150.0, 'Gitna')]),
- D('5d', 5, 156, 164, 'Insert · Bagong post',
+ D('5d', 5, 156, 164, 'Insert · Huling post',
    cam='**Slow zoom**', light='Madilim na feed na may mainit na bokeh',
-   act='"May nagtanong sa akin kanina kung okay ako. ’Yung totoo. Unang beses ulit. 🤍"', props='Feed',
-   fx='—', vo='PAOLO: "Nang gabing ’yon, nag-post ulit siya. ‘May nagtanong sa akin kanina kung okay ako…’"',
+   act='"Huling post. Salamat sa taong hindi ako hinusgahan. 🤍 Paalam, alter."', props='Messenger',
+   fx='—', vo='PAOLO: "Sinamahan ko siya sa HR para sa medical loan… Pagkalipas ng isang buwan, nag-post siya sa huling beses. ‘Salamat sa taong hindi ako hinusgahan. Paalam, alter.’"',
    music='Piano, mainit', trans='**Cut**',
    frames=[(156, 'Simula'), (160.0, 'Gitna')]),
  D('6a', 6, 164, 172, 'WS · Tropa sa rooftop',
    cam='**Slow crane up**', light='Golden hour',
    act='Nagtatawanan sina Paolo, Carlo at dalawang kaopisina, may kape.', props='Rooftop',
-   fx='—', vo='PAOLO: "Kaya kumustahin mo ang tropa mong laging okay. Minsan, sila pala ang pinakapagod."',
+   fx='—', vo='PAOLO: "Bago ka mag-share ng screenshot ng ibang tao… isipin mo muna. May buhay ’yan. May pamilya. May pinagdadaanan."',
    music='Buong piano', trans='**Dissolve**',
    frames=[(164, 'Simula'), (168.0, 'Gitna')]),
- D('6b', 6, 172, 180, 'End card · Kumustahin mo',
+ D('6b', 6, 172, 180, 'End card · Bago ka mag-share',
    cam='**Static**', light='Navy na may mainit na glow',
-   act='"Kumustahin mo ang tropa mong laging okay." + NCMH Crisis Hotline 1553 · 0917-899-8727 · 0908-639-2672', props='Card',
-   fx='—', vo='PAOLO: "At kung ikaw ’yon… magsabi ka. Hindi ka mag-isa."',
+   act='"Bago ka mag-share, isipin mo muna." + "Ang pagpapakalat ng maseselang video ng iba nang walang pahintulot ay krimen." (RA 9995)', props='Card',
+   fx='—', vo='PAOLO: "At ang pagpapakalat ng maseselang video ng iba, hindi biro. Krimen ’yan."',
    music='Piano fade out', trans='**Fade out**',
    frames=[(172, 'Simula'), (176.0, 'Gitna')]),
 ]
@@ -176,12 +176,12 @@ HEADER = """# Dalawang Mukha 📱 (Storyboard, ≈3:00)
 
 **Format:** 9:16 · 1080×1920 · 30 fps · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng mga naunang video. Sinusunod ang `reference/STYLE_BIBLE.md`.
-**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/dalawang-mukha_narration.txt` (si PAOLO ang narrator, first person; may linya si CARLO) · mga 310 na salita + mga hinto ≈ 3:00
+**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/dalawang-mukha_narration.txt` (si PAOLO ang narrator, first person; may linya si CARLO) · mga 340 na salita + mga hinto ≈ 3:00
 **Images:** `storyboards/images_alter/page1.jpg` – `page2.jpg`; isa-isang frame sa `images_alter/2d/out/<shot>.png`
-**Hook:** "Sa work profile niya, Employee of the Year siya. Sa X… ibang tao."
+**Hook:** "Sa work profile niya, Employee of the Year siya. Sa X… nagbebenta siya ng maseselang video ng sarili niya."
 **Curiosity:** "Ako lang ang nakakaalam. At muntik ko na ’yong ipagkalat." Sinasagot sa 4a–4c.
-**Twist:** Hindi ipinagkalat ni Paolo ang screenshot. Siya pala ang anonymous na nag-reply, at siya ang unang nagtanong kay Carlo ng "’yung totoo."
-**Aral:** Kumustahin mo ang tropa mong laging okay. Minsan, sila ang pinakapagod. Okay lang sa lalaki ang hindi maging okay.
+**Twist:** Hindi ipinagkalat ni Paolo ang screenshot. Si Carlo mismo ang kinausap niya, at nalaman niyang ginagawa ito ni Carlo para sa dialysis ng nanay niya.
+**Aral:** Bago ka mag-share ng screenshot ng ibang tao, isipin mo muna: may buhay, may pamilya, may pinagdadaanan. Ang pagpapakalat ng maseselang video ng iba ay krimen.
 
 Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at set · ✨ FX · 🎙️ VO / dialogue · 🔊 musika at SFX · ➡️ transition
 **Color script:** OPISINA = maliwanag at malamig · GABI/X = madilim na asul · ALAALA = sepia · ROOFTOP = golden hour (init at pag-asa)
@@ -207,8 +207,9 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | **Phone inserts** | Generic na work profile at madilim na X-style feed (**walang brand logo**) |
 
 ## 🎞️ 2D animation notes
-- **Plant at payoff:** mug na "Employee of the Year" (2a) → nasa litrato ng anonymous account (3c); kape (2a) → kape ni Paolo para kay Carlo (5a); "’yung totoo" (5b) → bagong post ni Carlo (5d).
-- **Sensitibong tema:** mental health ng mga lalaki. Walang self-harm na binanggit o ipinakita. May helpline card sa dulo.
+- **Plant at payoff:** mug na "Employee of the Year" (2a) → nasa litrato ng alter account (3c); kape (2a) → kape ni Paolo para kay Carlo (5a); screenshot sa GC (4a) → "Bago ka mag-share" (6b).
+- **Sensitibong tema:** alter account na nagbebenta ng maselang content. **Walang anumang maselang larawan:** walang mukha ang account, at naka-lock at malabo ang lahat ng tile. Walang hubad o sekswal na eksena.
+- **Hindi hinuhusgahan si Carlo:** ipinapakita ang dahilan (dialysis ni Mama) at ang tulong (HR medical loan, ibang raket).
 - **Walang captions**: ang tanging text ay ang mga phone screen, orasan at end card.
 
 ---
@@ -218,22 +219,22 @@ FOOTER = """
 ---
 
 ## 🔊 Musika at audio
-- **Musika:** malambot na piano. Magaan sa opisina, tumitigil sa 2e, madilim at mabagal sa ALTER, tahimik sa 3d at 4b, bumabalik sa reply (4c), at mainit sa rooftop hanggang sa dulo.
+- **Musika:** malambot na piano. Magaan sa opisina, tumitigil sa 2e, madilim at mabagal sa ALTER, tahimik sa 3d at 4b, bumabalik sa message (4c), at mainit sa rooftop hanggang sa dulo.
 - **Ducking:** hihina ang musika tuwing may salita.
-- **SFX:** notification ping (1a), palakpakan (2c), scroll at heartbeat (3b–3d), typing at backspace (4a–4b), send whoosh (4c), hangin sa rooftop (5b–6a).
+- **SFX:** notification ping (1a), palakpakan (2c), scroll at heartbeat (3b–3d), typing at backspace (4a–4b), Messenger send (4c), hangin sa rooftop (5b–6a).
 
 ## 📣 Para sa pag-post
 - **Title:** "Nakita ko ang alter account ng officemate ko" o "Dalawang Mukha"
-- **Caption:** "Sa opisina, siya ang laging okay. Sa X, ibang tao. 📱 Kumustahin mo ang tropa mong laging okay. Minsan, sila ang pinakapagod. 🤍 #DalawangMukha #MentalHealthMatters #KwentongPinoy"
-- **Comment bait:** "May tropa ka bang laging ‘okay’? I-tag mo at kumustahin mo. 👇"
+- **Caption:** "Employee of the Year sa opisina. Sa X, ibang mukha. 📱 Bago ka mag-share ng screenshot ng iba, isipin mo muna. May buhay, may pamilya, may pinagdadaanan. 🤍 #DalawangMukha #IsipinMoMuna #KwentongPinoy"
+- **Comment bait:** "Kung ikaw si Paolo, ano ang gagawin mo? 1️⃣ I-share sa GC 2️⃣ Kausapin si Carlo 👇"
 
 ## ✅ Crew check
 - [x] Hook sa unang 7 s: dalawang phone, dalawang mukha
 - [x] Curiosity sa 1b, sagot sa 4a–4c
 - [x] Relatable sa Gen Z at millennials: alter account, GC ng tropa, burnout sa opisina
-- [x] Walang brand logo; walang self-harm na ipinakita
+- [x] Walang brand logo; walang maselang larawan
 - [x] Walang captions
-- [x] Aral + helpline sa dulo
+- [x] Aral + paalala sa batas sa dulo
 """
 
 def md():

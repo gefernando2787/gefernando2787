@@ -51,9 +51,11 @@ const mugPic = (g, x, y, w, h) => { rect(g, x, y, w, h, '#3a3428'); glow(g, x + 
 const xFeed = (handle, posts, o = {}) => (g, w, h) => { rect(g, 0, 0, w, h, '#0b0d12'); text(g, o.title || 'Para sa’yo', w * .5, h * .045, w * .045, '#e7e9ea', { w: 800 }); line(g, 0, h * .075, w, h * .075, '#2f3336', 2);
   let y = h * .1;
   for (const p of posts) { const me = p.who === 'me'; circ(g, w * .1, y + w * .05, w * .055, me ? '#5fae6e' : '#3a3f4a'); text(g, me ? '🙂' : '👤', w * .1, y + w * .05, w * .05);
-    text(g, me ? 'isang kaopisina' : 'hindi okay pero ngumingiti', w * .19, y + w * .02, w * .036, '#e7e9ea', { w: 800, align: 'left' }); text(g, '@' + (me ? 'isangkaopisina' : handle) + ' · ' + (p.meta || '3h'), w * .19, y + w * .07, w * .03, '#71767b', { w: 500, align: 'left' });
+    text(g, me ? 'isang kaopisina' : (o.name || 'late night 🌙'), w * .19, y + w * .02, w * .036, '#e7e9ea', { w: 800, align: 'left' }); text(g, '@' + (me ? 'isangkaopisina' : handle) + ' · ' + (p.meta || '3h'), w * .19, y + w * .07, w * .03, '#71767b', { w: 500, align: 'left' });
     if (p.reply) { text(g, 'Replying to @' + handle, w * .19, y + w * .115, w * .03, '#1d9bf0', { w: 500, align: 'left' }); y += w * .04; }
     y = wrap(g, p.text, w * .19, y + w * .14, w * .76, w * .058, w * .042, '#e7e9ea');
+    if (p.lock) { rect(g, w * .19, y - w * .02, w * .76, w * .42, '#1a1d26', '#2f3336', 2, 16); g.save(); g.globalAlpha = .55; glow(g, w * .57, y + w * .19, w * .35, '#8a6bd8', .6); g.restore();
+      text(g, '🔒', w * .57, y + w * .14, w * .1); text(g, 'Para sa subscribers lang', w * .57, y + w * .26, w * .036, '#c9ccd1', { w: 700 }); y += w * .44; }
     if (p.img) { rect(g, w * .19, y - w * .02, w * .76, w * .5, '#222', '#2f3336', 2, 16); g.save(); g.beginPath(); g.roundRect(w * .19, y - w * .02, w * .76, w * .5, 16); g.clip(); mugPic(g, w * .19, y - w * .02, w * .76, w * .5); g.restore(); y += w * .52; }
     text(g, '💬 ' + (p.c || 2) + '     🔁 ' + (p.r || 0) + '     ♡ ' + (p.l || 5), w * .19, y + w * .01, w * .032, '#71767b', { w: 500, align: 'left' }); y += w * .07; line(g, 0, y, w, y, '#2f3336', 2); y += w * .04; } };
 // light "work profile" post (generic, no brand)
@@ -68,9 +70,11 @@ const workPost = (kind) => (g, w, h) => { rect(g, 0, 0, w, h, '#f3f2ef'); rect(g
 const gcDraft = (deleted) => SCREENS.msgr('Tropa 12F 🍻', [{ meta: '11:48 PM' }, { text: 'tulog na kayo? haha' }, ...(deleted ? [] : [{ me: true, text: '📷 Screenshot' }])],
   { av: '#e8742c', avTxt: '12', sub: '6 members', draft: deleted ? '' : 'Uy, si Carlo ba ’to? 😂|' });
 const hotline = (g) => { g.fillStyle = lingrad(g, 0, 0, 0, H, [[0, '#1b2440'], [1, '#2e3a60']]); g.fillRect(0, 0, W, H); glow(g, 540, 700, 700, '#ffd89a', .22);
-  text(g, '🤝', 540, 460, 130); text(g, 'Kumustahin mo', 540, 640, 76, '#fff', { w: 800 }); text(g, 'ang tropa mong laging okay.', 540, 730, 56, '#fff', { w: 700 });
-  rect(g, 140, 900, 800, 420, 'rgba(255,255,255,.1)', 'rgba(255,255,255,.5)', 4, 36); text(g, 'May pinagdadaanan ka?', 540, 990, 42, '#ffd89a', { w: 800 }); text(g, 'NCMH Crisis Hotline · 24/7', 540, 1070, 38, '#fff', { w: 600 });
-  text(g, '1553', 540, 1190, 110, '#fff', { w: 900 }); text(g, '0917-899-8727 · 0908-639-2672', 540, 1280, 36, '#d8e0f0', { w: 600 }); };
+  text(g, '📵', 540, 470, 130); text(g, 'Bago ka mag-share,', 540, 650, 72, '#fff', { w: 800 }); text(g, 'isipin mo muna.', 540, 740, 72, '#fff', { w: 800 });
+  text(g, 'May buhay, may pamilya,', 540, 860, 46, '#d8e0f0', { w: 600 }); text(g, 'may pinagdadaanan.', 540, 920, 46, '#d8e0f0', { w: 600 });
+  rect(g, 120, 1040, 840, 300, 'rgba(255,255,255,.1)', 'rgba(255,255,255,.5)', 4, 36);
+  text(g, 'Ang pagpapakalat ng', 540, 1120, 40, '#ffd89a', { w: 700 }); text(g, 'maseselang video ng iba', 540, 1172, 40, '#ffd89a', { w: 700 }); text(g, 'nang walang pahintulot ay krimen.', 540, 1224, 40, '#ffd89a', { w: 700 });
+  text(g, 'RA 9995 · Anti-Photo and Video Voyeurism Act', 540, 1295, 30, '#d8e0f0', { w: 500 }); };
 // world-space bits
 const trophy = (x, y) => (g) => { rect(g, x - 40, y, 80, 30, '#6b4a2b', INK, 3); rect(g, x - 12, y - 50, 24, 50, '#e0b84a', INK, 3); g.beginPath(); g.moveTo(x - 60, y - 140); g.lineTo(x + 60, y - 140); g.quadraticCurveTo(x + 55, y - 50, x, y - 50); g.quadraticCurveTo(x - 55, y - 50, x - 60, y - 140); g.closePath(); g.fillStyle = '#f2c94c'; g.fill(); g.strokeStyle = INK; g.lineWidth = 4; g.stroke(); };
 const mugW = (x, y) => (g) => { rect(g, x - 30, y - 70, 60, 70, '#fbfbf7', INK, 3, 6); text(g, '🏆', x, y - 36, 28); };
@@ -81,7 +85,7 @@ const sepia = { sepia: true };
 export const SHOTS = {
   // ---------- SEQ 1 · HOOK ----------
   '1a': { set: 'bokeh', o: { seed: 3, stops: [[0, '#141a30'], [1, '#0b0f20']], cols: ['#1d9bf0', '#5fae6e', '#ffd27a'] }, cam: {},
-    ui: [{ x: 300, y: 900, w: 470, rot: -.05, screen: workPost('award') }, { x: 790, y: 1050, w: 470, rot: .05, screen: xFeed('pagodnangumiti', [{ text: 'Ngumiti na naman ako buong araw. Pagod na pagod na ako.', meta: '2h', l: 3 }]) }] },
+    ui: [{ x: 300, y: 900, w: 470, rot: -.05, screen: workPost('award') }, { x: 790, y: 1050, w: 470, rot: .05, screen: xFeed('latenight.m', [{ text: 'Bagong upload mamaya 🔒 DM for rates.', meta: '2h', lock: true, l: 41 }]) }] },
   '1b': { set: 'office', o: { hh: 10, mm: 10 }, cam: { x: 0, y: -560, z: 1.1 }, chars: [
     { who: 'paoloW', x: -380, y: 160, s: 620, ex: 'worried', pose: 'phoneFace', hold: 'phone', look: 1 }, { who: 'carloW', x: 420, y: 60, s: 600, ex: 'happy', pose: 'wave', look: -1 } ] },
 
@@ -100,16 +104,16 @@ export const SHOTS = {
   // ---------- SEQ 3 · ANG ALTER ----------
   '3a': { set: 'unit', o: { night: true, sofaX: 0, photo: false }, tint: '#6a70a8', cam: { x: 0, y: -440, z: 1.6 }, chars: [
     { who: 'paoloHome', x: 0, y: 60, s: 600, ex: 'tired', legs: 'sit', pose: 'phoneFace', hold: 'phone', look: .3 } ], lights: phoneGlow(60, -500, 260) },
-  '3b': { set: 'bokeh', o: { seed: 7, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0', '#3a3f6a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: -.02, screen: xFeed('pagodnangumiti', [
-    { text: '3AM na. Gising pa rin. Bukas, ngingiti ulit ako na parang walang nangyari.', meta: '1h', img: true, l: 2 }]) }] },
+  '3b': { set: 'bokeh', o: { seed: 7, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0', '#3a3f6a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: -.02, screen: xFeed('latenight.m', [
+    { text: 'Late night ulit. 🌙 Bagong set mamaya, subscribers lang.', meta: '1h', img: true, l: 58 }]) }] },
   '3c': { set: 'bokeh', o: { seed: 7, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0'] }, cam: {}, overlay: (g) => { rect(g, 0, 0, W, H, '#05070f'); g.save(); g.translate(540, 960); g.rotate(-.02); rect(g, -500, -380, 1000, 760, '#222', '#555', 4, 30); g.beginPath(); g.roundRect(-500, -380, 1000, 760, 30); g.clip(); mugPic(g, -500 - 1000 * .1, -380 - 760 * .1, 1200, 912); g.restore(); } },
   '3d': { set: 'unit', o: { night: true, sofaX: 0, photo: false }, tint: '#6a70a8', cam: { x: 0, y: -440, z: 2.3 }, chars: [
     { who: 'paoloHome', x: 0, y: 60, s: 600, ex: 'shock', legs: 'sit', pose: 'phoneFace', hold: 'phone', look: 0 } ], lights: phoneGlow(60, -500, 300) },
-  '3e': { set: 'bokeh', o: { seed: 9, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0', '#3a3f6a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: .02, screen: xFeed('pagodnangumiti', [
-    { text: 'Sabi nila, lalaki ka, dapat matatag ka.', meta: '2w', l: 4 }, { text: 'Walang nagtatanong kung okay ako. Kasi mukha raw akong laging okay.', meta: '1w', l: 6 },
-    { text: 'Pagod na pagod na ako. Pero bawal mapagod.', meta: '3d', l: 2 }]) }] },
+  '3e': { set: 'bokeh', o: { seed: 9, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0', '#3a3f6a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: .02, screen: xFeed('latenight.m', [
+    { text: 'Hindi ko ’to gusto. Pero kailangan.', meta: '2w', l: 4 }, { text: 'Dialysis ni Mama, tatlong beses isang linggo. Hindi sapat ang sweldo.', meta: '1w', l: 6 },
+    { text: 'Walang nakakaalam. Sana walang makaalam.', meta: '3d', l: 2 }]) }] },
   '3f': { set: 'office', o: { hh: 12, mm: 30 }, ...sepia, cam: { x: 0, y: -520, z: 1.6 }, chars: [
-    { who: 'carloW', x: 0, y: 120, s: 600, ex: 'sad', look: 0, pose: 'hold', hold: 'bilao' } ] },
+    { who: 'carloW', x: 0, y: 120, s: 600, ex: 'worried', look: 0, pose: 'phoneEar', hold: 'phone' } ] },
   '3g': { set: 'office', o: { hh: 10, mm: 15 }, ...sepia, tint: '#5a6090', cam: { x: 400, y: -800, z: 1.2 }, chars: [
     { who: 'carloW', x: 220, y: -40, s: 560, ex: 'tired', look: 0, pose: 'touchUp' } ] },
 
@@ -117,8 +121,7 @@ export const SHOTS = {
   '4a': { set: 'bokeh', o: { seed: 11, stops: [[0, '#141a30'], [1, '#0b0f20']], cols: ['#e8742c', '#5fb0e8'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: gcDraft(false) }] },
   '4b': { set: 'unit', o: { night: true, sofaX: 0, photo: false }, tint: '#6a70a8', cam: { x: 0, y: -440, z: 2.0 }, chars: [
     { who: 'paoloHome', x: 0, y: 60, s: 600, ex: 'worried', legs: 'sit', pose: 'phoneFace', hold: 'phone', look: 0 } ], lights: phoneGlow(60, -500, 260) },
-  '4c': { set: 'bokeh', o: { seed: 13, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0', '#5fae6e'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: .02, screen: xFeed('pagodnangumiti', [
-    { text: 'Pagod na pagod na ako. Pero bawal mapagod.', meta: '3d', l: 2, c: 1 }, { who: 'me', reply: true, text: 'Pare, hindi ka nag-iisa. 🤍 Kung gusto mo ng kausap, nandito lang ako.', meta: 'ngayon', l: 0, c: 0 }]) }] },
+  '4c': { set: 'bokeh', o: { seed: 13, stops: [[0, '#0b0f24'], [1, '#05070f']], cols: ['#1d9bf0', '#5fae6e'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: .02, screen: SCREENS.msgr('Carlo', [{ meta: '12:04 AM' }, { me: true, text: 'Pare, gising ka pa?' }, { me: true, text: 'Kape tayo bukas? Libre ko. ☕' }, { me: true, text: 'May gusto lang akong sabihin. Walang masama, promise. 🤍' }], { av: '#3d6fa8', avTxt: 'C', sub: 'Active now' }) }] },
   '4d': { set: 'condo', o: { photo: false, hh: 12, mm: 10 }, cam: { x: 560, y: -600, z: 1.7 }, extra: tearW(610, -830), chars: [
     { who: 'carloHome', x: 560, y: -120, s: 600, ex: 'cry', legs: 'sit', pose: 'phoneFace', hold: 'phone', look: 0 } ], lights: phoneGlow(600, -560, 260) },
 
@@ -126,12 +129,12 @@ export const SHOTS = {
   '5a': { set: 'office', o: { hh: 9, mm: 5 }, cam: { x: -350, y: -560, z: 1.3 }, extra: mugW(-120, -180), chars: [
     { who: 'carloW', x: -560, y: 140, s: 600, ex: 'shock', look: 1 }, { who: 'paoloW', x: -100, y: 200, s: 620, ex: 'smile', pose: 'give', hold: 'cupR', look: -1 } ] },
   '5b': { set: 'rooftop', o: {}, cam: { x: 0, y: -560, z: 1.3 }, chars: [
-    { who: 'paoloW', x: -250, y: 80, s: 620, ex: 'soft', pose: 'hold', hold: 'cupR', look: 1 }, { who: 'carloW', x: 220, y: 80, s: 600, ex: 'sad', pose: 'hold', hold: 'cupR', look: -.3 } ] },
+    { who: 'paoloW', x: -250, y: 80, s: 620, ex: 'soft', pose: 'hold', hold: 'cupR', look: 1 }, { who: 'carloW', x: 220, y: 80, s: 600, ex: 'stunned', pose: 'hold', hold: 'cupR', look: -1 } ] },
   '5c': { set: 'rooftop', o: {}, cam: { x: 100, y: -560, z: 1.8 }, extra: tearW(250, -900), chars: [
     { who: 'carloW', x: 220, y: 80, s: 600, ex: 'cry', look: -1 }, { who: 'paoloW', x: -200, y: 80, s: 620, ex: 'soft', pose: 'pat', look: 1 } ] },
-  '5d': { set: 'bokeh', o: { seed: 15, stops: [[0, '#141a30'], [1, '#0b0f20']], cols: ['#ffd27a', '#1d9bf0'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: -.02, screen: xFeed('pagodnangumiti', [
-    { text: 'May nagtanong sa akin kanina kung okay ako. ’Yung totoo. Unang beses ulit. 🤍', meta: '5m', l: 1, c: 0 },
-    { text: 'Pagod na pagod na ako. Pero bawal mapagod.', meta: '4d', l: 2, c: 1 }]) }] },
+  '5d': { set: 'bokeh', o: { seed: 15, stops: [[0, '#141a30'], [1, '#0b0f20']], cols: ['#ffd27a', '#1d9bf0'] }, cam: {}, ui: [{ x: 540, y: 960, w: 660, rot: -.02, screen: xFeed('latenight.m', [
+    { text: 'Huling post. Salamat sa taong hindi ako hinusgahan. 🤍 Paalam, alter.', meta: '5m', l: 1, c: 0 },
+    { text: 'Bagong upload mamaya 🔒 DM for rates.', meta: '1mo', lock: true, l: 41, c: 3 }]) }] },
 
   // ---------- SEQ 6 · ANG ARAL ----------
   '6a': { set: 'rooftop', o: {}, cam: { x: 0, y: -560, z: .95 }, chars: [
