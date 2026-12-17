@@ -1,8 +1,8 @@
-# Magkaibigan 🤝 (Storyboard, ≈4:00)
+# Magkaibigan 🤝 (Storyboard, ≈3:21 · 50 shots)
 
 **Format:** 9:16 · 1080×1920 · 30 fps · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng mga naunang video. Sinusunod ang `reference/STYLE_BIBLE.md`.
-**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/magkaibigan_narration.txt` (si BEN ang narrator, first person) · mga 500 na salita ≈ 4:00
+**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/magkaibigan_narration.txt` (si BEN ang narrator, first person) · mga 500 na salita ≈ 3:21
 **Images:** `storyboards/images_magkaibigan/page1.jpg` – `page2.jpg`; isa-isang frame sa `images_magkaibigan/2d/out/<shot>.png`
 **Hook:** "Tuwing Ramadan, hinihintay ko siyang kumain. Tuwing Pasko, siya naman ang naghihintay sa akin."
 **Curiosity:** Sino ang hinihintay ni Ben sa pintuan ng simbahan, at bakit siyam na taon silang hindi nagkita? Sinasagot sa 3a–4d.
@@ -35,7 +35,8 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | **Phone inserts** | Messenger at community group (**walang brand logo**) |
 
 ## 🎞️ 2D animation notes
-- **Mga dagdag na eksena (4 na minuto):** burol ni Papa (2f), Ramadan sa opisina (3f), video call (4e), singsing (5e), toast (5f).
+- **Pacing:** isang shot bawat linya ng narration (≈4 s bawat shot), may galaw ang camera sa bawat cut. **Pandesal laging nasa kamay** (1a, 2c–2f, 3c, 6a).
+- **Mga dagdag na eksena:** burol ni Papa (2f), Ramadan sa opisina (3f), video call (4e), singsing (5e), toast (5f).
 - **Plant at payoff:** pandesal sa bangko (2b) → dalawang pandesal habang naghihintay (3c) → nag-aabutan ng pandesal bilang adults (6a); hiwalay na plato ni Mama (2c) → mesang "Halal" sa reception (5c); hindi kumakain si Ben sa harap ni Nico (2b) → hindi pa rin kumakain sa harap ng iba tuwing Ramadan (3f); dodol ni Inay (2d) → kahon ng dodol at sulat (5a, 5d).
 - **Respeto sa kultura:** walang stereotype. Ang paglikas noong 2017 ay ipinapakita lang sa mensahe at sa paglalakad na may bag, **walang karahasan**. Kathang-isip ang mga character.
 - **Walang captions**: ang tanging text ay ang pisara, karatula, phone screens at sulat ni Inay.
@@ -43,535 +44,922 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 ---
 
 
-## SEQUENCE 1 · HOOK · ANG BEST MAN (0:00–0:16)
+## SEQUENCE 1 · HOOK
 
-### 1a · 0:00.0–0:08.0 (F1–F240)
+### 1a · 0:00.0–0:03.1 (F1–F92)
 
 ![1a](images_magkaibigan/2d/out/1a.png)
 
-- **Shot:** WS · Ang altar, araw ng kasal
-- 🎥 **Slow push-in** kay Ben
-- 💡 Mainit na ilaw ng simbahan
-- 🎬 Nakatayo si **Ben** (barong) sa altar katabi si **Ana** (gown, belo). Kinakabahan siya, nakatingin sa pintuan.
-- 🧰 Simbahan, pews, bulaklak
+- **Shot:** CU · Dalawang bata sa bangko, maghrib
+- 🎥 Push-in
+- 💡 —
+- 🎬 Batang Ben at batang Nico, tig-isang **pandesal sa kamay**, tawa nang tawa paglubog ng araw.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Tuwing Ramadan, hinihintay ko siyang kumain. Tuwing Pasko, siya naman ang naghihintay sa akin. Ngayong kasal ko… isa lang ang hinihintay ko sa pintuan ng simbahan."
-- 🔊 Mahinang kulintang-inspired na piano
+- 🎙️ BEN: "Tuwing Ramadan, hinihintay ko siyang kumain."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
 | F1 | 0:00.0 | Simula |
-| F121 | 0:04.0 | Gitna |
 
-### 1b · 0:08.0–0:16.0 (F241–F480)
+### 1b · 0:03.1–0:06.3 (F93–F189)
 
 ![1b](images_magkaibigan/2d/out/1b.png)
 
-- **Shot:** Insert · Message kay Nico
-- 🎥 **Static**, bahagyang zoom
-- 💡 Bokeh na berde at ginto
-- 🎬 Messenger: "Pre… si Ben ’to." / "Ikakasal na ako. Ikaw lang ang naisip kong best man." · **Seen 9:15 PM**, walang reply pa.
-- 🧰 Phone
+- **Shot:** MS · Noche Buena
+- 🎥 Drift pakanan
+- 💡 —
+- 🎬 Si Nico sa Noche Buena nina Ben; may plato na "Para kay Nico".
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Siyam na taon na kaming hindi nagkikita. Pero siya lang ang naisip kong best man."
-- 🔊 Notification pop
-- ➡️ **Flash** pabalik sa 2003
+- 🎙️ BEN: "Tuwing Pasko, siya naman ang naghihintay sa akin."
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F241 | 0:08.0 | Simula |
-| F361 | 0:12.0 | Gitna |
+| F93 | 0:03.1 | Simula |
+
+### 1c · 0:06.3–0:10.7 (F190–F322)
+
+![1c](images_magkaibigan/2d/out/1c.png)
+
+- **Shot:** MS · Ang altar
+- 🎥 Push-in kay Ben
+- 💡 —
+- 🎬 Kinakabahan si Ben sa altar, nakatingin sa pinto. Katabi si Ana.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Ngayong kasal ko… isa lang ang hinihintay ko sa pintuan ng simbahan."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F190 | 0:06.3 | Simula |
+
+### 1d · 0:10.7–0:15.4 (F323–F462)
+
+![1d](images_magkaibigan/2d/out/1d.png)
+
+- **Shot:** Insert · Message kay Nico
+- 🎥 Bahagyang zoom
+- 💡 —
+- 🎬 "Ikaw lang ang naisip kong best man." · Seen, walang reply.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Siyam na taon na kaming hindi nagkikita…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F323 | 0:10.7 | Simula |
 
 
-## SEQUENCE 2 · ILIGAN, 2003–2014 (0:16–1:14)
+## SEQUENCE 2 · ILIGAN, 2003–2014
 
-### 2a · 0:16.0–0:26.0 (F481–F780)
+### 2a · 0:15.4–0:18.4 (F463–F554)
 
 ![2a](images_magkaibigan/2d/out/2a.png)
 
-- **Shot:** MS · Grade 3, Iligan
-- 🎥 **Slow push-in** sa dalawang bata
-- 💡 Maliwanag na classroom
-- 🎬 Inaalok ni **batang Ben** ang pandesal kay **batang Nico** (naka-kopiah). Ngumiti si Nico at umiling: nagpupuasa siya.
-- 🧰 Pisara: "Grade 3 · 2003", pandesal
+- **Shot:** WS · Grade 3, Iligan
+- 🎥 Wide, kita ang pisara
+- 💡 —
+- 🎬 Pisara: "Grade 3 · 2003". Kumakaway si Ben; bago si Nico.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Iligan, 2003… May bago kaming kaklase na Maranao. Si Nico. Inalok ko siya ng pandesal… ‘Salamat, pero nagpupuasa ako.’ … Kaya itinabi ko na lang ang pandesal ko… at hinintay ko siya."
-- 🔊 Kids chatter, piano
+- 🎙️ BEN: "Iligan, 2003. Grade 3."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F481 | 0:16.0 | Simula |
-| F631 | 0:21.0 | Gitna |
+| F463 | 0:15.4 | Simula |
 
-### 2b · 0:26.0–0:36.0 (F781–F1080)
+### 2b · 0:18.4–0:21.3 (F555–F638)
 
 ![2b](images_magkaibigan/2d/out/2b.png)
 
-- **Shot:** WS · Maghrib sa bangko
-- 🎥 **Slow dolly** papalapit
-- 💡 Golden hour
-- 🎬 Magkatabing nakaupo sa bangko sa labas ng bahay, tig-isang pandesal, sabay kumakain paglubog ng araw.
-- 🧰 Bangko, bahay na kahoy, pandesal
+- **Shot:** CU · Si Nico
+- 🎥 Zoom kay Nico
+- 💡 —
+- 🎬 Mahiyaing ngiti ni batang Nico (naka-kopiah).
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Pagsapit ng maghrib, sabay kaming kumain… Mula noon, tuwing Ramadan, hindi na ako kumakain sa harap niya."
-- 🔊 Malayong adhan (mahina), kuliglig
+- 🎙️ BEN: "May bago kaming kaklase na Maranao. Si Nico."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F781 | 0:26.0 | Simula |
-| F931 | 0:31.0 | Gitna |
+| F555 | 0:18.4 | Simula |
 
-### 2c · 0:36.0–0:46.0 (F1081–F1380)
+### 2c · 0:21.3–0:23.0 (F639–F691)
 
 ![2c](images_magkaibigan/2d/out/2c.png)
 
-- **Shot:** WS · Noche Buena 2004
-- 🎥 **Slow pan**
-- 💡 Mainit, may parol at Christmas tree
-- 🎬 Kasama si Nico sa Noche Buena nina Ben. May hiwalay na plato si Nanay: "Para kay Nico 🤍 · manok · walang baboy".
-- 🧰 Sala, parol, tree, karatula
+- **Shot:** 2-shot · Inalok ang pandesal
+- 🎥 Push-in
+- 💡 —
+- 🎬 Iniaabot ni Ben ang **pandesal na hawak niya**.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Tuwing Pasko naman, nasa Noche Buena namin si Nico. Si Mama, laging may hiwalay na luto para sa kanya. Manok. Walang baboy. May pangalan pa sa plato."
-- 🔊 Christmas na piano
+- 🎙️ BEN: "Inalok ko siya ng pandesal."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F1081 | 0:36.0 | Simula |
-| F1231 | 0:41.0 | Gitna |
+| F639 | 0:21.3 | Simula |
 
-### 2d · 0:46.0–0:56.0 (F1381–F1680)
+### 2d · 0:23.0–0:26.3 (F692–F790)
 
 ![2d](images_magkaibigan/2d/out/2d.png)
 
-- **Shot:** MS · Hari Raya sa bahay nina Nico
-- 🎥 **Push-in** sa tray ng dodol
-- 💡 Maliwanag, may banderitas
-- 🎬 Si **Inay** (naka-hijab) nag-aabot ng dodol. Tawa nang tawa si Ben habang kumakain.
-- 🧰 Tray ng dodol
+- **Shot:** CU · "Nagpupuasa ako"
+- 🎥 Drift
+- 💡 —
+- 🎬 Ngumiti si Nico, kamay sa dibdib.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Tuwing Hari Raya, ako naman ang nasa bahay nila. Si Inay… ang dami-daming dodol na ibinibigay sa akin."
-- 🔊 Masayang piano
+- 🎙️ BEN: "Salamat, pero nagpupuasa ako."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F1381 | 0:46.0 | Simula |
-| F1531 | 0:51.0 | Gitna |
+| F692 | 0:23.0 | Simula |
 
-### 2e · 0:56.0–1:04.0 (F1681–F1920)
+### 2e · 0:26.3–0:31.5 (F791–F946)
 
 ![2e](images_magkaibigan/2d/out/2e.png)
 
-- **Shot:** MS · College
-- 🎥 **Static two-shot**
-- 💡 Maliwanag na campus
-- 🎬 Teenagers na sina Ben at Nico, nagtatawanan, akbay-akbay.
-- 🧰 Campus
+- **Shot:** CU · Si Ben, nalito
+- 🎥 Drift
+- 💡 —
+- 🎬 Hawak ni Ben ang pandesal sa dibdib, nagtataka, tapos ngumiti at naghintay.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "High school, college… hindi kami mapaghiwalay. Magkaiba ang dasal namin. Pero iisa ang tropa."
-- 🔊 Piano
-- ➡️ **Dip to black**
+- 🎙️ BEN: "Hindi ko alam kung ano 'yon… at hinintay ko siya."
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F1681 | 0:56.0 | Simula |
-| F1801 | 1:00.0 | Gitna |
+| F791 | 0:26.3 | Simula |
 
-### 2f · 1:04.0–1:14.0 (F1921–F2220)
+### 2f · 0:31.5–0:35.7 (F947–F1072)
 
 ![2f](images_magkaibigan/2d/out/2f.png)
 
-- **Shot:** MS · Ang burol ni Papa, 2014
-- 🎥 **Slow push-in**
-- 💡 Malamig na ilaw ng burol
-- 🎬 Nakaupo si Ben (itim na damit, may ribbon) sa tabi ng kabaong. Katabi niya si Nico, tahimik, nakahawak sa balikat niya.
-- 🧰 Burol, bangko
+- **Shot:** WS · Maghrib sa bangko
+- 🎥 Push-in
+- 💡 —
+- 🎬 Sabay kumakain sa bangko, **pandesal sa kamay**.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Nang mamatay si Papa noong 2014, tatlong gabi siyang hindi umuwi. Nakaupo lang siya sa tabi ko sa burol. Hindi siya nagsasalita. Hindi na kailangan."
-- 🔊 Tahimik na piano
-- ➡️ **Dip to black**
+- 🎙️ BEN: "Pagsapit ng maghrib, sabay kaming kumain…"
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F1921 | 1:04.0 | Simula |
-| F2071 | 1:09.0 | Gitna |
+| F947 | 0:31.5 | Simula |
+
+### 2g · 0:35.7–0:39.6 (F1073–F1188)
+
+![2g](images_magkaibigan/2d/out/2g.png)
+
+- **Shot:** MS · Recess tuwing Ramadan
+- 🎥 Drift
+- 💡 —
+- 🎬 Pisara: "Ramadan · 2004". Hindi kumakain si Ben sa harap ni Nico.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Mula noon, tuwing Ramadan, hindi na ako kumakain sa harap niya."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1073 | 0:35.7 | Simula |
+
+### 2h · 0:39.6–0:42.8 (F1189–F1284)
+
+![2h](images_magkaibigan/2d/out/2h.png)
+
+- **Shot:** WS · Noche Buena 2004
+- 🎥 Wide
+- 💡 —
+- 🎬 Kasama si Nico sa Noche Buena.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Tuwing Pasko naman, nasa Noche Buena namin si Nico."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1189 | 0:39.6 | Simula |
+
+### 2i · 0:42.8–0:49.5 (F1285–F1484)
+
+![2i](images_magkaibigan/2d/out/2i.png)
+
+- **Shot:** CU · Plato para kay Nico
+- 🎥 Push-in sa karatula
+- 💡 —
+- 🎬 Inaabot ni Mama ang plato: "Para kay Nico · manok · walang baboy".
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Si Mama, laging may hiwalay na luto… May pangalan pa sa plato."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1285 | 0:42.8 | Simula |
+
+### 2j · 0:49.5–0:52.5 (F1485–F1574)
+
+![2j](images_magkaibigan/2d/out/2j.png)
+
+- **Shot:** WS · Hari Raya
+- 🎥 Wide
+- 💡 —
+- 🎬 Bahay nina Nico, banderitas.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Tuwing Hari Raya, ako naman ang nasa bahay nila."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1485 | 0:49.5 | Simula |
+
+### 2k · 0:52.5–0:57.2 (F1575–F1717)
+
+![2k](images_magkaibigan/2d/out/2k.png)
+
+- **Shot:** CU · Ang dodol ni Inay
+- 🎥 Push-in sa tray
+- 💡 —
+- 🎬 Tawa nang tawa si Ben sa dami ng dodol.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Si Inay… ang dami-daming dodol."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1575 | 0:52.5 | Simula |
+
+### 2l · 0:57.2–0:59.4 (F1718–F1783)
+
+![2l](images_magkaibigan/2d/out/2l.png)
+
+- **Shot:** MS · High school
+- 🎥 Drift
+- 💡 —
+- 🎬 Teen Ben at Nico, nagbibiruan.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "High school, college…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1718 | 0:57.2 | Simula |
+
+### 2m · 0:59.4–1:04.2 (F1784–F1928)
+
+![2m](images_magkaibigan/2d/out/2m.png)
+
+- **Shot:** MS · Iisang tropa
+- 🎥 Drift
+- 💡 —
+- 🎬 Binata na sila, tawa nang tawa.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Magkaiba ang dasal namin. Pero iisa ang tropa."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1784 | 0:59.4 | Simula |
+
+### 2n · 1:04.2–1:08.7 (F1929–F2060)
+
+![2n](images_magkaibigan/2d/out/2n.png)
+
+- **Shot:** WS · Burol ni Papa, 2014
+- 🎥 Wide, kita ang banner
+- 💡 —
+- 🎬 Nakaupo si Nico sa tabi ni Ben.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Nang mamatay si Papa… tatlong gabi siyang hindi umuwi."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1929 | 1:04.2 | Simula |
+
+### 2o · 1:08.7–1:13.8 (F2061–F2213)
+
+![2o](images_magkaibigan/2d/out/2o.png)
+
+- **Shot:** CU · Tahimik na samahan
+- 🎥 Push-in
+- 💡 —
+- 🎬 Tinatapik ni Nico ang balikat ni Ben.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Hindi siya nagsasalita. Hindi na kailangan."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F2061 | 1:08.7 | Simula |
 
 
-## SEQUENCE 3 · MAYO 2017 (1:14–2:00)
+## SEQUENCE 3 · MAYO 2017
 
-### 3a · 1:14.0–1:23.0 (F2221–F2490)
+### 3a · 1:13.8–1:21.2 (F2214–F2435)
 
 ![3a](images_magkaibigan/2d/out/3a.png)
 
 - **Shot:** Insert · Mayo 2017
-- 🎥 **Static**
-- 💡 Madilim na bokeh
-- 🎬 Messenger: "Pre, aalis muna kami. Lilikas daw kami." / "Huwag kang mag-alala. Okay kami." / Ben: "Ingat kayo, pre. Text ka pagdating n’yo, ha?"
-- 🧰 Phone
+- 🎥 Static; lumalabas ang message
+- 💡 —
+- 🎬 "Pre, aalis muna kami. Lilikas daw kami."
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Mayo 2017. Nag-message si Nico. ‘Pre, aalis muna kami. Lilikas daw kami. Huwag kang mag-alala.’"
-- 🔊 Tahimik, isang piano note
+- 🎙️ BEN: "Mayo 2017. Nag-message si Nico…"
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2221 | 1:14.0 | Simula |
-| F2356 | 1:18.5 | Gitna |
+| F2214 | 1:13.8 | Simula |
 
-### 3b · 1:23.0–1:30.0 (F2491–F2700)
+### 3b · 1:21.2–1:23.5 (F2436–F2506)
 
 ![3b](images_magkaibigan/2d/out/3b.png)
 
-- **Shot:** WS · Ang paglikas
-- 🎥 **Slow track** kasabay nila
-- 💡 Malamig, gabi
-- 🎬 Naglalakad sina Nico at Inay dala ang mga bag. Lumingon si Nico. (Walang anumang karahasan na ipinapakita.)
-- 🧰 Mga bag, kalye
+- **Shot:** WS · Paglikas
+- 🎥 Drift
+- 💡 —
+- 🎬 Naglalakad sina Inay at Nico na may dalang bag. Walang karahasan.
+- 🧰 —
 - ✨ —
 - 🎙️ BEN: "Iyon na ang huli kong balita sa kanya."
-- 🔊 Hangin, malungkot na piano
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2491 | 1:23.0 | Simula |
-| F2596 | 1:26.5 | Gitna |
+| F2436 | 1:21.2 | Simula |
 
-### 3c · 1:30.0–1:38.0 (F2701–F2940)
+### 3c · 1:23.5–1:28.9 (F2507–F2668)
 
 ![3c](images_magkaibigan/2d/out/3c.png)
 
 - **Shot:** MS · Naghihintay sa bangko
-- 🎥 **Slow push-in**
-- 💡 Golden hour, mas malungkot
-- 🎬 Mag-isang nakaupo si **adult Ben** sa parehong bangko, may dalawang pandesal.
-- 🧰 Bangko, dalawang pandesal
+- 🎥 Push-in
+- 💡 —
+- 🎬 Adult Ben, **pandesal sa kamay**, isa pa sa tabi niya.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Tuwing hapon, umuupo pa rin ako sa bangko, may dalawang pandesal. Naghihintay."
-- 🔊 Piano
+- 🎙️ BEN: "Tuwing hapon… may dalawang pandesal. Naghihintay."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2701 | 1:30.0 | Simula |
-| F2821 | 1:34.0 | Gitna |
+| F2507 | 1:23.5 | Simula |
 
-### 3d · 1:38.0–1:44.0 (F2941–F3120)
+### 3d · 1:28.9–1:32.5 (F2669–F2774)
 
 ![3d](images_magkaibigan/2d/out/3d.png)
 
-- **Shot:** Insert · Tawag
-- 🎥 **Static**
-- 💡 Madilim
-- 🎬 Calling Nico… "Hindi ma-contact."
-- 🧰 Phone
+- **Shot:** Insert · Hindi ma-contact
+- 🎥 Static
+- 💡 —
+- 🎬 Call screen: "Hindi ma-contact".
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Tinawagan ko siya nang ilang beses. Hindi na ma-contact."
-- 🔊 Ring, tapos tahimik
+- 🎙️ BEN: "Tinawagan ko siya nang ilang beses…"
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2941 | 1:38.0 | Simula |
-| F3031 | 1:41.0 | Gitna |
+| F2669 | 1:28.9 | Simula |
 
-### 3e · 1:44.0–1:51.0 (F3121–F3330)
+### 3e · 1:32.5–1:37.0 (F2775–F2910)
 
 ![3e](images_magkaibigan/2d/out/3e.png)
 
-- **Shot:** MS · Mga taon
-- 🎥 **Slow push-in**
-- 💡 Gabi sa opisina
-- 🎬 Si Ben sa trabaho, pagod, nakatingin sa phone.
-- 🧰 Opisina
+- **Shot:** MS · Opisina, umaga
+- 🎥 Drift
+- 💡 —
+- 🎬 Pagod si Ben, nakatingin sa phone.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Lumipas ang mga taon. Nagtrabaho ako. Pero hindi ko siya nakalimutan."
-- 🔊 Aircon hum, piano
-- ➡️ **Dip to black**
+- 🎙️ BEN: "Lumipas ang mga taon. Nagtrabaho ako."
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3121 | 1:44.0 | Simula |
-| F3226 | 1:47.5 | Gitna |
+| F2775 | 1:32.5 | Simula |
 
-### 3f · 1:51.0–2:00.0 (F3331–F3600)
+### 3f · 1:37.0–1:41.7 (F2911–F3050)
 
 ![3f](images_magkaibigan/2d/out/3f.png)
 
-- **Shot:** WS · Tanghalian sa opisina, Ramadan
-- 🎥 **Slow pan**
-- 💡 Maliwanag na opisina
-- 🎬 Kumakain ang mga katrabaho; si Ben, nakangiti pero hindi kumakain, nakahawak sa dibdib. Tinutukso siya ng isa.
-- 🧰 Opisina
+- **Shot:** CU · Ramadan sa opisina
+- 🎥 Push-in
+- 💡 —
+- 🎬 Hindi kumakain si Ben ng tanghalian.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Tuwing Ramadan, hindi pa rin ako kumakain ng tanghalian sa harap ng kahit sino. Tinatawanan ako ng mga katrabaho ko. Pero ugali na ’yon. Para sa kanya."
-- 🔊 Office chatter, piano
+- 🎙️ BEN: "Tuwing Ramadan, hindi pa rin ako kumakain…"
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3331 | 1:51.0 | Simula |
-| F3466 | 1:55.5 | Gitna |
+| F2911 | 1:37.0 | Simula |
+
+### 3g · 1:41.7–1:46.8 (F3051–F3203)
+
+![3g](images_magkaibigan/2d/out/3g.png)
+
+- **Shot:** WS · Tinatawanan
+- 🎥 Drift
+- 💡 —
+- 🎬 Tawa nang tawa ang mga katrabaho; nakangiti si Ben.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Pero ugali na 'yon. Para sa kanya."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F3051 | 1:41.7 | Simula |
 
 
-## SEQUENCE 4 · ANG HANAP (2:00–2:44)
+## SEQUENCE 4 · ANG HANAP
 
-### 4a · 2:00.0–2:09.0 (F3601–F3870)
+### 4a · 1:46.8–1:52.4 (F3204–F3371)
 
 ![4a](images_magkaibigan/2d/out/4a.png)
 
-- **Shot:** MS · Listahan ng entourage
-- 🎥 **Slow push-in** sa papel
-- 💡 Mainit na ilaw sa bahay
-- 🎬 Nakaupo sina Ben at **Ana**. Sa listahan: "Best man: ?" na naka-pula.
-- 🧰 Listahan
+- **Shot:** MS · Ang listahan
+- 🎥 Push-in
+- 💡 —
+- 🎬 "Best man: ?" sa listahan ng entourage.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Nang magpakasal kami ni Ana, may isang linya sa listahan na hindi ko masulatan. Best man."
-- 🔊 Piano bumabalik
+- 🎙️ BEN: "May isang linya sa listahan… Best man."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3601 | 2:00.0 | Simula |
-| F3736 | 2:04.5 | Gitna |
+| F3204 | 1:46.8 | Simula |
 
-### 4b · 2:09.0–2:14.0 (F3871–F4020)
+### 4b · 1:52.4–1:54.8 (F3372–F3445)
 
 ![4b](images_magkaibigan/2d/out/4b.png)
 
-- **Shot:** MS · Hanapin mo siya
-- 🎥 **Push-in**
-- 💡 Mainit
-- 🎬 Tinapik ni Ana si Ben sa balikat, nakangiti.
+- **Shot:** CU · Si Ana
+- 🎥 Drift
+- 💡 —
+- 🎬 Tinatapik ni Ana si Ben.
 - 🧰 —
 - ✨ —
-- 🎙️ ANA (sa VO ni Ben): "Hanapin mo siya."
-- 🔊 Piano
+- 🎙️ BEN: "Hanapin mo siya."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3871 | 2:09.0 | Simula |
-| F3946 | 2:11.5 | Gitna |
+| F3372 | 1:52.4 | Simula |
 
-### 4c · 2:14.0–2:24.0 (F4021–F4320)
+### 4c · 1:54.8–1:59.5 (F3446–F3584)
 
 ![4c](images_magkaibigan/2d/out/4c.png)
 
-- **Shot:** Insert · Post sa group
-- 🎥 **Slow scroll**
-- 💡 Bokeh na berde at ginto
-- 🎬 Post sa "Mga Taga-Lanao 🤝": "Dodol ni Inay · Bukas na ulit ang tindahan namin! 🤍". Sa litrato: si Inay at si Nico.
-- 🧰 Phone
+- **Shot:** Insert · Group post
+- 🎥 Static
+- 💡 —
+- 🎬 "Dodol ni Inay · Bukas na ulit."
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Sa isang group ng mga taga-Lanao, may post. ‘Dodol ni Inay. Bukas na ulit.’ At nandoon sila. Si Inay… at si Nico."
-- 🔊 Heartbeat
+- 🎙️ BEN: "Sa isang group ng mga taga-Lanao, may post."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4021 | 2:14.0 | Simula |
-| F4171 | 2:19.0 | Gitna |
+| F3446 | 1:54.8 | Simula |
 
-### 4d · 2:24.0–2:34.0 (F4321–F4620)
+### 4d · 1:59.5–2:02.6 (F3585–F3678)
 
 ![4d](images_magkaibigan/2d/out/4d.png)
 
-- **Shot:** Insert · Ang sagot
-- 🎥 **Static**, bahagyang zoom
-- 💡 Mainit na bokeh
-- 🎬 "Pre. 🥹" / "Siyam na taon. Akala ko nakalimutan mo na ako." / "Darating ako. Dadalhan kita ng dodol ni Inay. 🤍"
-- 🧰 Phone
+- **Shot:** ECU · Ang litrato
+- 🎥 Zoom sa litrato
+- 💡 —
+- 🎬 Sina Inay at Nico sa post.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Nag-message ako. Na-seen… ‘Pre. Siyam na taon. Akala ko nakalimutan mo na ako. Darating ako.’"
-- 🔊 Typing dots, pop
-- ➡️ **Dip to white**
+- 🎙️ BEN: "At nandoon sila. Si Inay… at si Nico."
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4321 | 2:24.0 | Simula |
-| F4471 | 2:29.0 | Gitna |
+| F3585 | 1:59.5 | Simula |
 
-### 4e · 2:34.0–2:44.0 (F4621–F4920)
+### 4e · 2:02.6–2:05.1 (F3679–F3752)
 
 ![4e](images_magkaibigan/2d/out/4e.png)
 
-- **Shot:** Insert · Video call
-- 🎥 **Static**, bahagyang zoom
-- 💡 Mainit na bokeh
-- 🎬 Video call: si Nico (may bigote na) sa malaking screen, si Ben sa maliit. Parehong tumatawa habang umiiyak.
-- 🧰 Phone
+- **Shot:** Insert · Na-seen
+- 🎥 Static
+- 💡 —
+- 🎬 Seen, wala pang reply.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Kinagabihan, nag-video call kami. Pareho kaming umiiyak. Pareho na kaming may bigote. Sabi niya, ‘Pre, tumaba ka.’ Sabi ko, ‘Ikaw rin.’ Tatlong oras kaming nag-usap…"
-- 🔊 Call chime, tawanan
-- ➡️ **Dip to white**
+- 🎙️ BEN: "Nag-message ako. Na-seen."
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4621 | 2:34.0 | Simula |
-| F4771 | 2:39.0 | Gitna |
+| F3679 | 2:02.6 | Simula |
+
+### 4f · 2:05.1–2:10.0 (F3753–F3899)
+
+![4f](images_magkaibigan/2d/out/4f.png)
+
+- **Shot:** Insert · Ang reply
+- 🎥 Static
+- 💡 —
+- 🎬 "Siyam na taon. Akala ko nakalimutan mo na ako. Darating ako."
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Pre…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F3753 | 2:05.1 | Simula |
+
+### 4g · 2:10.0–2:15.8 (F3900–F4074)
+
+![4g](images_magkaibigan/2d/out/4g.png)
+
+- **Shot:** Insert · Video call
+- 🎥 Push-in
+- 💡 —
+- 🎬 Pareho silang umiiyak, may bigote na.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Kinagabihan, nag-video call kami…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F3900 | 2:10.0 | Simula |
+
+### 4h · 2:15.8–2:19.7 (F4075–F4191)
+
+![4h](images_magkaibigan/2d/out/4h.png)
+
+- **Shot:** Insert · "Tumaba ka"
+- 🎥 Drift
+- 💡 —
+- 🎬 Tawa nang tawa, palit ng frame.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Pre, tumaba ka." / "Ikaw rin."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F4075 | 2:15.8 | Simula |
+
+### 4i · 2:19.7–2:23.6 (F4192–F4307)
+
+![4i](images_magkaibigan/2d/out/4i.png)
+
+- **Shot:** MS · Hatinggabi
+- 🎥 Drift
+- 💡 —
+- 🎬 Si Ben sa sofa, tawa pa rin habang kausap si Nico.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Tatlong oras kaming nag-usap…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F4192 | 2:19.7 | Simula |
 
 
-## SEQUENCE 5 · ANG KASAL (2:44–3:38)
+## SEQUENCE 5 · ANG KASAL
 
-### 5a · 2:44.0–2:53.0 (F4921–F5190)
+### 5a · 2:23.6–2:27.3 (F4308–F4420)
 
 ![5a](images_magkaibigan/2d/out/5a.png)
 
-- **Shot:** WS · Bumukas ang pinto
-- 🎥 **Slow push-in** mula sa altar
-- 💡 Liwanag mula sa pinto
-- 🎬 Pumasok si **Nico** (naka-kopiah at formal), may dalang kahon ng dodol.
-- 🧰 Simbahan, kahon ng dodol
+- **Shot:** CU · Bumukas ang pinto
+- 🎥 Push-in kay Ben
+- 💡 —
+- 🎬 Nagulat si Ben sa altar.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Sa araw ng kasal ko, bumukas ang pinto ng simbahan. Naka-kopiah siya. May dalang dodol."
-- 🔊 Piano + strings, lumalakas
+- 🎙️ BEN: "Sa araw ng kasal ko, bumukas ang pinto ng simbahan."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4921 | 2:44.0 | Simula |
-| F5056 | 2:48.5 | Gitna |
+| F4308 | 2:23.6 | Simula |
 
-### 5b · 2:53.0–3:00.0 (F5191–F5400)
+### 5b · 2:27.3–2:30.3 (F4421–F4510)
 
 ![5b](images_magkaibigan/2d/out/5b.png)
 
-- **Shot:** MS · Yakap
-- 🎥 **Static**, bahagyang push
-- 💡 Mainit
-- 🎬 Magkayakap sina Ben at Nico sa harap ng altar, parehong umiiyak at tumatawa.
+- **Shot:** MS · Si Nico
+- 🎥 Push-in
+- 💡 —
+- 🎬 Naka-kopiah, may dalang kahon ng dodol.
 - 🧰 —
 - ✨ —
-- 🎙️ BEN: "Niyakap ko siya na parang Grade 3 pa rin kami."
-- 🔊 Palakpakan
+- 🎙️ BEN: "Naka-kopiah siya. May dalang dodol."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F5191 | 2:53.0 | Simula |
-| F5296 | 2:56.5 | Gitna |
+| F4421 | 2:27.3 | Simula |
 
-### 5e · 3:00.0–3:09.0 (F5401–F5670)
-
-![5e](images_magkaibigan/2d/out/5e.png)
-
-- **Shot:** MS · Ang singsing
-- 🎥 **Push-in** sa kamay ni Nico
-- 💡 Mainit na ilaw ng altar
-- 🎬 Iniaabot ni Nico ang ring box, nanginginig ang kamay, kinakabahan. Natatawa sina Ben at Ana.
-- 🧰 Ring box
-- ✨ —
-- 🎙️ BEN: "Sa harap ng altar, siya ang nag-abot ng singsing. Nanginginig ang kamay niya… mas kinakabahan pa siya kaysa sa akin."
-- 🔊 Mahinang tawanan sa simbahan
-- ➡️ **Cut**
-
-| Frame | Oras | Larawan / Aksyon |
-|---|---|---|
-| F5401 | 3:00.0 | Simula |
-| F5536 | 3:04.5 | Gitna |
-
-### 5c · 3:09.0–3:19.0 (F5671–F5970)
+### 5c · 2:30.3–2:33.9 (F4511–F4618)
 
 ![5c](images_magkaibigan/2d/out/5c.png)
 
-- **Shot:** MS · Ang mesa sa reception
-- 🎥 **Push-in** sa karatula
-- 💡 Masaya, may banderitas
-- 🎬 Nagulat si Nico: may karatulang "Para sa best man ko 🤍 · HALAL". Nakaturo si Ben, nakangiti.
-- 🧰 Karatula
+- **Shot:** 2-shot · Yakap
+- 🎥 Drift
+- 💡 —
+- 🎬 Nagyakap sila sa altar, parehong umiiyak.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Sa reception, may isang mesa na may pangalan niya. ‘Para sa best man ko. Halal.’ Gaya ng ginagawa ni Mama noon."
-- 🔊 Reception ambience
+- 🎙️ BEN: "Niyakap ko siya na parang Grade 3 pa rin kami."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F5671 | 3:09.0 | Simula |
-| F5821 | 3:14.0 | Gitna |
+| F4511 | 2:30.3 | Simula |
 
-### 5f · 3:19.0–3:29.0 (F5971–F6270)
-
-![5f](images_magkaibigan/2d/out/5f.png)
-
-- **Shot:** WS · Ang toast
-- 🎥 **Slow push-in**
-- 💡 Masaya, may confetti
-- 🎬 Nakatayo si Nico, nakataas ang baso ng juice. Tawa nang tawa si Ben; si Ana, namumula at nakatakip ang bibig.
-- 🧰 Reception, confetti
-- ✨ —
-- 🎙️ NICO (sa VO ni Ben): "Noong bata kami, hinihintay ni Ben na makakain ako. Ngayon, ako naman ang maghihintay… sa magiging inaanak ko." / BEN: "Nagtawanan ang lahat. Si Ana, namula."
-- 🔊 Tawanan, palakpakan
-- ➡️ **Cut**
-
-| Frame | Oras | Larawan / Aksyon |
-|---|---|---|
-| F5971 | 3:19.0 | Simula |
-| F6121 | 3:24.0 | Gitna |
-
-### 5d · 3:29.0–3:38.0 (F6271–F6540)
+### 5d · 2:33.9–2:37.2 (F4619–F4716)
 
 ![5d](images_magkaibigan/2d/out/5d.png)
 
-- **Shot:** Insert · Sulat ni Inay
-- 🎥 **Slow push-in**
-- 💡 Mainit na lampara
-- 🎬 Sa loob ng kahon ng dodol: "Para kay Ben. Ang anak kong hindi ko iniluwal, pero lagi kong pinaglulutuan. 🤍 — Inay"
-- 🧰 Sulat, kahon ng dodol
+- **Shot:** MS · Ang singsing
+- 🎥 Drift
+- 💡 —
+- 🎬 Inaabot ni Nico ang singsing.
+- 🧰 —
 - ✨ —
-- 🎙️ BEN: "Sa kahon ng dodol, may sulat si Inay. ‘Para kay Ben. Ang anak kong hindi ko iniluwal, pero lagi kong pinaglulutuan.’"
-- 🔊 Piano melody
+- 🎙️ BEN: "Sa harap ng altar, siya ang nag-abot ng singsing."
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F6271 | 3:29.0 | Simula |
-| F6406 | 3:33.5 | Gitna |
+| F4619 | 2:33.9 | Simula |
+
+### 5e · 2:37.2–2:41.5 (F4717–F4846)
+
+![5e](images_magkaibigan/2d/out/5e.png)
+
+- **Shot:** CU · Nanginginig
+- 🎥 Push-in, **nanginginig** ang kamay
+- 💡 —
+- 🎬 Kinakabahan si Nico.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Nanginginig ang kamay niya…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F4717 | 2:37.2 | Simula |
+
+### 5f · 2:41.5–2:44.6 (F4847–F4938)
+
+![5f](images_magkaibigan/2d/out/5f.png)
+
+- **Shot:** WS · Reception
+- 🎥 Wide
+- 💡 —
+- 🎬 Ang mesang may karatula.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Sa reception, may isang mesa na may pangalan niya."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F4847 | 2:41.5 | Simula |
+
+### 5g · 2:44.6–2:46.8 (F4939–F5002)
+
+![5g](images_magkaibigan/2d/out/5g.png)
+
+- **Shot:** ECU · "Halal"
+- 🎥 Zoom sa karatula
+- 💡 —
+- 🎬 "Para sa best man ko · HALAL".
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Para sa best man ko. Halal."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F4939 | 2:44.6 | Simula |
+
+### 5h · 2:46.8–2:49.1 (F5003–F5072) · **ALAALA (sepia)**
+
+![5h](images_magkaibigan/2d/out/5h.png)
+
+- **Shot:** Flashback · Si Mama
+- 🎥 White flash, sepia
+- 💡 —
+- 🎬 Si Mama noong 2004, inaabot ang plato kay Nico.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Gaya ng ginagawa ni Mama noon."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5003 | 2:46.8 | Simula |
+
+### 5i · 2:49.1–2:54.9 (F5073–F5247)
+
+![5i](images_magkaibigan/2d/out/5i.png)
+
+- **Shot:** MS · Ang toast
+- 🎥 Push-in kay Nico
+- 💡 —
+- 🎬 Nakatayo si Nico, nakataas ang baso.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Noong bata kami, hinihintay ni Ben na makakain ako."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5073 | 2:49.1 | Simula |
+
+### 5j · 2:54.9–2:58.9 (F5248–F5368)
+
+![5j](images_magkaibigan/2d/out/5j.png)
+
+- **Shot:** MS · "Inaanak"
+- 🎥 Drift
+- 💡 —
+- 🎬 Itinuturo ni Nico sina Ben at Ana; gulat si Ana.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Ngayon, ako naman ang maghihintay… sa magiging inaanak ko."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5248 | 2:54.9 | Simula |
+
+### 5k · 2:58.9–3:02.5 (F5369–F5476)
+
+![5k](images_magkaibigan/2d/out/5k.png)
+
+- **Shot:** WS · Tawanan
+- 🎥 Wide
+- 💡 —
+- 🎬 Nagtawanan ang lahat; namula si Ana.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Nagtawanan ang lahat. Si Ana, namula."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5369 | 2:58.9 | Simula |
+
+### 5l · 3:02.5–3:05.5 (F5477–F5564)
+
+![5l](images_magkaibigan/2d/out/5l.png)
+
+- **Shot:** ECU · Kahon ng dodol
+- 🎥 Zoom
+- 💡 —
+- 🎬 Ang kahon ng dodol.
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Sa kahon ng dodol, may sulat si Inay."
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5477 | 3:02.5 | Simula |
+
+### 5m · 3:05.5–3:10.9 (F5565–F5728)
+
+![5m](images_magkaibigan/2d/out/5m.png)
+
+- **Shot:** Insert · Sulat ni Inay
+- 🎥 Static
+- 💡 —
+- 🎬 "Ang anak kong hindi ko iniluwal, pero lagi kong pinaglulutuan."
+- 🧰 —
+- ✨ —
+- 🎙️ BEN: "Para kay Ben…"
+- 🔊 —
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5565 | 3:05.5 | Simula |
 
 
-## SEQUENCE 6 · ANG ARAL (3:38–4:00)
+## SEQUENCE 6 · ANG ARAL
 
-### 6a · 3:38.0–3:50.0 (F6541–F6900)
+### 6a · 3:10.9–3:14.7 (F5729–F5842)
 
 ![6a](images_magkaibigan/2d/out/6a.png)
 
-- **Shot:** MS · Sa parehong bangko
-- 🎥 **Slow dolly**
-- 💡 Golden hour
-- 🎬 Naka-barong at formal pa, nakaupo ulit sila sa lumang bangko, nag-aabutan ng pandesal. Sa tabi, malabong alaala ng dalawang batang sila.
-- 🧰 Bangko, pandesal
+- **Shot:** MS · Bangko, ngayon
+- 🎥 Push-in
+- 💡 —
+- 🎬 Nag-aabutan sila ng **pandesal sa kamay**; may anino ng dalawang batang sila.
+- 🧰 —
 - ✨ —
 - 🎙️ BEN: "Magkaiba ang dasal namin. Magkaiba ang araw ng pista."
-- 🔊 Buong piano
+- 🔊 —
 - ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F6541 | 3:38.0 | Simula |
-| F6721 | 3:44.0 | Gitna |
+| F5729 | 3:10.9 | Simula |
 
-### 6b · 3:50.0–4:00.0 (F6901–F7200)
+### 6b · 3:14.7–3:20.9 (F5843–F6026)
 
 ![6b](images_magkaibigan/2d/out/6b.png)
 
 - **Shot:** WS · Paglubog ng araw
-- 🎥 **Crane up / pull back**
-- 💡 Golden hour
-- 🎬 Maliit na sila sa frame, magkatabi sa bangko sa harap ng lumang bahay.
+- 🎥 Pull-back
+- 💡 —
+- 🎬 Ang bangko, ang bahay, ang dalawang magkaibigan.
 - 🧰 —
 - ✨ —
-- 🎙️ BEN: "Pero iisa ang paraan ng pagmamahal… ang hintayin ang isa’t isa."
-- 🔊 Piano fade out
-- ➡️ **Fade out**
+- 🎙️ BEN: "Pero iisa ang paraan ng pagmamahal… ang hintayin ang isa't isa."
+- 🔊 —
+- ➡️ **Cut**
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F6901 | 3:50.0 | Simula |
-| F7051 | 3:55.0 | Gitna |
+| F5843 | 3:14.7 | Simula |
 
 
 ---

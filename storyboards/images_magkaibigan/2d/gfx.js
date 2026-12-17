@@ -381,6 +381,9 @@ function drawHold(g, kind, hands, by, ry, R, hy) {
     case 'duffel': ell(g, l[0] - 10, l[1] + 40, 110, 52, '#3b5a3a', INK, 5); line(g, l[0] - 60, l[1] + 10, l[0] + 30, l[1] + 10, INK, 6); text(g, '⚓', l[0] - 10, l[1] + 44, 34, '#e9d38a'); break;
     case 'ladle': line(g, r[0], r[1], r[0] + 10, r[1] - 110, '#8a8a8a', 7); ell(g, r[0] + 12, r[1] - 120, 26, 14, '#9a9a9a', INK, 3); break;
     case 'box': rect(g, mid[0] - 75, mid[1] - 60, 150, 90, '#c9a46a', INK, 4, 4); line(g, mid[0] - 75, mid[1] - 40, mid[0] + 75, mid[1] - 40, INK, 3); text(g, 'PAO', mid[0], mid[1] - 8, 22, '#5a3a1e', { w: 900 }); break;
+    case 'pandesal': case 'pandesal2': case 'pandesalMid': {   // pandesal (bread roll) held in hand
+      const pd = (x, y) => { ell(g, x, y - 14, 44, 30, '#d9a35a', INK, 4); ell(g, x, y - 24, 30, 12, 'rgba(255,255,255,.28)'); for (let i = 0; i < 7; i++) circ(g, x - 24 + i * 8, y - 30 + (i % 2) * 6, 2.5, '#f1dcb4'); };
+      if (kind === 'pandesalMid') pd(mid[0], mid[1]); else { pd(r[0], r[1]); if (kind === 'pandesal2') pd(l[0], l[1]); } break; }
     case 'ringbox': rect(g, mid[0] - 30, mid[1] - 46, 60, 46, '#7a1e3a', INK, 4, 6); rect(g, mid[0] - 30, mid[1] - 70, 60, 26, '#8e2a4a', INK, 4, 6); circ(g, mid[0], mid[1] - 30, 12, null, '#f2d36b', 5); circ(g, mid[0], mid[1] - 44, 5, '#e8f6ff', INK, 1.5); break;
     case 'backpack': rect(g, l[0] - 90, l[1] - 40, 70, 110, '#3d5a80', INK, 4, 14); break;
     case 'keys': for (let i = 0; i < 3; i++) rect(g, r[0] - 6 + i * 8, r[1] + 4, 6, 30, '#d4ac0d', INK, 2); break;

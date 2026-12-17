@@ -24,15 +24,15 @@ def put(buf, y, x):
 def bed(t0, t1, part, start=None, fin=1.0, fout=1.5, gain=1.0):
     n = int((t1 - t0) * SR); y = tile(part, n, part[0] if start is None else start); tt = np.arange(n) / SR
     y *= np.minimum(1, tt / fin) * np.minimum(1, (n / SR - tt) / fout).clip(0) * gain; put(music, y, t0)
-bed(0, en('1b'), W, fin=.8, fout=1.2, gain=.6)                          # hook: the wedding, the empty best-man spot
-bed(st('2a'), en('2e'), L, fin=1.0, fout=1.5, gain=.85)                  # Iligan childhood, puasa, Pasko, Hari Raya, college
-bed(st('2f'), en('2f'), D, fin=1.0, fout=1.0, gain=.55)                  # Papa's wake
-bed(st('3a'), en('3a'), D, start=36, fin=1.0, fout=.8, gain=.55)         # Mayo 2017
+bed(0, en('1d'), W, fin=.6, fout=1.0, gain=.6)                          # hook
+bed(st('2a'), en('2m'), L, fin=.8, fout=1.2, gain=.85)                   # Iligan childhood to college
+bed(st('2n'), en('2o'), D, fin=.8, fout=1.0, gain=.55)                   # Papa's wake
+bed(st('3a'), en('3a'), D, start=36, fin=.8, fout=.6, gain=.55)          # Mayo 2017
 #   3b: silence on "Iyon na ang huli"
-bed(st('3c'), en('3f'), D, start=41, fin=1.5, fout=1.5, gain=.6)          # the bench, the calls, the years, Ramadan at work
-bed(st('4a'), en('4d'), L, start=14, fin=1.5, fout=1.0, gain=.55)         # the search
-bed(st('4e'), en('4e'), W, fin=1.0, fout=1.0, gain=.7)                    # video call
-bed(st('5a'), T, W, start=60, fin=1.2, fout=4.0, gain=.85)               # the wedding to the end
+bed(st('3c'), en('3g'), D, start=41, fin=1.0, fout=1.2, gain=.6)          # the bench, the calls, the years
+bed(st('4a'), en('4f'), L, start=14, fin=1.0, fout=.8, gain=.55)          # the search
+bed(st('4g'), en('4i'), W, fin=.8, fout=1.0, gain=.7)                     # video call
+bed(st('5a'), T, W, start=60, fin=1.0, fout=4.0, gain=.85)               # the wedding to the end
 env = np.convolve(np.abs(voice), np.ones(int(.3 * SR)) / int(.3 * SR), 'same'); env /= env.max() + 1e-9
 music *= .22 / (np.abs(song).max() + 1e-9) * (1 - .7 * np.clip(env * 4, 0, 1))
 # --- SFX
@@ -50,17 +50,17 @@ def bell(a=.07):
     tt = np.arange(int(3 * SR)) / SR; return sum(np.sin(2 * np.pi * 520 * r * tt) / (i + 1) for i, r in enumerate((1, 2.4, 3.0, 4.2))) * np.exp(-tt * 1.6) * a
 def chime(a=.06):
     tt = np.arange(int(.9 * SR)) / SR; return (np.sin(2 * np.pi * 784 * tt) * (tt < .3) + np.sin(2 * np.pi * 1047 * tt) * (tt >= .3)) * np.exp(-(tt % .3) * 6) * a
-for j in range(3): put(sfx, bell(), st('1a') + .4 + j * 1.3)                               # church bells
-put(sfx, noise(en('2a') - st('2a'), 300, 2500, .018, seed=5), st('2a'))                     # schoolyard chatter
-put(sfx, noise(S['2f']['dur'], 2500, 6000, .012, seed=6), st('2f'))                          # crickets at the wake
-put(sfx, pop(), st('3a') + .5)                                                              # "Lilikas daw kami"
-for j in range(2): put(sfx, ring(), st('3d') + .3 + j * 1.7)                                # calls that never connect
-put(sfx, pop(.08), st('4c') + .6)                                                           # the group post
-for k, d in (('4c', 2.5), ('4c', 3.1)): put(sfx, thump(.2), st(k) + d)                      # heartbeat
-put(sfx, pop(.08), st('4d') + .4); put(sfx, pop(.08), st('4d') + 3.6)                       # message, reply
-put(sfx, chime(), st('4e') + .2)                                                            # video call
-put(sfx, noise(.9, 200, 1500, .05, seed=8), st('5a') + .2)                                  # church door
-clap(st('5b') + .8, 2.0); clap(st('5f') + S['5f']['dur'] - 3.2, 2.5)
+for j in range(3): put(sfx, bell(), st('1c') + .2 + j * 1.3)                               # church bells
+put(sfx, noise(en('2e') - st('2a'), 300, 2500, .018, seed=5), st('2a'))                     # schoolyard chatter
+put(sfx, noise(en('2o') - st('2n'), 2500, 6000, .012, seed=6), st('2n'))                    # crickets at the wake
+put(sfx, pop(), st('1d') + .3); put(sfx, pop(), st('3a') + S['3a']['dur'] * .42)           # messages
+for j in range(2): put(sfx, ring(), st('3d') + .2 + j * 1.7)                                # calls that never connect
+put(sfx, pop(.08), st('4c') + .3)                                                           # the group post
+for d in (.6, 1.2): put(sfx, thump(.2), st('4d') + d)                                       # heartbeat
+put(sfx, pop(.08), st('4e') + .3); put(sfx, pop(.08), st('4f') + .3)                        # message, reply
+put(sfx, chime(), st('4g') + .1)                                                            # video call
+put(sfx, noise(.9, 200, 1500, .05, seed=8), st('5a') + .1)                                  # church door
+clap(st('5c') + .5, 2.0); clap(st('5k') + .2, 2.5)
 mix = voice + music + sfx * .8
 fo = int(3.0 * SR); end = int(T * SR); mix[end - fo:end] *= np.linspace(1, 0, fo); mix = mix[:end]
 mix = mix / np.abs(mix).max() * .9

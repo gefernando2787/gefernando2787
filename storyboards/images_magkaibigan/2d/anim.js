@@ -7,10 +7,15 @@ const BLINKABLE = new Set(['neutral', 'smile', 'soft', 'sad', 'worried', 'firm',
 // cam: start camera (partial; missing keys = end value). mv: { charIndex: [dx, dy] } start offset, character travels to its storyboard spot.
 // o: option tweens { key: [from, to] }. fn(sh, t, sec): custom changes.
 export const ANIM = {
+  '5e': { cam: { z: 1.7 }, shake: [1, 5] },   // trembling hands with the ring
 };
+// default motion: alternate push-in / drift, a bit faster than before so the cut feels alive
+const hid = id => [...id].reduce((a, c) => a + c.charCodeAt(0), 0);
+const defAnim = (sh, id) => { const i = hid(id); const z = sh.cam?.z ?? 1;
+  return i % 3 === 0 ? { cam: { z: z * .86 } } : i % 3 === 1 ? { cam: { x: (sh.cam?.x ?? 0) - 70, z: z * .94 } } : { cam: { x: (sh.cam?.x ?? 0) + 70, z: z * .94 } }; };
 
 export function animShot(sh, id, t, sec) {
-  const a = ANIM[id] || { cam: { z: (sh.cam?.z ?? 1) * .93 } };
+  const a = ANIM[id] || defAnim(sh, id);
   const e = ease(Math.min(1, Math.max(0, t)));
   const end = { x: 0, y: -420, z: 1, ...(sh.cam || {}) };
   const from = { ...end, ...(a.cam || {}) };
@@ -33,6 +38,7 @@ export function animShot(sh, id, t, sec) {
     if (bt < .1 && BLINKABLE.has(c.ex || 'neutral') && !c.ghost) c.ex = 'closed';
     c._breath = Math.sin((sec + ph) * 2.2) * .012;
     if (a.nod && a.nod[0] === i && t > a.nod[1] && t < a.nod[2]) { c.y += c.s * .03 * Math.sin(Math.PI * (t - a.nod[1]) / (a.nod[2] - a.nod[1])); if (c.ex === 'closed') c.ex = c0.ex; }
+    if (a.shake && a.shake[0] === i) c.x += Math.sin(sec * 38) * a.shake[1] + Math.sin(sec * 23) * a.shake[1] * .5;
     return c;
   });
   // phone UI: slow push (screen space), timed switches and blinking alternates

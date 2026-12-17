@@ -853,7 +853,7 @@ export const SETS = {
       });
     },
     props(g, o) { // armchairs in two rows: back row (y 0) and front row (y 260)
-      const out = [];
+      const out = []; if (o.noDesks) return out;
       for (const [row, y] of [[0, 0], [1, 260]]) for (let i = 0; i < 5; i++) { const x = -1600 + i * 650 + row * 120, idx = row * 5 + i;
         out.push({ y: y - 1, d: () => { rect(g, x - 120, y - 140, 240, 26, '#8a5a32', INK, 4, 6); line(g, x - 100, y - 114, x - 100, y, INK, 8); line(g, x + 100, y - 114, x + 100, y, INK, 8); rect(g, x - 130, y - 440, 30, 300, '#8a5a32', INK, 4, 6); } });
         out.push({ y: y + 1, d: () => { rect(g, x - 20, y - 300, 220, 24, '#a87a4a', INK, 4, 8);

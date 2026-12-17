@@ -63,7 +63,7 @@ const groupPost = (g, w, h) => { rect(g, 0, 0, w, h, '#f0f2f5'); rect(g, 0, 0, w
   text(g, '👍❤️ 312 · 48 comments', w * .08, h * .76, w * .032, '#666', { w: 500, align: 'left' }); };
 const chatNico = (rows, o = {}) => SCREENS.msgr('Nico', rows, { av: '#2f6f5a', avTxt: 'N', sub: o.sub || 'Messenger', draft: o.draft });
 
-export const SHOTS = {
+const B = {
   // ---------- SEQ 1 · HOOK ----------
   '1a': { set: 'simbahan', o: { view: 'altar', pew: { x0: -1400, x1: 1400, y: 300 } }, cam: { x: 0, y: -600, z: 1.1 }, chars: [
     { who: 'benIBarong', x: -160, y: 100, s: 640, ex: 'worried', look: 1 }, { who: 'anaGown', x: 260, y: 120, s: 600, ex: 'soft', look: -1, pose: 'hold', hold: 'flower' } ], props: [{ y: 119, d: veil(260, 120, 600) }] },
@@ -131,4 +131,70 @@ export const SHOTS = {
   '6b': { set: 'yard', o: {}, cam: { x: 0, y: -900, z: .75 }, overlay: sunset, props: [{ y: 59, d: seat(0, 60, 600, 720) }], chars: [
     { who: 'benIBarong', x: -200, y: 60, s: 600, ex: 'happy', legs: 'sit', look: 1 }, { who: 'nicoFormal', x: 200, y: 60, s: 600, ex: 'happy', legs: 'sit', look: -1 } ] },
 };
-export const ORDER = ['1a', '1b', '2a', '2b', '2c', '2d', '2e', '2f', '3a', '3b', '3c', '3d', '3e', '3f', '4a', '4b', '4c', '4d', '4e', '5a', '5b', '5e', '5c', '5f', '5d', '6a', '6b'];
+
+// ---- Re-cut (faster pacing): one shot per narration beat. v(base, changes) copies a base shot; ch(base, {i: changes}) edits its characters.
+const v = (b, o = {}) => ({ ...B[b], ...o });
+const CL = { board: 'Grade 3 · 2003', board2: 'Iligan City', noDesks: true };
+const ch = (b, m) => B[b].chars.map((c, i) => m[i] ? { ...c, ...m[i] } : c);
+const kidsBench = ch('2b', { 0: { hold: 'pandesalMid' }, 1: { hold: 'pandesalMid' } });
+const ghosts = (g) => { ghost({ who: 'benKidI', x: -560, y: 40, s: 420, ex: 'happy', legs: 'sit', alpha: .3, pose: 'hold', hold: 'pandesalMid' })(g); ghost({ who: 'nicoKid', x: 560, y: 40, s: 420, ex: 'happy', legs: 'sit', alpha: .3, pose: 'hold', hold: 'pandesalMid' })(g); };
+const chat3aEmpty = chatNico([{ meta: 'Mayo 23, 2017 · 6:40 PM' }, { text: 'Pre, aalis muna kami.' }]);
+export const SHOTS = {
+  // HOOK
+  '1a': v('2b', { extra: null, chars: kidsBench, cam: { x: 0, y: -330, z: 1.75 } }),
+  '1b': v('2c', { cam: { x: 100, y: -420, z: 1.3 } }),
+  '1c': v('1a', { cam: { x: -60, y: -560, z: 1.35 } }),
+  '1d': B['1b'],
+  // ILIGAN 2003
+  '2a': v('2a', { extra: null, o: { board: 'Grade 3 · 2003', board2: 'Iligan City' }, cam: { x: 0, y: -620, z: .85 }, chars: ch('2a', { 0: { pose: 'wave', ex: 'happy', y: 420, x: -240 }, 1: { pose: 'down', ex: 'soft', y: 420, x: 240 } }) }),
+  '2b': v('2a', { extra: null, o: CL, cam: { x: 230, y: -270, z: 1.9 }, chars: ch('2a', { 0: { pose: 'down', ex: 'smile' }, 1: { pose: 'handChest', ex: 'soft' } }) }),
+  '2c': v('2a', { extra: null, o: CL, cam: { x: -20, y: -280, z: 1.6 }, chars: ch('2a', { 0: { hold: 'pandesal', ex: 'happy' }, 1: { pose: 'down', ex: 'stunned' } }) }),
+  '2d': v('2a', { extra: null, o: CL, cam: { x: 200, y: -270, z: 1.85 }, chars: ch('2a', { 0: { hold: 'pandesal', ex: 'smile' }, 1: { pose: 'handChest', ex: 'happy' } }) }),
+  '2e': v('2a', { extra: null, o: CL, cam: { x: -260, y: -270, z: 1.85 }, chars: ch('2a', { 0: { pose: 'hold', hold: 'pandesalMid', ex: 'stunned' }, 1: { pose: 'down', ex: 'soft' } }) }),
+  '2f': v('2b', { extra: null, chars: kidsBench, cam: { x: 0, y: -400, z: 1.3 } }),
+  '2g': v('2a', { extra: null, o: { ...CL, board: 'Ramadan · 2004', board2: 'Recess' }, cam: { x: 0, y: -330, z: 1.5 }, chars: ch('2a', { 0: { pose: 'handChest', ex: 'smile' }, 1: { pose: 'down', ex: 'happy' } }) }),
+  '2h': v('2c', { cam: { x: 150, y: -560, z: .95 } }),
+  '2i': v('2c', { cam: { x: 60, y: -300, z: 1.7 } }),
+  '2j': v('2d', { cam: { x: 0, y: -560, z: 1.0 } }),
+  '2k': v('2d', { cam: { x: 40, y: -270, z: 1.75 } }),
+  '2l': B['2e'],
+  '2m': v('2e', { cam: { x: 0, y: -560, z: 1.4 }, chars: [{ who: 'benI', x: -200, y: 120, s: 640, ex: 'laughcry', pose: 'point', look: 1 }, { who: 'nico', x: 220, y: 120, s: 640, ex: 'happy', pose: 'pat', look: -1, flip: true }] }),
+  '2n': v('2f', { cam: { x: 0, y: -640, z: 1.0 } }),
+  '2o': v('2f', { cam: { x: 0, y: -460, z: 1.85 } }),
+  // MAYO 2017
+  '3a': v('3a', { uiBefore: { at: .42, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: chat3aEmpty }] } }),
+  '3b': B['3b'],
+  '3c': v('3c', { extra: bread(200, -110), chars: ch('3c', { 0: { hold: 'pandesalMid' } }) }),
+  '3d': B['3d'],
+  '3e': B['3e'],
+  '3f': v('3f', { cam: { x: 0, y: -470, z: 1.6 }, chars: ch('3f', { 1: { pose: 'down', ex: 'soft' } }) }),
+  '3g': B['3f'],
+  // ANG HANAP
+  '4a': B['4a'],
+  '4b': B['4b'],
+  '4c': B['4c'],
+  '4d': v('4c', { ui: [{ x: 540, y: 980, w: 1000, rot: 0, screen: groupPost }] }),
+  '4e': v('4d', { ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: chatNico([{ meta: 'Okt 2, 9:14 PM' }, { me: true, text: 'Pre… si Ben ’to.' }, { me: true, text: 'Ikakasal na ako. Ikaw lang ang naisip kong best man.' }, { seen: 'Seen 9:15 PM' }]) }] }),
+  '4f': B['4d'],
+  '4g': B['4e'],
+  '4h': v('4e', { ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: SCREENS.video({ who: 'benI', ex: 'happy' }, { who: 'nico', ex: 'laughcry' }) }] }),
+  '4i': { set: 'unit', o: { sofaX: 0, photo: false }, tint: '#8a90b8', cam: { x: 0, y: -460, z: 1.55 }, chars: [{ who: 'benI', x: 0, y: 60, s: 600, ex: 'laughcry', legs: 'sit', pose: 'phoneFace', hold: 'phone' }] },
+  // ANG KASAL
+  '5a': v('1a', { cam: { x: -160, y: -560, z: 1.8 }, chars: ch('1a', { 0: { ex: 'stunned' } }) }),
+  '5b': B['5a'],
+  '5c': B['5b'],
+  '5d': B['5e'],
+  '5e': v('5e', { cam: { x: 40, y: -470, z: 2.0 } }),
+  '5f': v('5c', { cam: { x: 0, y: -560, z: 1.0 } }),
+  '5g': v('5c', { cam: { x: 0, y: -280, z: 1.9 } }),
+  '5h': v('2c', { sepia: true, cam: { x: -40, y: -320, z: 1.7 } }),
+  '5i': v('5f', { cam: { x: -200, y: -480, z: 1.7 } }),
+  '5j': v('5f', { cam: { x: 150, y: -480, z: 1.35 }, chars: ch('5f', { 0: { pose: 'point', hold: null }, 2: { ex: 'stunned' } }) }),
+  '5k': v('5f', { cam: { x: 0, y: -560, z: 1.0 } }),
+  '5l': v('5a', { cam: { x: -60, y: -300, z: 2.3 } }),
+  '5m': B['5d'],
+  // ANG ARAL
+  '6a': v('6a', { extra: ghosts, chars: ch('6a', { 0: { hold: 'pandesal' }, 1: { hold: 'pandesal', flip: true } }) }),
+  '6b': B['6b'],
+};
+export const ORDER = Object.keys(SHOTS);
