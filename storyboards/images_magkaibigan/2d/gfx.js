@@ -42,6 +42,8 @@ export const CAST = {
   inayYoung: { body: '#c0392b', bottom: '#c0392b', pattern: 'floral', hair: 'hijab', hijabCol: '#2f6f5a' },
   nanayB: { body: '#e8a0b8', bottom: '#e8a0b8', pattern: 'floral', hair: 'perm', hairCol: '#1e1a1a' },
   tatayB: { body: '#f3f1ea', bottom: '#4f6276', pattern: 'rib', sando: true, hair: 'short', hairCol: '#2a2626', mustache: true },
+  benIBlack: { body: '#2b2b30', bottom: '#2b2b30', collar: 'round', hair: 'short', hairCol: '#1e1a1a', tuft: true, ribbon: true },
+  nicoBlack: { body: '#2b2b30', bottom: '#2b2b30', collar: 'round', hair: 'kopiah', hairCol: '#1e1a1a', capCol: '#1e1a1a' },
   ana: { body: '#f2c2b0', bottom: '#f2c2b0', pattern: 'knit', collar: 'round', hair: 'long', hairCol: '#2a1c14', lashes: true },
   anaGown: { body: '#fbfbf7', bottom: '#fbfbf7', pattern: 'lace', collar: 'round', hair: 'bun', hairCol: '#2a1c14', lashes: true },
   carloW: { body: '#3d6fa8', bottom: '#2c2c36', collar: 'v', hair: 'short', hairCol: '#1e1a1a', glasses: '#2b2b2b', lanyard: true },

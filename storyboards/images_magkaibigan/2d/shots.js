@@ -82,6 +82,9 @@ export const SHOTS = {
   '2e': { set: 'campus', o: {}, cam: { x: 0, y: -520, z: 1.3 }, chars: [
     { who: 'benITeen', x: -200, y: 120, s: 600, ex: 'laughcry', pose: 'point', look: 1 }, { who: 'nicoTeen', x: 220, y: 120, s: 600, ex: 'happy', pose: 'pat', look: -1, flip: true } ] },
 
+  '2f': { set: 'burol2', o: { chairs: false, name: 'ROMEO DELA CRUZ', years: '1958 – 2014' }, tint: '#b8b0c8', cam: { x: 0, y: -520, z: 1.35 }, props: [{ y: 59, d: seat(0, 60, 560, 640, '#6b5a4a') }], chars: [
+    { who: 'benIBlack', x: -170, y: 60, s: 560, ex: 'sad', legs: 'sit', look: .5 }, { who: 'nicoBlack', x: 170, y: 60, s: 560, ex: 'soft', legs: 'sit', look: -1, pose: 'pat' } ] },
+
   // ---------- SEQ 3 · MAYO 2017 ----------
   '3a': { set: 'bokeh', o: { seed: 7, stops: [[0, '#141a30'], [1, '#0b0f20']], cols: ['#7fa8ff', '#5a6b8a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: chatNico([{ meta: 'Mayo 23, 2017 · 6:40 PM' },
     { text: 'Pre, aalis muna kami. Lilikas daw kami.' }, { text: 'Huwag kang mag-alala. Okay kami.' }, { me: true, text: 'Ingat kayo, pre. Text ka pagdating n’yo, ha?' }, { sent: 'Sent' }]) }] },
@@ -93,6 +96,9 @@ export const SHOTS = {
   '3e': { set: 'office', o: { hh: 6, mm: 40 }, tint: '#9aa0c0', cam: { x: 0, y: -520, z: 1.4 }, chars: [
     { who: 'benIWork', x: 0, y: 120, s: 620, ex: 'tired', pose: 'phoneFace', hold: 'phone', look: 0 } ] },
 
+  '3f': { set: 'office', o: { hh: 12, mm: 5 }, cam: { x: 0, y: -520, z: 1.05 }, chars: [
+    { who: 'cowork', x: -520, y: 120, s: 600, ex: 'laughcry', pose: 'hold', hold: 'cupR', look: 1 }, { who: 'benIWork', x: 0, y: 140, s: 620, ex: 'smile', pose: 'handChest', look: -1 }, { who: 'jun', x: 500, y: 160, s: 600, ex: 'gossip', pose: 'point', look: -1 } ] },
+
   // ---------- SEQ 4 · ANG HANAP ----------
   '4a': { set: 'unit', o: { sofaX: 0, photo: false }, cam: { x: 0, y: -460, z: 1.35 }, extra: listPaper(0, -200), chars: [
     { who: 'benI', x: -260, y: 60, s: 600, ex: 'worried', legs: 'sit', look: .5 }, { who: 'ana', x: 260, y: 60, s: 570, ex: 'soft', legs: 'sit', look: -1 } ] },
@@ -102,13 +108,20 @@ export const SHOTS = {
   '4d': { set: 'bokeh', o: { seed: 19, cols: ['#2f6f5a', '#f2c94c', '#ffd27a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: -.02, screen: chatNico([{ meta: 'Okt 2, 9:14 PM' }, { me: true, text: 'Pre… si Ben ’to.' }, { me: true, text: 'Ikakasal na ako. Ikaw lang ang naisip kong best man.' },
     { text: 'Pre. 🥹' }, { text: 'Siyam na taon. Akala ko nakalimutan mo na ako.' }, { text: 'Darating ako. Dadalhan kita ng dodol ni Inay. 🤍' }], { sub: 'Active now' }) }] },
 
+  '4e': { set: 'bokeh', o: { seed: 23, cols: ['#ffd27a', '#2f6f5a'] }, cam: {}, ui: [{ x: 540, y: 960, w: 640, rot: .02, screen: SCREENS.video({ who: 'nico', ex: 'laughcry' }, { who: 'benI', ex: 'laughcry' }) }] },
+
   // ---------- SEQ 5 · ANG KASAL ----------
   '5a': { set: 'simbahan', o: { view: 'doors', pew: { x0: -1400, x1: 1400, y: 300 } }, cam: { x: 0, y: -600, z: 1.1 }, extra: dodolBox(-60, -250, 1), chars: [
     { who: 'nicoFormal', x: -60, y: 60, s: 640, ex: 'soft', legs: 'walk', pose: 'hold', look: 0 } ] },
   '5b': { set: 'simbahan', o: { view: 'altar', pew: { x0: -1400, x1: 1400, y: 300 } }, cam: { x: 0, y: -560, z: 1.7 }, extra: (g) => { tear(-200, -560)(g); tear(150, -560)(g); }, chars: [
     { who: 'benIBarong', x: -140, y: 100, s: 640, ex: 'laughcry', pose: 'hug', look: 1 }, { who: 'nicoFormal', x: 140, y: 100, s: 640, ex: 'laughcry', pose: 'hug', look: -1, flip: true } ] },
+  '5e': { set: 'simbahan', o: { view: 'altar', pew: { x0: -1400, x1: 1400, y: 300 } }, cam: { x: 0, y: -600, z: 1.4 }, chars: [
+    { who: 'benIBarong', x: -260, y: 100, s: 640, ex: 'laughcry', look: 1 }, { who: 'nicoFormal', x: 40, y: 80, s: 620, ex: 'worried', pose: 'give', hold: 'ringbox', look: -1 }, { who: 'anaGown', x: 330, y: 120, s: 600, ex: 'happy', look: -1 } ],
+    props: [{ y: 119, d: veil(330, 120, 600) }], extra: notes([]) },
   '5c': { set: 'kusina', o: { party: true }, cam: { x: 0, y: -520, z: 1.3 }, extra: halalSign(0, -170, 'Para sa best man ko 🤍', 'HALAL'), chars: [
     { who: 'nicoFormal', x: -280, y: 120, s: 620, ex: 'stunned', look: 1 }, { who: 'benIBarong', x: 300, y: 120, s: 640, ex: 'smile', look: -1, pose: 'point' } ] },
+  '5f': { set: 'kusina', o: { party: true }, cam: { x: 0, y: -520, z: 1.15 }, extra: confetti(5, 30, -1300, -700), chars: [
+    { who: 'nicoFormal', x: -200, y: 120, s: 640, ex: 'happy', pose: 'holdHigh', hold: 'cupR', look: 1 }, { who: 'benIBarong', x: 220, y: 140, s: 640, ex: 'laughcry', look: -1 }, { who: 'anaGown', x: 520, y: 160, s: 600, ex: 'laughcry', pose: 'handMouth', look: -1 } ] },
   '5d': { set: 'bokeh', o: {}, cam: {}, overlay: inayNote },
 
   // ---------- SEQ 6 · ANG ARAL ----------
@@ -118,4 +131,4 @@ export const SHOTS = {
   '6b': { set: 'yard', o: {}, cam: { x: 0, y: -900, z: .75 }, overlay: sunset, props: [{ y: 59, d: seat(0, 60, 600, 720) }], chars: [
     { who: 'benIBarong', x: -200, y: 60, s: 600, ex: 'happy', legs: 'sit', look: 1 }, { who: 'nicoFormal', x: 200, y: 60, s: 600, ex: 'happy', legs: 'sit', look: -1 } ] },
 };
-export const ORDER = ['1a', '1b', '2a', '2b', '2c', '2d', '2e', '3a', '3b', '3c', '3d', '3e', '4a', '4b', '4c', '4d', '5a', '5b', '5c', '5d', '6a', '6b'];
+export const ORDER = ['1a', '1b', '2a', '2b', '2c', '2d', '2e', '2f', '3a', '3b', '3c', '3d', '3e', '3f', '4a', '4b', '4c', '4d', '4e', '5a', '5b', '5e', '5c', '5f', '5d', '6a', '6b'];

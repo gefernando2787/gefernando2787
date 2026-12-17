@@ -562,7 +562,7 @@ export const SETS = {
         rect(g, -3000, -3000, 6000, 3000, '#c9d6c2'); for (let y = -2600; y < 0; y += 150) line(g, -3000, y, 3000, y, 'rgba(0,0,0,.05)', 3);
         rect(g, -900, -2000, 1800, 1300, '#e9e6ee'); for (let i = 0; i < 12; i++) curve(g, [[-900 + i * 150, -2000], [-880 + i * 150, -1350], [-900 + i * 150, -700]], 'rgba(0,0,0,.07)', 6);
         photoFrame(g, -170, -1720, 340, 420, (x, y, w, h) => { g.fillStyle = '#9cc0e8'; g.fillRect(x, y, w, h); drawChar(g, { who: 'paoloSea', x: x + w / 2, y: y + h * 1.55, s: h * 1.7, ex: 'smile', shadow: false }); }, '#c9a033', true);
-        text(g, 'PAOLO "PAO" SANTOS', 0, -1240, 44, '#3a3a4a', { w: 900 }); text(g, '1990 – 2023', 0, -1185, 32, '#3a3a4a', { w: 700 });
+        text(g, o.name || 'PAOLO "PAO" SANTOS', 0, -1240, 44, '#3a3a4a', { w: 900 }); text(g, o.years || '1990 – 2023', 0, -1185, 32, '#3a3a4a', { w: 700 });
         rect(g, -3000, -40, 6000, 40, '#6b4a2b'); floorTiles(g, 0, 1800, '#b9b4c4', '#aaa4b6', 120);
         flowerStand(g, -1150, 0, 1.1); flowerStand(g, 1150, 0, 1.1, 'PAKIKIRAMAY'); candleStand(g, -720, 0); candleStand(g, 720, 0);
         coffin(g, 0, -60, 1.35);

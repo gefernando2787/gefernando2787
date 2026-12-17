@@ -1,8 +1,8 @@
-# Magkaibigan 🤝 (Storyboard, ≈3:00)
+# Magkaibigan 🤝 (Storyboard, ≈4:00)
 
 **Format:** 9:16 · 1080×1920 · 30 fps · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong style ng mga naunang video. Sinusunod ang `reference/STYLE_BIBLE.md`.
-**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/magkaibigan_narration.txt` (si BEN ang narrator, first person) · mga 370 na salita ≈ 3:00
+**Narration (may emotion tags para sa ElevenLabs v3):** `storyboards/magkaibigan_narration.txt` (si BEN ang narrator, first person) · mga 500 na salita ≈ 4:00
 **Images:** `storyboards/images_magkaibigan/page1.jpg` – `page2.jpg`; isa-isang frame sa `images_magkaibigan/2d/out/<shot>.png`
 **Hook:** "Tuwing Ramadan, hinihintay ko siyang kumain. Tuwing Pasko, siya naman ang naghihintay sa akin."
 **Curiosity:** Sino ang hinihintay ni Ben sa pintuan ng simbahan, at bakit siyam na taon silang hindi nagkita? Sinasagot sa 3a–4d.
@@ -35,14 +35,15 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | **Phone inserts** | Messenger at community group (**walang brand logo**) |
 
 ## 🎞️ 2D animation notes
-- **Plant at payoff:** pandesal sa bangko (2b) → dalawang pandesal habang naghihintay (3c) → nag-aabutan ng pandesal bilang adults (6a); hiwalay na plato ni Mama (2c) → mesang "Halal" sa reception (5c); dodol ni Inay (2d) → kahon ng dodol at sulat (5a, 5d).
+- **Mga dagdag na eksena (4 na minuto):** burol ni Papa (2f), Ramadan sa opisina (3f), video call (4e), singsing (5e), toast (5f).
+- **Plant at payoff:** pandesal sa bangko (2b) → dalawang pandesal habang naghihintay (3c) → nag-aabutan ng pandesal bilang adults (6a); hiwalay na plato ni Mama (2c) → mesang "Halal" sa reception (5c); hindi kumakain si Ben sa harap ni Nico (2b) → hindi pa rin kumakain sa harap ng iba tuwing Ramadan (3f); dodol ni Inay (2d) → kahon ng dodol at sulat (5a, 5d).
 - **Respeto sa kultura:** walang stereotype. Ang paglikas noong 2017 ay ipinapakita lang sa mensahe at sa paglalakad na may bag, **walang karahasan**. Kathang-isip ang mga character.
 - **Walang captions**: ang tanging text ay ang pisara, karatula, phone screens at sulat ni Inay.
 
 ---
 
 
-## SEQUENCE 1 · HOOK · ANG BEST MAN (0:00–0:15)
+## SEQUENCE 1 · HOOK · ANG BEST MAN (0:00–0:16)
 
 ### 1a · 0:00.0–0:08.0 (F1–F240)
 
@@ -63,7 +64,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | F1 | 0:00.0 | Simula |
 | F121 | 0:04.0 | Gitna |
 
-### 1b · 0:08.0–0:15.0 (F241–F450)
+### 1b · 0:08.0–0:16.0 (F241–F480)
 
 ![1b](images_magkaibigan/2d/out/1b.png)
 
@@ -80,12 +81,12 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
 | F241 | 0:08.0 | Simula |
-| F346 | 0:11.5 | Gitna |
+| F361 | 0:12.0 | Gitna |
 
 
-## SEQUENCE 2 · ILIGAN, 2003 (0:15–1:02)
+## SEQUENCE 2 · ILIGAN, 2003–2014 (0:16–1:14)
 
-### 2a · 0:15.0–0:25.0 (F451–F750)
+### 2a · 0:16.0–0:26.0 (F481–F780)
 
 ![2a](images_magkaibigan/2d/out/2a.png)
 
@@ -101,10 +102,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F451 | 0:15.0 | Simula |
-| F601 | 0:20.0 | Gitna |
+| F481 | 0:16.0 | Simula |
+| F631 | 0:21.0 | Gitna |
 
-### 2b · 0:25.0–0:36.0 (F751–F1080)
+### 2b · 0:26.0–0:36.0 (F781–F1080)
 
 ![2b](images_magkaibigan/2d/out/2b.png)
 
@@ -120,8 +121,8 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F751 | 0:25.0 | Simula |
-| F916 | 0:30.5 | Gitna |
+| F781 | 0:26.0 | Simula |
+| F931 | 0:31.0 | Gitna |
 
 ### 2c · 0:36.0–0:46.0 (F1081–F1380)
 
@@ -142,7 +143,7 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | F1081 | 0:36.0 | Simula |
 | F1231 | 0:41.0 | Gitna |
 
-### 2d · 0:46.0–0:55.0 (F1381–F1650)
+### 2d · 0:46.0–0:56.0 (F1381–F1680)
 
 ![2d](images_magkaibigan/2d/out/2d.png)
 
@@ -159,9 +160,9 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
 | F1381 | 0:46.0 | Simula |
-| F1516 | 0:50.5 | Gitna |
+| F1531 | 0:51.0 | Gitna |
 
-### 2e · 0:55.0–1:02.0 (F1651–F1860)
+### 2e · 0:56.0–1:04.0 (F1681–F1920)
 
 ![2e](images_magkaibigan/2d/out/2e.png)
 
@@ -177,13 +178,32 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F1651 | 0:55.0 | Simula |
-| F1756 | 0:58.5 | Gitna |
+| F1681 | 0:56.0 | Simula |
+| F1801 | 1:00.0 | Gitna |
+
+### 2f · 1:04.0–1:14.0 (F1921–F2220)
+
+![2f](images_magkaibigan/2d/out/2f.png)
+
+- **Shot:** MS · Ang burol ni Papa, 2014
+- 🎥 **Slow push-in**
+- 💡 Malamig na ilaw ng burol
+- 🎬 Nakaupo si Ben (itim na damit, may ribbon) sa tabi ng kabaong. Katabi niya si Nico, tahimik, nakahawak sa balikat niya.
+- 🧰 Burol, bangko
+- ✨ —
+- 🎙️ BEN: "Nang mamatay si Papa noong 2014, tatlong gabi siyang hindi umuwi. Nakaupo lang siya sa tabi ko sa burol. Hindi siya nagsasalita. Hindi na kailangan."
+- 🔊 Tahimik na piano
+- ➡️ **Dip to black**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F1921 | 1:04.0 | Simula |
+| F2071 | 1:09.0 | Gitna |
 
 
-## SEQUENCE 3 · MAYO 2017 (1:02–1:34)
+## SEQUENCE 3 · MAYO 2017 (1:14–2:00)
 
-### 3a · 1:02.0–1:10.0 (F1861–F2100)
+### 3a · 1:14.0–1:23.0 (F2221–F2490)
 
 ![3a](images_magkaibigan/2d/out/3a.png)
 
@@ -199,10 +219,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F1861 | 1:02.0 | Simula |
-| F1981 | 1:06.0 | Gitna |
+| F2221 | 1:14.0 | Simula |
+| F2356 | 1:18.5 | Gitna |
 
-### 3b · 1:10.0–1:16.0 (F2101–F2280)
+### 3b · 1:23.0–1:30.0 (F2491–F2700)
 
 ![3b](images_magkaibigan/2d/out/3b.png)
 
@@ -218,10 +238,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2101 | 1:10.0 | Simula |
-| F2191 | 1:13.0 | Gitna |
+| F2491 | 1:23.0 | Simula |
+| F2596 | 1:26.5 | Gitna |
 
-### 3c · 1:16.0–1:23.0 (F2281–F2490)
+### 3c · 1:30.0–1:38.0 (F2701–F2940)
 
 ![3c](images_magkaibigan/2d/out/3c.png)
 
@@ -237,10 +257,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2281 | 1:16.0 | Simula |
-| F2386 | 1:19.5 | Gitna |
+| F2701 | 1:30.0 | Simula |
+| F2821 | 1:34.0 | Gitna |
 
-### 3d · 1:23.0–1:28.0 (F2491–F2640)
+### 3d · 1:38.0–1:44.0 (F2941–F3120)
 
 ![3d](images_magkaibigan/2d/out/3d.png)
 
@@ -256,10 +276,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2491 | 1:23.0 | Simula |
-| F2566 | 1:25.5 | Gitna |
+| F2941 | 1:38.0 | Simula |
+| F3031 | 1:41.0 | Gitna |
 
-### 3e · 1:28.0–1:34.0 (F2641–F2820)
+### 3e · 1:44.0–1:51.0 (F3121–F3330)
 
 ![3e](images_magkaibigan/2d/out/3e.png)
 
@@ -275,13 +295,32 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2641 | 1:28.0 | Simula |
-| F2731 | 1:31.0 | Gitna |
+| F3121 | 1:44.0 | Simula |
+| F3226 | 1:47.5 | Gitna |
+
+### 3f · 1:51.0–2:00.0 (F3331–F3600)
+
+![3f](images_magkaibigan/2d/out/3f.png)
+
+- **Shot:** WS · Tanghalian sa opisina, Ramadan
+- 🎥 **Slow pan**
+- 💡 Maliwanag na opisina
+- 🎬 Kumakain ang mga katrabaho; si Ben, nakangiti pero hindi kumakain, nakahawak sa dibdib. Tinutukso siya ng isa.
+- 🧰 Opisina
+- ✨ —
+- 🎙️ BEN: "Tuwing Ramadan, hindi pa rin ako kumakain ng tanghalian sa harap ng kahit sino. Tinatawanan ako ng mga katrabaho ko. Pero ugali na ’yon. Para sa kanya."
+- 🔊 Office chatter, piano
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F3331 | 1:51.0 | Simula |
+| F3466 | 1:55.5 | Gitna |
 
 
-## SEQUENCE 4 · ANG HANAP (1:34–2:05)
+## SEQUENCE 4 · ANG HANAP (2:00–2:44)
 
-### 4a · 1:34.0–1:42.0 (F2821–F3060)
+### 4a · 2:00.0–2:09.0 (F3601–F3870)
 
 ![4a](images_magkaibigan/2d/out/4a.png)
 
@@ -297,10 +336,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F2821 | 1:34.0 | Simula |
-| F2941 | 1:38.0 | Gitna |
+| F3601 | 2:00.0 | Simula |
+| F3736 | 2:04.5 | Gitna |
 
-### 4b · 1:42.0–1:46.0 (F3061–F3180)
+### 4b · 2:09.0–2:14.0 (F3871–F4020)
 
 ![4b](images_magkaibigan/2d/out/4b.png)
 
@@ -316,10 +355,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3061 | 1:42.0 | Simula |
-| F3121 | 1:44.0 | Gitna |
+| F3871 | 2:09.0 | Simula |
+| F3946 | 2:11.5 | Gitna |
 
-### 4c · 1:46.0–1:56.0 (F3181–F3480)
+### 4c · 2:14.0–2:24.0 (F4021–F4320)
 
 ![4c](images_magkaibigan/2d/out/4c.png)
 
@@ -335,10 +374,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3181 | 1:46.0 | Simula |
-| F3331 | 1:51.0 | Gitna |
+| F4021 | 2:14.0 | Simula |
+| F4171 | 2:19.0 | Gitna |
 
-### 4d · 1:56.0–2:05.0 (F3481–F3750)
+### 4d · 2:24.0–2:34.0 (F4321–F4620)
 
 ![4d](images_magkaibigan/2d/out/4d.png)
 
@@ -354,13 +393,32 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3481 | 1:56.0 | Simula |
-| F3616 | 2:00.5 | Gitna |
+| F4321 | 2:24.0 | Simula |
+| F4471 | 2:29.0 | Gitna |
+
+### 4e · 2:34.0–2:44.0 (F4621–F4920)
+
+![4e](images_magkaibigan/2d/out/4e.png)
+
+- **Shot:** Insert · Video call
+- 🎥 **Static**, bahagyang zoom
+- 💡 Mainit na bokeh
+- 🎬 Video call: si Nico (may bigote na) sa malaking screen, si Ben sa maliit. Parehong tumatawa habang umiiyak.
+- 🧰 Phone
+- ✨ —
+- 🎙️ BEN: "Kinagabihan, nag-video call kami. Pareho kaming umiiyak. Pareho na kaming may bigote. Sabi niya, ‘Pre, tumaba ka.’ Sabi ko, ‘Ikaw rin.’ Tatlong oras kaming nag-usap…"
+- 🔊 Call chime, tawanan
+- ➡️ **Dip to white**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F4621 | 2:34.0 | Simula |
+| F4771 | 2:39.0 | Gitna |
 
 
-## SEQUENCE 5 · ANG KASAL (2:05–2:38)
+## SEQUENCE 5 · ANG KASAL (2:44–3:38)
 
-### 5a · 2:05.0–2:13.0 (F3751–F3990)
+### 5a · 2:44.0–2:53.0 (F4921–F5190)
 
 ![5a](images_magkaibigan/2d/out/5a.png)
 
@@ -376,10 +434,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3751 | 2:05.0 | Simula |
-| F3871 | 2:09.0 | Gitna |
+| F4921 | 2:44.0 | Simula |
+| F5056 | 2:48.5 | Gitna |
 
-### 5b · 2:13.0–2:20.0 (F3991–F4200)
+### 5b · 2:53.0–3:00.0 (F5191–F5400)
 
 ![5b](images_magkaibigan/2d/out/5b.png)
 
@@ -395,10 +453,29 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F3991 | 2:13.0 | Simula |
-| F4096 | 2:16.5 | Gitna |
+| F5191 | 2:53.0 | Simula |
+| F5296 | 2:56.5 | Gitna |
 
-### 5c · 2:20.0–2:29.0 (F4201–F4470)
+### 5e · 3:00.0–3:09.0 (F5401–F5670)
+
+![5e](images_magkaibigan/2d/out/5e.png)
+
+- **Shot:** MS · Ang singsing
+- 🎥 **Push-in** sa kamay ni Nico
+- 💡 Mainit na ilaw ng altar
+- 🎬 Iniaabot ni Nico ang ring box, nanginginig ang kamay, kinakabahan. Natatawa sina Ben at Ana.
+- 🧰 Ring box
+- ✨ —
+- 🎙️ BEN: "Sa harap ng altar, siya ang nag-abot ng singsing. Nanginginig ang kamay niya… mas kinakabahan pa siya kaysa sa akin."
+- 🔊 Mahinang tawanan sa simbahan
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5401 | 3:00.0 | Simula |
+| F5536 | 3:04.5 | Gitna |
+
+### 5c · 3:09.0–3:19.0 (F5671–F5970)
 
 ![5c](images_magkaibigan/2d/out/5c.png)
 
@@ -414,10 +491,29 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4201 | 2:20.0 | Simula |
-| F4336 | 2:24.5 | Gitna |
+| F5671 | 3:09.0 | Simula |
+| F5821 | 3:14.0 | Gitna |
 
-### 5d · 2:29.0–2:38.0 (F4471–F4740)
+### 5f · 3:19.0–3:29.0 (F5971–F6270)
+
+![5f](images_magkaibigan/2d/out/5f.png)
+
+- **Shot:** WS · Ang toast
+- 🎥 **Slow push-in**
+- 💡 Masaya, may confetti
+- 🎬 Nakatayo si Nico, nakataas ang baso ng juice. Tawa nang tawa si Ben; si Ana, namumula at nakatakip ang bibig.
+- 🧰 Reception, confetti
+- ✨ —
+- 🎙️ NICO (sa VO ni Ben): "Noong bata kami, hinihintay ni Ben na makakain ako. Ngayon, ako naman ang maghihintay… sa magiging inaanak ko." / BEN: "Nagtawanan ang lahat. Si Ana, namula."
+- 🔊 Tawanan, palakpakan
+- ➡️ **Cut**
+
+| Frame | Oras | Larawan / Aksyon |
+|---|---|---|
+| F5971 | 3:19.0 | Simula |
+| F6121 | 3:24.0 | Gitna |
+
+### 5d · 3:29.0–3:38.0 (F6271–F6540)
 
 ![5d](images_magkaibigan/2d/out/5d.png)
 
@@ -433,13 +529,13 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4471 | 2:29.0 | Simula |
-| F4606 | 2:33.5 | Gitna |
+| F6271 | 3:29.0 | Simula |
+| F6406 | 3:33.5 | Gitna |
 
 
-## SEQUENCE 6 · ANG ARAL (2:38–3:00)
+## SEQUENCE 6 · ANG ARAL (3:38–4:00)
 
-### 6a · 2:38.0–2:50.0 (F4741–F5100)
+### 6a · 3:38.0–3:50.0 (F6541–F6900)
 
 ![6a](images_magkaibigan/2d/out/6a.png)
 
@@ -455,10 +551,10 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F4741 | 2:38.0 | Simula |
-| F4921 | 2:44.0 | Gitna |
+| F6541 | 3:38.0 | Simula |
+| F6721 | 3:44.0 | Gitna |
 
-### 6b · 2:50.0–3:00.0 (F5101–F5400)
+### 6b · 3:50.0–4:00.0 (F6901–F7200)
 
 ![6b](images_magkaibigan/2d/out/6b.png)
 
@@ -474,8 +570,8 @@ Legend: 🎥 camera · 💡 ilaw · 🎬 aksyon at ekspresyon · 🧰 props at s
 
 | Frame | Oras | Larawan / Aksyon |
 |---|---|---|
-| F5101 | 2:50.0 | Simula |
-| F5251 | 2:55.0 | Gitna |
+| F6901 | 3:50.0 | Simula |
+| F7051 | 3:55.0 | Gitna |
 
 
 ---
