@@ -47,8 +47,11 @@ const POSTS = {
     g.save(); g.translate(540, 470); for (let i = 0; i < 24; i++) { g.rotate(Math.PI / 12); if (i % 2) { g.beginPath(); g.moveTo(0, 0); g.lineTo(1400, -150); g.lineTo(1400, 150); g.closePath(); g.fillStyle = 'rgba(255,255,255,.22)'; g.fill(); } } g.restore();
     const r = rng(21); for (let i = 0; i < 60; i++) { g.save(); const cx = r() * W, cy = 30 + r() * 800; if (cx > 110 && cx < 970 && cy > 120 && cy < 780) { g.restore(); continue; } g.translate(cx, cy); g.rotate(r() * 3); rect(g, -12, -6, 24, 12, ['#ffffff', BLUE, NAVY, '#f2c94c', '#e86a8a'][i % 5]); g.restore(); }
     g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
-    g.font = '400 150px Lilita'; g.fillStyle = NAVY; g.fillText('Maligayang', 540, 300);
-    g.font = '400 190px Lilita'; g.fillStyle = BLUE; g.lineWidth = 16; g.strokeStyle = NAVY; g.strokeText('Pagdating!', 540, 500); g.fillText('Pagdating!', 540, 500);
+    const WF = { lilita: ['400 150px Lilita', '400 190px Lilita', 'Maligayang', 'Pagdating!'], chewy: ['400 150px Chewy', '400 195px Chewy', 'Maligayang', 'Pagdating!'],
+      pacifico: ['400 120px Pacifico', '400 160px Pacifico', 'Maligayang', 'Pagdating!'], bangers: ['400 170px Bangers', '400 220px Bangers', 'MALIGAYANG', 'PAGDATING!'],
+      bebas: ['400 190px Bebas', '400 250px Bebas', 'MALIGAYANG', 'PAGDATING!'], fredoka: ['700 140px Fredoka', '700 175px Fredoka', 'Maligayang', 'Pagdating!'] }[FONT || 'lilita'];
+    g.font = WF[0]; g.fillStyle = NAVY; g.fillText(WF[2], 540, 300);
+    g.font = WF[1]; g.fillStyle = BLUE; g.lineWidth = 16; g.strokeStyle = NAVY; g.strokeText(WF[3], 540, 500); g.fillText(WF[3], 540, 500);
     g.font = '700 56px Fredoka'; g.fillStyle = NAVY; g.fillText('Welcome sa ating kuwentuhan 💙', 540, 620);
     g.font = '600 40px Fredoka'; g.fillStyle = '#3a5a80'; g.fillText('Kilig, hugot, pamilya at tropa. Upo ka muna. 🤗', 540, 690);
     const back = [['jessa', 120, 'happy'], ['migs', 340, 'happy'], ['carla', 560, 'happy'], ['jm', 780, 'smile'], ['ellaG', 990, 'happy']];
