@@ -23,6 +23,8 @@ export async function renderShot(g, sh) {
     if (set && set.fg) set.fg(g, cam, o);
     if (sh.extra) sh.extra(g, cam);
   });
+  // out-of-focus foreground layer (over-the-shoulder heads, door frames, plants): nearer than the scene, so it moves faster
+  if (sh.fore) { g.save(); g.filter = `blur(${sh.foreBlur ?? 9}px)`; g.translate(-(cam.x - (sh._cx ?? cam.x)) * .6, 0); sh.fore(g); g.restore(); } // screen space
   finish(g, { tint: sh.tint ?? set?.tint, warm: sh.warm, vignette: -1, grain: 0 });
   if (set && set.lights) set.lights(g, cam, o);
   if (sh.lights) withCam(g, cam, 1, () => sh.lights(g, cam));

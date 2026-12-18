@@ -4,7 +4,9 @@ import { W, H, INK, rng, rect, poly, ell, circ, line, curve, text, lingrad, radg
 
 export function withCam(g, cam, p, fn) {
   g.save(); const z = 1 + (cam.z - 1) * p; const Y0 = H / 2 - cam.y * cam.z;
-  g.setTransform(z, 0, 0, z, W / 2 - cam.x * p * z, Y0); fn(z); g.restore();
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  if (cam.r) { const k = 1 + Math.abs(cam.r) * 1.25; g.translate(W / 2, H / 2); g.rotate(cam.r); g.scale(k, k); g.translate(-W / 2, -H / 2); } // dutch tilt
+  g.transform(z, 0, 0, z, W / 2 - cam.x * p * z, Y0); fn(z); g.restore();
 }
 
 // ---------- shared pieces ----------
@@ -36,7 +38,7 @@ function photoFrame(g, x, y, w, h, draw, frame = '#6b4a2b', ribbon = false) { re
 function tatayPhoto(g, x, y, w, h, ex = 'smile') { g.fillStyle = lingrad(g, x, y, x, y + h, [[0, '#9cc0e8'], [1, '#4a6a9a']]); g.fillRect(x, y, w, h); drawChar(g, { who: 'tatay', x: x + w / 2, y: y + h * 1.55, s: h * 1.7, ex, shadow: false }); }
 function wallClock(g, x, y, r, hh = 11, mm = 0) { circ(g, x, y, r + 8, '#6b4a2b', INK, 5); circ(g, x, y, r, '#fbf7ef', INK, 3); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; circ(g, x + Math.cos(a) * r * .82, y + Math.sin(a) * r * .82, r * .05, INK); } const ah = (hh % 12 + mm / 60) / 12 * Math.PI * 2 - Math.PI / 2, am = mm / 60 * Math.PI * 2 - Math.PI / 2; line(g, x, y, x + Math.cos(ah) * r * .5, y + Math.sin(ah) * r * .5, INK, r * .09); line(g, x, y, x + Math.cos(am) * r * .75, y + Math.sin(am) * r * .75, INK, r * .06); circ(g, x, y, r * .07, '#c0392b'); }
 function calendar(g, x, y, month, marks = [], markTxt) { rect(g, x, y, 170, 230, '#fff', INK, 4); rect(g, x, y, 170, 60, '#c0392b', INK, 4); text(g, month, x + 85, y + 30, 24, '#fff', { w: 900 }); for (let i = 0; i < 30; i++) { const cx = x + 18 + (i % 7) * 22, cy = y + 80 + Math.floor(i / 7) * 30; rect(g, cx, cy, 14, 14, '#bbb'); if (marks.includes(i)) { if (markTxt) text(g, markTxt, cx + 7, cy + 7, 10, '#c0392b', { w: 900 }); else { line(g, cx - 2, cy - 2, cx + 16, cy + 16, '#c0392b', 3); line(g, cx + 16, cy - 2, cx - 2, cy + 16, '#c0392b', 3); } } } }
-function monobloc(g, x, y, s = 1, col = '#f2f2ee', back = false) { g.save(); g.translate(x, y); g.scale(s, s); line(g, -50, 0, -56, -110, INK, 7); line(g, 50, 0, 56, -110, INK, 7); line(g, -50, 0, -50, -110, col, 4); line(g, 50, 0, 50, -110, col, 4); rect(g, -66, -130, 132, 26, col, INK, 4, 8); rect(g, -60, -300, 120, 170, col, INK, 4, 22); for (let i = 0; i < 3; i++) rect(g, -40, -270 + i * 40, 80, 14, 'rgba(0,0,0,.12)', null, 0, 6); g.restore(); }
+export function monobloc(g, x, y, s = 1, col = '#f2f2ee', back = false) { g.save(); g.translate(x, y); g.scale(s, s); line(g, -50, 0, -56, -110, INK, 7); line(g, 50, 0, 56, -110, INK, 7); line(g, -50, 0, -50, -110, col, 4); line(g, 50, 0, 50, -110, col, 4); rect(g, -66, -130, 132, 26, col, INK, 4, 8); rect(g, -60, -300, 120, 170, col, INK, 4, 22); for (let i = 0; i < 3; i++) rect(g, -40, -270 + i * 40, 80, 14, 'rgba(0,0,0,.12)', null, 0, 6); g.restore(); }
 function cardTable(g, x, y, w = 360, cups = 3, cards = true) { rect(g, x - w / 2, y - 150, w, 24, '#8a5a2b', INK, 4); line(g, x - w / 2 + 20, y - 126, x - w / 2 + 26, y, INK, 8); line(g, x + w / 2 - 20, y - 126, x + w / 2 - 26, y, INK, 8); rect(g, x - w / 2 - 10, y - 160, w + 20, 16, '#e9e2d0', INK, 3); if (cards) for (let i = 0; i < 5; i++) { g.save(); g.translate(x - 60 + i * 22, y - 165); g.rotate((i - 2) * .15); rect(g, -12, -34, 24, 34, '#fff', INK, 2, 3); circ(g, 0, -17, 5, i % 2 ? '#c0392b' : INK); g.restore(); } for (let i = 0; i < cups; i++) { const cx = x + w * .2 + i * 36; rect(g, cx - 12, y - 196, 24, 30, '#fbfbf7', INK, 3, 3); } rect(g, x - w * .42, y - 230, 44, 70, '#c0392b', INK, 3, 8); rect(g, x - w * .42 + 10, y - 246, 24, 18, '#eee', INK, 3, 4); ell(g, x - w * .1, y - 166, 50, 12, '#e8d6a8', INK, 3); for (let i = 0; i < 5; i++) rect(g, x - w * .1 - 30 + i * 12, y - 182, 18, 14, '#d9b26a', INK, 2, 2); }
 function flowerStand(g, x, y, s = 1, ribbonTxt = 'PAKIKIRAMAY') { g.save(); g.translate(x, y); g.scale(s, s); line(g, -40, 0, 0, -300, '#5a4a3a', 8); line(g, 40, 0, 0, -300, '#5a4a3a', 8); line(g, 0, 0, 0, -300, '#5a4a3a', 8); circ(g, 0, -420, 130, '#3f6f3a', INK, 5); const r = rng(Math.floor(x)); for (let i = 0; i < 26; i++) { const a = i / 26 * Math.PI * 2; circ(g, Math.cos(a) * 105, -420 + Math.sin(a) * 105, 26, ['#fbfbf7', '#f6f0dc', '#ffffff', '#f2e6f2'][i % 4], INK, 2.5); } circ(g, 0, -420, 60, '#fbfbf7', INK, 3); poly(g, [[-30, -330], [30, -330], [50, -160], [20, -170], [0, -140], [-20, -170], [-50, -160]], '#fbfbf7', INK, 3); text(g, ribbonTxt, 0, -260, 13, '#7a6a3a', { w: 800, rot: Math.PI / 2 }); g.restore(); }
 function candleStand(g, x, y, h = 520) { line(g, x - 40, y, x, y - 40, INK, 8); line(g, x + 40, y, x, y - 40, INK, 8); rect(g, x - 9, y - h, 18, h - 30, '#c9a033', INK, 4); ell(g, x, y - h, 40, 10, '#c9a033', INK, 4); rect(g, x - 16, y - h - 110, 32, 110, '#fbf7ef', INK, 4, 4); ell(g, x, y - h - 135, 13, 26, '#ffb347', INK, 2); ell(g, x, y - h - 128, 6, 12, '#fff6c0'); }
@@ -638,6 +640,7 @@ export const SETS = {
         if (o.photo !== false) photoFrame(g, 120, -1450, 280, 220, (x, y, w, h) => { g.fillStyle = '#f2d6a0'; g.fillRect(x, y, w, h); drawChar(g, { who: 'mark', x: x + w * .35, y: y + h * 1.4, s: h * 1.5, ex: 'happy', shadow: false }); drawChar(g, { who: 'ellaG', x: x + w * .7, y: y + h * 1.4, s: h * 1.4, ex: 'happy', shadow: false }); }, '#fbfbf7');
         else { rect(g, 110, -1460, 300, 240, 'rgba(0,0,0,.08)'); circ(g, 260, -1470, 7, INK); }
         wallClock(g, 650, -1500, 75, o.hh ?? 9, o.mm ?? 42);
+        g.restore();
         // desk + laptop
         rect(g, 200, -470, 900, 40, '#6b4a2b', INK, 5); line(g, 240, -430, 240, 0, INK, 10); line(g, 1060, -430, 1060, 0, INK, 10);
         rect(g, 420, -700, 360, 230, '#2b2b30', INK, 5, 8); rect(g, 440, -680, 320, 190, o.laptop || '#4a6fa5'); rect(g, 380, -490, 440, 22, '#3a3a40', INK, 4, 6);
@@ -944,3 +947,285 @@ export const SETS = {
     lights(g, cam) { withCam(g, cam, .5, () => { for (let i = -4; i <= 4; i++) glow(g, i * 600, -1850, 420, '#fff8e0', .3); }); },
   },
 };
+
+// ===================== SI MAMA AT ANG TIKTOK: detailed sets =====================
+const SKIN = ['#f3c9a5', '#e8b48c', '#d9a077', '#c98f63'];
+function tileWall(g, x0, y0, x1, y1, sz, c1, c2) { rect(g, x0, y0, x1 - x0, y1 - y0, c1); for (let y = y0; y < y1; y += sz) for (let x = x0; x < x1; x += sz) { if (((x - x0) / sz + (y - y0) / sz) % 2 === 0) rect(g, x, y, sz, sz, c2); } for (let y = y0; y <= y1; y += sz) line(g, x0, y, x1, y, 'rgba(0,0,0,.12)', 2); for (let x = x0; x <= x1; x += sz) line(g, x, y0, x, y1, 'rgba(0,0,0,.12)', 2); rect(g, x0, y0, x1 - x0, y1 - y0, null, INK, 4); }
+function jalousie(g, x, y, w, h, outside, frame = '#e8e2d4') { rect(g, x - 14, y - 14, w + 28, h + 28, frame, INK, 5); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); outside(); for (let yy = y + 20; yy < y + h; yy += 46) { g.save(); g.globalAlpha = .28; rect(g, x, yy, w, 26, '#dff0ff'); g.restore(); line(g, x, yy + 26, x + w, yy + 26, 'rgba(255,255,255,.5)', 3); } g.restore(); rect(g, x, y, w, h, null, INK, 4); line(g, x + w / 2, y, x + w / 2, y + h, frame, 10); }
+function curtains(g, x, y, w, h, col, dots = '#fff') { for (const side of [0, 1]) { const cx = side ? x + w - w * .22 : x; g.save(); g.beginPath(); g.moveTo(cx, y); g.lineTo(cx + w * .22, y); g.quadraticCurveTo(cx + w * (side ? .02 : .2), y + h * .6, cx + w * (side ? .16 : .06), y + h); g.lineTo(cx + (side ? w * .22 : 0), y + h); g.closePath(); fillStroke(g, col, INK, 4); g.clip(); const r = rng(7 + side); for (let i = 0; i < 26; i++) circ(g, cx + r() * w * .22, y + r() * h, 7, dots); for (let k = 1; k < 4; k++) line(g, cx + k * w * .055, y, cx + k * w * .05, y + h, 'rgba(0,0,0,.12)', 4); g.restore(); } rect(g, x - 30, y - 16, w + 60, 16, '#8a6a4a', INK, 3, 6); }
+function potPlant(g, x, y, s = 1, can = false) { g.save(); g.translate(x, y); g.scale(s, s); for (let i = 0; i < 7; i++) { const a = -Math.PI / 2 + (i - 3) * .38; g.save(); g.rotate(a + Math.PI / 2); ell(g, 0, -120, 34, 70, i % 2 ? '#3f8a4a' : '#4f9f58', INK, 3); g.restore(); } if (can) { rect(g, -60, -10, 120, 110, '#c9ced6', INK, 4, 6); rect(g, -60, 20, 120, 40, '#e8574a'); text(g, 'PINTURA', 0, 40, 18, '#fff', { w: 900 }); } else poly(g, [[-62, -10], [62, -10], [46, 100], [-46, 100]], '#c0603f', INK, 4); g.restore(); }
+function bottle(g, x, y, col, lab, h = 150) { rect(g, x - 22, y - h, 44, h, col, INK, 3, 10); rect(g, x - 9, y - h - 34, 18, 36, col, INK, 3, 3); rect(g, x - 11, y - h - 44, 22, 14, '#e8574a', INK, 2, 3); rect(g, x - 22, y - h * .62, 44, h * .32, '#fbf7ef', INK, 2); text(g, lab, x, y - h * .46, 13, '#333', { w: 900 }); }
+function standFan(g, x, y, s = 1) { g.save(); g.translate(x, y); g.scale(s, s); ell(g, 0, 0, 110, 26, '#e8e8ee', INK, 4); rect(g, -12, -620, 24, 620, '#e8e8ee', INK, 4); circ(g, 0, -760, 165, 'rgba(220,235,250,.55)', INK, 5); for (let i = 0; i < 3; i++) { g.save(); g.translate(0, -760); g.rotate(i * 2.1 + .3); ell(g, 0, -80, 44, 78, '#7fb0e0', INK, 3); g.restore(); } circ(g, 0, -760, 30, '#4a90d9', INK, 4); for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; line(g, Math.cos(a) * 30, -760 + Math.sin(a) * 30, Math.cos(a) * 160, -760 + Math.sin(a) * 160, 'rgba(0,0,0,.25)', 2); } g.restore(); }
+function fairy(g, x0, x1, y, sag = 90, n = 18, lit = true) { const pts = []; for (let i = 0; i <= n; i++) { const t = i / n, x = x0 + (x1 - x0) * t, yy = y + Math.sin(t * Math.PI * 3) * sag * .5 + sag * .5; pts.push([x, yy]); } curve(g, pts, '#3a3a3a', 3); pts.forEach(([x, yy], i) => { ell(g, x, yy + 16, 9, 14, ['#ffe6a0', '#ffd0e0', '#d0f0ff'][i % 3], INK, 2); if (lit) glow(g, x, yy + 16, 60, '#ffd27a', .35); }); }
+function polaroid(g, x, y, rot, bg, who, ex = 'smile') { g.save(); g.translate(x, y); g.rotate(rot); rect(g, -70, -84, 140, 168, '#fbfbf7', INK, 3); g.save(); g.beginPath(); g.rect(-58, -72, 116, 116); g.clip(); g.fillStyle = bg; g.fillRect(-58, -72, 116, 116); if (who) drawChar(g, { who, x: 0, y: 150, s: 230, ex, shadow: false }); g.restore(); rect(g, -20, -96, 40, 20, 'rgba(255,240,180,.75)'); g.restore(); }
+function famPhoto(g, x, y, w, h, frame = '#6b4a2b') { photoFrame(g, x, y, w, h, (px, py, pw, ph) => { g.fillStyle = lingrad(g, px, py, px, py + ph, [[0, '#a8d0f0'], [1, '#f4e0b8']]); g.fillRect(px, py, pw, ph); const s = ph * 1.55; drawChar(g, { who: 'papaJ', x: px + pw * .2, y: py + ph * 1.42, s, ex: 'smile', shadow: false }); drawChar(g, { who: 'mamaJ', x: px + pw * .45, y: py + ph * 1.42, s, ex: 'happy', shadow: false }); drawChar(g, { who: 'jasmine', x: px + pw * .7, y: py + ph * 1.46, s: s * .95, ex: 'smile', shadow: false }); drawChar(g, { who: 'kiko', x: px + pw * .9, y: py + ph * 1.2, s: s * .62, ex: 'happy', shadow: false }); }, frame); }
+function bulb(g, x, y, top = -2600, on = true) { line(g, x, top, x, y - 40, '#2b2b2b', 4); rect(g, x - 16, y - 44, 32, 30, '#8a8a8a', INK, 3); ell(g, x, y, 34, 40, on ? '#fff6c8' : '#d8d8d0', INK, 3); }
+function people(g, seed, n, x0, x1, y, s, opts = {}) { const r = rng(seed); for (let i = 0; i < n; i++) { const x = x0 + (x1 - x0) * (i + r() * .6) / n, ss = s * (.8 + r() * .35), yy = y + r() * 40; const col = opts.cols ? opts.cols[i % opts.cols.length] : ['#c0392b', '#2f6fd6', '#f2c94c', '#5fae6e', '#9a8fd0', '#e8742c', '#4a4a52', '#e86a8a'][Math.floor(r() * 8)];
+  rect(g, x - ss * .2, yy - ss * .62, ss * .4, ss * .62, col, INK, 3, ss * .16); circ(g, x, yy - ss * .78, ss * .17, SKIN[i % 4], INK, 3); g.beginPath(); g.arc(x, yy - ss * .8, ss * .175, Math.PI, 0); g.closePath(); fillStroke(g, '#1e1a1a', INK, 2);
+  if (opts.box && r() < .5) { rect(g, x + ss * .1, yy - ss * .36, ss * .44, ss * .34, '#c9a27a', INK, 3); line(g, x + ss * .1, yy - ss * .2, x + ss * .54, yy - ss * .2, '#2f6fd6', 4); }
+  if (opts.sign && r() < .35) { rect(g, x - ss * .3, yy - ss * 1.25, ss * .6, ss * .26, '#fbfbf7', INK, 3); text(g, opts.sign[i % opts.sign.length], x, yy - ss * 1.12, ss * .07, '#c0392b', { w: 900 }); line(g, x, yy - ss * .99, x, yy - ss * .6, INK, 3); } } }
+function balikbayan(g, x, y, w, h, label, open = false) { rect(g, x - w / 2, y - h, w, h, '#c9a27a', INK, 5, 4); for (const t of [.25, .75]) line(g, x - w / 2 + w * t, y - h, x - w / 2 + w * t, y, '#2f6fd6', 7); line(g, x - w / 2, y - h * .5, x + w / 2, y - h * .5, '#2f6fd6', 7); text(g, label, x, y - h * .28, Math.min(30, w * .09), '#2a2a2a', { w: 900, font: 'Comic Sans MS, cursive' }); if (open) { poly(g, [[x - w / 2, y - h], [x - w / 2 - 40, y - h - 90], [x, y - h - 60], [x, y - h]], '#b88f66', INK, 4); poly(g, [[x + w / 2, y - h], [x + w / 2 + 40, y - h - 90], [x, y - h - 60], [x, y - h]], '#b88f66', INK, 4); rect(g, x - w * .35, y - h - 50, 90, 60, '#e8574a', INK, 3, 4); rect(g, x - w * .05, y - h - 70, 70, 80, '#f2c94c', INK, 3, 4); rect(g, x + w * .2, y - h - 40, 60, 50, '#5fae6e', INK, 3, 4); } }
+function trolley(g, x, y, s = 1, label = 'MAMA WENG') { g.save(); g.translate(x, y); g.scale(s, s); line(g, -200, -40, 200, -40, '#9aa0a8', 10); line(g, 200, -40, 240, -520, '#9aa0a8', 10); line(g, 210, -520, 290, -520, '#555', 16); circ(g, -160, 0, 28, '#2b2b2b', INK, 3); circ(g, 160, 0, 28, '#2b2b2b', INK, 3); balikbayan(g, -10, -50, 360, 220, label); balikbayan(g, -20, -270, 300, 180, 'RIYADH ✈'); rect(g, -170, -500, 200, 230, '#2f4f7a', INK, 5, 20); g.restore(); }
+function railing(g, x0, x1, y, h = 260) { line(g, x0, y - h, x1, y - h, '#c9ced6', 14); line(g, x0, y - h, x1, y - h, INK, 3); for (let x = x0; x <= x1; x += 300) { rect(g, x - 10, y - h, 20, h, '#b8bec8', INK, 3); ell(g, x, y, 34, 10, '#9aa0a8', INK, 3); } }
+function dish(g, x, y, r = 46, col = '#fbfbf7') { ell(g, x, y, r, r * .3, col, INK, 3); ell(g, x, y - 2, r * .6, r * .16, 'rgba(0,0,0,.06)'); }
+function apron(g, x, y) { circ(g, x, y, 10, INK); g.save(); g.translate(x, y); curve(g, [[-40, 20], [0, 0], [40, 20]], '#e8742c', 6); poly(g, [[-70, 30], [70, 30], [90, 330], [-90, 330]], '#f6a33c', INK, 5); for (let i = 0; i < 6; i++) circ(g, -50 + (i % 3) * 50, 100 + Math.floor(i / 3) * 110, 16, '#fbfbf7'); rect(g, -60, 200, 120, 80, '#e8742c', INK, 3, 8); g.restore(); }
+function ladleRail(g, x0, x1, y) { line(g, x0, y, x1, y, '#9aa0a8', 10); [['ladle', '#9aa0a8'], ['spat', '#2b2b2b'], ['ladle', '#c9a27a'], ['sieve', '#9aa0a8'], ['spat', '#9aa0a8']].forEach(([t, c], i) => { const x = x0 + 40 + i * (x1 - x0 - 80) / 4; line(g, x, y, x, y + 160, c, 8); if (t === 'ladle') ell(g, x, y + 180, 34, 24, c, INK, 3); else if (t === 'spat') rect(g, x - 28, y + 160, 56, 60, c, INK, 3, 6); else circ(g, x, y + 190, 36, 'rgba(200,200,210,.6)', INK, 3); }); }
+
+Object.assign(SETS, {
+  // Jasmine's family kitchen: tiled counter + stove + LPG, jalousie window with curtains, utensil rail, apron hook,
+  // ref covered in magnets and drawings, clock + calendar + family photo, beaded curtain to the sala, bare bulb,
+  // dining table with plastic floral cover. o: night, apron (hanging on the hook), table (default true), smoke, empty
+  kusinaJ: {
+    bg(g, cam, o) {
+      const night = !!o.night;
+      withCam(g, cam, .08, () => sky(g, night ? [[0, '#0a1230'], [1, '#22335a']] : [[0, '#9cd0f2'], [1, '#e6f4fb']], night ? 40 : 0, 3));
+      withCam(g, cam, .25, () => { rect(g, -1500, -1500, 900, 900, night ? '#3a3f55' : '#c9b48a', INK, 4); poly(g, [[-1550, -1500], [-550, -1500], [-650, -1650], [-1450, -1650]], night ? '#4a5068' : '#9aa0a8', INK, 4); if (night) rect(g, -1250, -1330, 160, 140, '#ffd98a', INK, 3); else rect(g, -1250, -1330, 160, 140, '#9fc3e0', INK, 3); });
+      withCam(g, cam, 1, () => {
+        g.beginPath(); g.rect(-3000, -3000, 6000, 3000); g.rect(-1080, -1460, 560, 400); g.fillStyle = '#f1e4c4'; g.fill('evenodd');
+        rect(g, -3000, -700, 6000, 660, '#e2d2ac'); line(g, -3000, -700, 3000, -700, '#b89a6a', 8); for (let x = -3000; x < 3000; x += 90) line(g, x, -690, x, -40, 'rgba(0,0,0,.05)', 3);
+        const r = rng(4); for (let i = 0; i < 10; i++) ell(g, -2000 + r() * 4000, -1900 + r() * 900, 60 + r() * 80, 30 + r() * 30, 'rgba(150,120,70,.07)');
+        // window + curtains + plant on sill
+        jalousie(g, -1080, -1460, 560, 400, () => { g.fillStyle = night ? '#16203e' : '#bfe2f6'; g.fillRect(-1080, -1460, 560, 400); if (night) { rect(g, -1040, -1300, 180, 240, '#2a3050'); rect(g, -1000, -1260, 60, 60, '#ffd98a'); } else { rect(g, -1080, -1220, 560, 160, '#b8a07a'); for (let x = -1080; x < -520; x += 40) line(g, x, -1220, x, -1060, 'rgba(0,0,0,.15)', 3); circ(g, -620, -1380, 60, '#4f9f58', INK, 3); } });
+        curtains(g, -1110, -1480, 620, 380, '#f4a6c4'); rect(g, -1110, -1060, 620, 24, '#e8e2d4', INK, 4); potPlant(g, -1000, -1140, .55); potPlant(g, -620, -1140, .5, true);
+        // backsplash tiles + counter + stove + LPG + rice cooker + dish rack + bottles
+        tileWall(g, -1300, -1010, -300, -470, 60, '#e8f1ef', '#cfe3df');
+        ladleRail(g, -1240, -760, -980);
+        rect(g, -1320, -480, 1040, 40, '#d8d0c0', INK, 5); rect(g, -1300, -440, 1000, 440, '#b5845a', INK, 5); for (const dx of [0, 250, 500, 750]) { rect(g, -1290 + dx, -420, 230, 400, '#c4956a', INK, 4, 6); circ(g, -1290 + dx + (dx % 500 ? 30 : 200), -230, 10, '#e8e2d4', INK, 2); }
+        rect(g, -1270, -260, 230, 240, '#2a2a2a', INK, 4); g.save(); g.translate(-1155, -20); rect(g, -70, -200, 140, 190, '#e8742c', INK, 4, 40); rect(g, -40, -230, 80, 30, '#9aa0a8', INK, 3); text(g, 'LPG', 0, -100, 30, '#fff', { w: 900 }); g.restore();
+        rect(g, -1260, -540, 420, 60, '#3a3a3a', INK, 4, 8); for (const bx of [-1160, -940]) ell(g, bx, -545, 70, 14, '#1a1a1a', INK, 3);
+        g.save(); g.translate(-1160, -560); rect(g, -90, -150, 180, 150, '#7a8088', INK, 4, 12); ell(g, 0, -150, 96, 18, '#8a9099', INK, 4); ell(g, 0, -166, 20, 10, '#2b2b2b', INK, 3); line(g, -90, -120, -120, -120, INK, 8); line(g, 90, -120, 120, -120, INK, 8); g.restore();
+        g.save(); g.translate(-940, -560); ell(g, 0, -20, 110, 34, '#2b2b2b', INK, 4); line(g, 100, -30, 220, -60, '#3a2a1a', 14); g.restore();
+        g.save(); g.translate(-690, -480); rect(g, -70, -150, 140, 150, '#fbfbf7', INK, 4, 30); ell(g, 0, -150, 66, 20, '#e8e8ee', INK, 4); rect(g, -40, -80, 80, 30, '#e86a8a', INK, 2, 6); g.restore();
+        g.save(); g.translate(-470, -480); rect(g, -100, -30, 200, 30, '#9aa0a8', INK, 3); for (let i = 0; i < 5; i++) ell(g, -70 + i * 34, -100, 16, 70, ['#fbfbf7', '#cfe3ff', '#fbfbf7', '#f6d0d0', '#fbfbf7'][i], INK, 3); for (let i = 0; i < 3; i++) rect(g, 40 + i * 20, -140, 18, 110, '#9aa0a8', INK, 2, 4); g.restore();
+        bottle(g, -380, -480, '#3a2414', 'TOYO', 120); bottle(g, -330, -480, '#e8e2c8', 'SUKA', 120);
+        // apron hook
+        if (o.apron) apron(g, -200, -1080); else circ(g, -200, -1080, 10, INK);
+        // clock, calendar, family photo, Sto. Niño shelf
+        wallClock(g, 40, -1200, 78, o.hh ?? 7, o.mm ?? 15);
+        calendar(g, 170, -1060, o.month || 'HUNYO', o.marks || [], '✕');
+        famPhoto(g, -120, -980, 230, 170);
+        rect(g, -130, -1470, 260, 22, '#8a5a2b', INK, 3); g.save(); g.translate(0, -1470); poly(g, [[-30, 0], [30, 0], [20, -120], [-20, -120]], '#c0392b', INK, 3); circ(g, 0, -140, 24, '#f3c9a5', INK, 3); poly(g, [[-26, -160], [26, -160], [0, -200]], '#f2c94c', INK, 3); g.restore(); circ(g, -90, -1500, 18, '#f6f0e0', INK, 2); circ(g, 90, -1500, 18, '#f6f0e0', INK, 2);
+        // ref
+        rect(g, 420, -1420, 420, 1420, '#eef1f4', INK, 6, 24); line(g, 420, -960, 840, -960, INK, 5); rect(g, 450, -1260, 18, 160, '#9aa0a8', INK, 3, 8); rect(g, 450, -900, 18, 220, '#9aa0a8', INK, 3, 8);
+        rect(g, 520, -1360, 160, 120, '#fff', INK, 3); g.save(); g.beginPath(); g.rect(520, -1360, 160, 120); g.clip(); for (let i = 0; i < 3; i++) curve(g, [[530, -1300 + i * 20], [580, -1340 + i * 20], [670, -1290 + i * 20]], ['#e8574a', '#2f6fd6', '#5fae6e'][i], 6); circ(g, 650, -1330, 22, '#f2c94c'); g.restore(); text(g, 'KIKO ❤', 600, -1220, 22, '#2f6fd6', { w: 900 });
+        polaroid(g, 760, -1270, .1, '#ffe0e8', 'jasmine'); polaroid(g, 560, -860, -.08, '#e0f0ff', 'mamaJ', 'happy');
+        for (const [mx, my, c] of [[720, -1110, '#e74c3c'], [520, -1180, '#f2c94c'], [760, -790, '#5fae6e'], [700, -880, '#4a90d9']]) circ(g, mx, my, 16, c, INK, 2);
+        rect(g, 640, -760, 150, 190, '#fbfbf7', INK, 3); text(g, 'LISTA', 715, -730, 22, '#c0392b', { w: 900 }); ['bigas', 'gatas', 'itlog', 'sardinas'].forEach((t, i) => text(g, '• ' + t, 660, -690 + i * 34, 20, '#333', { w: 600, align: 'left' }));
+        rect(g, 460, -1520, 160, 100, '#c0392b', INK, 4, 10); text(g, 'BISKWIT', 540, -1470, 22, '#f2c94c', { w: 900 }); rect(g, 650, -1500, 150, 80, '#5fae6e', INK, 3, 6);
+        // doorway + beaded curtain
+        rect(g, 900, -1500, 420, 1500, '#5a3a22', INK, 6); rect(g, 930, -1470, 360, 1470, night ? '#2a2438' : '#c9b48a'); for (let i = 0; i < 12; i++) { const bx = 945 + i * 30; for (let k = 0; k < 34; k++) circ(g, bx, -1450 + k * 40, 8, ['#e8574a', '#f2c94c', '#4a90d9', '#5fae6e'][(i + k) % 4], INK, 1); }
+        // switch + outlet + extension cord
+        rect(g, -260, -800, 60, 90, '#fbfbf7', INK, 3, 6); rect(g, -244, -770, 28, 30, '#ddd', INK, 2); rect(g, 330, -560, 60, 60, '#fbfbf7', INK, 3, 6); curve(g, [[360, -530], [380, -300], [300, -100], [340, -40]], '#fbfbf7', 8);
+        // floor (linoleum)
+        rect(g, -3000, -40, 6000, 40, '#7a5a3a'); floorTiles(g, 0, 1800, '#d6c6a4', '#c4ae86', 120);
+        bulb(g, 120, -1640, -3000, true);
+      });
+    },
+    props(g, o) { if (o.table === false) return []; return [
+      { y: -2, d: () => { monobloc(g, -560, 0, 1.15, '#e9e2d0', true); monobloc(g, 560, 0, 1.15, '#e9e2d0', true); } },
+      { y: -1, d: () => { rect(g, -470, -430, 940, 34, '#8a5a32', INK, 5); g.save(); g.beginPath(); g.moveTo(-500, -440); g.lineTo(500, -440); g.lineTo(520, -330); g.quadraticCurveTo(0, -300, -520, -330); g.closePath(); fillStroke(g, '#fbe8ef', INK, 4); g.clip(); const r = rng(12); for (let i = 0; i < 40; i++) { const fx = -500 + r() * 1000, fy = -440 + r() * 120; for (let k = 0; k < 5; k++) circ(g, fx + Math.cos(k * 1.26) * 12, fy + Math.sin(k * 1.26) * 12, 9, ['#e86a8a', '#f2a03c', '#7fb0e0'][i % 3]); circ(g, fx, fy, 6, '#f2c94c'); } g.restore(); for (const lx of [-440, 440]) line(g, lx, -330, lx, 0, INK, 14);
+        g.save(); g.translate(-230, -440); g.beginPath(); g.arc(0, 0, 110, Math.PI, 0); g.closePath(); fillStroke(g, 'rgba(240,120,170,.55)', INK, 4); for (let i = -4; i <= 4; i++) line(g, i * 24, -Math.sqrt(Math.max(0, 110 * 110 - (i * 24) ** 2)), i * 24, 0, 'rgba(0,0,0,.18)', 2); circ(g, 0, -116, 12, '#e86a8a', INK, 2); g.restore();
+        g.save(); g.translate(150, -440); rect(g, -50, -140, 100, 140, '#4a90d9', INK, 4, 18); rect(g, -36, -170, 72, 34, '#fbfbf7', INK, 3, 6); g.restore(); g.save(); g.translate(300, -440); rect(g, -38, -110, 76, 110, 'rgba(200,230,255,.6)', INK, 3, 8); g.restore(); dish(g, 40, -445, 50); } } ]; },
+    lights(g, cam, o) { withCam(g, cam, 1, () => { glow(g, 120, -1620, o.night ? 900 : 600, '#ffd98a', o.night ? .5 : .2); if (!o.night) glow(g, -800, -1260, 700, '#fff6d8', .45); if (o.night) glow(g, -1000, -1230, 300, '#ffd98a', .25); }); },
+  },
+
+  // Jasmine's bedroom (night): fairy lights, cork board with polaroids, poster, window with city lights,
+  // desk with laptop + lamp + books, bed with stuffed toys (the seat at x 0), nightstand clock, stand fan. o.time, o.dark
+  kwartoJ: {
+    tint: '#cbc6ee',
+    bg(g, cam, o) {
+      withCam(g, cam, .08, () => sky(g, [[0, '#070c20'], [1, '#1f2c50']], 70, 9));
+      withCam(g, cam, .3, () => cityRow(g, 14, -1500, -200, -900, 200, 600, ['#1e2238', '#262b46', '#1a1e30'], .35, false));
+      withCam(g, cam, 1, () => {
+        g.beginPath(); g.rect(-3000, -3000, 6000, 3000); g.rect(-1250, -1380, 520, 600); g.fillStyle = '#ddd0ec'; g.fill('evenodd');
+        for (let x = -3000; x < 3000; x += 160) rect(g, x, -3000, 80, 2960, 'rgba(255,255,255,.12)');
+        rect(g, -1260, -1390, 540, 620, null, '#fbfbf7', 16); line(g, -990, -1380, -990, -780, '#fbfbf7', 10); curtains(g, -1290, -1410, 600, 640, '#9ad0c8', '#fbfbf7');
+        fairy(g, -1500, 1500, -1200, 110, 26, true);
+        g.save(); g.translate(0, 330);
+        // cork board
+        rect(g, -620, -1300, 520, 380, '#c9a27a', '#8a6a40', 12); const r = rng(3);
+        polaroid(g, -540, -1190, -.12, '#ffe0e8', 'mamaJ', 'happy'); polaroid(g, -390, -1200, .08, '#e0f0ff', 'kiko', 'happy'); polaroid(g, -250, -1180, -.05, '#fff0c8', 'bea', 'laughcry');
+        rect(g, -560, -1060, 220, 120, '#fbfbf7', INK, 3); text(g, "DEAN'S LIST", -450, -1030, 22, '#c0392b', { w: 900 }); text(g, '1st sem', -450, -995, 18, '#333', { w: 600 }); circ(g, -380, -975, 16, '#f2c94c', INK, 2);
+        rect(g, -300, -1060, 160, 110, '#a8d8f0', INK, 3); text(g, 'EXAM', -220, -1030, 20, '#2a4a6a', { w: 900 }); text(g, 'Hun. 15', -220, -995, 18, '#2a4a6a', { w: 700 });
+        for (const [px, py] of [[-540, -1280], [-390, -1290], [-250, -1270], [-450, -1065], [-220, -1065]]) circ(g, px, py, 8, '#e74c3c', INK, 2);
+        // poster + mirror
+        rect(g, 140, -1350, 330, 450, '#2a2f5a', INK, 5); circ(g, 305, -1200, 90, '#fdf0c0'); circ(g, 335, -1220, 80, '#2a2f5a'); for (let i = 0; i < 12; i++) circ(g, 160 + r() * 290, -1340 + r() * 420, 3, '#fff'); text(g, 'DREAM BIG', 305, -980, 44, '#fdf0c0', { w: 900 }); text(g, 'kaya mo ’yan', 305, -935, 24, '#c8d0ff', { w: 600 });
+        ell(g, 650, -1150, 110, 150, '#dff0ff', '#e8b8c8', 14); ell(g, 650, -1150, 110, 150, null, INK, 4); g.save(); g.globalAlpha = .5; curve(g, [[600, -1240], [630, -1200], [620, -1130]], '#fff', 6); g.restore(); for (let i = 0; i < 5; i++) circ(g, 560 + i * 45, -1310 + Math.abs(i - 2) * 8, 12, ['#ffd0e0', '#d0f0ff', '#fff0b0'][i % 3], INK, 2);
+        g.restore();
+        // desk + laptop + lamp + books + mug + tissue
+        rect(g, 760, -470, 600, 34, '#e8e2d4', INK, 5); for (const lx of [790, 1330]) line(g, lx, -436, lx, 0, INK, 12); rect(g, 1080, -436, 230, 200, '#d8d0c0', INK, 4);
+        g.save(); g.translate(950, -470); poly(g, [[-140, 0], [140, 0], [120, -12], [-120, -12]], '#9aa0a8', INK, 3); rect(g, -120, -190, 240, 178, '#3a3f55', INK, 4, 8); rect(g, -106, -178, 212, 152, o.laptop ? '#cfe3ff' : '#1a1e30', null, 0, 4); g.restore();
+        g.save(); g.translate(1240, -470); ell(g, 0, 0, 60, 14, '#f2c94c', INK, 3); line(g, 0, 0, -40, -180, INK, 8); line(g, -40, -180, 40, -260, INK, 8); poly(g, [[10, -300], [100, -240], [70, -200], [-10, -260]], '#f2c94c', INK, 4); g.restore();
+        [['#c0392b', 0], ['#2f6fd6', -30], ['#5fae6e', -60], ['#f2c94c', -90]].forEach(([c, dy], i) => rect(g, 800 + i * 4, -500 + dy, 150 - i * 10, 30, c, INK, 3, 4)); g.save(); g.translate(1110, -470); rect(g, -30, -80, 60, 80, '#fbfbf7', INK, 3, 8); for (let i = 0; i < 3; i++) line(g, -12 + i * 12, -80, -18 + i * 16, -140, ['#e74c3c', '#2f6fd6', '#2b2b2b'][i], 6); g.restore();
+        // nightstand + alarm clock
+        rect(g, -1080, -380, 260, 380, '#b5845a', INK, 5, 6); rect(g, -1060, -250, 220, 110, '#c4956a', INK, 3, 4); circ(g, -950, -200, 8, '#e8e2d4', INK, 2);
+        rect(g, -1030, -480, 150, 100, '#fbfbf7', INK, 4, 18); text(g, o.time || '12:47', -955, -430, 40, '#e74c3c', { w: 900 }); curve(g, [[-900, -380], [-860, -330], [-880, -250]], '#fbfbf7', 5);
+        // uniform on a hook
+        circ(g, 1300, -1300, 10, INK); g.save(); g.translate(1300, -1290); curve(g, [[-80, 40], [0, 0], [80, 40]], '#555', 5); poly(g, [[-110, 40], [110, 40], [100, 420], [-100, 420]], '#fbfbf7', INK, 5); poly(g, [[-110, 40], [-170, 160], [-110, 190]], '#fbfbf7', INK, 4); poly(g, [[110, 40], [170, 160], [110, 190]], '#fbfbf7', INK, 4); poly(g, [[-30, 40], [30, 40], [0, 120]], '#2c3a5a', INK, 3); g.restore();
+        rect(g, -3000, -40, 6000, 40, '#7a5a3a'); floorTiles(g, 0, 1800, '#b8a8a0', '#a89890', 130); ell(g, 0, 300, 700, 140, '#c8a8d8', INK, 4); ell(g, 0, 300, 600, 110, null, 'rgba(255,255,255,.5)', 6);
+      });
+    },
+    props(g, o) { return [
+      { y: 30, d: () => standFan(g, 1000, 30, .8) },
+      { y: 59, d: () => { // bed: headboard behind, mattress + patterned blanket in front of it
+        rect(g, -760, -330, 1380, 290, '#b9a0c8', INK, 6, 30); for (let i = 0; i < 6; i++) rect(g, -720 + i * 225, -305, 190, 240, 'rgba(255,255,255,.12)', null, 0, 20);
+        rect(g, -720, -200, 1300, 150, '#fbfbf7', INK, 5, 24); for (const px of [-560, -260]) { rect(g, px - 130, -290, 260, 130, '#fbe8ef', INK, 5, 40); }
+g.save(); g.translate(-620, -230); circ(g, 0, 0, 60, '#b5845a', INK, 4); circ(g, -44, -50, 24, '#b5845a', INK, 4); circ(g, 44, -50, 24, '#b5845a', INK, 4); circ(g, -18, -6, 7, INK); circ(g, 18, -6, 7, INK); ell(g, 0, 18, 20, 14, '#e8c8a0', INK, 3); ell(g, 0, 90, 64, 50, '#b5845a', INK, 4); g.restore();
+        g.save(); g.translate(440, -230); ell(g, 0, 0, 44, 50, '#fbfbf7', INK, 4); ell(g, -22, -80, 14, 50, '#fbfbf7', INK, 4); ell(g, 22, -80, 14, 50, '#fbfbf7', INK, 4); circ(g, -14, -6, 6, INK); circ(g, 14, -6, 6, INK); ell(g, 0, 70, 50, 40, '#fbfbf7', INK, 4); g.restore();
+        g.save(); g.beginPath(); g.roundRect(-760, -90, 1400, 150, 26); fillStroke(g, '#f4a6c4', INK, 6); g.clip(); for (let x = -760; x < 640; x += 120) for (let y = -90; y < 60; y += 60) circ(g, x + ((y / 60) % 2 ? 60 : 0), y + 30, 14, '#fbfbf7'); g.restore(); for (const lx of [-730, 600]) line(g, lx, 60, lx, 100, INK, 16); } } ]; },
+    lights(g, cam, o) { withCam(g, cam, 1, () => { glow(g, 1270, -250, 500, '#ffd27a', o.dark ? .2 : .45); glow(g, 0, -1500, 1400, '#ffd27a', .12); }); withCam(g, cam, .3, () => glow(g, -950, -1100, 300, '#8ab0ff', .25)); },
+  },
+
+  // OFW bedspace in Saudi (night): bunk bed (lower bunk = seat at x 0), taped family photo + flag + calendar with X marks
+  // under the upper bunk, rosary, small grilled window with crescent moon + minaret, wall AC, uniforms on hooks,
+  // half-packed balikbayan box, suitcase, instant noodles + kettle. o.late (3 AM)
+  saudi: {
+    tint: '#a7a3c8',
+    bg(g, cam, o) {
+      withCam(g, cam, .08, () => { sky(g, [[0, '#060a1a'], [1, '#2a2a48']], 60, 12); g.save(); circ(g, -900, -1350, 60, '#fdf0c0'); circ(g, -875, -1365, 54, '#0b1024'); g.restore(); });
+      withCam(g, cam, .25, () => { for (let i = 0; i < 9; i++) rect(g, -1500 + i * 170, -1150 - (i % 3) * 60, 150, 400, '#1a1a2a'); rect(g, -1050, -1450, 40, 500, '#1a1a2a'); poly(g, [[-1070, -1450], [-990, -1450], [-1030, -1540]], '#1a1a2a'); circ(g, -1030, -1420, 34, '#1a1a2a'); for (let i = 0; i < 14; i++) rect(g, -1480 + i * 70, -1060 + (i % 4) * 50, 16, 20, '#ffc870'); });
+      withCam(g, cam, 1, () => {
+        g.beginPath(); g.rect(-3000, -3000, 6000, 3000); g.rect(-1180, -1470, 400, 330); g.fillStyle = '#d6c8ac'; g.fill('evenodd');
+        curve(g, [[300, -2000], [340, -1800], [310, -1650], [360, -1500]], 'rgba(0,0,0,.25)', 3); ell(g, 900, -1700, 200, 120, 'rgba(120,90,50,.12)'); rect(g, -3000, -500, 6000, 460, '#c8b896');
+        rect(g, -1190, -1480, 420, 350, null, '#8a8a8a', 14); for (let i = 1; i < 6; i++) line(g, -1180 + i * 66, -1470, -1180 + i * 66, -1140, '#4a4a4a', 6); line(g, -1180, -1305, -780, -1305, '#4a4a4a', 6);
+        rect(g, 760, -1560, 340, 230, '#e8e8e0', INK, 5, 10); for (let i = 0; i < 8; i++) line(g, 780, -1520 + i * 22, 1080, -1520 + i * 22, 'rgba(0,0,0,.25)', 3); rect(g, 1000, -1350, 60, 20, '#9aa0a8'); for (let i = 0; i < 3; i++) ell(g, 1030, -1300 + i * 60, 6, 10, '#8ac0ff');
+        // uniforms on hooks
+        for (const [ux, c] of [[820, '#8a8f99'], [1000, '#8a8f99']]) { circ(g, ux, -1160, 9, INK); g.save(); g.translate(ux, -1150); curve(g, [[-70, 36], [0, 0], [70, 36]], '#555', 5); poly(g, [[-95, 36], [95, 36], [85, 420], [-85, 420]], c, INK, 5); rect(g, -40, 120, 80, 50, '#fbfbf7', INK, 2, 4); g.restore(); }
+        // balikbayan box + suitcase
+        balikbayan(g, -950, 0, 420, 300, 'JASMINE · KIKO', true);
+        g.save(); g.translate(980, 0); rect(g, -150, -420, 300, 420, '#7a2a3a', INK, 6, 24); line(g, -150, -210, 150, -210, INK, 4); rect(g, -40, -470, 80, 50, null, INK, 8, 10); for (const wx of [-110, 110]) circ(g, wx, 6, 14, '#2b2b2b'); g.restore();
+        rect(g, -3000, -40, 6000, 40, '#6a6a6a'); floorTiles(g, 0, 1800, '#a8a49a', '#9c988e', 140);
+        // bunk frame + upper bunk with curtain
+        for (const px of [-640, 640]) rect(g, px - 16, -1500, 32, 1500, '#6f7680', INK, 4);
+        rect(g, -660, -1060, 1320, 60, '#6f7680', INK, 5); rect(g, -640, -1150, 1280, 90, '#5f7fa8', INK, 4, 12); g.save(); g.beginPath(); g.rect(-640, -1500, 520, 440); g.clip(); for (let x = -640; x < -120; x += 60) rect(g, x, -1500, 30, 440, 'rgba(255,255,255,.2)'); g.restore(); rect(g, -640, -1500, 520, 440, null, INK, 4); rect(g, -660, -1520, 1320, 20, '#555', INK, 3);
+        line(g, 200, -1000, 200, -700, '#c9a27a', 3); for (let i = 0; i < 10; i++) circ(g, 200 + Math.sin(i) * 6, -1000 + i * 28, 6, '#8a5a32'); g.save(); g.translate(200, -690); line(g, 0, -20, 0, 30, '#c9a27a', 6); line(g, -16, 0, 16, 0, '#c9a27a', 6); g.restore();
+        // wall under the upper bunk: photos, flag, calendar
+        g.save(); g.translate(-380, -760); g.rotate(-.06); famPhoto(g, -130, -95, 260, 190, '#fbfbf7'); rect(g, -40, -120, 80, 26, 'rgba(255,240,180,.75)'); g.restore();
+        polaroid(g, -150, -620, .12, '#ffe0e8', 'jasmine'); polaroid(g, -40, -860, -.1, '#e0f0ff', 'kiko', 'happy');
+        g.save(); g.translate(60, -660); rect(g, 0, 0, 110, 70, '#fbfbf7', INK, 2); poly(g, [[0, 0], [110, 0], [110, 35], [0, 35]], '#2f4fa8'); poly(g, [[0, 35], [110, 35], [110, 70], [0, 70]], '#d03030'); poly(g, [[0, 0], [55, 35], [0, 70]], '#fbfbf7', INK, 2); circ(g, 18, 35, 9, '#f2c94c'); g.restore();
+        calendar(g, 300, -880, 'MARSO', o.marks || [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], '✕'); text(g, 'UWI: 730 araw', 385, -620, 22, '#c0392b', { w: 900 });
+        // small stool with noodles + kettle
+        rect(g, 680, -260, 200, 26, '#e8742c', INK, 3, 6); for (const lx of [700, 860]) line(g, lx, -234, lx, 0, '#e8742c', 10); g.save(); g.translate(730, -260); poly(g, [[-36, 0], [36, 0], [44, -90], [-44, -90]], '#fbfbf7', INK, 3); rect(g, -44, -70, 88, 26, '#e8574a'); g.restore(); g.save(); g.translate(830, -260); rect(g, -40, -110, 80, 110, '#9aa0a8', INK, 3, 16); line(g, 40, -90, 70, -60, INK, 6); g.restore();
+        // tube light
+        rect(g, -300, -1700, 600, 40, '#fbfbf7', INK, 4, 18);
+      });
+    },
+    props(g, o) { return [{ y: 59, d: () => { rect(g, -640, -200, 1280, 150, '#4a6a9a', INK, 5, 18); rect(g, -600, -280, 300, 100, '#fbfbf7', INK, 4, 40); rect(g, 260, -250, 300, 60, '#d6b8e0', INK, 4, 14); g.save(); g.beginPath(); g.roundRect(-660, -80, 1320, 140, 20); fillStroke(g, '#3f5f8a', INK, 6); g.clip(); for (let x = -660; x < 660; x += 80) line(g, x, -80, x + 40, 60, 'rgba(255,255,255,.12)', 20); g.restore(); for (const lx of [-640, 640]) line(g, lx, 60, lx, 100, '#6f7680', 20); } }]; },
+    lights(g, cam, o) { withCam(g, cam, 1, () => { glow(g, 0, -1680, 1000, '#d8f0ff', o.late ? .12 : .35); }); withCam(g, cam, .08, () => glow(g, -900, -1350, 220, '#fdf0c0', .35)); },
+  },
+
+  // College corridor (day): classroom door, jalousie windows, bulletin board, waste bins, water dispenser,
+  // ceiling fans + tubes, blurred students walking in the back
+  campusJ: {
+    bg(g, cam, o) {
+      withCam(g, cam, .1, () => sky(g, [[0, '#8cc8f0'], [1, '#eaf6ff']]));
+      withCam(g, cam, .5, () => { rect(g, -2600, -1100, 5200, 1100, '#7fb05a'); for (let x = -2400; x < 2400; x += 520) tree(g, x, -500, .9, '#4f8f3a'); });
+      withCam(g, cam, .75, () => { g.save(); g.filter = 'blur(5px)'; people(g, 21, 9, -1800, 1800, -60, 560); g.restore(); });
+      withCam(g, cam, 1, () => {
+        g.beginPath(); g.rect(-3000, -3000, 6000, 2350); for (let x = -2200; x <= 2200; x += 1100) g.rect(x - 380, -1550, 760, 700); g.fillStyle = '#f3ead2'; g.fill('evenodd');
+        for (let x = -2200; x <= 2200; x += 1100) { rect(g, x - 390, -1560, 780, 720, null, '#2f7a5a', 16); }
+        rect(g, -3000, -900, 6000, 860, '#2f7a5a'); rect(g, -3000, -920, 6000, 24, '#f3ead2', INK, 3);
+        // door
+        rect(g, -1350, -1450, 420, 1450, '#8a5a32', INK, 6); rect(g, -1300, -1400, 320, 500, '#9fc3e0', INK, 4); circ(g, -980, -700, 16, '#f2c94c', INK, 3); rect(g, -1280, -1560, 280, 80, '#fbfbf7', INK, 4, 8); text(g, 'RM 204', -1140, -1520, 40, '#2f7a5a', { w: 900 });
+        // bulletin board
+        rect(g, -420, -1420, 820, 520, '#c9a27a', '#6b4a2b', 16); text(g, 'ANNOUNCEMENTS', -10, -1380, 32, '#6b4a2b', { w: 900 });
+        [['ENROLLMENT', '#fbfbf7', '2nd Sem', -330, -1300, -.05], ['ORG FAIR', '#f2e6a0', 'Biyernes!', -120, -1290, .04], ['LOST & FOUND', '#a8d8f0', 'Payong', 100, -1300, -.03], ['SCHOLARSHIP', '#f6c6c6', 'Deadline', 290, -1290, .05], ['TUTOR', '#fbfbf7', '09xx', -260, -1080, .06], ['DANCE TROUPE', '#d8f0c8', 'Audition', 20, -1070, -.04], ['NO ID NO ENTRY', '#fbfbf7', '', 260, -1080, .02]].forEach(([t, c, sub, x, y, rt]) => { g.save(); g.translate(x, y); g.rotate(rt); rect(g, -95, -80, 190, 160, c, INK, 3); text(g, t, 0, -40, 19, '#333', { w: 900, maxW: 170 }); text(g, sub, 0, 0, 18, '#666', { w: 600 }); circ(g, 0, -72, 8, '#e74c3c', INK, 2); g.restore(); });
+        // things on the green wainscot: fire extinguisher box, signs, notice
+        rect(g, -760, -820, 200, 320, '#c0392b', INK, 5, 10); rect(g, -730, -790, 140, 260, '#e8e8ee', INK, 3, 6); rect(g, -690, -760, 60, 180, '#e74c3c', INK, 3, 20); text(g, 'FIRE', -660, -540, 22, '#fff', { w: 900 });
+        rect(g, -300, -820, 320, 120, '#f2c94c', INK, 4, 8); text(g, 'BAWAL TUMAKBO', -140, -780, 26, '#2a2a2a', { w: 900 }); text(g, 'sa corridor 🚶', -140, -738, 22, '#2a2a2a', { w: 600 });
+        rect(g, 140, -840, 300, 180, '#fbfbf7', INK, 4, 8); text(g, 'CLEAN AS', 290, -800, 28, '#2f7a5a', { w: 900 }); text(g, 'YOU GO ♻', 290, -760, 28, '#2f7a5a', { w: 900 }); line(g, 170, -715, 410, -715, '#2f7a5a', 4);
+        rect(g, -3000, -420, 6000, 18, '#26664a');
+        // bins + dispenser
+        for (const [bx, c, t] of [[700, '#4f9f58', 'NABUBULOK'], [900, '#e8b13c', 'DI-NABUBULOK']]) { rect(g, bx - 80, -320, 160, 320, c, INK, 5, 14); rect(g, bx - 90, -340, 180, 40, c, INK, 4, 10); text(g, t, bx, -200, 17, '#fff', { w: 900, maxW: 150 }); }
+        g.save(); g.translate(1250, 0); rect(g, -90, -700, 180, 700, '#e8e8ee', INK, 5, 12); ell(g, 0, -740, 70, 30, '#9fd0ff', INK, 4); rect(g, -70, -840, 140, 110, 'rgba(160,210,255,.7)', INK, 4, 20); circ(g, -30, -480, 14, '#2f6fd6', INK, 2); circ(g, 30, -480, 14, '#e74c3c', INK, 2); g.restore();
+        for (const fx of [-900, 900]) { line(g, fx, -2000, fx, -1760, INK, 6); circ(g, fx, -1740, 26, '#9aa0a8', INK, 3); for (const d of [-1, 1]) ell(g, fx + d * 130, -1740, 120, 18, '#c9ced6', INK, 3); }
+        rect(g, -300, -1820, 600, 34, '#fbfbf7', INK, 4, 14);
+        rect(g, -3000, -40, 6000, 40, '#5a5a5a'); floorTiles(g, 0, 1800, '#c8c4bc', '#b8b4ac', 150);
+      });
+    },
+    lights(g, cam) { withCam(g, cam, 1, () => glow(g, 0, -1780, 900, '#fffbe8', .3)); },
+  },
+
+  // Airport terminal: glass wall onto the apron with a plane (o.planeX, o.planeY, o.planeR for take-off), hanging sign
+  // (departure / arrival), railings, blurred crowd with balikbayan boxes and welcome signs. o.arrival, o.night, o.trolley
+  airportJ: {
+    bg(g, cam, o) {
+      const dusk = o.night ? [[0, '#0a1124'], [1, '#2a3a6a']] : o.arrival ? [[0, '#8cc8f0'], [1, '#f0f8ff']] : [[0, '#f08a5a'], [.6, '#f6c890'], [1, '#fde6c0']];
+      withCam(g, cam, .05, () => { sky(g, dusk, o.night ? 60 : 0, 6); clouds(g, 5, -1900, 'rgba(255,255,255,.45)', 5); });
+      withCam(g, cam, .2, () => { rect(g, -3000, -420, 6000, 600, '#8a8e98'); for (let x = -2600; x < 2600; x += 400) rect(g, x, -300, 200, 14, '#f2e6a0'); rect(g, 1300, -1400, 120, 1000, '#c9ced6', INK, 4); rect(g, 1220, -1520, 280, 140, '#9fd0ff', INK, 4, 10);
+        g.save(); g.translate(o.planeX ?? 200, o.planeY ?? -560); g.rotate(o.planeR ?? 0); ell(g, 0, 0, 620, 90, '#fbfbf7', INK, 6); poly(g, [[-100, 20], [200, 20], [-60, 260], [-200, 260]], '#e8e8ee', INK, 5); poly(g, [[-560, -30], [-470, -30], [-560, -260], [-640, -260]], '#2f6fd6', INK, 5); for (let i = 0; i < 12; i++) circ(g, -380 + i * 70, -20, 14, '#2b3a55'); rect(g, 400, -40, 160, 50, '#2b3a55', null, 0, 20); text(g, 'PH AIR', -80, 40, 50, '#2f6fd6', { w: 900 }); g.restore(); });
+      withCam(g, cam, 1, () => {
+        g.beginPath(); g.rect(-3000, -3000, 6000, 3000); g.rect(-2400, -1700, 4800, 1500); g.fillStyle = '#d8dce2'; g.fill('evenodd');
+        for (let i = -6; i <= 6; i++) line(g, i * 400, -1700, i * 400, -200, '#6f7a88', 16); line(g, -2400, -950, 2400, -950, '#6f7a88', 10); rect(g, -2410, -1710, 4820, 1520, null, '#6f7a88', 20);
+        g.save(); g.globalAlpha = .18; for (let i = -6; i < 6; i++) poly(g, [[i * 400 + 60, -1700], [i * 400 + 180, -1700], [i * 400 + 20, -200], [i * 400 - 100, -200]], '#fff'); g.restore();
+        // hanging sign
+        line(g, -500, -2400, -500, -2000, INK, 6); line(g, 500, -2400, 500, -2000, INK, 6); rect(g, -700, -2020, 1400, 220, o.arrival ? '#2f7a5a' : '#1f3f7a', INK, 8, 14);
+        text(g, o.arrival ? '✈ ARRIVAL' : '✈ DEPARTURE', 0, -1950, 80, '#fbfbf7', { w: 900 }); text(g, o.arrival ? 'Maligayang pagbabalik!' : 'Passengers only beyond this point', 0, -1855, 40, '#f2c94c', { w: 700 });
+        rect(g, -3000, -200, 6000, 160, '#b8bec8'); rect(g, -3000, -40, 6000, 40, '#9aa0a8'); floorTiles(g, 0, 1800, '#e2ded6', '#d4d0c8', 170);
+      });
+      withCam(g, cam, .6, () => { g.save(); g.filter = 'blur(6px)'; people(g, o.arrival ? 31 : 17, 14, -2200, 2200, -230, 400, { box: true, sign: o.arrival ? ['WELCOME HOME PAPA!', 'MAHAL KA NAMIN TITA', 'WELCOME BACK NAY'] : null }); g.restore(); });
+      withCam(g, cam, 1, () => railing(g, -2400, 2400, -60, 260));
+    },
+    props(g, o) { return o.trolley ? [{ y: 20, d: () => trolley(g, o.trolley, 20, 1) }] : []; },
+    lights(g, cam, o) { withCam(g, cam, 1, () => { for (let i = -2; i <= 2; i++) glow(g, i * 900, -1300, 520, o.arrival ? '#fff8e0' : '#ffd8a8', .25); }); },
+  },
+
+  // School covered court on Family Day (flashback): steel trusses, banner, bunting, balloons, stage, speakers
+  familyDay: {
+    bg(g, cam, o) {
+      withCam(g, cam, .1, () => sky(g, [[0, '#9cd0f2'], [1, '#eaf6ff']]));
+      withCam(g, cam, 1, () => {
+        rect(g, -3000, -3000, 6000, 2700, '#e9e2cc'); for (let x = -2400; x <= 2400; x += 600) { line(g, x, -2600, x, -300, '#8a8f99', 26); line(g, x, -2600, x, -300, INK, 3); } for (let x = -2400; x < 2400; x += 600) { line(g, x, -2300, x + 300, -2550, '#8a8f99', 10); line(g, x + 300, -2550, x + 600, -2300, '#8a8f99', 10); } line(g, -2600, -2300, 2600, -2300, '#8a8f99', 14);
+        for (let x = -2600; x < 2600; x += 220) { curve(g, [[x, -1900], [x + 110, -1830], [x + 220, -1900]], '#c0392b', 4); poly(g, [[x + 60, -1870], [x + 160, -1870], [x + 110, -1780]], ['#f2c94c', '#2f6fd6', '#e74c3c', '#5fae6e'][(x / 220 + 20) % 4 | 0], INK, 3); }
+        rect(g, -950, -1700, 1900, 330, '#2f6fd6', INK, 8, 10); text(g, 'FAMILY DAY 2012', 0, -1600, 110, '#fbfbf7', { w: 900, stroke: INK, slw: 10 }); text(g, 'Masayang Pamilya, Masayang Paaralan!', 0, -1460, 52, '#f2c94c', { w: 800 });
+        for (const [bx, cs] of [[-1150, ['#e74c3c', '#f2c94c', '#2f6fd6']], [1150, ['#5fae6e', '#e86a8a', '#f2c94c']]]) cs.forEach((c, i) => { line(g, bx, -900, bx + (i - 1) * 70, -1250 + i * 30, INK, 3); ell(g, bx + (i - 1) * 70, -1310 + i * 30, 70, 86, c, INK, 4); });
+        for (const sx of [-1350, 1350]) { rect(g, sx - 110, -1050, 220, 750, '#2b2b30', INK, 5, 10); for (const cy of [-900, -560]) { circ(g, sx, cy, 80, '#4a4a52', INK, 4); circ(g, sx, cy, 30, '#1a1a1a'); } }
+        rect(g, -1100, -320, 2200, 300, '#8a5a32', INK, 6); g.save(); g.beginPath(); g.rect(-1100, -280, 2200, 260); g.clip(); for (let x = -1100; x < 1100; x += 70) curve(g, [[x, -280], [x + 35, -200], [x + 70, -280]], '#f2c94c', 18); g.restore(); rect(g, -1120, -340, 2240, 30, '#a87a4a', INK, 4);
+        rect(g, -3000, -20, 6000, 1900, '#b9a07a'); for (let y = 100; y < 1800; y += 140) line(g, -3000, y, 3000, y, 'rgba(255,255,255,.25)', 6);
+      });
+    },
+    props(g, o) { const out = []; for (const [row, y] of [[0, 260], [1, 460]]) for (let i = 0; i < 7; i++) { const x = -1500 + i * 480 + row * 200; if (o.gap && Math.abs(x - o.gap) < 250) continue; out.push({ y, d: () => monobloc(g, x, y, 1.2, ['#e74c3c', '#2f6fd6', '#f2f2ee'][(i + row) % 3], true) }); } return out; },
+    lights(g, cam) { withCam(g, cam, 1, () => { glow(g, -600, -2100, 700, '#fff6d8', .35); glow(g, 600, -2100, 700, '#fff6d8', .35); }); },
+  },
+
+  // Evacuation center (flashback, night, rain): covered court with a basketball board, tarps, laundry lines,
+  // family cots with sleeping silhouettes, relief boxes, emergency lamp. Characters sit on a mat (banig) at x ±400.
+  evac: {
+    tint: '#b8b0d0',
+    bg(g, cam, o) {
+      withCam(g, cam, .1, () => sky(g, [[0, '#0c1226'], [1, '#2a3550']]));
+      withCam(g, cam, 1, () => {
+        rect(g, -3000, -3000, 6000, 1100, '#3a3f50'); for (let x = -2400; x <= 2400; x += 600) line(g, x, -2600, x, -300, '#6f7680', 24);
+        rect(g, -3000, -1900, 6000, 1600, '#c9c2b0'); for (let x = -3000; x < 3000; x += 300) line(g, x, -1900, x, -300, 'rgba(0,0,0,.08)', 6);
+        rect(g, -400, -2350, 800, 460, '#fbfbf7', INK, 6); rect(g, -150, -2160, 300, 200, null, '#e8574a', 8); line(g, -110, -1890, 110, -1890, '#e8742c', 10); for (let i = 0; i < 6; i++) line(g, -100 + i * 40, -1890, -80 + i * 32, -1780, 'rgba(255,255,255,.7)', 3);
+        rect(g, -900, -1700, 1800, 220, '#2f6fd6', INK, 6, 8); text(g, 'EVACUATION CENTER', 0, -1625, 74, '#fbfbf7', { w: 900 }); text(g, 'Brgy. San Isidro', 0, -1535, 42, '#f2c94c', { w: 700 });
+        for (const ly of [-1300, -1150]) { curve(g, [[-1500, ly], [0, ly + 80], [1500, ly]], '#555', 3); const r = rng(ly); for (let i = 0; i < 9; i++) { const x = -1300 + i * 300 + r() * 80, yy = ly + 60 * (1 - ((x / 1500) ** 2)) + 10; rect(g, x - 50, yy, 100, 120 + r() * 50, ['#e74c3c', '#f2c94c', '#2f6fd6', '#fbfbf7', '#5fae6e', '#e86a8a'][i % 6], INK, 3, 4); } }
+        for (const [cx, n] of [[-1250, 3], [1250, 3]]) { rect(g, cx - 380, -420, 760, 140, '#5a6b3a', INK, 5, 10); for (let i = 0; i < n; i++) { ell(g, cx - 220 + i * 220, -440, 90, 40, ['#c0392b', '#2f6fd6', '#f2c94c'][i], INK, 3); circ(g, cx - 300 + i * 220, -450, 34, SKIN[i], INK, 3); } }
+        for (let i = 0; i < 4; i++) balikbayan(g, 650 + i * 170 - (i > 1 ? 255 : 0), i > 1 ? -460 : -300, 160, 150, 'RELIEF');
+        rect(g, -3000, -300, 6000, 2100, '#8a8a82'); const r = rng(5); for (let i = 0; i < 14; i++) ell(g, -1600 + r() * 3200, -100 + r() * 1000, 120 + r() * 160, 20 + r() * 20, 'rgba(180,200,230,.25)');
+        g.save(); g.translate(-700, -300); rect(g, -30, -140, 60, 140, '#f2c94c', INK, 4, 10); rect(g, -20, -170, 40, 30, '#555', INK, 3); g.restore();
+      });
+    },
+    props(g, o) { return [{ y: 40, d: () => { g.save(); g.beginPath(); g.roundRect(-760, -20, 1520, 220, 14); fillStroke(g, '#d8b878', INK, 5); g.clip(); for (let x = -760; x < 760; x += 50) line(g, x, -20, x, 200, 'rgba(120,80,30,.25)', 6); for (let y = 0; y < 200; y += 50) line(g, -760, y, 760, y, 'rgba(120,80,30,.15)', 4); for (const c of ['#c0392b', '#2f6fd6', '#5fae6e']) { } g.restore(); } }]; },
+    lights(g, cam) { withCam(g, cam, 1, () => { glow(g, -700, -420, 700, '#ffd27a', .5); }); },
+  },
+
+  // Back yard (day): clothesline with laundry, batya with suds, plants in paint cans, hollow-block wall,
+  // neighbor GI roofs, mango tree, a rooster
+  bakuran: {
+    bg(g, cam, o) {
+      withCam(g, cam, .05, () => { sky(g, [[0, '#8cc8f0'], [1, '#f0f6ea']]); clouds(g, 9, -2000); });
+      withCam(g, cam, .35, () => { for (let i = 0; i < 6; i++) { const x = -1800 + i * 640; rect(g, x, -1500, 560, 700, ['#e8d8b8', '#c8d8c8', '#e8c8b8'][i % 3], INK, 4); poly(g, [[x - 40, -1500], [x + 600, -1500], [x + 520, -1660], [x + 40, -1660]], '#9aa0a8', INK, 4); for (let k = 0; k < 6; k++) line(g, x + k * 100, -1655, x + k * 100 - 10, -1505, 'rgba(0,0,0,.2)', 3); rect(g, x + 200, -1350, 160, 180, '#9fc3e0', INK, 3); } tree(g, 1500, -700, 1.5, '#3f7f3a'); });
+      withCam(g, cam, 1, () => {
+        rect(g, -3000, -1000, 6000, 960, '#d8d0c0'); for (let y = -1000; y < -40; y += 80) for (let x = -3000 + ((y / 80) % 2 ? 0 : 100); x < 3000; x += 200) rect(g, x, y, 200, 80, null, 'rgba(0,0,0,.12)', 3); rect(g, -3000, -1030, 6000, 40, '#c8c0b0', INK, 3);
+        rect(g, -3000, -40, 6000, 1840, '#a8956a'); const r = rng(6); for (let i = 0; i < 70; i++) ell(g, -2000 + r() * 4000, r() * 1400, 30 + r() * 50, 6 + r() * 8, 'rgba(70,50,20,.15)'); for (let i = 0; i < 40; i++) { const gx = -2000 + r() * 4000, gy = r() * 1200; for (let k = -2; k <= 2; k++) line(g, gx, gy, gx + k * 10, gy - 30, '#5f8f3a', 4); }
+        line(g, -1400, -1500, -1400, -40, '#6b4a2b', 14); line(g, 1400, -1500, 1400, -40, '#6b4a2b', 14); for (const ly of [-1450, -1250]) curve(g, [[-1400, ly], [0, ly + 70], [1400, ly]], '#333', 3);
+        [['#e74c3c', -1200, -1450], ['#fbfbf7', -950, -1440], ['#2f6fd6', -700, -1430], ['#f2c94c', 700, -1430], ['#e86a8a', 950, -1440], ['#5fae6e', 1200, -1450], ['#9a8fd0', -1100, -1250], ['#fbfbf7', 1100, -1250]].forEach(([c, x, y], i) => { const yy = y + 70 * (1 - (x / 1400) ** 2); rect(g, x - 80, yy, 160, 200 - (i % 3) * 30, c, INK, 4, 6); circ(g, x - 50, yy, 10, '#f2c94c', INK, 2); circ(g, x + 50, yy, 10, '#5fae6e', INK, 2); });
+        for (const [px, can] of [[-1700, true], [-1500, false], [1550, true], [1750, false]]) potPlant(g, px, -100, .9, can);
+        g.save(); g.translate(-1050, 80); ell(g, 0, 0, 220, 60, '#4a90d9', INK, 5); ell(g, 0, -10, 190, 44, '#cfe8ff'); for (let i = 0; i < 9; i++) circ(g, -150 + i * 38, -20 - (i % 2) * 20, 26, '#fbfbf7', INK, 2); g.restore();
+        g.save(); g.translate(1150, 120); ell(g, 0, 0, 60, 44, '#c0603f', INK, 4); circ(g, 48, -46, 26, '#c0603f', INK, 4); poly(g, [[70, -48], [98, -40], [70, -34]], '#f2c94c', INK, 2); poly(g, [[36, -70], [46, -92], [58, -70]], '#e74c3c', INK, 2); curve(g, [[-56, -10], [-110, -70], [-80, 20]], '#2f5a3a', 14); line(g, -10, 40, -10, 90, '#f2c94c', 6); line(g, 14, 40, 14, 90, '#f2c94c', 6); g.restore();
+      });
+    },
+    lights(g, cam) { withCam(g, cam, .05, () => glow(g, 700, -2000, 700, '#fff2c0', .55)); },
+  },
+});
