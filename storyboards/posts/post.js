@@ -1,4 +1,4 @@
-// Feed posts (1080x1350) in the page's colours (#BFE0F7 / #1E8BFE / #091730). ?p=friday | friday2
+// Feed posts (1080x1350) in the page's colours (#BFE0F7 / #1E8BFE / #091730). ?p=friday | friday2 | welcome
 import { drawChar, circ, rect, rng } from '../images_ex/2d/gfx.js';
 const FONT = new URLSearchParams(location.search).get('font');
 // title fonts (?font=…): a = "Happy", b = "Friday!", c = subtitle
@@ -41,6 +41,20 @@ const POSTS = {
     const front = [['pao', 40, 'wacky'], ['jana', 250, 'happy'], ['mark', 480, 'happy'], ['trish', 710, 'happy'], ['migo', 930, 'happy']];
     for (const [who, x, ex] of back) drawChar(g, { who, x, y: 1330, s: 560, ex, pose: 'waveBoth', look: (540 - x) / 900, shadow: false });
     for (const [who, x, ex] of front) drawChar(g, { who, x: x + 60, y: 1700, s: who === 'migo' ? 520 : 640, ex, pose: 'waveBoth', look: (540 - x) / 900, shadow: false });
+  },
+  welcome(g) { // welcome card: the cast waving under a "Maligayang Pagdating!" title
+    g.fillStyle = BG; g.fillRect(0, 0, W, H);
+    g.save(); g.translate(540, 470); for (let i = 0; i < 24; i++) { g.rotate(Math.PI / 12); if (i % 2) { g.beginPath(); g.moveTo(0, 0); g.lineTo(1400, -150); g.lineTo(1400, 150); g.closePath(); g.fillStyle = 'rgba(255,255,255,.22)'; g.fill(); } } g.restore();
+    const r = rng(21); for (let i = 0; i < 60; i++) { g.save(); const cx = r() * W, cy = 30 + r() * 800; if (cx > 110 && cx < 970 && cy > 120 && cy < 780) { g.restore(); continue; } g.translate(cx, cy); g.rotate(r() * 3); rect(g, -12, -6, 24, 12, ['#ffffff', BLUE, NAVY, '#f2c94c', '#e86a8a'][i % 5]); g.restore(); }
+    g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
+    g.font = '400 150px Lilita'; g.fillStyle = NAVY; g.fillText('Maligayang', 540, 300);
+    g.font = '400 190px Lilita'; g.fillStyle = BLUE; g.lineWidth = 16; g.strokeStyle = NAVY; g.strokeText('Pagdating!', 540, 500); g.fillText('Pagdating!', 540, 500);
+    g.font = '700 56px Fredoka'; g.fillStyle = NAVY; g.fillText('Welcome sa ating kuwentuhan 💙', 540, 620);
+    g.font = '600 40px Fredoka'; g.fillStyle = '#3a5a80'; g.fillText('Kilig, hugot, pamilya at tropa. Upo ka muna. 🤗', 540, 690);
+    const back = [['jessa', 120, 'happy'], ['migs', 340, 'happy'], ['carla', 560, 'happy'], ['jm', 780, 'smile'], ['ellaG', 990, 'happy']];
+    const front = [['jana', 90, 'happy'], ['pao', 320, 'wacky'], ['trish', 560, 'happy'], ['mark', 800, 'happy'], ['migo', 1000, 'happy']];
+    for (const [who, x, ex] of back) drawChar(g, { who, x, y: 1330, s: 540, ex, pose: 'waveBoth', look: (540 - x) / 900, shadow: false });
+    for (const [who, x, ex] of front) drawChar(g, { who, x, y: 1690, s: who === 'migo' ? 520 : 640, ex, pose: who === 'pao' ? 'waveBoth' : 'wave', look: (540 - x) / 900, shadow: false });
   },
   friday2(g) { // just two: Paolo (the page's profile picture) and Carla
     g.fillStyle = BG; g.fillRect(0, 0, W, H);
