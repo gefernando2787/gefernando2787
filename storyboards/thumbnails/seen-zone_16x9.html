@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Inter;font-weight:800;src:local('Inter')}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail for "Seen Zone": Manila (Mark, condo at night, his message Seen) on the left, Cebu (Ella in the hospital, her unsent draft) on the right.
+import { drawChar, glow, text } from '../images_seen/2d/gfx.js';
+import { renderShot } from '../images_seen/2d/main.js';
+const g = document.getElementById('c').getContext('2d');
+const layer = () => { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; return [c, c.getContext('2d')]; };
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka'); await document.fonts.ready;
+const CR = [[1010, 0], [970, 220], [1000, 420], [930, 640], [960, 850], [915, 1080]];
+const half = (left, fn) => { g.save(); g.beginPath(); if (left) { g.moveTo(0, 0); CR.forEach(([x, y]) => g.lineTo(x, y)); g.lineTo(0, 1080); } else { g.moveTo(1920, 0); CR.forEach(([x, y]) => g.lineTo(x, y)); g.lineTo(1920, 1080); } g.closePath(); g.clip(); fn(); g.restore(); };
+const char = (c, tint) => { const cv = document.createElement('canvas'); cv.width = 1920; cv.height = 1080; const cg = cv.getContext('2d'); drawChar(cg, c);
+  cg.globalCompositeOperation = 'source-atop'; cg.fillStyle = tint; cg.fillRect(0, 0, 1920, 1080); g.drawImage(cv, 0, 0); };
+const [a, ag] = layer(); await renderShot(ag, { set: 'condo', o: { ring: true, ringOpen: true, hh: 9, mm: 42 }, cam: { x: -300, y: -700, z: .9 }, vignette: .3 });
+const [b, bg] = layer(); await renderShot(bg, { set: 'ward', o: { night: true }, cam: { x: -900, y: -700, z: 1.0 }, vignette: .3 });
+half(true, () => { g.filter = 'blur(6px) brightness(.55) saturate(.9)'; g.drawImage(a, 0, 380, 1080, 1160, -40, -20, 1080, 1160); g.filter = 'none'; glow(g, 420, 640, 520, '#7fb0ff', .45);
+  char({ who: 'mark', x: 330, y: 1560, s: 1300, ex: 'sad', look: .5, pose: 'phoneFace', hold: 'phone2', shadow: false }, 'rgba(60,90,170,.22)'); glow(g, 380, 700, 260, '#bcd8ff', .45); });
+half(false, () => { g.filter = 'blur(6px) brightness(.6) saturate(.9)'; g.drawImage(b, 0, 380, 1080, 1160, 880, -20, 1080, 1160); g.filter = 'none'; glow(g, 1520, 640, 520, '#ffcf8a', .35);
+  char({ who: 'ellaSick', x: 1560, y: 1540, s: 1250, ex: 'sad', look: -.6, fx: ['tear1'], pose: 'handChest', hold: 'phone2', shadow: false }, 'rgba(255,170,110,.1)'); });
+g.save(); g.beginPath(); CR.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.strokeStyle = 'rgba(0,0,0,.7)'; g.lineWidth = 18; g.lineJoin = 'round'; g.stroke();
+g.shadowColor = '#9cc3ff'; g.shadowBlur = 30; g.strokeStyle = '#e8f0ff'; g.lineWidth = 4; g.stroke(); g.restore();
+function bubble(x, y, w, lines, o) {
+  g.save(); g.translate(x, y); g.rotate(o.rot || 0); const lh = 50, h = lines.length * lh + 46;
+  g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 30; g.shadowOffsetY = 10; g.beginPath(); g.roundRect(0, 0, w, h, 40); g.fillStyle = o.fill; g.fill(); g.shadowColor = 'transparent';
+  if (o.dash) { g.setLineDash([14, 10]); g.strokeStyle = o.dash; g.lineWidth = 4; g.stroke(); g.setLineDash([]); }
+  g.font = '700 38px Fredoka'; g.fillStyle = o.col; g.textAlign = 'left'; lines.forEach((s, i) => g.fillText(s, 32, 56 + i * lh));
+  if (o.sub) { g.font = '700 34px Fredoka'; g.fillStyle = o.subCol; g.textAlign = o.subAlign || 'right'; g.fillText(o.sub, o.subAlign === 'left' ? 14 : w - 14, h + 44); }
+  g.restore();
+}
+bubble(560, 150, 400, ['Happy 7th anniversary,', 'mahal ko ❤'], { fill: '#1f7bff', col: '#fff', rot: -.04, sub: 'Seen 9:42 PM', subCol: '#ff8a8a' });
+bubble(1010, 330, 430, ['Sorry kung hindi na', 'ako makareply...'], { fill: 'rgba(240,240,245,.94)', col: '#333', rot: .04, dash: '#9aa', sub: 'Draft · hindi naipadala', subCol: '#ffd9a0', subAlign: 'left' });
+const tag = (t, x, y) => { g.save(); g.font = '700 40px Fredoka'; const w = g.measureText(t).width + 50; g.fillStyle = 'rgba(9,23,48,.75)'; g.beginPath(); g.roundRect(x - w / 2, y - 36, w, 72, 36); g.fill(); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, x, y + 3); g.restore(); };
+tag('📍 Manila', 170, 70); tag('📍 Cebu', 1770, 70);
+// title band
+g.save(); g.translate(960, 905); g.rotate(-.03); g.fillStyle = 'rgba(9,14,30,.92)'; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 30; g.fillRect(-1100, -110, 2200, 220); g.shadowBlur = 0;
+g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '240px Bebas'; g.fillStyle = '#ffffff'; g.fillText('SEEN', -190, 14); g.fillStyle = '#1f7bff'; g.fillText('ZONE', 230, 14); g.restore();
+window.DONE = true;
+</script></body></html>
