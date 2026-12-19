@@ -16,6 +16,7 @@ export function circ(g, x, y, r, fill, stroke, lw = 0) { ell(g, x, y, r, r, fill
 export function line(g, x1, y1, x2, y2, col = INK, lw = 4) { g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.strokeStyle = col; g.lineWidth = lw; g.lineCap = 'round'; g.stroke(); }
 export function curve(g, pts, col = INK, lw = 4) { g.beginPath(); g.moveTo(pts[0][0], pts[0][1]); if (pts.length === 3) g.quadraticCurveTo(pts[1][0], pts[1][1], pts[2][0], pts[2][1]); else if (pts.length === 4) g.bezierCurveTo(pts[1][0], pts[1][1], pts[2][0], pts[2][1], pts[3][0], pts[3][1]); else for (const p of pts.slice(1)) g.lineTo(p[0], p[1]); g.strokeStyle = col; g.lineWidth = lw; g.lineCap = 'round'; g.lineJoin = 'round'; g.stroke(); }
 export function text(g, s, x, y, size = 30, col = '#fff', o = {}) { g.save(); g.font = `${o.w || 800} ${size}px ${o.font || FONT}`; g.textAlign = o.align || 'center'; g.textBaseline = o.base || 'middle'; if (o.rot) { g.translate(x, y); g.rotate(o.rot); x = 0; y = 0; } if (o.stroke) { g.strokeStyle = o.stroke; g.lineWidth = o.slw || size * .2; g.lineJoin = 'round'; g.strokeText(s, x, y); } g.fillStyle = col; if (o.maxW) g.fillText(s, x, y, o.maxW); else g.fillText(s, x, y); g.restore(); }
+export function shadeHex(hex, f) { const n = parseInt(hex.slice(1), 16); let r = n >> 16, g2 = n >> 8 & 255, b = n & 255; const t = f < 0 ? 0 : 255, p = Math.abs(f); r = Math.round((t - r) * p + r); g2 = Math.round((t - g2) * p + g2); b = Math.round((t - b) * p + b); return '#' + ((1 << 24) + (r << 16) + (g2 << 8) + b).toString(16).slice(1); }
 export function lingrad(g, x0, y0, x1, y1, stops) { const gr = g.createLinearGradient(x0, y0, x1, y1); for (const [o, c] of stops) gr.addColorStop(o, c); return gr; }
 export function radgrad(g, x, y, r, stops) { const gr = g.createRadialGradient(x, y, 0, x, y, r); for (const [o, c] of stops) gr.addColorStop(o, c); return gr; }
 // additive light blob (bulbs, moon, screens)
@@ -111,12 +112,12 @@ export const CAST = {
   jasmine: { body: '#f29bb5', bottom: '#3d4250', collar: 'round', hair: 'long', hairCol: '#2a1e1a', clip: '#ffffff', lashes: true, bangs: true },
   jasmineHome: { body: '#c9b8e8', bottom: '#c9b8e8', pattern: 'stripes', collar: 'round', hair: 'long', hairCol: '#2a1e1a', clip: '#ffffff', lashes: true, bangs: true },
   jasmineKid: { kid: true, body: '#ffd54a', pattern: 'eyelet', hair: 'pony', hairCol: '#2a1e1a', tie: '#e86a8a', collar: 'round' },
-  mamaJ: { body: '#ff8a3d', bottom: '#ff8a3d', pattern: 'floral', collar: 'round', hair: 'perm', hairCol: '#3a2418', lashes: true, earrings: true },
-  mamaJApron: { body: '#ff8a3d', bottom: '#ff8a3d', pattern: 'floral', collar: 'round', hair: 'perm', hairCol: '#3a2418', lashes: true, earrings: true, apron: true },
-  mamaJYoung: { body: '#f6c945', bottom: '#f6c945', pattern: 'floral', collar: 'round', hair: 'perm', hairCol: '#1e1a1a', lashes: true, earrings: true },
-  mamaJSaudi: { body: '#7d8aa0', bottom: '#7d8aa0', collar: 'round', hair: 'bun', hairCol: '#3a2418', lashes: true, apron: true },
-  papaJ: { body: '#f3f1ea', bottom: '#4f6276', pattern: 'rib', sando: true, hair: 'short', hairCol: '#2a2626', mustache: true },
-  kiko: { kid: true, body: '#4aa3df', pattern: 'stripes', hair: 'short', hairCol: '#1e1a1a', tuft: true },
+  mamaJ: { skin: '#e9a877', body: '#ff8a3d', bottom: '#ff8a3d', pattern: 'floral', collar: 'round', hair: 'perm', hairCol: '#3a2418', lashes: true, earrings: true },
+  mamaJApron: { skin: '#e9a877', body: '#ff8a3d', bottom: '#ff8a3d', pattern: 'floral', collar: 'round', hair: 'perm', hairCol: '#3a2418', lashes: true, earrings: true, apron: true },
+  mamaJYoung: { skin: '#eeb084', body: '#f6c945', bottom: '#f6c945', pattern: 'floral', collar: 'round', hair: 'perm', hairCol: '#1e1a1a', lashes: true, earrings: true },
+  mamaJSaudi: { skin: '#e2a070', body: '#7d8aa0', bottom: '#7d8aa0', collar: 'round', hair: 'bun', hairCol: '#3a2418', lashes: true, apron: true },
+  papaJ: { skin: '#d99a6a', body: '#f3f1ea', bottom: '#4f6276', pattern: 'rib', sando: true, hair: 'short', hairCol: '#2a2626', mustache: true },
+  kiko: { skin: '#f0b88c', kid: true, body: '#4aa3df', pattern: 'stripes', hair: 'short', hairCol: '#1e1a1a', tuft: true },
   jessa: { body: '#e9a23b', bottom: '#e9a23b', pattern: 'floral', hair: 'clip', hairCol: '#2a1e1a', earrings: false },
   jessaWork: { body: '#e9a23b', bottom: '#3d4250', pattern: 'floral', hair: 'clip', hairCol: '#2a1e1a', apron: true },
   jessaBlack: { body: '#26252c', bottom: '#26252c', hair: 'clip', hairCol: '#2a1e1a', ribbon: true },
@@ -138,7 +139,7 @@ export const CAST = {
   tatay: { body: '#f3f1ea', bottom: '#4f6276', pattern: 'rib', sando: true, hair: 'driverCap', hairCol: '#2a2626', mustache: true, mole: true, towel: '#e9d38a' },
   tatayYoung: { body: '#f3f1ea', bottom: '#4f6276', pattern: 'rib', sando: true, hair: 'driverCap', hairCol: '#1e1a1a', mustache: true, mole: true, towel: '#e9d38a' },
   paolo: { body: '#2b2b30', bottom: '#3d4250', hair: 'spiky', hairCol: '#1e1a1a', ribbon: true },
-  kim: { body: '#f6f3ec', bottom: '#5a6b8c', hair: 'bob', hairCol: '#1e1a1a', ribbon: true, clip: '#7ec8f0' },
+  kim: { skin: '#f3c4a0', body: '#f6f3ec', bottom: '#5a6b8c', hair: 'bob', hairCol: '#1e1a1a', ribbon: true, clip: '#7ec8f0' },
   lorna: { body: '#3b3a44', bottom: '#2c2b33', hair: 'long', hairCol: '#2a2020', bags: true },
   tita: { body: '#d0428a', bottom: '#d0428a', pattern: 'floral', hair: 'curly', hairCol: '#4a2c1c', earrings: true, lips: true },
   nurse: { body: '#7fc8c0', bottom: '#7fc8c0', pattern: 'plain', collar: 'v', hair: 'bun', hairCol: '#1e1a1a', cap: true },
@@ -204,7 +205,10 @@ function capShape(g, R, col) {
   g.quadraticCurveTo(R * .35, -R * .6, -R * .22, -R * .38); g.quadraticCurveTo(-R * .7, -R * .22, -R * .995, R * .08); g.closePath();
   fillStroke(g, col, INK, R * .085);
 }
-function strands(g, R, col = 'rgba(255,255,255,.55)') { curve(g, [[-R * .6, -R * .48], [-R * .25, -R * .86], [R * .3, -R * .84]], col, R * .035); curve(g, [[-R * .3, -R * .58], [R * .05, -R * .82], [R * .55, -R * .64]], col, R * .035); }
+function strands(g, R, col = 'rgba(255,255,255,.55)') { // storybook hair: darker strand lines + a soft sheen band
+  g.save(); g.globalAlpha = .55; for (const [a, b, c2] of [[[-R * .75, -R * .2], [-R * .55, -R * .75], [-R * .05, -R * .95]], [[-R * .2, -R * .45], [R * .1, -R * .9], [R * .55, -R * .78]], [[R * .35, -R * .35], [R * .65, -R * .6], [R * .8, -R * .35]]]) curve(g, [a, b, c2], 'rgba(0,0,0,.6)', R * .03); g.restore();
+  strandsOld(g, R, col); }
+function strandsOld(g, R, col) { curve(g, [[-R * .6, -R * .48], [-R * .25, -R * .86], [R * .3, -R * .84]], col, R * .035); curve(g, [[-R * .3, -R * .58], [R * .05, -R * .82], [R * .55, -R * .64]], col, R * .035); }
 function hairFront(g, sp, R) {
   const c = sp.hairCol;
   switch (sp.hair) {
@@ -239,16 +243,21 @@ function face(g, sp, ex, R, o) {
   const brow = (a, dy = 0) => { line(g, e1 - R * .17, ey - R * .33 + dy, e1 + R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); line(g, e2 + R * .17, ey - R * .33 + dy, e2 - R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); };
   const wet = ['cry', 'sob', 'sad', 'closedSad'].includes(ex) || (o.fx || []).includes('tear1');
   const lash = (e, side) => { if (!sp.lashes) return; const ox = e + side * R * .1; line(g, ox, ey - R * .06, ox + side * R * .07, ey - R * .11, INK, lw * .55); line(g, ox + side * R * .01, ey - R * .01, ox + side * R * .08, ey - R * .03, INK, lw * .5); };
-  const dots = (k = 1) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => { circ(g, e, ey, R * .115 * k, INK); circ(g, e + R * .04 * k, ey - R * .04 * k, R * .038 * k, '#fff'); circ(g, e - R * .035 * k, ey + R * .045 * k, R * .017 * k, 'rgba(255,255,255,.85)'); if (wet) curve(g, [[e - R * .1, ey + R * .14], [e, ey + R * .17], [e + R * .1, ey + R * .14]], 'rgba(120,190,235,.75)', lw * .45); lash(e, side); }); };
+  const dots = (k = 1) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => {   // big glossy brown eyes with two catchlights
+    ell(g, e, ey, R * .145 * k, R * .17 * k, '#2a1810', INK, lw * .5); ell(g, e, ey + R * .05 * k, R * .1 * k, R * .08 * k, '#5a3422');
+    circ(g, e + R * .05 * k, ey - R * .06 * k, R * .06 * k, '#fff'); circ(g, e - R * .05 * k, ey + R * .07 * k, R * .028 * k, 'rgba(255,255,255,.9)');
+    curve(g, [[e - R * .16 * k, ey - R * .1 * k], [e, ey - R * .22 * k], [e + R * .16 * k, ey - R * .1 * k]], INK, lw * .7); lash(e, side); }); };
   const arcs = (up = true) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => { curve(g, up ? [[e - R * .15, ey + R * .04], [e, ey - R * .16], [e + R * .15, ey + R * .04]] : [[e - R * .15, ey], [e, ey + R * .1], [e + R * .15, ey]], INK, lw); if (sp.lashes && !up) line(g, e + side * R * .15, ey, e + side * R * .21, ey - R * .04, INK, lw * .55); }); };
   const mouthLine = (w = .12) => line(g, mx - R * w, my, mx + R * w, my, INK, lw);
   const frown = () => curve(g, [[mx - R * .16, my + R * .07], [mx, my - R * .08], [mx + R * .16, my + R * .07]], INK, lw);
   const smile = (w = .2) => curve(g, [[mx - R * w, my - R * .05], [mx, my + R * .13], [mx + R * w, my - R * .05]], INK, lw);
   const openMouth = (w = .26, h = .34) => { g.beginPath(); g.moveTo(mx - R * w, my - R * .06); g.quadraticCurveTo(mx, my + R * h, mx + R * w, my - R * .06); g.closePath(); fillStroke(g, '#c0302e', INK, lw); g.save(); g.clip(); ell(g, mx, my + R * h * .55, R * w * .6, R * .1, '#f07a7a'); g.restore(); };
   // small tear: a thin wet streak from the lower lid plus a small drop on the cheek
-  const tear = (x, big = 1) => { const y0 = ey + R * .14, len = R * .24 * big, tx = x + R * .02;
-    curve(g, [[x, y0], [tx + R * .015, y0 + len * .5], [tx, y0 + len]], 'rgba(150,205,240,.8)', R * .04);
-    const dy = y0 + len, dw = R * .055 * big, dh = R * .11 * big; g.beginPath(); g.moveTo(tx, dy - dh * .55); g.bezierCurveTo(tx + dw, dy, tx + dw, dy + dh * .45, tx, dy + dh * .45); g.bezierCurveTo(tx - dw, dy + dh * .45, tx - dw, dy, tx, dy - dh * .55); fillStroke(g, '#7cc4ee', '#3f7fae', lw * .3); circ(g, tx - dw * .3, dy, dw * .28, 'rgba(255,255,255,.9)'); };
+  const tear = (x, big = 1) => { const y0 = ey + R * .14, len = R * .5 * big;   // chunky outlined tear stream + drop
+    curve(g, [[x, y0], [x + R * .03, y0 + len * .5], [x + R * .01, y0 + len]], INK, R * .1 * big); curve(g, [[x, y0], [x + R * .03, y0 + len * .5], [x + R * .01, y0 + len]], '#a8dcf6', R * .07 * big);
+    curve(g, [[x - R * .012, y0 + R * .04], [x + R * .01, y0 + len * .45]], 'rgba(255,255,255,.85)', R * .02);
+    const tx = x + R * .01, dy = y0 + len; ell(g, tx, dy + R * .04 * big, R * .065 * big, R * .075 * big, '#a8dcf6', INK, lw * .45); circ(g, tx - R * .02, dy + R * .02 * big, R * .018, '#fff');
+    ell(g, x, y0, R * .1 * big, R * .04, '#a8dcf6', INK, lw * .4); };
   const fx = new Set(o.fx || []);
   switch (ex) {
     case 'neutral': dots(); brow(0); mouthLine(); break;
@@ -280,7 +289,9 @@ function face(g, sp, ex, R, o) {
     case 'hopeful': dots(1.1); brow(R * .1); smile(.12); break;
   }
   if (sp.lips && !['happy', 'laughcry', 'shock', 'shout'].includes(ex)) ell(g, mx, my + R * .01, R * .09, R * .04, '#c0302e');
-  for (const bx of [-R * .6, R * .6]) { g.save(); g.fillStyle = radgrad(g, bx, R * .36, R * .19, [[0, 'rgba(240,130,145,.55)'], [1, 'rgba(240,130,145,0)']]); g.fillRect(bx - R * .2, R * .17, R * .4, R * .38); g.restore(); }
+  for (const bx of [-R * .6, R * .6]) { g.save(); g.fillStyle = radgrad(g, bx, R * .36, R * .22, [[0, 'rgba(238,110,95,.6)'], [1, 'rgba(238,110,95,0)']]); g.fillRect(bx - R * .24, R * .12, R * .48, R * .48); g.restore(); }
+  curve(g, [[mx + R * .03, my - R * .26], [mx - R * .05, my - R * .2], [mx + R * .02, my - R * .14]], 'rgba(90,45,25,.7)', lw * .55);   // little nose
+  if (sp.freckles !== false) for (const [fx2, fy2] of [[-.62, .2], [-.5, .26], [-.7, .3], [.58, .22], [.68, .3]]) circ(g, fx2 * R, fy2 * R, R * .018, 'rgba(120,60,30,.35)');
   if (sp.bags || o.bags) for (const e of [e1, e2]) curve(g, [[e - R * .13, ey + R * .2], [e, ey + R * .27], [e + R * .13, ey + R * .2]], '#9b9590', lw * .5);
   if (sp.mole) circ(g, mx + R * .3, my + R * .2, R * .035, '#3a2a26');
   if (sp.glasses) { for (const e of [e1, e2]) circ(g, e, ey, R * .25, null, sp.glasses, lw * .6); curve(g, [[e1 + R * .25, ey], [(e1 + e2) / 2, ey - R * .06], [e2 - R * .25, ey]], sp.glasses, lw * .5); line(g, e2 - R * .06, ey - R * .12, e2 + R * .04, ey - R * .17, 'rgba(255,255,255,.9)', lw * .5); }
@@ -352,11 +363,14 @@ export function drawChar(g, c) {
     const [hx, hy2] = pts[pts.length - 1]; hands[side] = [sx + hx * ks, shy + hy2 * ks];
   }
   if (c.hold) drawHold(g, c.hold, hands, by, ry, R, hy);
-  for (const s of ['l', 'r']) if (hands[s]) circ(g, hands[s][0], hands[s][1], 10, INK);
+  { const hs = sp.skin || (kid ? '#f5c29a' : '#eeb084'); for (const s of ['l', 'r']) if (hands[s]) circ(g, hands[s][0], hands[s][1], 15, hs, INK, lw * .5); }
   // head
   g.save(); g.translate(0, hy);
-  circ(g, 0, 0, R, radgrad(g, R * .3, -R * .35, R * 1.35, [[0, '#ffffff'], [.6, '#f3efe9'], [1, '#d6d0cb']]));
-  circ(g, 0, 0, R, null, INK, lw);
+  const skin = sp.skin || (kid ? '#f5c29a' : '#eeb084');
+  for (const ex2 of [-1, 1]) { circ(g, ex2 * R * .97, R * .12, R * .17, shadeHex(skin, -.05), INK, lw * .8); }
+  circ(g, 0, 0, R, radgrad(g, -R * .25, -R * .4, R * 1.4, [[0, shadeHex(skin, .35)], [.5, skin], [1, shadeHex(skin, -.22)]]));
+  g.save(); g.beginPath(); g.arc(0, 0, R, 0, Math.PI * 2); g.clip(); g.fillStyle = 'rgba(150,70,30,.12)'; g.beginPath(); g.arc(R * .25, R * .25, R * 1.05, 0, Math.PI * 2); g.arc(-R * .05, -R * .05, R * 1.0, 0, Math.PI * 2, true); g.fill(); g.restore();
+  circ(g, 0, 0, R, null, INK, lw * 1.1);
   face(g, sp, c.ex || 'neutral', R, c);
   hairFront(g, sp, R);
   if (sp.earrings) { circ(g, -R * .98, R * .25, R * .07, '#d4ac0d', INK, 2); circ(g, R * .98, R * .25, R * .07, '#d4ac0d', INK, 2); }
