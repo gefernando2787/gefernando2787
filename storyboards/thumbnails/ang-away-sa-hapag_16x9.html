@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail for "Ang Away sa Hapag": a mirror. Left, now: JR shouting at Gab in the dark kitchen.
+// Right, 1996 in sepia: Papa shouting at little JR. Same pose, same kitchen. Short text only, no title.
+import { drawChar, glow } from '../images_hapag/2d/gfx.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const kitchen = await load('../images_hapag/2d/out/4c.png');
+function half(x0, sepia, draw) {
+  g.save(); g.beginPath(); g.rect(x0, 0, 960, 1080); g.clip();
+  g.filter = sepia ? 'blur(10px) sepia(.9) brightness(.85)' : 'blur(10px) brightness(.55) saturate(.8)';
+  g.drawImage(kitchen, 0, 420, 1080, 700, x0 - 80, -40, 1120, 1160); g.filter = 'none';
+  g.fillStyle = sepia ? 'rgba(120,80,30,.25)' : 'rgba(20,30,70,.4)'; g.fillRect(x0, 0, 960, 1080);
+  const c = document.createElement('canvas'); c.width = 1920; c.height = 1080; const h = c.getContext('2d');
+  draw(h); g.filter = sepia ? 'sepia(.85) contrast(1.05)' : 'none'; g.drawImage(c, 0, 0); g.restore();
+}
+half(0, false, h => {
+  glow(h, 420, 430, 420, '#7fb0ff', .3);
+  drawChar(h, { who: 'jr', x: 440, y: 1520, s: 1150, ex: 'shout', pose: 'pointAngry', look: 1, shadow: false });
+  drawChar(h, { who: 'gab', x: 790, y: 1320, s: 500, ex: 'sob', pose: 'handsMouth', look: -1, flip: true, shadow: false });
+});
+half(960, true, h => {
+  glow(h, 1500, 430, 420, '#ffcf8a', .3);
+  drawChar(h, { who: 'jrKid', x: 1130, y: 1320, s: 500, ex: 'sob', pose: 'handsMouth', look: 1, shadow: false });
+  drawChar(h, { who: 'papaRWork', x: 1480, y: 1520, s: 1150, ex: 'shout', pose: 'pointAngry', look: -1, flip: true, shadow: false });
+});
+// crack down the middle
+g.save(); g.strokeStyle = '#fff'; g.lineWidth = 10; g.lineJoin = 'round'; g.shadowColor = 'rgba(255,255,255,.8)'; g.shadowBlur = 16;
+g.beginPath(); [[960, 0], [935, 150], [985, 290], [940, 440], [990, 600], [945, 760], [985, 900], [955, 1080]].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); g.restore();
+// year labels
+function tag(t, x, y, r, bg, fg) { g.save(); g.translate(x, y); g.rotate(r); g.font = '700 46px Fredoka'; const w = g.measureText(t).width + 46;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -40, w, 80, 20); g.fill(); g.shadowBlur = 0;
+  g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 3); g.restore(); }
+tag('NGAYON', 170, 1000, -.04, '#ffffff', '#1b2a55');
+tag('1996', 1790, 1000, .04, '#b8860b', '#ffffff');
+// the short text
+g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+g.save(); g.translate(960, 205); g.rotate(-.02);
+g.font = '190px Bebas'; const w = g.measureText('AKO NA PALA SIYA.').width;
+g.fillStyle = 'rgba(10,10,20,.78)'; g.beginPath(); g.roundRect(-w / 2 - 40, -175, w + 80, 215, 26); g.fill();
+g.fillStyle = '#fff'; g.fillText('AKO NA ', -w / 2 + g.measureText('AKO NA ').width / 2, 0);
+g.fillStyle = '#ff4a4a'; g.fillText('PALA SIYA.', w / 2 - g.measureText('PALA SIYA.').width / 2, 0);
+g.restore();
+window.DONE = true;
+</script></body></html>
