@@ -88,7 +88,7 @@ HEADER = """# Utang na Loob 💸 (Storyboard, ≈4:00 · 63 shots)
 
 **Format:** 9:16 · 1080×1920 · 30 fps · may narration · **walang captions**
 **Style:** flat **2D cartoon**, parehong detalyadong set at character texture ng *Si Mama at ang TikTok*. Sinusunod ang `reference/STYLE_BIBLE.md`.
-**Narration:** `storyboards/utang-na-loob_narration.txt` (si RICA ang narrator) · mga 580 na salita ≈ 4:00
+**Narration:** `storyboards/utang-na-loob_dialogue.txt` (lalaking NARRATOR, third person, may hiwalay na boses sina RICA, MAMA, PAPA, MIGUEL at KOLEKTOR para sa ElevenLabs Text to Dialogue) · `utang-na-loob_narration.txt` (lumang bersyon, iisang boses, si Rica ang nagkukuwento) · ≈ 4:00
 **Images:** `storyboards/images_utang/page1.jpg` – `page3.jpg`; isa-isang frame sa `images_utang/2d/out/<shot>.png`
 **Hook:** Sigawan ng mag-ina: "Ma, hindi ako ATM!" / "Wala kang utang na loob! Pinag-aral kita!"
 **Curiosity:** "…bago ko nalaman ang totoo." Ano ang totoo? Sinasagot sa 5a–5m (ang notebook ng utang).
