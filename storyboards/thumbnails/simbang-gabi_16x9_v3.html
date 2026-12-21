@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail v3 for "Simbang Gabi kasama si Lolo", storybook-poster look: warm glowing room, two huge close-ups
+// (Lolo smiling, Andrei crying), the key prop up front (Lolo's letter), and a big gold title with a thick outline.
+import { drawChar, glow } from '../images_simbang/2d/gfx.js';
+import { parolW } from '../images_simbang/2d/sets.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const room = await load('../images_simbang/2d/out/4h.png');
+// warm, softly blurred room
+g.filter = 'blur(7px) brightness(1.15) saturate(1.5)'; g.drawImage(room, 0, 380, 1080, 608, -40, -40, 2000, 1160); g.filter = 'none';
+const wm = g.createLinearGradient(0, 0, 0, 1080); wm.addColorStop(0, 'rgba(255,180,70,.22)'); wm.addColorStop(1, 'rgba(110,45,10,.45)'); g.fillStyle = wm; g.fillRect(0, 0, 1920, 1080);
+glow(g, 960, 330, 620, '#ffc26b', .55); glow(g, 1500, 220, 520, '#ffc26b', .45); glow(g, 380, 260, 420, '#ffb050', .35);
+// bokeh lights
+for (let i = 0; i < 34; i++) { const x = (i * 571) % 1920, y = 40 + (i * 137) % 420, r = 14 + (i % 4) * 9;
+  const c = ['255,210,120', '255,140,90', '255,235,170'][i % 3]; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(${c},.55)`); gr.addColorStop(1, `rgba(${c},0)`); g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+parolW(g, 1770, 170, 110, '#e74c3c', '#f1c40f'); glow(g, 1770, 170, 200, '#ffd36b', .5);
+// rim light helper: draw the char once blurred in gold behind itself
+function hero(c) { const t = document.createElement('canvas'); t.width = 1920; t.height = 1080; const h = t.getContext('2d'); drawChar(h, c);
+  g.save(); g.filter = 'blur(14px)'; g.globalAlpha = .7; g.globalCompositeOperation = 'lighter'; g.drawImage(t, 0, 0); g.restore(); g.drawImage(t, 0, 0); }
+hero({ who: 'lolo', x: 610, y: 1560, s: 1250, ex: 'soft', pose: 'none', look: 1, shadow: false });
+hero({ who: 'andreiJ', x: 1290, y: 1600, s: 1300, ex: 'cry', pose: 'none', look: -1, fx: ['tear1'], shadow: false });
+// warm grade over everything below the title
+g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,150,40,.45)'; g.fillRect(0, 0, 1920, 1080); g.restore();
+// the letter, up front
+g.save(); g.translate(330, 760); g.rotate(-.1); g.shadowColor = 'rgba(40,15,0,.6)'; g.shadowBlur = 26; g.shadowOffsetY = 10;
+g.fillStyle = '#fff6df'; g.fillRect(-190, -120, 380, 250); g.shadowColor = 'transparent';
+g.strokeStyle = 'rgba(120,80,40,.25)'; g.lineWidth = 3; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-160, -40 + i * 40); g.lineTo(160, -40 + i * 40); g.stroke(); }
+g.fillStyle = '#5a3a1a'; g.font = '700 40px Fredoka'; g.textAlign = 'center'; g.fillText('Hiling ko:', 0, -62);
+g.font = '700 28px Fredoka'; g.fillText('sana makumpleto ni', 0, -12); g.fillText('Andrei ang Simbang Gabi', 0, 28);
+g.font = 'italic 700 26px Fredoka'; g.fillStyle = '#8a5a2a'; g.fillText('— Lolo Islaw', 60, 96); g.restore();
+// title: two lines, thick dark outline, gold gradient on the second
+function title(t, y, size, fill) { g.save(); g.font = `${size}px Bebas`; g.textAlign = 'center'; g.lineJoin = 'round';
+  g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 18; g.shadowOffsetY = 10; g.lineWidth = size * .2; g.strokeStyle = '#2a1206'; g.strokeText(t, 960, y); g.shadowColor = 'transparent';
+  g.lineWidth = size * .07; g.strokeStyle = '#6b3410'; g.strokeText(t, 960, y); g.fillStyle = fill; g.fillText(t, 960, y); g.restore(); }
+const sh = g.createLinearGradient(0, 700, 0, 1080); sh.addColorStop(0, 'rgba(40,15,0,0)'); sh.addColorStop(1, 'rgba(40,15,0,.75)'); g.fillStyle = sh; g.fillRect(0, 700, 1920, 380);
+const cream = g.createLinearGradient(0, 790, 0, 900); cream.addColorStop(0, '#fffdf3'); cream.addColorStop(1, '#ffe7b0');
+const gold = g.createLinearGradient(0, 890, 0, 1060); gold.addColorStop(0, '#fff27a'); gold.addColorStop(.55, '#ffc21a'); gold.addColorStop(1, '#e68a00');
+title('SIMBANG GABI', 885, 150, cream);
+title('KASAMA SI LOLO', 1048, 190, gold);
+window.DONE = true;
+</script></body></html>
