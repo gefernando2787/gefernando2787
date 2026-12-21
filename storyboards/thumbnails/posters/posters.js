@@ -51,6 +51,6 @@ export const POSTERS = {
     kicker: 'Walang bumaba sa terminal…', text: ['ANG HULING', 'BYAHE NG JEEP'] },
   'ang-rider-sa-riles': { d: 'simbang', bgPath: 'images_almost/2d/out/1b.png',
     cast: { riderR: { skin: '#c98a5c', body: '#e8742c', bottom: '#2c2c36', collar: 'round', hair: 'short', hairCol: '#1e1a1a' } },
-    L: { who: 'riderR', ex: 'shock' }, R: { who: 'kim', ex: 'worried' },
+    L: { who: 'riderR', ex: 'shock' }, R: { who: 'jm', ex: 'worried' },
     text: ['ANG RIDER', 'SA RILES'] },
 };
