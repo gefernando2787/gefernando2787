@@ -2,7 +2,9 @@
 # Join rendered shot segments (SEG/<id>.mp4 from images_hapag/2d/video.js) with mix.wav -> ang-away-sa-hapag.mp4
 # Fades: in at 1a, white flash into the flashbacks (2a, 5i), dips to black after leaving home (2m), JR on the floor (4i) and "Takot din ako" (5j), fade out at the end.
 set -e
-SEG=${1:?segments dir}; OUT=${2:-ang-away-sa-hapag.mp4}; TMP=$(mktemp -d)
+SEG=${1:?segments dir}; OUT=${2:-ang-away-sa-hapag.mp4}; ASS=${3:-}; TMP=$(mktemp -d)
+# optional 3rd arg: an .ass file (captions.py) burned in during the final re-encode, fonts from ./fonts
+VF=""; [ -n "$ASS" ] && VF="-vf ass=$ASS:fontsdir=fonts"
 IDS=$(python3 -c "import json;print(' '.join(s['id'] for s in json.load(open('timeline.json'))['shots']))")
 TOTAL=$(python3 -c "import json;print(json.load(open('timeline.json'))['total'])")
 : > $TMP/list.txt
@@ -25,6 +27,6 @@ ffmpeg -loglevel error -y -f concat -safe 0 -i $TMP/list.txt -i mix.wav -map 0:v
 rm -rf $TMP; ls -la $OUT
 # The grain makes the CRF-19 join ~260 MB; re-encode two-pass at 2.25 Mb/s so the file stays under GitHub's 100 MB limit.
 mv $OUT $OUT.full.mp4
-ffmpeg -loglevel error -y -i $OUT.full.mp4 -c:v libx264 -preset slow -b:v 2250k -pass 1 -passlogfile /tmp/x264pass -an -f mp4 /dev/null
-ffmpeg -loglevel error -y -i $OUT.full.mp4 -c:v libx264 -preset slow -b:v 2250k -pass 2 -passlogfile /tmp/x264pass -pix_fmt yuv420p -c:a copy -movflags +faststart $OUT
+ffmpeg -loglevel error -y -i $OUT.full.mp4 $VF -c:v libx264 -preset slow -b:v 2250k -pass 1 -passlogfile /tmp/x264pass -an -f mp4 /dev/null
+ffmpeg -loglevel error -y -i $OUT.full.mp4 $VF -c:v libx264 -preset slow -b:v 2250k -pass 2 -passlogfile /tmp/x264pass -pix_fmt yuv420p -c:a copy -movflags +faststart $OUT
 rm -f $OUT.full.mp4; ls -la $OUT
