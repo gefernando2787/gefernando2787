@@ -1,0 +1,61 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Titan;src:url(../fonts/titan-one-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// Warm storybook-poster thumbnail (16:9): blurred golden room, two big close-ups with a gold rim light, the key prop up front,
+// and a big two-line title in Titan One (deep brown 3D extrude, dark outline, orange glow, cream / gold gradient). ?s=<story key>
+import { POSTERS } from './posters.js';
+const P = POSTERS[new URLSearchParams(location.search).get('s')];
+const { drawChar, glow } = await import(`../../images_${P.d}/2d/gfx.js`);
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise((r, e) => { const i = new Image(); i.onload = () => r(i); i.onerror = e; i.src = s; });
+await document.fonts.load('100px Titan'); await document.fonts.load('700 40px Fredoka');
+const room = await load(`../../images_${P.d}/2d/out/${P.bg}.png`);
+g.filter = 'blur(8px) brightness(1.15) saturate(1.5)'; g.drawImage(room, 0, 380, 1080, 608, -40, -40, 2000, 1160); g.filter = 'none';
+const wm = g.createLinearGradient(0, 0, 0, 1080); wm.addColorStop(0, 'rgba(255,180,70,.22)'); wm.addColorStop(1, 'rgba(110,45,10,.45)'); g.fillStyle = wm; g.fillRect(0, 0, 1920, 1080);
+glow(g, 960, 330, 620, '#ffc26b', .55); glow(g, 1500, 220, 520, '#ffc26b', .45); glow(g, 380, 260, 420, '#ffb050', .35);
+for (let i = 0; i < 34; i++) { const x = (i * 571) % 1920, y = 40 + (i * 137) % 420, r = 14 + (i % 4) * 9;
+  const c = ['255,210,120', '255,140,90', '255,235,170'][i % 3]; const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(${c},.55)`); gr.addColorStop(1, `rgba(${c},0)`); g.fillStyle = gr; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+function hero(c) { const t = document.createElement('canvas'); t.width = 1920; t.height = 1080; const h = t.getContext('2d'); drawChar(h, { shadow: false, pose: 'none', ...c });
+  g.save(); g.filter = 'blur(22px) brightness(1.6) sepia(1) saturate(4)'; g.globalAlpha = .9; g.globalCompositeOperation = 'lighter'; g.drawImage(t, 0, 0); g.restore(); g.drawImage(t, 0, 0); }
+const tear = ex => ['cry', 'sob', 'laughcry'].includes(ex) ? ['tear1'] : [];
+hero({ x: 610, y: 1330, s: 1180, look: 1, fx: tear(P.L.ex), ...P.L });
+hero({ x: 1290, y: 1360, s: 1220, look: -1, fx: tear(P.R.ex), ...P.R });
+g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,150,40,.45)'; g.fillRect(0, 0, 1920, 1080); g.restore();
+// the key prop, up front on the left
+const C = P.card;
+if (C) { g.save(); g.translate(270, 560); g.rotate(-.1); g.shadowColor = 'rgba(40,15,0,.6)'; g.shadowBlur = 26; g.shadowOffsetY = 10; g.textAlign = 'center';
+  if (C.type === 'phone' || C.type === 'voice') {
+    g.fillStyle = '#1b1b22'; g.beginPath(); g.roundRect(-150, -230, 300, 470, 40); g.fill(); g.shadowColor = 'transparent';
+    g.fillStyle = '#f4f1ea'; g.beginPath(); g.roundRect(-132, -205, 264, 420, 26); g.fill();
+    if (C.type === 'voice') { g.fillStyle = '#2f80ed'; g.beginPath(); g.roundRect(-110, -40, 220, 80, 40); g.fill(); g.fillStyle = '#fff'; g.font = '700 38px Fredoka'; g.fillText(C.lines[0], 0, 14);
+      g.fillStyle = '#888'; g.font = '700 22px Fredoka'; g.fillText('Voice message', 0, -70); }
+    else { g.fillStyle = '#2f80ed'; g.beginPath(); g.roundRect(-115, -60, 230, 30 + C.lines.length * 44, 24); g.fill();
+      g.fillStyle = '#fff'; C.lines.forEach((l, i) => { let f = 28; do { g.font = `700 ${f}px Fredoka`; f--; } while (g.measureText(l).width > 205 && f > 14); g.fillText(l, 0, -20 + i * 44); });
+      if (C.seen) { g.fillStyle = '#c0392b'; g.font = '700 26px Fredoka'; g.fillText(C.seen, 30, -20 + C.lines.length * 44 + 30); } }
+  } else {
+    g.fillStyle = C.type === 'receipt' ? '#fffaf0' : '#fff6df'; g.fillRect(-190, -125, 380, 255); g.shadowColor = 'transparent';
+    g.strokeStyle = 'rgba(120,80,40,.25)'; g.lineWidth = 3; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-160, -40 + i * 40); g.lineTo(160, -40 + i * 40); g.stroke(); }
+    C.lines.forEach((l, i) => { g.fillStyle = i ? '#5a3a1a' : '#3a2410'; g.font = `700 ${i ? 30 : 38}px Fredoka`; g.fillText(l, 0, -62 + i * 48); });
+    if (C.sign) { g.font = '700 26px Fredoka'; g.fillStyle = C.type === 'receipt' ? '#c0392b' : '#8a5a2a'; g.fillText(C.sign, C.type === 'receipt' ? 0 : 60, 102); }
+  }
+  g.restore(); }
+// small tags
+function tag(t, x, y, r, bg, fg) { g.save(); g.translate(x, y); g.rotate(r); g.font = '700 40px Fredoka'; const w = g.measureText(t).width + 50;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -36, w, 72, 20); g.fill(); g.shadowBlur = 0;
+  g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 3); g.restore(); }
+for (const [t, side] of P.tags || []) side === 'L' ? tag(t, 560, 90, -.04, '#ffffff', '#8a3a0a') : tag(t, 1380, 90, .03, '#3a1604', '#ffe9b0');
+// title
+function title(t, y, size, top, bot, maxW = 1800) {
+  g.save(); g.font = `${size}px Titan`; g.textAlign = 'center'; g.lineJoin = 'round';
+  const w = g.measureText(t).width * .86, k = Math.min(1, maxW / w); g.translate(960, y); g.scale(.86 * k, k);
+  for (let d = size * .13; d > 0; d -= 1.5) { g.lineWidth = size * .13; g.strokeStyle = '#2b1004'; g.strokeText(t, 0, d); }
+  g.shadowColor = 'rgba(255,150,40,.85)'; g.shadowBlur = 40; g.lineWidth = size * .11; g.strokeStyle = '#4a1e06'; g.strokeText(t, 0, 0); g.shadowBlur = 0;
+  const gr = g.createLinearGradient(0, -size * .75, 0, 0); gr.addColorStop(0, top); gr.addColorStop(1, bot); g.fillStyle = gr; g.fillText(t, 0, 0); g.restore(); }
+const sh = g.createLinearGradient(0, 640, 0, 1080); sh.addColorStop(0, 'rgba(40,15,0,0)'); sh.addColorStop(1, 'rgba(40,15,0,.7)'); g.fillStyle = sh; g.fillRect(0, 640, 1920, 440);
+if (P.kicker) { g.save(); g.font = '700 46px Fredoka'; g.textAlign = 'center'; g.lineWidth = 10; g.lineJoin = 'round'; g.strokeStyle = '#3a1604'; g.strokeText(P.kicker, 960, 655); g.fillStyle = '#fff3d6'; g.fillText(P.kicker, 960, 655); g.restore(); }
+title(P.text[0], 830, 160, '#fffbea', '#f6dca0');
+title(P.text[1], 1010, 190, '#fff27a', '#f0a000');
+window.DONE = true;
+</script></body></html>
