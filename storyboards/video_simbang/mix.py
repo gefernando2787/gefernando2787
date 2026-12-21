@@ -12,9 +12,9 @@ med = np.median([r for r in rms.values() if r > 1e-4])
 for k, v in S.items():
     if rms[k] > med * 10 ** (5 / 20): voice[int(v['start'] * SR):int((v['start'] + v['dur']) * SR)] *= med * 10 ** (5 / 20) / rms[k]
 st = lambda k: S[k]['start']; en = lambda k: S[k]['start'] + S[k]['dur']
-sr, song = wf.read('score.wav'); song = song.mean(1).astype(np.float64) / 32768   # original score from compose.py
-A, B, C = (1.0, 27.6), (27.7, 54.2), (54.3, 81.0)   # warm nostalgic / sad / hopeful (from compose.py)
-def tile(part, n, start=0.0, xf=1.0):
+song = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', 'music/bg.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).astype(np.float64)   # user's background track (music/bg.mp3, not in git), unaltered, looped
+L = round(len(song) / SR - .05, 2); A = B = C = (0.0, L)   # one 25.6 s track: every bed loops the whole clip
+def tile(part, n, start=0.0, xf=1.5):
     a, b = int(part[0] * SR), int(part[1] * SR); chunk = song[a:b]; f = int(xf * SR); out = np.zeros(n + len(chunk)); pos = -int((start - part[0]) * SR) if start > part[0] else 0
     ramp = np.linspace(0, 1, f)
     while pos < n:
@@ -32,16 +32,16 @@ def bed(t0, t1, part, start=None, fin=1.0, fout=1.5, gain=1.0):
 bed(st('1a'), en('1d'), B, fin=1.5, fout=.8, gain=.4)                       # hook: the whisper, "hindi nagising", the paper
 bed(st('2a'), en('2f'), A, fin=.8, fout=.8, gain=.5)                        # childhood with Lolo (sepia)
 bed(st('3a'), en('3b'), B, fin=.6, fout=.5, gain=.35)                       # call center, coming home
-bed(st('3c'), en('3g'), A, start=14.0, fin=.8, fout=.6, gain=.4)            # the first nights
+bed(st('3c'), en('3g'), A, fin=.8, fout=.6, gain=.4)            # the first nights
 #   3h: silence, "Kayo na lang."
-bed(st('3i'), en('3j'), B, start=40.0, fin=.6, fout=.5, gain=.38)           # Lolo walks alone; puto on the table
+bed(st('3i'), en('3j'), B, fin=.6, fout=.5, gain=.38)           # Lolo walks alone; puto on the table
 bed(st('3k'), en('4g'), A, fin=.6, fout=.6, gain=.45)                       # the nights together
-bed(st('4h'), en('4i'), C, start=60.0, fin=.6, fout=1.2, gain=.45)          # the parol: "Kumpleto na tayo"
+bed(st('4h'), en('4i'), C, fin=.6, fout=1.2, gain=.45)          # the parol: "Kumpleto na tayo"
 #   5a-5e: silence, the ninth night
 bed(st('5f'), en('6c'), B, fin=1.0, fout=.6, gain=.38)                      # the doctor, Bisperas, the paper
 bed(st('6d'), T, C, fin=1.2, fout=3.5, gain=.55)                            # Lolo's wish, the promise, "Gising na"
 w_ = int(.3 * SR); c_ = np.cumsum(np.concatenate([np.zeros(w_ // 2 + 1), np.abs(voice), np.zeros(w_)])); env = (c_[w_:w_ + N] - c_[:N]) / w_   # 0.3 s moving average; env /= env.max() + 1e-9
-music *= .21 / (np.abs(song).max() + 1e-9) * (1 - .7 * np.clip(env * 4, 0, 1))
+music *= .15 / (np.abs(song).max() + 1e-9) * (1 - .7 * np.clip(env * 4, 0, 1))
 # --- SFX
 def noise(d, lo, hi, a, decay=0.0, seed=0):
     n = int(d * SR); w = np.random.default_rng(seed).normal(0, 1, n); w = ss.lfilter(*ss.butter(2, [lo / (SR / 2), hi / (SR / 2)], 'band'), w)
