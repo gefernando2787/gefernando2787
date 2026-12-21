@@ -44,7 +44,8 @@ function title(t, y, size, top, bot, maxW = 1800) {
   const gr = g.createLinearGradient(0, -size * .75, 0, 0); gr.addColorStop(0, top); gr.addColorStop(1, bot); g.fillStyle = gr; g.fillText(t, 0, 0);
   g.restore(); }
 const sh = g.createLinearGradient(0, 640, 0, 1080); sh.addColorStop(0, 'rgba(40,15,0,0)'); sh.addColorStop(1, 'rgba(40,15,0,.7)'); g.fillStyle = sh; g.fillRect(0, 640, 1920, 440);
-title('SIMBANG GABI', 830, 160, '#fffbea', '#f6dca0');
-title('KASAMA SI LOLO', 1010, 190, '#fff27a', '#f0a000');
+const L = new URLSearchParams(location.search).get('t') === 'b' ? ['SIYA ANG', 'HINDI NAGISING.'] : ['WALA NANG', 'GUMISING SA AKIN.'];
+title(L[0], 830, 160, '#fffbea', '#f6dca0');
+title(L[1], 1010, 190, '#fff27a', '#f0a000');
 window.DONE = true;
 </script></body></html>
