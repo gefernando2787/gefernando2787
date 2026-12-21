@@ -13,12 +13,12 @@ const LY = V ? { W: 1080, H: 1920, L: { x: 300, y: 1900, s: 1420 }, R: { x: 800,
   : { W: 1920, H: 1080, L: { x: 610, y: 1330, s: 1180 }, R: { x: 1290, y: 1360, s: 1220 }, card: [270, 560, 1], tagL: [560, 90], tagR: [1380, 90],
     kicker: 655, t1: [830, 160], t2: [1010, 190], maxW: 1800, shade: 640, glows: [[960, 330, 620, .55], [1500, 220, 520, .45], [380, 260, 420, .35]] };
 const CV = document.getElementById('c'); CV.width = LY.W; CV.height = LY.H;
-const { drawChar, glow } = await import(`../../images_${P.d}/2d/gfx.js`);
+const { drawChar, glow, CAST } = await import(`../../images_${P.d}/2d/gfx.js`); if (P.cast) Object.assign(CAST, P.cast);
 const g = document.getElementById('c').getContext('2d');
 const load = s => new Promise((r, e) => { const i = new Image(); i.onload = () => r(i); i.onerror = e; i.src = s; });
 await document.fonts.load('100px Titan'); await document.fonts.load('700 40px Fredoka');
-const room = await load(`../../images_${P.d}/2d/out/${P.bg}.png`);
-g.filter = 'blur(8px) brightness(1.15) saturate(1.5)'; if (V) g.drawImage(room, 140, 250, 800, 1100, -60, -60, 1200, 2040); else g.drawImage(room, 0, 380, 1080, 608, -40, -40, 2000, 1160); g.filter = 'none';
+const room = await load(P.bgPath ? `../../${P.bgPath}` : `../../images_${P.d}/2d/out/${P.bg}.png`), RK = room.width / 1080;
+g.filter = 'blur(8px) brightness(1.15) saturate(1.5)'; if (V) g.drawImage(room, 140 * RK, 250 * RK, 800 * RK, 1100 * RK, -60, -60, 1200, 2040); else g.drawImage(room, 0, 380 * RK, 1080 * RK, 608 * RK, -40, -40, 2000, 1160); g.filter = 'none';
 const wm = g.createLinearGradient(0, 0, 0, LY.H); wm.addColorStop(0, 'rgba(255,180,70,.22)'); wm.addColorStop(1, 'rgba(110,45,10,.45)'); g.fillStyle = wm; g.fillRect(0, 0, LY.W, LY.H);
 for (const [x, y, r, a] of LY.glows) glow(g, x, y, r, '#ffc26b', a);
 for (let i = 0; i < 34; i++) { const x = (i * 571) % LY.W, y = 40 + (i * 137) % (V ? 900 : 420), r = 14 + (i % 4) * 9;
