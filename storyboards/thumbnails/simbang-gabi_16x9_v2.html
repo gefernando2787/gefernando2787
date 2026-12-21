@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail v2 for "Simbang Gabi kasama si Lolo": a polaroid collage on a Christmas night. Three snapshots:
+// childhood on Lolo's shoulders (sepia), the two of them walking to mass, and the ninth night (Lolo on the sofa).
+// String lights and parols across the top, short text at the bottom. No title.
+import { parolW } from '../images_simbang/2d/sets.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const [p1, p2, p3] = await Promise.all(['2c', '4e', '5c'].map(k => load(`../images_simbang/2d/out/${k}.png`)));
+// night sky
+const sk = g.createLinearGradient(0, 0, 0, 1080); sk.addColorStop(0, '#070b24'); sk.addColorStop(1, '#1c2756'); g.fillStyle = sk; g.fillRect(0, 0, 1920, 1080);
+for (let i = 0; i < 90; i++) { const x = (i * 397) % 1920, y = (i * 211) % 700; g.fillStyle = `rgba(255,255,255,${.25 + (i % 5) * .1})`; g.beginPath(); g.arc(x, y, 1.5 + (i % 3), 0, 7); g.fill(); }
+// string lights
+g.strokeStyle = '#2a2a2a'; g.lineWidth = 4; g.beginPath(); g.moveTo(0, 70); g.quadraticCurveTo(960, 190, 1920, 70); g.stroke();
+for (let i = 0; i <= 24; i++) { const t = i / 24, x = t * 1920, y = (1 - t) * (1 - t) * 70 + 2 * t * (1 - t) * 190 + t * t * 70 + 14;
+  const c = ['#ffd75e', '#ff6b6b', '#7ee0a0', '#7ab8ff'][i % 4]; const gr = g.createRadialGradient(x, y, 0, x, y, 34); gr.addColorStop(0, c); gr.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = gr; g.beginPath(); g.arc(x, y, 34, 0, 7); g.fill(); g.fillStyle = c; g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill(); }
+parolW(g, 110, 250, 95, '#e74c3c', '#f1c40f'); parolW(g, 1810, 250, 95, '#3498db', '#f1c40f');
+// polaroids
+function pola(img, sx, sy, sw, sh, x, y, w, rot, label, filt = 'none', col = '#3a2a1a') {
+  const h = w * sh / sw; g.save(); g.translate(x, y); g.rotate(rot);
+  g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 30; g.shadowOffsetY = 10; g.fillStyle = '#fbf8f1'; g.fillRect(-w / 2 - 22, -h / 2 - 22, w + 44, h + 120); g.shadowColor = 'transparent';
+  g.filter = filt; g.drawImage(img, sx, sy, sw, sh, -w / 2, -h / 2, w, h); g.filter = 'none';
+  g.fillStyle = col; g.font = '700 44px Fredoka'; g.textAlign = 'center'; g.fillText(label, 0, h / 2 + 68); g.restore();
+}
+pola(p1, 90, 520, 900, 900, 420, 500, 440, -.09, 'Noon 🏮', 'sepia(.5)');
+pola(p2, 90, 780, 900, 900, 960, 470, 470, .03, 'Magkasama');
+pola(p3, 90, 520, 900, 900, 1500, 500, 440, .08, 'Ikasiyam…', 'grayscale(.75) brightness(.8)', '#8a1f1f');
+// tape on the third
+g.save(); g.translate(1500, 245); g.rotate(-.1); g.fillStyle = 'rgba(255,240,200,.75)'; g.fillRect(-70, -18, 140, 36); g.restore();
+// bottom text
+g.textAlign = 'center'; g.font = '170px Bebas'; const A = 'WALA NANG ', B = 'GUMISING SA AKIN.'; const W2 = g.measureText(A + B).width;
+const x1 = 960 - W2 / 2 + g.measureText(A).width / 2, x2 = 960 + W2 / 2 - g.measureText(B).width / 2, Y = 1040;
+g.lineJoin = 'round'; g.lineWidth = 16; g.strokeStyle = '#05081a'; g.strokeText(A, x1, Y); g.strokeText(B, x2, Y);
+g.fillStyle = '#fff'; g.fillText(A, x1, Y); g.fillStyle = '#ffd23f'; g.fillText(B, x2, Y);
+window.DONE = true;
+</script></body></html>
