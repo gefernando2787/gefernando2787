@@ -53,4 +53,10 @@ export const POSTERS = {
     cast: { riderR: { skin: '#c98a5c', body: '#e8742c', bottom: '#2c2c36', collar: 'round', hair: 'short', hairCol: '#1e1a1a' } },
     L: { who: 'riderR', ex: 'shock' }, R: { who: 'jm', ex: 'worried' },
     text: ['ANG RIDER', 'SA RILES'] },
+  'ang-regalo-ni-tatay': { d: 'simbang', bg: '1a',
+    cast: { miguelR: { skin: '#d99a6c', body: '#5a7fa8', bottom: '#3d4250', collar: 'round', hair: 'short', hairCol: '#1e1a1a' },
+            tatayRG: { skin: '#c98a5c', body: '#e9e4d6', bottom: '#4f6276', pattern: 'plaid', collar: 'v', hair: 'short', hairCol: '#a8a29a', mustache: true } },
+    L: { who: 'miguelR', ex: 'cry' }, R: { who: 'tatayRG', ex: 'soft' },
+    card: { type: 'paper', lines: ['Para kay Miguel 🎁', 'Hindi nabuksan', 'sa loob ng 10 taon'], sign: '— Tatay' },
+    kicker: 'Sampung taon nang nakatago sa aparador…', text: ['NEXT YEAR NA LANG,', 'ANAK'] },
 };
