@@ -70,9 +70,9 @@ const HALL = { set: 'auditorium', o: { podium: 380 } };
 
 export const SHOTS = {
   // ================= SEQ 1 · HOOK =================
-  '1a': { set: 'audience', o: { seats: [0] }, cam: { x: 0, y: -900, z: .62 }, chars: [{ who: MO, x: 0, y: 20, s: 600, legs: 'sit', ex: 'soft', pose: 'hold', hold: 'pencil' }] },
-  '1b': { ...HALL, cam: { x: 0, y: -560, z: 2.2 }, chars: [{ who: BR, x: 0, y: 0, s: 780, ex: 'worried', pose: 'hold', hold: 'mic' }] },
-  '1c': { ...HALL, cam: {x: 0, y: -950, z: .72}, chars: [{ who: BR, x: 0, y: 0, s: 780, ex: 'tired', pose: 'hold', hold: 'mic' }] },
+  '1a': { ...HALL, cam: { x: 0, y: -560, z: 1.7 }, chars: [{ who: BR, x: 0, y: 0, s: 780, ex: 'worried', pose: 'hold', hold: 'mic' }] },
+  '1b': { ...HALL, cam: { x: 0, y: -590, z: 2.4 }, chars: [{ who: BR, x: 0, y: 0, s: 780, ex: 'worried', pose: 'hold', hold: 'mic' }], extra: (g) => { g.save(); g.translate(64, -330); g.rotate(-.35); for (const d of [-1, 1]) { g.strokeStyle = 'rgba(255,255,255,.8)'; g.lineWidth = 5; g.beginPath(); g.arc(0, 0, 70, d < 0 ? 2.6 : -.5, d < 0 ? 3.6 : .5); g.stroke(); } g.restore(); } },
+  '1c': { ...HALL, cam: { x: 0, y: -600, z: 3.2 }, chars: [{ who: BR, x: 0, y: 0, s: 780, ex: 'tired', pose: 'hold', hold: 'mic', fx: ['sweat'] }] },
   '1d': { ...CLASS, ...F, cam: {x: 1700, y: -340, z: 2.4, r: .05}, chars: [...kids('neutral', 'none'), { who: BK, x: 1700, y: 0, s: 580, legs: 'sit', ex: 'worried', pose: 'handChest', look: -1, fx: ['sweat'] }] },
   '1e': { ...CLASS, ...F, cam: {x: 100, y: -600, z: .7, r: -.04}, chars: [...kids(), { who: BK, x: 1700, y: 0, s: 580, legs: 'sit', ex: 'cry', pose: 'handChest', look: -1, fx: ['tear1'] }], extra: laughLines([[-1400, -620], [-700, -700], [100, -640], [700, -720]]) },
   '1f': { set: 'audience', o: { seats: [0] }, cam: { x: 0, y: -440, z: 2.4 }, chars: [{ who: MO, x: 0, y: 20, s: 600, legs: 'sit', ex: 'smile', pose: 'hold', hold: 'pencil' }] },

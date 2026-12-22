@@ -30,10 +30,11 @@ export async function renderShot(g, sh) {
   if (sh.lights) withCam(g, cam, 1, () => sh.lights(g, cam));
   if (sh.ui) for (const u of sh.ui) phoneUI(g, u.x, u.y, u.w, u.rot, u.screen, u);
   if (sh.overlay) sh.overlay(g);
-  finish(g, { rain: sh.rain, rainSeed: sh.rainSeed, dust: sh.dust, vignette: sh.vignette ?? .55, grain: sh.sepia ? .3 : .26 });
+  finish(g, { rain: sh.rain, rainSeed: sh.rainSeed, dust: sh.dust, vignette: sh.vignette ?? .22, grain: sh.sepia ? .3 : .26 });
   // warm retro grade: golden soft light + a touch of fade, like printed storybook art
-  g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,160,80,.30)'; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'multiply'; g.fillStyle = 'rgba(255,236,210,.55)'; g.fillRect(0, 0, W, H); g.restore();
+  g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,160,80,.30)'; g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'multiply'; g.fillStyle = 'rgba(255,240,220,.22)'; g.fillRect(0, 0, W, H); g.restore();
   if (sh.sepia) { const c2 = document.createElement('canvas'); c2.width = W; c2.height = H; const g2 = c2.getContext('2d'); g2.filter = 'sepia(.55) contrast(1.12) brightness(.98) saturate(1.15)'; g2.drawImage(g.canvas, 0, 0); g.clearRect(0, 0, W, H); g.drawImage(c2, 0, 0); }
+  { const lift = sh.lift ?? ({ auditorium: 1.3, audience: 1.35, condo: 1.15, hallway: 1.12 }[sh.set] || 1.1); const c3 = document.createElement('canvas'); c3.width = W; c3.height = H; const g3 = c3.getContext('2d'); g3.filter = `brightness(${lift}) saturate(1.08)`; g3.drawImage(g.canvas, 0, 0); g.clearRect(0, 0, W, H); g.drawImage(c3, 0, 0); }
 }
 
 // video mode: window.frame(id, t, sec) renders one animated frame and returns a JPEG data URL
