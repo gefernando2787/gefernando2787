@@ -1,0 +1,87 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Corm;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2);font-style:italic;font-weight:600}
+@font-face{font-family:Titan;src:url(../fonts/titan-one-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script type="module">
+// Movie-poster thumbnail (generic, ?s=<story key> from ../posters/posters.js + movies.js). Originally for "Ang Lihim na Sulat ni Lola": Lola's huge, softly glowing face over a night sky; the whole family
+// below at the wake (Ben and Lorna turned away from each other, Mama crying, Gab in front holding the tin with the letter glowing),
+// tagline on top, serif + gold title, billing block at the bottom. ?f=916 for 9:16.
+import { POSTERS } from '../posters/posters.js'; import { MOVIES } from './movies.js';
+const Q = new URLSearchParams(location.search), V = Q.get('f') === '916', KEY = Q.get('s'), P = POSTERS[KEY], M = MOVIES[KEY];
+const W = V ? 1080 : 1920, H = V ? 1920 : 1080;
+const CV = document.getElementById('c'); CV.width = W; CV.height = H; const g = CV.getContext('2d');
+const { drawChar, glow, CAST } = await import(`../../images_${P.d}/2d/gfx.js`); if (P.cast) Object.assign(CAST, P.cast);
+const load = s => new Promise((r, e) => { const i = new Image(); i.onload = () => r(i); i.onerror = e; i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('italic 600 80px Corm'); await document.fonts.load('80px Titan'); await document.fonts.load('700 40px Fredoka');
+// --- background: the wake at night, blurred and graded teal/navy with warm candlelight at the bottom
+const bg = await load(M.bgPath ? `../../${M.bgPath}` : P.bgPath ? `../../${P.bgPath}` : `../../images_${P.d}/2d/out/${M.bg || P.bg}.png`), K = bg.width / 1080;
+g.filter = 'blur(9px) brightness(1.05) saturate(1.5)';
+if (V) g.drawImage(bg, 0, 200 * K, 1080 * K, 1720 * K, -40, -40, W + 80, H + 80); else g.drawImage(bg, 0, 500 * K, 1080 * K, 610 * K, -40, -40, W + 80, H + 80);
+g.filter = 'none';
+let gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, 'rgba(255,180,70,.22)'); gr.addColorStop(1, 'rgba(110,45,10,.45)'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+for (const [x, y, r, a] of (V ? [[540, 700, 700, .5], [880, 300, 500, .4], [200, 400, 420, .3]] : [[520, 380, 620, .5], [1500, 220, 520, .4], [1300, 700, 420, .3]])) glow(g, x, y, r, '#ffc26b', a);
+for (let i = 0; i < 34; i++) { const x = (i * 571) % W, y = 40 + (i * 137) % (V ? 900 : 420), r = 14 + (i % 4) * 9;
+  const c = ['255,210,120', '255,140,90', '255,235,170'][i % 3]; const bk = g.createRadialGradient(x, y, 0, x, y, r); bk.addColorStop(0, `rgba(${c},.5)`); bk.addColorStop(1, `rgba(${c},0)`); g.fillStyle = bk; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+// --- Lola's huge face, a soft memory in the sky
+const off = (draw) => { const t = document.createElement('canvas'); t.width = W; t.height = H; draw(t.getContext('2d')); return t; };
+const LS = V ? 1700 : 1500, LX = V ? W / 2 : 520, LY = V ? 1880 : 1600;
+const lola = off(h => drawChar(h, { x: LX, y: LY, s: LS, shadow: false, pose: 'none', look: V ? 0 : 1, fx: ['cry', 'sob', 'laughcry'].includes(M.big.ex) ? ['tear1'] : [], ...M.big }));
+// fade her out toward the bottom so she melts into the sky
+const fade = off(h => { h.drawImage(lola, 0, 0); h.globalCompositeOperation = 'destination-in'; const f = h.createLinearGradient(0, 0, 0, H);
+  f.addColorStop(0, 'rgba(0,0,0,1)'); f.addColorStop(V ? .30 : .50, 'rgba(0,0,0,1)'); f.addColorStop(V ? .42 : .78, 'rgba(0,0,0,0)'); h.fillStyle = f; h.fillRect(0, 0, W, H); });
+glow(g, LX, V ? 480 : 420, V ? 650 : 600, '#ffd98a', .35);
+g.save(); g.filter = 'blur(30px)'; g.globalAlpha = .55; g.globalCompositeOperation = 'lighter'; g.drawImage(fade, 0, 0); g.restore();
+g.save(); g.globalAlpha = .82; g.drawImage(fade, 0, 0); g.restore();
+// --- the family at the wake
+const row = M.row.filter(c => CAST[c.who]), n = row.length, mid = (n - 1) / 2;
+const RX0 = V ? 150 : 1000, RX1 = V ? 930 : 1800, RY = V ? 1560 : 1000, RS = V ? (n > 3 ? 600 : 680) : (n > 3 ? 430 : 480);
+const xs = row.map((c, i) => n === 1 ? (RX0 + RX1) / 2 : RX0 + (RX1 - RX0) * i / (n - 1));
+const fam = { gab: (RX0 + RX1) / 2, gy: RY, gs: RS };
+glow(g, fam.gab, fam.gy - fam.gs * .55, V ? 520 : 440, '#ffb45a', .55);
+function person(c) { const t = off(h => drawChar(h, { shadow: false, pose: 'none', ...c })); g.save(); g.filter = 'blur(14px) brightness(1.6) sepia(1) saturate(3)'; g.globalAlpha = .55; g.globalCompositeOperation = 'lighter'; g.drawImage(t, 0, 0); g.restore(); g.drawImage(t, 0, 0); }
+// outer ones first, the centre one(s) last and a little bigger / lower
+[...row.keys()].sort((a, b) => Math.abs(b - mid) - Math.abs(a - mid)).forEach(i => { const c = row[i], ctr = Math.abs(i - mid) < .6;
+  person({ x: xs[i], y: RY + (ctr ? 50 : 0), s: RS * (ctr ? 1.12 : 1), look: i < mid ? 1 : i > mid ? -1 : 0, fx: ['cry', 'sob', 'laughcry'].includes(c.ex) ? ['tear1'] : [], ...c }); });
+// the letter rising out of the tin with light rays
+const lx = V ? 875 : 790, ly = V ? 850 : 580;
+g.save(); g.translate(lx, ly); g.globalCompositeOperation = 'lighter';
+for (let i = 0; i < 14; i++) { const a = -Math.PI / 2 + (i - 6.5) * .17; g.fillStyle = `rgba(255,214,140,${.035 + (i % 2) * .03})`; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(a - .05) * 700, Math.sin(a - .05) * 700); g.lineTo(Math.cos(a + .05) * 700, Math.sin(a + .05) * 700); g.fill(); }
+g.restore(); glow(g, lx, ly, 200, '#fff0c0', .8);
+const PX = lx, PY = ly, PS = V ? .62 : .55;
+const C = P.card;
+if (C) { g.save(); g.translate(PX, PY); g.scale(PS, PS); g.rotate(-.1); g.shadowColor = 'rgba(40,15,0,.6)'; g.shadowBlur = 26; g.shadowOffsetY = 10; g.textAlign = 'center';
+  if (C.type === 'phone' || C.type === 'voice') {
+    g.fillStyle = '#1b1b22'; g.beginPath(); g.roundRect(-150, -230, 300, 470, 40); g.fill(); g.shadowColor = 'transparent';
+    g.fillStyle = '#f4f1ea'; g.beginPath(); g.roundRect(-132, -205, 264, 420, 26); g.fill();
+    if (C.type === 'voice') { g.fillStyle = '#2f80ed'; g.beginPath(); g.roundRect(-110, -40, 220, 80, 40); g.fill(); g.fillStyle = '#fff'; g.font = '700 38px Fredoka'; g.fillText(C.lines[0], 0, 14);
+      g.fillStyle = '#888'; g.font = '700 22px Fredoka'; g.fillText('Voice message', 0, -70); }
+    else { g.fillStyle = '#2f80ed'; g.beginPath(); g.roundRect(-115, -60, 230, 30 + C.lines.length * 44, 24); g.fill();
+      g.fillStyle = '#fff'; C.lines.forEach((l, i) => { let f = 28; do { g.font = `700 ${f}px Fredoka`; f--; } while (g.measureText(l).width > 205 && f > 14); g.fillText(l, 0, -20 + i * 44); });
+      if (C.seen) { g.fillStyle = '#c0392b'; g.font = '700 26px Fredoka'; g.fillText(C.seen, 30, -20 + C.lines.length * 44 + 30); } }
+  } else {
+    g.fillStyle = C.type === 'receipt' ? '#fffaf0' : '#fff6df'; g.fillRect(-190, -125, 380, 255); g.shadowColor = 'transparent';
+    g.strokeStyle = 'rgba(120,80,40,.25)'; g.lineWidth = 3; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-160, -40 + i * 40); g.lineTo(160, -40 + i * 40); g.stroke(); }
+    C.lines.forEach((l, i) => { g.fillStyle = i ? '#5a3a1a' : '#3a2410'; g.font = `700 ${i ? 30 : 38}px Fredoka`; g.fillText(l, 0, -62 + i * 48); });
+    if (C.sign) { g.font = '700 26px Fredoka'; g.fillStyle = C.type === 'receipt' ? '#c0392b' : '#8a5a2a'; g.fillText(C.sign, C.type === 'receipt' ? 0 : 60, 102); }
+  }
+  g.restore(); }
+g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,150,40,.45)'; g.fillRect(0, 0, W, H); g.restore();
+const CX = V ? W / 2 : 1400, SH = V ? 1350 : 0;
+if (V) { gr = g.createLinearGradient(0, SH, 0, H); gr.addColorStop(0, 'rgba(40,15,0,0)'); gr.addColorStop(1, 'rgba(40,15,0,.7)'); g.fillStyle = gr; g.fillRect(0, SH, W, H - SH); }
+else { gr = g.createLinearGradient(820, 0, 1920, 0); gr.addColorStop(0, 'rgba(40,15,0,0)'); gr.addColorStop(.35, 'rgba(40,15,0,.25)'); gr.addColorStop(1, 'rgba(40,15,0,.35)'); g.fillStyle = gr; g.fillRect(820, 0, 1100, H); }
+// title: same as the storybook posters (Titan One condensed .86, deep brown extrude, dark outline, orange glow, cream / gold)
+function title(t, y, size, top, bot, maxW) {
+  g.save(); g.font = `${size}px Titan`; g.textAlign = 'center'; g.lineJoin = 'round';
+  const w = g.measureText(t).width * .86, k = Math.min(1, maxW / w); g.translate(CX, y); g.scale(.86 * k, k);
+  for (let d = size * .13; d > 0; d -= 1.5) { g.lineWidth = size * .13; g.strokeStyle = '#2b1004'; g.strokeText(t, 0, d); }
+  g.shadowColor = 'rgba(255,150,40,.85)'; g.shadowBlur = 40; g.lineWidth = size * .11; g.strokeStyle = '#4a1e06'; g.strokeText(t, 0, 0); g.shadowBlur = 0;
+  const tg = g.createLinearGradient(0, -size * .75, 0, 0); tg.addColorStop(0, top); tg.addColorStop(1, bot); g.fillStyle = tg; g.fillText(t, 0, 0); g.restore(); }
+const KK = M.kicker !== undefined ? M.kicker : P.kicker || (P.tags && P.tags[0] ? P.tags[0][0].replace(/["“”]/g, '') : '');
+if (KK) { g.save(); g.font = `700 ${V ? 46 : 44}px Fredoka`; g.textAlign = 'center'; g.lineWidth = 10; g.lineJoin = 'round'; g.strokeStyle = '#3a1604';
+const ky = V ? 1450 : 150; let kf = V ? 46 : 44; while (g.measureText(KK).width > (V ? 1000 : 1000) && kf > 26) { kf -= 2; g.font = `700 ${kf}px Fredoka`; } g.strokeText(KK, CX, ky); g.fillStyle = '#fff3d6'; g.fillText(KK, CX, ky); g.restore(); }
+if (V) { title(P.text[0], 1610, 150, '#fffbea', '#f6dca0', 1000); title(P.text[1], 1790, 175, '#fff27a', '#f0a000', 1000); }
+else { title(P.text[0], 320, 160, '#fffbea', '#f6dca0', 960); title(P.text[1], 500, 190, '#fff27a', '#f0a000', 960); }
+window.DONE = true;
+</script></body></html>
