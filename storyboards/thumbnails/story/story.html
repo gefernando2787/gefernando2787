@@ -1,0 +1,164 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Titan;src:url(../fonts/titan-one-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script type="module">
+// Story-specific thumbnails: each story picks a layout (scene / split / confront / phone / frames), its own location
+// (a real set from the engine, drawn without characters) and its own colour grade. Title, kicker and prop text come from
+// ../posters/posters.js; the rest from stories.js. Title type is the same everywhere (Titan One, brown extrude, glow). ?s=<key>&f=916
+import { POSTERS } from '../posters/posters.js'; import { STORIES } from './stories.js';
+import { setBG, drawChar, glow, CAST } from './setbg.js';
+const Q = new URLSearchParams(location.search), V = Q.get('f') === '916', KEY = Q.get('s'), P = POSTERS[KEY], S = STORIES[KEY];
+if (P.cast) Object.assign(CAST, P.cast);
+const W = V ? 1080 : 1920, H = V ? 1920 : 1080; const CV = document.getElementById('c'); CV.width = W; CV.height = H; const g = CV.getContext('2d');
+await document.fonts.load('100px Titan'); await document.fonts.load('700 40px Fredoka');
+const GRADES = {   // top tint, bottom tint, glow colour, title glow, soft-light colour
+  gold:   ['rgba(255,180,70,.22)', 'rgba(110,45,10,.45)', '#ffc26b', 'rgba(255,150,40,.85)', 'rgba(255,150,40,.40)'],
+  night:  ['rgba(10,20,60,.55)', 'rgba(10,10,30,.65)', '#7fb2ff', 'rgba(90,150,255,.85)', 'rgba(60,110,255,.30)'],
+  xmas:   ['rgba(30,20,60,.40)', 'rgba(90,20,10,.50)', '#ffcf7a', 'rgba(255,120,60,.85)', 'rgba(255,120,60,.32)'],
+  sunset: ['rgba(255,120,120,.22)', 'rgba(120,30,60,.45)', '#ffb08a', 'rgba(255,110,90,.85)', 'rgba(255,110,120,.35)'],
+  rain:   ['rgba(20,50,70,.50)', 'rgba(10,20,30,.60)', '#9fd4ff', 'rgba(120,190,255,.8)', 'rgba(80,150,200,.30)'],
+  red:    ['rgba(120,10,10,.35)', 'rgba(40,0,0,.65)', '#ff7a5a', 'rgba(255,60,40,.85)', 'rgba(255,60,40,.35)'],
+  cold:   ['rgba(40,90,100,.30)', 'rgba(10,30,40,.55)', '#bff0e8', 'rgba(120,230,210,.75)', 'rgba(90,200,190,.28)'],
+  sepia:  ['rgba(160,110,50,.30)', 'rgba(70,40,10,.50)', '#ffd9a0', 'rgba(255,170,80,.8)', 'rgba(220,150,70,.35)'],
+};
+const off = (fn) => { const t = document.createElement('canvas'); t.width = W; t.height = H; fn(t.getContext('2d')); return t; };
+const tear = ex => ['cry', 'sob', 'laughcry'].includes(ex) ? ['tear1'] : [];
+// a location backdrop: crop of the set, scaled to fill the region; blur keeps the characters forward
+function backdrop(b, x, y, w, h, gradeKey, opts = {}) {
+  const src = setBG(b.set, b.o || {}, b.cam || {}); const sw = 1080, sh = Math.min(1920, sw * h / w), cy = (b.cy ?? 1000) - sh / 2;
+  g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.filter = `blur(${b.blur ?? 3}px) saturate(1.2)` + (gradeKey === 'sepia' ? ' sepia(.8)' : '');
+  g.drawImage(src, 0, Math.max(0, Math.min(1920 - sh, cy)), sw, sh, x - 20, y - 20, w + 40, h + 40); g.filter = 'none';
+  const G = GRADES[gradeKey]; const gr = g.createLinearGradient(0, y, 0, y + h); gr.addColorStop(0, G[0]); gr.addColorStop(1, G[1]); g.fillStyle = gr; g.fillRect(x, y, w, h);
+  for (let i = 0; i < 26; i++) { const bx = x + (i * 571) % w, by = y + 30 + (i * 137) % (h * .5), r = 10 + (i % 4) * 8; const bk = g.createRadialGradient(bx, by, 0, bx, by, r);
+    bk.addColorStop(0, G[2] + '88'); bk.addColorStop(1, G[2] + '00'); g.fillStyle = bk; g.beginPath(); g.arc(bx, by, r, 0, 7); g.fill(); }
+  if (opts.rain || b.rain) { g.strokeStyle = 'rgba(200,230,255,.35)'; g.lineWidth = 2; for (let i = 0; i < 260; i++) { const rx = x + (i * 397) % w, ry = y + (i * 911) % h; g.beginPath(); g.moveTo(rx, ry); g.lineTo(rx - 8, ry + 34); g.stroke(); } }
+  g.restore();
+}
+function hero(c, rim) { if (!CAST[c.who]) { console.log('missing', c.who); return; } const t = off(h => drawChar(h, { shadow: false, pose: 'none', fx: tear(c.ex), ...c }));
+  g.save(); g.filter = 'blur(18px) brightness(1.6) sepia(1) saturate(3)' + (rim ? ` hue-rotate(${rim}deg)` : ''); g.globalAlpha = c.alpha ? c.alpha * .5 : .7; g.globalCompositeOperation = 'lighter'; g.drawImage(t, 0, 0); g.restore();
+  g.save(); if (c.alpha) g.globalAlpha = c.alpha; g.drawImage(t, 0, 0); g.restore(); }
+const RIM = { night: 180, rain: 170, cold: 130, sunset: -20, red: -25 };
+function title(t, cx, y, size, top, bot, maxW, glowC) {
+  g.save(); g.font = `${size}px Titan`; g.textAlign = 'center'; g.lineJoin = 'round';
+  const w = g.measureText(t).width * .86, k = Math.min(1, maxW / w); g.translate(cx, y); g.scale(.86 * k, k);
+  for (let d = size * .13; d > 0; d -= 1.5) { g.lineWidth = size * .13; g.strokeStyle = '#2b1004'; g.strokeText(t, 0, d); }
+  g.shadowColor = glowC; g.shadowBlur = 40; g.lineWidth = size * .11; g.strokeStyle = '#4a1e06'; g.strokeText(t, 0, 0); g.shadowBlur = 0;
+  const tg = g.createLinearGradient(0, -size * .75, 0, 0); tg.addColorStop(0, top); tg.addColorStop(1, bot); g.fillStyle = tg; g.fillText(t, 0, 0); g.restore(); }
+function kicker(t, cx, y, maxW) { if (!t) return; g.save(); let f = V ? 46 : 44; g.font = `700 ${f}px Fredoka`; while (g.measureText(t).width > maxW && f > 24) { f -= 2; g.font = `700 ${f}px Fredoka`; }
+  g.textAlign = 'center'; g.lineWidth = 10; g.lineJoin = 'round'; g.strokeStyle = '#2a1204'; g.strokeText(t, cx, y); g.fillStyle = '#fff3d6'; g.fillText(t, cx, y); g.restore(); }
+function tag(t, x, y, r, bg, fg, size = 40) { g.save(); g.translate(x, y); g.rotate(r); g.font = `700 ${size}px Fredoka`; const w = g.measureText(t).width + 50;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -size * .9, w, size * 1.8, 20); g.fill(); g.shadowBlur = 0;
+  g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 3); g.restore(); }
+function shadeBottom(y0, a = .75) { const gr = g.createLinearGradient(0, y0, 0, H); gr.addColorStop(0, 'rgba(15,6,0,0)'); gr.addColorStop(1, `rgba(15,6,0,${a})`); g.fillStyle = gr; g.fillRect(0, y0, W, H - y0); }
+function grade(k) { g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = GRADES[k][4]; g.fillRect(0, 0, W, H); g.restore();
+  const vg = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .4, W / 2, H / 2, Math.max(W, H) * .78); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.45)'); g.fillStyle = vg; g.fillRect(0, 0, W, H); }
+function drawCard(C, PX, PY, PS, rot = -.1) {
+if (C) { g.save(); g.translate(PX, PY); g.scale(PS, PS); g.rotate(rot); g.shadowColor = 'rgba(40,15,0,.6)'; g.shadowBlur = 26; g.shadowOffsetY = 10; g.textAlign = 'center';
+  if (C.type === 'phone' || C.type === 'voice') {
+    g.fillStyle = '#1b1b22'; g.beginPath(); g.roundRect(-150, -230, 300, 470, 40); g.fill(); g.shadowColor = 'transparent';
+    g.fillStyle = '#f4f1ea'; g.beginPath(); g.roundRect(-132, -205, 264, 420, 26); g.fill();
+    if (C.type === 'voice') { g.fillStyle = '#2f80ed'; g.beginPath(); g.roundRect(-110, -40, 220, 80, 40); g.fill(); g.fillStyle = '#fff'; g.font = '700 38px Fredoka'; g.fillText(C.lines[0], 0, 14);
+      g.fillStyle = '#888'; g.font = '700 22px Fredoka'; g.fillText('Voice message', 0, -70); }
+    else { g.fillStyle = '#2f80ed'; g.beginPath(); g.roundRect(-115, -60, 230, 30 + C.lines.length * 44, 24); g.fill();
+      g.fillStyle = '#fff'; C.lines.forEach((l, i) => { let f = 28; do { g.font = `700 ${f}px Fredoka`; f--; } while (g.measureText(l).width > 205 && f > 14); g.fillText(l, 0, -20 + i * 44); });
+      if (C.seen) { g.fillStyle = '#c0392b'; g.font = '700 26px Fredoka'; g.fillText(C.seen, 30, -20 + C.lines.length * 44 + 30); } }
+  } else {
+    g.fillStyle = C.type === 'receipt' ? '#fffaf0' : '#fff6df'; g.fillRect(-190, -125, 380, 255); g.shadowColor = 'transparent';
+    g.strokeStyle = 'rgba(120,80,40,.25)'; g.lineWidth = 3; for (let i = 0; i < 4; i++) { g.beginPath(); g.moveTo(-160, -40 + i * 40); g.lineTo(160, -40 + i * 40); g.stroke(); }
+    C.lines.forEach((l, i) => { g.fillStyle = i ? '#5a3a1a' : '#3a2410'; g.font = `700 ${i ? 30 : 38}px Fredoka`; g.fillText(l, 0, -62 + i * 48); });
+    if (C.sign) { g.font = '700 26px Fredoka'; g.fillStyle = C.type === 'receipt' ? '#c0392b' : '#8a5a2a'; g.fillText(C.sign, C.type === 'receipt' ? 0 : 60, 102); }
+  }
+  g.restore(); }
+}
+const SCREEN = {
+  chat(sw, sh) { const L = S.screen; g.fillStyle = '#2f80ed'; g.fillRect(-sw / 2, -sh / 2, sw, sh * .1); g.fillStyle = '#fff'; g.font = `700 ${sw * .07}px Fredoka`; g.textAlign = 'center'; g.fillText(L.head, 0, -sh / 2 + sh * .068);
+    if (L.time) { g.fillStyle = '#888'; g.font = `700 ${sw * .055}px Fredoka`; g.fillText(L.time, 0, -sh / 2 + sh * .17); }
+    let y = -sh / 2 + sh * .24; for (const [t, me] of L.msgs) { g.font = `700 ${sw * .062}px Fredoka`; const lines = []; let cur = ''; for (const w of t.split(' ')) { if (g.measureText(cur + ' ' + w).width > sw * .62) { lines.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w; } lines.push(cur);
+      const bw = Math.max(...lines.map(l => g.measureText(l).width)) + sw * .1, bh = lines.length * sw * .085 + sw * .05, bx = me ? sw / 2 - bw - sw * .05 : -sw / 2 + sw * .05;
+      g.fillStyle = me ? '#2f80ed' : '#e4e6eb'; g.beginPath(); g.roundRect(bx, y, bw, bh, sw * .05); g.fill(); g.fillStyle = me ? '#fff' : '#222'; g.textAlign = 'left'; lines.forEach((l, i) => g.fillText(l, bx + sw * .05, y + sw * .095 + i * sw * .085)); y += bh + sw * .05; }
+    if (L.seen) { g.fillStyle = '#c0392b'; g.font = `700 ${sw * .055}px Fredoka`; g.textAlign = 'right'; g.fillText(L.seen, sw / 2 - sw * .06, y + sw * .02); } },
+  drafts(sw, sh) { g.fillStyle = '#111'; g.fillRect(-sw / 2, -sh / 2, sw, sh); g.fillStyle = '#fff'; g.font = `700 ${sw * .075}px Fredoka`; g.textAlign = 'center'; g.fillText('Drafts (52) 🔒', 0, -sh / 2 + sh * .07);
+    const c = 3, tw = sw / c, th = tw * 1.5; for (let i = 0; i < 12; i++) { const x = -sw / 2 + (i % c) * tw, y = -sh / 2 + sh * .1 + Math.floor(i / c) * th;
+      g.fillStyle = ['#f6c7a0', '#ffd98a', '#c9e7f5', '#f5c0d0'][i % 4]; g.fillRect(x + 3, y + 3, tw - 6, th - 6);
+      g.save(); g.beginPath(); g.rect(x + 3, y + 3, tw - 6, th - 6); g.clip(); drawChar(g, { who: S.screen.who, x: x + tw / 2, y: y + th * 1.02, s: th * 1.05, ex: ['happy', 'laugh', 'smile', 'happy'][i % 4], pose: ['waveBoth', 'wave', 'reachUp', 'point'][i % 4], shadow: false, rot: ((i % 3) - 1) * .12 }); g.restore();
+      g.fillStyle = 'rgba(0,0,0,.55)'; g.font = `700 ${sw * .04}px Fredoka`; g.textAlign = 'left'; g.fillStyle = '#fff'; g.fillText('🔒 Only me', x + 10, y + th - 14); } },
+};
+
+const KK = S.kicker !== undefined ? S.kicker : P.kicker || '';
+const GK = S.grade || 'gold', G = GRADES[GK];
+function titleBlock(cx, y1, y2, s1, s2, maxW, ky) { kicker(KK, cx, ky, maxW); title(P.text[0], cx, y1, s1, '#fffbea', '#f6dca0', maxW, G[3]); title(P.text[1], cx, y2, s2, '#fff27a', '#f0a000', maxW, G[3]); }
+const BOT = () => V ? titleBlock(W / 2, 1640, 1810, 150, 175, 1000, 1500) : titleBlock(W / 2, 880, 1040, 140, 165, 1700, 760);
+
+// ---------------- layouts
+const L = S.layout;
+if (L === 'scene') {   // the story's real location, characters standing in it, title at the bottom
+  backdrop(S.bg, 0, 0, W, H, GK);
+  for (const [x, y, r, a] of (S.glows || [[.5, .35, .5, .45]])) glow(g, x * W, y * H, r * Math.max(W, H), G[2], a);
+  const sc = V ? 1 : .7, base = V ? 1500 : 930;
+  [...S.chars].sort((a, b) => (a.s || 1) - (b.s || 1)).forEach(c => hero({ ...c, x: (V ? c.vx ?? c.x : c.x) * W, y: base + (c.dy || 0) * sc, s: (c.s || 1) * (V ? 820 : 620) }, RIM[GK]));
+  if (P.card && S.card !== false) drawCard(P.card, (V ? S.cardV?.[0] ?? .78 : S.card?.[0] ?? .14) * W, (V ? S.cardV?.[1] ?? .22 : S.card?.[1] ?? .3) * H, V ? .75 : .7, S.card?.[2] ?? -.1);
+  for (const [t, x, y, vx, vy] of S.tags || []) tag(t, (V ? vx : x) * W, (V ? vy : y) * H, -.03, '#ffffff', '#5a1e06', V ? 40 : 34);
+  grade(GK); shadeBottom(V ? 1300 : 620); BOT();
+}
+if (L === 'split') {   // two worlds side by side (top / bottom on 9:16) with a crack between
+  const A = S.a, B = S.b;
+  if (V) { backdrop(A.bg, 0, 0, W, H / 2, A.grade); backdrop(B.bg, 0, H / 2, W, H / 2, B.grade); }
+  else { backdrop(A.bg, 0, 0, W / 2, H, A.grade); backdrop(B.bg, W / 2, 0, W / 2, H, B.grade); }
+  const side = (X, i) => { const t = off(h => { for (const c of X.chars) drawChar(h, { shadow: false, pose: 'none', fx: tear(c.ex), ...c,
+      x: V ? c.x * W : (i ? W / 2 : 0) + c.x * W / 2, y: V ? (i ? H / 2 : 0) + H / 2 * (c.vy ?? 1.12) : H * (c.y ?? 1.25), s: (c.s || 1) * (V ? 900 : 1100) }); });
+    g.save(); g.beginPath(); if (V) g.rect(0, i ? H / 2 : 0, W, H / 2); else g.rect(i ? W / 2 : 0, 0, W / 2, H); g.clip();
+    g.save(); g.filter = `blur(18px) brightness(1.6) sepia(1) saturate(3)` + (RIM[X.grade] ? ` hue-rotate(${RIM[X.grade]}deg)` : ''); g.globalAlpha = .65; g.globalCompositeOperation = 'lighter'; g.drawImage(t, 0, 0); g.restore(); g.drawImage(t, 0, 0);
+    g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = GRADES[X.grade][4]; g.fillRect(0, 0, W, H); g.restore(); g.restore(); };
+  side(A, 0); side(B, 1);
+  // the crack
+  g.save(); g.strokeStyle = '#fff'; g.lineWidth = 10; g.shadowColor = 'rgba(255,255,255,.9)'; g.shadowBlur = 30; g.beginPath();
+  if (V) { g.moveTo(0, H / 2); for (let x = 0; x <= W; x += 90) g.lineTo(x, H / 2 + (x / 90 % 2 ? 26 : -22)); } else { g.moveTo(W / 2, 0); for (let y = 0; y <= H; y += 80) g.lineTo(W / 2 + (y / 80 % 2 ? 24 : -20), y); }
+  g.stroke(); g.restore();
+  if (A.label) tag(A.label, V ? W * .22 : W * .14, V ? 90 : 80, -.03, '#ffffff', '#5a1e06', 36);
+  if (B.label) tag(B.label, V ? W * .78 : W * .86, V ? H / 2 + 90 : 80, .03, '#3a1604', '#ffe9b0', 36);
+  if (P.card && S.card !== false) drawCard(P.card, V ? W * .8 : W / 2, V ? H * .5 : H * .3, V ? .6 : .6, .06);
+  const vg = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .4, W / 2, H / 2, Math.max(W, H) * .78); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.45)'); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  shadeBottom(V ? 1350 : 640, .8); BOT();
+}
+if (L === 'confront') {   // two people face to face, shouting, a jagged gap of light between them; red grade
+  backdrop(S.bg, 0, 0, W, H, GK, {}); glow(g, W / 2, H * .4, V ? 600 : 520, '#ffe6c0', .55);
+  g.save(); g.globalCompositeOperation = 'lighter'; g.fillStyle = 'rgba(255,240,210,.5)'; g.beginPath(); g.moveTo(W / 2 - 20, 0);
+  for (let y = 0; y <= H; y += 70) g.lineTo(W / 2 + (y / 70 % 2 ? 30 : -30), y); g.lineTo(W / 2 + 40, H); g.lineTo(W / 2 + 60, 0); g.fill(); g.restore();
+  const [A, B] = S.chars;
+  hero({ ...A, x: V ? 300 : 520, y: V ? 1650 : 1460, s: V ? 1350 : 1200, look: 1 }, RIM[GK]);
+  hero({ ...B, x: V ? 790 : 1400, y: V ? 1700 : 1500, s: V ? 1400 : 1250, look: -1, flip: true }, RIM[GK]);
+  for (const [t, side] of (P.tags || [])) side === 'L' ? tag(t, V ? 300 : 470, V ? 380 : 120, -.05, '#ffffff', '#8a1a0a', V ? 40 : 38) : tag(t, V ? 780 : 1450, V ? 520 : 120, .05, '#3a0604', '#ffe0c0', V ? 40 : 38);
+  if (P.card) drawCard(P.card, V ? W * .5 : W / 2, V ? H * .43 : H * .45, V ? .7 : .65, .05);
+  grade(GK); shadeBottom(V ? 1300 : 620, .85); BOT();
+}
+if (L === 'phone') {   // a giant phone screen is the hero; the person lit by it beside
+  backdrop(S.bg, 0, 0, W, H, GK); glow(g, V ? W / 2 : W * .3, H * .4, V ? 700 : 600, G[2], .5);
+  const PX = V ? W / 2 : W * .3, PY = V ? 720 : 470, PW = V ? 560 : 430, PH = PW * 1.9;
+  g.save(); g.translate(PX, PY); g.rotate(V ? -.04 : -.06); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 50; g.fillStyle = '#16161c'; g.beginPath(); g.roundRect(-PW / 2, -PH / 2, PW, PH, PW * .12); g.fill(); g.shadowBlur = 0;
+  const sw = PW * .9, shh = PH * .92; g.fillStyle = S.screen.bg || '#f4f1ea'; g.beginPath(); g.roundRect(-sw / 2, -shh / 2, sw, shh, PW * .08); g.fill();
+  g.save(); g.beginPath(); g.roundRect(-sw / 2, -shh / 2, sw, shh, PW * .08); g.clip(); S.screen.draw && SCREEN[S.screen.draw](sw, shh); g.restore();
+  g.fillStyle = '#16161c'; g.beginPath(); g.roundRect(-PW * .14, -PH / 2 + 10, PW * .28, 26, 13); g.fill(); g.restore();
+  const c = S.chars[0]; hero({ ...c, x: V ? 820 : 1350, y: V ? 1560 : 1150, s: V ? 900 : 1100, look: -1 }, RIM[GK]);
+  if (S.chars[1]) hero({ ...S.chars[1], x: V ? 240 : 1720, y: V ? 1520 : 900, s: V ? 640 : 700 }, RIM[GK]);
+  grade(GK); shadeBottom(V ? 1300 : 620, .8);
+  if (V) BOT(); else titleBlock(1300, 880, 1040, 140, 165, 1100, 760);
+}
+if (L === 'frames') {   // photos on the wall tell the story: then vs now
+  backdrop(S.bg, 0, 0, W, H, GK); glow(g, W / 2, H * .3, V ? 700 : 700, G[2], .5);
+  const fr = S.frames; const n = fr.length;
+  fr.forEach((f, i) => { const fw = V ? 760 : 700, fh = fw * .72, fx = V ? W / 2 : W * (n === 1 ? .5 : .27 + .46 * i), fy = V ? 380 + i * 560 : 380;
+    g.save(); g.translate(fx, fy); g.rotate(f.r || 0); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 30; g.fillStyle = '#6b3f1f'; g.fillRect(-fw / 2 - 26, -fh / 2 - 26, fw + 52, fh + 52); g.shadowBlur = 0;
+    g.fillStyle = '#fff8ea'; g.fillRect(-fw / 2 - 8, -fh / 2 - 8, fw + 16, fh + 16);
+    g.save(); g.beginPath(); g.rect(-fw / 2, -fh / 2, fw, fh); g.clip(); g.fillStyle = f.bgc || '#e8d4b0'; g.fillRect(-fw / 2, -fh / 2, fw, fh);
+    const t = document.createElement('canvas'); t.width = fw; t.height = fh; const h = t.getContext('2d');
+    f.chars.forEach((c, j) => { const x = fw * (f.chars.length === 1 ? .5 : .1 + .8 * j / (f.chars.length - 1)); if (c.photo) { h.fillStyle = '#5a3a1a'; h.fillRect(x - 55, fh * .45, 110, 140); h.fillStyle = '#efe4cc'; h.fillRect(x - 45, fh * .45 + 10, 90, 120);
+        drawChar(h, { who: c.who, x, y: fh * .45 + 200, s: 230, ex: 'soft', shadow: false, pose: 'none' }); } else drawChar(h, { shadow: false, pose: 'none', x, y: fh * 1.25, s: fh * 1.2 * (c.s || 1), fx: tear(c.ex), ...c }); });
+    if (f.sepia) { h.globalCompositeOperation = 'color'; h.fillStyle = 'rgba(160,110,60,.7)'; h.fillRect(0, 0, fw, fh); }
+    g.drawImage(t, -fw / 2, -fh / 2); g.restore();
+    g.fillStyle = '#ff9a3c'; g.font = '700 40px Fredoka'; g.textAlign = 'right'; g.fillText(f.date, fw / 2 - 16, fh / 2 - 16); g.restore(); });
+  if (S.chars) S.chars.forEach(c => hero({ ...c, x: (V ? c.vx : c.x) * W, y: V ? 1600 : 1200, s: V ? 700 : 760 }, RIM[GK]));
+  grade(GK); shadeBottom(V ? 1300 : 620, .8); BOT();
+}
+window.DONE = true;
+</script></body></html>

@@ -1,0 +1,7 @@
+<!doctype html><html><body style="margin:0"><canvas id="c"></canvas><script type="module">
+import { setBG, SETS } from './setbg.js';
+const names = Object.keys(SETS), W = 8, w = 216, h = 384; const c = document.getElementById('c'); c.width = W * w; c.height = Math.ceil(names.length / W) * h; const g = c.getContext('2d');
+names.forEach((n, i) => { try { g.drawImage(setBG(n, {}, { z: .8 }), (i % W) * w, Math.floor(i / W) * h, w, h); } catch (e) { console.log(n, e.message); }
+  g.fillStyle = '#000'; g.fillRect((i % W) * w, Math.floor(i / W) * h, 110, 22); g.fillStyle = '#ff0'; g.font = '16px sans-serif'; g.fillText(n, (i % W) * w + 3, Math.floor(i / W) * h + 16); });
+window.DONE = true;
+</script></body></html>
