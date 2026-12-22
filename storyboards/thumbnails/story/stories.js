@@ -58,4 +58,7 @@ export const STORIES = {
   'ang-regalo-ni-tatay': { layout: 'scene', grade: 'xmas', bg: { set: 'salaFam', o: { tree: true, parol: true }, cy: 1000, blur: 3 },
     chars: [{ who: 'tatayRG', ex: 'soft', x: .62, vx: .65, s: 1.1, alpha: .55, look: -1 }, { who: 'miguelR', ex: 'cry', x: .36, vx: .3, s: 1.15, look: 1 }],
     card: [.16, .32], cardV: [.75, .2] },
+  'lihim-na-sulat-ni-lola': { layout: 'scene', grade: 'night', bg: { set: 'burol2', o: { name: 'PACITA "PACING" REYES', years: '1941 – 2026', photoWho: 'lolaP', flower: 'MAHAL KA NAMIN, LA' }, cy: 780, blur: 2 }, ghost: { who: 'lolaP', ex: 'soft', x: .5 },
+    chars: [{ who: 'benT', ex: 'angry', x: .2, vx: .16, s: .9, dy: 120, look: 1 }, { who: 'gabBlack', ex: 'cry', x: .5, vx: .5, s: 1, dy: 220 }, { who: 'lornaT', ex: 'angry', x: .8, vx: .84, s: .9, dy: 120, look: -1 }],
+    card: [.83, .3, .08], cardV: [.78, .17], glows: [[.5, .25, .45, .55]] },
 };

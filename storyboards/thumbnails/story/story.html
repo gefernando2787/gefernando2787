@@ -95,6 +95,7 @@ const L = S.layout;
 if (L === 'scene') {   // the story's real location, characters standing in it, title at the bottom
   backdrop(S.bg, 0, 0, W, H, GK);
   for (const [x, y, r, a] of (S.glows || [[.5, .35, .5, .45]])) glow(g, x * W, y * H, r * Math.max(W, H), G[2], a);
+  if (S.ghost) hero({ ...S.ghost, x: (V ? .5 : S.ghost.x) * W, y: V ? 1130 : 1010, s: V ? 1150 : 1100, alpha: .5 }, RIM[GK]);
   const sc = V ? 1 : .7, base = V ? 1500 : 930;
   [...S.chars].sort((a, b) => (a.s || 1) - (b.s || 1)).forEach(c => hero({ ...c, x: (V ? c.vx ?? c.x : c.x) * W, y: base + (c.dy || 0) * sc, s: (c.s || 1) * (V ? 820 : 620) }, RIM[GK]));
   if (P.card && S.card !== false) drawCard(P.card, (V ? S.cardV?.[0] ?? .78 : S.card?.[0] ?? .14) * W, (V ? S.cardV?.[1] ?? .22 : S.card?.[1] ?? .3) * H, V ? .75 : .7, S.card?.[2] ?? -.1);
