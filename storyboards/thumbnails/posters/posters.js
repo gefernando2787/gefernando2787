@@ -59,4 +59,8 @@ export const POSTERS = {
     L: { who: 'miguelR', ex: 'cry' }, R: { who: 'tatayRG', ex: 'soft' },
     card: { type: 'paper', lines: ['Para kay Miguel 🎁', 'Hindi nabuksan', 'sa loob ng 10 taon'], sign: '— Tatay' },
     kicker: 'Sampung taon nang nakatago sa aparador…', text: ['NEXT YEAR NA LANG,', 'ANAK'] },
+  'lihim-na-sulat-ni-lola': { d: 'lola', bg: '1c',
+    L: { who: 'gab', ex: 'cry' }, R: { who: 'lolaP', ex: 'soft' },
+    card: { type: 'paper', lines: ['Buksan lang kapag', 'nag-aaway na kayo.', '✉️'], sign: '— Nanay' },
+    kicker: 'Nag-away sila sa lamay ni Lola…', text: ['ANG LIHIM NA', 'SULAT NI LOLA'] },
 };
