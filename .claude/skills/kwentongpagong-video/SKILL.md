@@ -23,6 +23,11 @@ Reply to the owner in Tagalog/Taglish.
 
 - **Tears:** never draw long tear streams. Draw a wet lower lid, a small drop under the eye, and animated falling drops (`tears()` particles). The `anim_sample/2d/gfx.js` `tear()` already does this.
 
+- **Framing: wide by default.** Keep characters full-body with the room in frame (canvas zoom about .75–1.1).
+  - Get emphasis from slow push-ins and drifts, a small bump on a beat, and a pull-back at the end.
+  - Use a close-up only for the hook and the single heaviest line of a scene, at most one or two per minute.
+  - Check stills: heads and feet must be inside the frame. Reference: `storyboards/anim_sample/dialogue_test_wide.mp4`.
+
 ## 1b. Camera tricks (use them in every video, matched to the beat)
 Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/anim_sample/2d/showcase.js` (copy the beat functions and the `post` effects).
 | Trick | How (showcase.js) | Use it for |

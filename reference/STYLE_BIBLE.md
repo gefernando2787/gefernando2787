@@ -272,3 +272,6 @@ Every finished video comes with:
 - a teaser of up to 15 seconds in 16:9 and 9:16 (hook, then twist, then thumbnail card with "▶ PANOORIN ANG BUONG KUWENTO")
 - a YouTube description with timestamps and tags
 - a Facebook/Shorts caption
+
+## 18. Wide framing by default
+Characters are shown full-body, with the set visible, in most shots. Close-ups are reserved for the hook and the heaviest line of a scene.
