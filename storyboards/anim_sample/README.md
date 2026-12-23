@@ -29,13 +29,13 @@ Music: a slice of my own original score (`video_recitation/score.wav`).
 `scenery_showcase.mp4` (`2d/scenery.js`, render with `node render_scenery.js`): ten sets from morning to night, each with its own lighting layer drawn over the set.
 Light positions are measured on a still and converted to world coordinates, so they follow the camera.
 1. Kusina: morning sun shaft from the window + dust.
-2. Kalsada: noon sun from the upper right.
+2. Sari-sari store: noon sun, clouds, power pole and wires, leaf shadows, potted plants.
 3. Dagat: golden hour sun, rays, sparkles on the water, flare.
-4. Rooftop: blue hour with twinkling city windows and stars.
+4. Rooftop: blue hour, city windows, stars, bistro string lights, railing and plants.
 5. Kapihan: warm pendant cones.
-6. Kwarto: midnight blue with fairy lights.
+6. Kwarto: midnight blue, moon shaft from the window, fairy lights, bedside lamp on a nightstand.
 7. Stopover: rain, neon, puddle ripples.
 8. Burol: moonlight + candle flicker + string lights.
 9. Simbahan: sacred rays + candles + dust.
-10. Simbang gabi: warm doorway glow + string lights.
-Helpers: `glow`, `rays`, `shaft`, `motes`, `grade`, `vgrad`, `flick`.
+10. Simbang gabi: warm doorway glow, string lights, three glowing parols.
+Every scene also gets `polish()`: bloom, floor contact shading and a soft vignette. Dressing helpers: `plant`, `pole`, `wires`, `bulbs`, `cloud`, `dapple`, `parol`, `lamp`. Light helpers: `glow`, `rays`, `shaft`, `motes`, `grade`, `vgrad`, `flick`.
