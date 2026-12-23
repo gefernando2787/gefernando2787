@@ -9,3 +9,5 @@ expressions, captions, pacing, crew checklists and a shot template. Reference fr
 
 **For every video, storyboard, teaser or thumbnail, also follow the skill `.claude/skills/kwentongpagong-video/SKILL.md`.**
 It holds the owner's standing rules (character acting engine in `storyboards/anim_sample/2d/`, voices, music, captions, pacing).
+
+`MASTER_PROMPT.md` is the one-page summary of all the owner's standing rules, ready to paste into a new session.
