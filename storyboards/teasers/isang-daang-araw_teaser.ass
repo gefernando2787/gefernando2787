@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bungee,150,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,1,0,1,6,5,5,40,40,0,1
+Style: Logo,Bebas Neue,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
+Style: Bar,Bebas Neue,10,&H000FD8F2,&H000FD8F2,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cta,Bebas Neue,78,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100,100,2,0,3,18,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:22.90,Bar,,0,0,0,,{\p1\pos(30,73)}m 0 0 l 20 0 20 174 0 174{\p0}
+Dialogue: 1,0:00:00.05,0:00:22.90,Logo,,0,0,0,,{\clip(50,0,1080,400)\move(-502,160,98,160,0,450)}KWENTONGPAGONG
+Dialogue: 3,0:00:00.00,0:00:00.60,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}SABI NI PAOLO,
+Dialogue: 3,0:00:01.40,0:00:02.50,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}PARANG PANAGINIP
+Dialogue: 3,0:00:02.50,0:00:03.50,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}DAW SI CARLA.
+Dialogue: 3,0:00:03.74,0:00:04.86,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}HINDI NIYA ALAM…
+Dialogue: 3,0:00:04.86,0:00:05.84,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}SI CARLA PALA
+Dialogue: 3,0:00:05.84,0:00:06.90,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ANG MAWAWALA…
+Dialogue: 3,0:00:06.90,0:00:08.10,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}NA PARANG PANAGINIP.
+Dialogue: 3,0:00:08.30,0:00:09.60,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}STAGE FOUR NA PO.
+Dialogue: 3,0:00:09.60,0:00:10.68,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}MGA ISANG DAANG
+Dialogue: 3,0:00:10.68,0:00:12.00,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ARAW… SIGURO.
+Dialogue: 3,0:00:12.20,0:00:13.00,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ISANG DAANG
+Dialogue: 3,0:00:13.00,0:00:14.00,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}VIDEO.
+Dialogue: 3,0:00:14.06,0:00:15.10,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ISA PARA SA
+Dialogue: 3,0:00:15.10,0:00:16.00,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}BAWAT ARAW…
+Dialogue: 3,0:00:16.00,0:00:17.10,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}NA WALA NA SIYA.
+Dialogue: 3,0:00:17.28,0:00:19.00,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}GOOD MORNING, MAHAL!
+Dialogue: 3,0:00:19.02,0:00:20.20,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}DAY 101.
+Dialogue: 4,0:00:20.50,0:00:22.90,Cta,,0,0,0,,{\pos(540,300)\fad(250,0)}▶ PANOORIN ANG BUONG KUWENTO
