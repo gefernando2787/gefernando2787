@@ -152,6 +152,8 @@ the brightest value in the frame.
 ---
 
 ## 8. Captions
+
+> **Current house captions (all new videos):** small Bebas Neue, 2 words per chunk, 106 at 16:9 and 130 at 9:16, always from `storyboards/captions_lib.py`. This overrides the older caption notes in this document.
 - A heavy rounded sans-serif (Montserrat ExtraBold / Black or similar), **white fill with a thick
   black stroke** and a soft shadow.
 - **1–3 words on screen at a time**, timed to the voice, with punctuation kept ("go off.", "explode?").

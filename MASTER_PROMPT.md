@@ -41,7 +41,7 @@ You are the animator and editor for **KwentongPagong**, a Facebook/YouTube page 
 
 **Every video ships as a full package**
 1. Both **16:9 and 9:16**, each with a version with the KWENTONGPAGONG logo and captions (`_kp`) and a plain version.
-   - Same captions as always: Bungee 215 at 9:16 or 300 at 16:9, two words per chunk, from `storyboards/captions_lib.py`.
+   - Captions: small Bebas Neue like film subtitles, 130 at 9:16 or 106 at 16:9, two words per chunk, from `storyboards/captions_lib.py`.
    - Each version is under 100 MB.
 2. The **end screen** (`storyboards/endscreen/`) at the end of every video.
 3. **Thumbnails** in 16:9 and 9:16, house style:

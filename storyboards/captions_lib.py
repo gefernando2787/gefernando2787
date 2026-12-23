@@ -1,7 +1,7 @@
-# The one caption + logo spec used by every KwentongPagong video, teaser and test (same font, size, colours, motion as the
-# earlier videos, e.g. video_lola and video_recitation):
-#   9:16  Cap = Bungee 215 at (540,1500)   Logo = Bebas Neue 112, yellow bar, slides in
-#   16:9  Cap = Bungee 300 at (960,950)    Logo = Bebas Neue 84
+# The one caption + logo spec used by every KwentongPagong video, teaser and test. Owner's choice since the Barangay Pag-asa trailer:
+# small Bebas Neue, like film subtitles (videos before it used Bungee 215 / 300; their finished files are unchanged).
+#   9:16  Cap = Bebas Neue 130 at (540,1500)   Logo = Bebas Neue 112, yellow bar, slides in
+#   16:9  Cap = Bebas Neue 106 at (960,950)    Logo = Bebas Neue 84
 # Words are uppercase, two per chunk (one when the word ends a phrase), each chunk fades/blurs in.
 import re
 HDR = {
@@ -14,7 +14,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Bungee,215,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,1,0,1,6,5,5,40,40,0,1
+Style: Cap,Bebas Neue,130,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,2,0,1,6,4,5,40,40,0,1
 Style: Logo,Bebas Neue,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
 Style: Bar,Bebas Neue,10,&H000FD8F2,&H000FD8F2,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 Style: Cta,Bebas Neue,78,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100,100,2,0,3,18,0,5,0,0,0,1
@@ -31,7 +31,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Bungee,300,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,1,0,1,6,6,5,40,40,0,1
+Style: Cap,Bebas Neue,106,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,2,0,1,5,4,5,40,40,0,1
 Style: Logo,Bebas Neue,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
 Style: Bar,Bebas Neue,10,&H000FD8F2,&H000FD8F2,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 Style: Cta,Bebas Neue,64,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100,100,2,0,3,16,0,5,0,0,0,1
@@ -39,8 +39,6 @@ Style: Cta,Bebas Neue,64,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """}
-# Film caption style, chosen by the owner for the 16:9 "Barangay Pag-asa" trailer: Bebas Neue, small (size "C"). The house default above is unchanged.
-def film(hdr): return hdr.replace('Style: Cap,Bungee,300,', 'Style: Cap,Bebas Neue,106,').replace('100,100,1,0,1,6,6,5,40', '100,100,2,0,1,5,4,5,40')
 CAP_POS = {'916': (540, 1500), '169': (960, 950)}
 def ts(x): x = max(0, x); return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
 def logo(T, ar):

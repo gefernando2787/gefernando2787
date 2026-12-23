@@ -100,9 +100,9 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
    - If the owner gives a track: use it unaltered, keep it out of git, and warn about copyright. Never alter copyrighted music to dodge detection.
 6. **Sound effects:** small SFX that match the actions.
 7. **Captions:** KWENTONGPAGONG logo + word captions (`_kp.mp4`). Keep a plain version too.
-   - **Always use `storyboards/captions_lib.py`** (`HDR`, `logo`, `cap`, `chunk_line`, `cta`). Its font, size, colours and motion are the same as every earlier video:
-     - 9:16: Bungee 215 at (540,1500)
-     - 16:9: Bungee 300 at (960,950)
+   - **Always use `storyboards/captions_lib.py`** (`HDR`, `logo`, `cap`, `chunk_line`, `cta`). The owner chose small Bebas Neue captions (film-subtitle look) for all new videos; never go back to Bungee or change the size unless asked:
+     - 9:16: Bebas Neue 130 at (540,1500)
+     - 16:9: Bebas Neue 106 at (960,950)
      - Logo: Bebas Neue 112 (9:16) or 84 (16:9), with the yellow bar sliding in
    - Uppercase, 2 words per chunk (1 when the word ends a phrase), fade and blur in. Burn with ffmpeg `ass=…:fontsdir=storyboards/video_lola/fonts`.
    - Never draw captions or the logo in the canvas, and never change the size. This also applies to teasers and tests.
@@ -111,8 +111,8 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
    - Re-render the shots for each frame size. Never just crop one into the other.
    - Keep one engine copy per aspect, e.g. `2d/` (9:16) and `2d_169/` (16:9), by setting `W`/`H` in `gfx.js`. See `storyboards/images_recitation/2d` and `2d_916` for how inserts, overlays and the per-shot zoom factor were adapted.
    - Captions and logo need their own `.ass` for each size:
-     - 16:9: PlayRes 1920x1080, Bungee 300 at (960,950)
-     - 9:16: PlayRes 1080x1920, Bungee 215 at (540,1500)
+     - 16:9: PlayRes 1920x1080, Bebas Neue 106 at (960,950)
+     - 9:16: PlayRes 1080x1920, Bebas Neue 130 at (540,1500)
    - Check frames of both versions so faces and key props are in frame.
 9. **Check:** look at frames of every shot before sending. Say that the audio could not be listened to.
 
