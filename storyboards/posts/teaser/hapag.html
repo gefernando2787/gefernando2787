@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Titan;src:url(../../thumbnails/fonts/titan-one-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+html,body{margin:0;background:#000}</style></head><body><canvas id="c" width="1080" height="1350"></canvas>
+<script type="module">
+// Teaser feed post (4:5) for "Ang Away sa Hapag": the shout (1a) full-bleed, the frightened son (1d) in a torn inset, title + "ABANGAN".
+const W = 1080, H = 1350, g = document.getElementById('c').getContext('2d');
+const img = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Titan'); await document.fonts.load('700 40px Fredoka');
+const A = await img('../../images_hapag/2d/out/1c.png'), K = await img('../../images_hapag/2d/out/1d.png'), M = await img('../../images_hapag/2d/out/2h.png');
+// background: the father's shout, red grade
+g.drawImage(A, 250, 640, 830, 1037, 0, 0, W, H);
+g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,60,40,.55)'; g.fillRect(0, 0, W, H); g.restore();
+let gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, 'rgba(60,0,0,.15)'); gr.addColorStop(.55, 'rgba(40,0,0,.25)'); gr.addColorStop(1, 'rgba(20,0,0,.92)'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+// the shout
+const tag = (t, x, y, r, fg, bg, sz) => { g.save(); g.translate(x, y); g.rotate(r); g.font = `${sz}px Titan`; const w = g.measureText(t).width + sz * .9;
+  g.fillStyle = bg; g.beginPath(); g.roundRect(-w / 2, -sz * .75, w, sz * 1.5, sz * .3); g.fill(); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, sz * .05); g.restore(); };
+tag('ANO BA?!', 260, 150, -.08, '#fff', '#c0161b', 92);
+// torn inset: the son
+g.save(); g.translate(905, 300); g.rotate(.06); g.scale(.74, .74);
+g.fillStyle = '#fff'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 30; g.fillRect(-190, -250, 380, 470); g.shadowBlur = 0;
+g.drawImage(K, 0, 620, 620, 730, -170, -230, 340, 400); g.fillStyle = '#3a1604'; g.font = '700 34px Fredoka'; g.textAlign = 'center'; g.fillText('…at ang anak ko.', 0, 205); g.restore();
+// title
+const title = (t, y, sz, c1, c2) => { g.save(); g.font = `${sz}px Titan`; g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.scale(.86, 1); const X = W / 2 / .86;
+  g.shadowColor = 'rgba(255,70,30,.9)'; g.shadowBlur = 50; g.fillStyle = '#3a1604'; g.fillText(t, X, y); g.shadowBlur = 0;
+  for (let d = 12; d > 0; d--) { g.fillStyle = '#4a1a06'; g.fillText(t, X, y + d); }
+  g.lineWidth = 14; g.strokeStyle = '#2a0e02'; g.lineJoin = 'round'; g.strokeText(t, X, y);
+  const lg = g.createLinearGradient(0, y - sz, 0, y); lg.addColorStop(0, c1); lg.addColorStop(1, c2); g.fillStyle = lg; g.fillText(t, X, y); g.restore(); };
+g.font = '700 46px Fredoka'; g.textAlign = 'center'; g.fillStyle = '#ffe9c4'; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 12;
+g.fillText('Sinigawan ko ang anak ko…', W / 2, 940); g.fillText('at boses ng tatay ko ang lumabas.', W / 2, 995); g.shadowBlur = 0;
+title('AKO NA', 1110, 120, '#fff6e0', '#ffd9a0'); title('PALA SIYA.', 1235, 140, '#fff27a', '#f0a000');
+tag('🎬 ABANGAN · ANG AWAY SA HAPAG', W / 2, 1305, 0, '#3a1604', '#ffe08a', 34);
+g.font = '700 26px Fredoka'; g.fillStyle = 'rgba(255,255,255,.85)'; g.textAlign = 'left'; g.fillText('KWENTONGPAGONG', 40, 52); g.fillStyle = '#f2d80f'; g.fillRect(24, 28, 7, 32);
+window.DONE = true;
+</script></body></html>
