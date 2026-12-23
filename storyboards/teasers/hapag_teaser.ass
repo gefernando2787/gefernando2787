@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bungee,150,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,1,0,1,6,5,5,40,40,0,1
+Style: Logo,Bebas Neue,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
+Style: Bar,Bebas Neue,10,&H000FD8F2,&H000FD8F2,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cta,Bebas Neue,78,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100,100,2,0,3,18,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:16.00,Bar,,0,0,0,,{\p1\pos(30,73)}m 0 0 l 20 0 20 174 0 174{\p0}
+Dialogue: 1,0:00:00.05,0:00:16.00,Logo,,0,0,0,,{\clip(50,0,1080,400)\move(-502,160,98,160,0,450)}KWENTONGPAGONG
+Dialogue: 3,0:00:00.00,0:00:01.02,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ANO BA?!
+Dialogue: 3,0:00:01.02,0:00:01.80,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ILANG BESES KO BANG
+Dialogue: 3,0:00:01.80,0:00:03.06,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}SASABIHIN SA'YO?!
+Dialogue: 3,0:00:03.16,0:00:03.64,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}WALA KANG
+Dialogue: 3,0:00:03.64,0:00:04.90,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}INGAT!
+Dialogue: 3,0:00:05.26,0:00:05.92,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}KILALA KO ANG
+Dialogue: 3,0:00:05.92,0:00:06.92,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}BOSES NA 'YAN.
+Dialogue: 3,0:00:06.94,0:00:07.62,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}BOSES 'YAN
+Dialogue: 3,0:00:07.62,0:00:08.62,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}NG TATAY KO.
+Dialogue: 3,0:00:08.62,0:00:09.46,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}PERO HINDI SIYA
+Dialogue: 3,0:00:09.46,0:00:10.68,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}ANG SUMIGAW.
+Dialogue: 3,0:00:10.90,0:00:11.59,Cap,,0,0,0,,{\pos(540,1450)\fad(100,60)\blur8\t(0,140,\blur0)}AKO.
+Dialogue: 3,0:00:11.80,0:00:12.46,Cap,,0,0,0,,{\pos(540,960)\fad(100,60)\blur8\t(0,140,\blur0)}AT ANG BATANG
+Dialogue: 3,0:00:12.46,0:00:13.38,Cap,,0,0,0,,{\pos(540,960)\fad(100,60)\blur8\t(0,140,\blur0)}NANGINGINIG SA HARAP
+Dialogue: 3,0:00:13.38,0:00:13.94,Cap,,0,0,0,,{\pos(540,960)\fad(100,60)\blur8\t(0,140,\blur0)}KO…
+Dialogue: 3,0:00:13.94,0:00:15.30,Cap,,0,0,0,,{\pos(540,960)\fad(100,60)\blur8\t(0,140,\blur0)}ANAK KO.
+Dialogue: 4,0:00:15.30,0:00:16.00,Cta,,0,0,0,,{\pos(540,960)\fad(250,0)}▶ PANOORIN ANG BUONG KUWENTO
