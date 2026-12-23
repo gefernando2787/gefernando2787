@@ -41,7 +41,7 @@ export function animShot(sh, id, t, sec) {
     if (gait && moving) { const step = Math.floor(sec * 7.5 + i) % 2; c.legs = step ? c.legs : 'stand'; c.y -= step ? 0 : c.s * .012; }
     else if (gait && !m) { c.legs = Math.floor(sec * 7.5 + i) % 2 ? c.legs : 'stand'; }
     // blink: 3 frames every ~3.2 s
-    const bt = (sec + ph) % 3.2;
+    const bt = (((sec + ph) % 3.2) + 3.2) % 3.2;
     if (bt < .1 && BLINKABLE.has(c.ex || 'neutral') && !c.ghost && !c.noBlink) c.ex = 'closed';
     c._breath = Math.sin((sec + ph) * 2.2) * .012;
     // acting: idle head sway, sobs, joyful bounce, waving arms, swaying hugs

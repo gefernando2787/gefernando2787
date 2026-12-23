@@ -20,8 +20,8 @@ CUT = t; T = CUT + CARD; assert T <= 15.0, T
 tt = np.arange(int(CARD * SR)) / SR; tail = np.zeros((len(tt), 2)); boom = np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 3.5) * .5; tail += boom[:, None]
 lo, hi = int(st('g2') * SR), int((st('g2') + CARD) * SR); tail += m[lo:hi][:len(tail)] * .6 * np.linspace(1, 0, len(tail))[:, None]   # warm music under the card
 a_ = np.concatenate(aud + [tail]); a_ = a_ / np.abs(a_).max() * .9; wf.write('pagasa_teaser.wav', SR, (a_ * 32767).astype(np.int16))
-for ar, W, H, card, vid in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa_trailer_9x16.png', D + 'barangay-pag-asa-trailer_916.mp4'),
-                            ('169', 1920, 1080, '../thumbnails/barangay-pag-asa_trailer_16x9.png', D + 'barangay-pag-asa-trailer_169.mp4')]:
+for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa_trailer_9x16.png', D + 'barangay-pag-asa-trailer_916.mp4'),
+                            ('169', 1920, 1080, '../thumbnails/barangay-pag-asa_trailer_16x9.png', D + 'barangay-pag-asa-trailer_169.mp4')] if __import__('os').path.exists(v[4])]:
     ev = logo(T, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar).replace('KUWENTO', 'TRAILER')]
     open(f'pagasa_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n')
     N = int(round(CARD * 30)); fc = ''
