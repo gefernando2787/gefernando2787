@@ -1,5 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:Lilita;src:url(../fonts/lilita-one-latin-400-normal.woff2)}
+@font-face{font-family:Titan;src:url(../../thumbnails/fonts/titan-one-latin-400-normal.woff2)}
 @font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2)}
 html,body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1080" height="1080"></canvas>
 <script type="module">
@@ -7,14 +7,24 @@ html,body{margin:0}canvas{display:block}</style></head><body><canvas id="c" widt
 import { drawChar, rng } from '../../images_ex/2d/gfx.js';
 const W = 1080, H = 1080, BG = '#BFE0F7', BLUE = '#1E8BFE', NAVY = '#091730';
 const g = document.getElementById('c').getContext('2d'); const P = new URLSearchParams(location.search).get('p');
-await document.fonts.load('400 100px Lilita'); await document.fonts.load('700 40px Fredoka');
-function base() { g.fillStyle = BG; g.fillRect(0, 0, W, H); }
-function title(t, sub) {
-  g.textAlign = 'center'; g.lineJoin = 'round';
-  g.font = '400 168px Lilita'; g.lineWidth = 26; g.strokeStyle = '#fff'; g.strokeText(t, 540, 230); g.lineWidth = 14; g.strokeStyle = NAVY; g.strokeText(t, 540, 230); g.fillStyle = BLUE; g.fillText(t, 540, 230);
-  
+await document.fonts.load('400 100px Titan'); await document.fonts.load('700 40px Fredoka');
+function base() {   // warm golden light with bokeh, like the story thumbnails
+  let gr = g.createRadialGradient(540, 620, 60, 540, 620, 900); gr.addColorStop(0, '#ffcf7a'); gr.addColorStop(.45, '#e08a2e'); gr.addColorStop(1, '#4a1e08');
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  const r = rng(7); g.save(); g.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 38; i++) { const x = r() * W, y = r() * H * .8, rad = 20 + r() * 70; const b = g.createRadialGradient(x, y, 0, x, y, rad);
+    b.addColorStop(0, `rgba(255,220,150,${.12 + r() * .2})`); b.addColorStop(.7, 'rgba(255,190,100,.06)'); b.addColorStop(1, 'rgba(255,190,100,0)'); g.fillStyle = b; g.beginPath(); g.arc(x, y, rad, 0, 7); g.fill(); }
+  g.restore();
+  const v = g.createRadialGradient(540, 560, 380, 540, 560, 820); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(40,10,0,.55)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
 }
-function turtle(x, y, s) {   // the page's turtle: green shell, little head and feet, smiling
+function title(t) {   // Titan One, cream to gold, deep brown extrude, dark outline, orange glow
+  g.save(); g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round'; g.font = '400 165px Titan'; g.scale(.86, 1); const X = 540 / .86, Y = 230;
+  g.shadowColor = 'rgba(255,140,30,.9)'; g.shadowBlur = 60; g.fillStyle = '#3a1604'; g.fillText(t, X, Y); g.shadowBlur = 0;
+  for (let d = 16; d > 0; d--) { g.fillStyle = '#4a1a06'; g.fillText(t, X, Y + d); }
+  g.lineWidth = 16; g.strokeStyle = '#2a0e02'; g.strokeText(t, X, Y);
+  const lg = g.createLinearGradient(0, Y - 140, 0, Y); lg.addColorStop(0, '#fff6c8'); lg.addColorStop(.55, '#ffe066'); lg.addColorStop(1, '#f0a000'); g.fillStyle = lg; g.fillText(t, X, Y); g.restore();
+}
+function turtle(x, y, s, g = L) {   // the page's turtle: green shell, little head and feet, smiling
   g.save(); g.translate(x, y); g.scale(s, s); g.lineWidth = 7; g.strokeStyle = '#2b4a1a';
   g.fillStyle = '#9bd36a'; for (const [fx, fy] of [[-95, 40], [95, 40], [-55, 62], [55, 62]]) { g.beginPath(); g.ellipse(fx, fy, 30, 20, 0, 0, 7); g.fill(); g.stroke(); }
   g.beginPath(); g.arc(150, -10, 50, 0, 7); g.fill(); g.stroke();
@@ -24,7 +34,9 @@ function turtle(x, y, s) {   // the page's turtle: green shell, little head and 
   g.fillStyle = '#7cc24f'; for (const [hx, hy] of [[0, -50], [-62, -22], [62, -22]]) { g.beginPath(); for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; g.lineTo(hx + 30 * Math.cos(a), hy + 26 * Math.sin(a)); } g.closePath(); g.fill(); g.lineWidth = 4; g.stroke(); }
   g.restore();
 }
-const C = (o) => drawChar(g, { shadow: false, ...o });
+const layer = document.createElement('canvas'); layer.width = W; layer.height = H; const L = layer.getContext('2d');
+const C = (o) => drawChar(L, { shadow: false, ...o });
+const flush = () => { g.save(); g.filter = 'blur(16px) brightness(2) sepia(1) saturate(4)'; g.globalAlpha = .75; g.globalCompositeOperation = 'lighter'; g.drawImage(layer, 0, 0); g.restore(); g.drawImage(layer, 0, 0); };
 if (P === 'kapagong') {
   base(); title('Ka-Pagong');
   C({ who: 'pao', x: 380, y: 1480, s: 1050, ex: 'wacky', pose: 'waveBoth', look: .3 });
@@ -41,5 +53,5 @@ if (P === 'kptid') {
   C({ who: 'migs', x: 330, y: 1440, s: 980, ex: 'happy', pose: 'pat', look: .25, rot: .04 });
   C({ who: 'pao', x: 750, y: 1440, s: 980, ex: 'wacky', pose: 'waveBoth', look: -.25, rot: -.04 });
 }
-window.DONE = true;
+flush(); window.DONE = true;
 </script></body></html>
