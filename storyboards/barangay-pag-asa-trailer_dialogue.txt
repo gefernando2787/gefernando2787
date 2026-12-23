@@ -1,38 +1,75 @@
-LIRA: [whispers, terrified] Huwag kang gagalaw, anak.
-LALAKI: [shouting, angry, pounding] LIRA! BUKSAN MO 'TO!
-CORA: [cold, dangerous, low] Hoy. Subukan mo.
-NARRATOR: [low, tense] Isang gabi… buong barangay ang humarang sa pinto niya.
-NARRATOR: [bitter] …sila mismo ang gustong magpaalis sa kanya.
-NARRATOR: [warm, nostalgic] Sa Barangay Pag-asa… lahat, magkakakilala.
-BABY: [scolding, funny] Bawal ang utang! Bukas, puwede.
-TONYO: [gruff, impatient] Sakay na! Bilisan n'yo!
-CORA: [gossiping, excited whisper] Alam n'yo na ba?
-NARRATOR: [curious] Kapag may dumating na bagong mukha…
-NARRATOR: [dry] …may kuwento na agad sila.
-CORA: [whispering, sure] Kabit 'yan. Sigurado.
-DANTE: [dismissive] Walang mararating 'yan.
-BABY: [fearful, loud] Magnanakaw 'yan!
-CORA: [pitying, mocking] Sira na ang ulo niyan.
-TONYO: [angry] Napakasakim!
-NARRATOR: [soft, emotional] May mga utang…
-NARRATOR: [voice catching] …na siya mismo ang bumura.
-NARRATOR: [gently] May pangarap na nag-aaral… sa ilalim ng poste.
-NARRATOR: [quiet, sad] May tsismosang takot lang pala… sa tahimik na bahay.
-NARRATOR: [breaking] May amang hinahanap…
-NARRATOR: [breaking] …ang anak na siya mismo ang nagpalayas.
-TESS: [confused, trembling, near tears] Sino… sino nga ulit ako?
-NARRATOR: [softly] May batang… tumigil nang magsalita.
-NARRATOR: [hushed] At may matandang…
-NARRATOR: [hushed] …tatlumpung taon nang naghihintay…
-NARRATOR: [hushed] …sa iisang upuan.
-ISING: [old, frail, certain] Darating siya.
-DANTE: [shouting over the storm] LUMIKAS NA KAYO!
-BABY: [screaming] May tao pa sa loob!
-CORA: [panicked, crying] Lira! Nasaan ang anak mo?!
-LIRA: [screaming in panic] POPOY!
-NARRATOR: [building, powerful] Ang mga taong hinusgahan nila…
-NARRATOR: [triumphant, emotional] …sila ang magliligtas sa lahat.
-NARRATOR: [whispering] At ang batang hindi nagsasalita…
-NARRATOR: [whispering, breath held] …magsasalita na.
-NARRATOR: [warm, proud] Barangay Pag-asa. Lahat, may kuwento. Hindi mo lang tinatanong.
-BABAE: [trembling, hopeful, teary] …'Tay?
+LIRA (BABAE, 27): [whispers, terrified] Huwag kang gagalaw, anak.
+
+ASAWA NI LIRA (LALAKI, 35): [shouting, angry, pounding] LIRA! BUKSAN MO 'TO!
+
+TITA CORA (BABAE, 52): [cold, dangerous, low] Hoy. Subukan mo.
+
+NARRATOR (LALAKI, 30s): [low, tense] Isang gabi… buong barangay ang humarang sa pinto niya.
+
+NARRATOR (LALAKI, 30s): [bitter] …sila mismo ang gustong magpaalis sa kanya.
+
+NARRATOR (LALAKI, 30s): [warm, nostalgic] Sa Barangay Pag-asa… lahat, magkakakilala.
+
+ALING BABY (BABAE, 58): [scolding, funny] Bawal ang utang! Bukas, puwede.
+
+MANG TONYO (MATANDANG LALAKI, 60): [gruff, impatient] Sakay na! Bilisan n'yo!
+
+TITA CORA (BABAE, 52): [gossiping, excited whisper] Alam n'yo na ba?
+
+NARRATOR (LALAKI, 30s): [curious] Kapag may dumating na bagong mukha…
+
+NARRATOR (LALAKI, 30s): [dry] …may kuwento na agad sila.
+
+TITA CORA (BABAE, 52): [whispering, sure] Kabit 'yan. Sigurado.
+
+KAP. DANTE (LALAKI, 50): [dismissive] Walang mararating 'yan.
+
+ALING BABY (BABAE, 58): [fearful, loud] Magnanakaw 'yan!
+
+TITA CORA (BABAE, 52): [pitying, mocking] Sira na ang ulo niyan.
+
+MANG TONYO (MATANDANG LALAKI, 60): [angry] Napakasakim!
+
+NARRATOR (LALAKI, 30s): [soft, emotional] May mga utang…
+
+NARRATOR (LALAKI, 30s): [voice catching] …na siya mismo ang bumura.
+
+NARRATOR (LALAKI, 30s): [gently] May pangarap na nag-aaral… sa ilalim ng poste.
+
+NARRATOR (LALAKI, 30s): [quiet, sad] May tsismosang takot lang pala… sa tahimik na bahay.
+
+NARRATOR (LALAKI, 30s): [breaking] May amang hinahanap…
+
+NARRATOR (LALAKI, 30s): [breaking] …ang anak na siya mismo ang nagpalayas.
+
+MA'AM TESS (MATANDANG BABAE, 65): [confused, trembling, near tears] Sino… sino nga ulit ako?
+
+NARRATOR (LALAKI, 30s): [softly] May batang… tumigil nang magsalita.
+
+NARRATOR (LALAKI, 30s): [hushed] At may matandang…
+
+NARRATOR (LALAKI, 30s): [hushed] …tatlumpung taon nang naghihintay…
+
+NARRATOR (LALAKI, 30s): [hushed] …sa iisang upuan.
+
+LOLO ISING (MATANDANG LALAKI, 78): [frail, certain] Darating siya.
+
+KAP. DANTE (LALAKI, 50): [shouting over the storm] LUMIKAS NA KAYO!
+
+ALING BABY (BABAE, 58): [screaming] May tao pa sa loob!
+
+TITA CORA (BABAE, 52): [panicked, crying] Lira! Nasaan ang anak mo?!
+
+LIRA (BABAE, 27): [screaming in panic] POPOY!
+
+NARRATOR (LALAKI, 30s): [building, powerful] Ang mga taong hinusgahan nila…
+
+NARRATOR (LALAKI, 30s): [triumphant, emotional] …sila ang magliligtas sa lahat.
+
+NARRATOR (LALAKI, 30s): [whispering] At ang batang hindi nagsasalita…
+
+NARRATOR (LALAKI, 30s): [whispering, breath held] …magsasalita na.
+
+NARRATOR (LALAKI, 30s): [warm, proud] Barangay Pag-asa. Lahat, may kuwento. Hindi mo lang tinatanong.
+
+MISTERYOSANG BABAE (BABAE, 30s): [trembling, hopeful, teary] …'Tay?

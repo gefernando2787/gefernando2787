@@ -85,7 +85,8 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
 - **Deliverables:**
   - `storyboards/<story>.md` and the storyboard pages from `build_docs.py`
   - `<story>_narration.txt`: ElevenLabs v3 emotion tags only, no titles or speaker labels
-  - `<story>_dialogue.txt`: `NAME:` labels for Text to Dialogue
+  - `<story>_dialogue.txt`: labels for Text to Dialogue that always show gender and age: `NAME (BATANG LALAKI / BATANG BABAE / LALAKI / BABAE / MATANDANG LALAKI / MATANDANG BABAE, age):`
+  - In the one-voice script, put a voice tag at every change of speaker, e.g. `[very old man, weak trembling voice]`. Pattern: `V` in `storyboards/video_pagasa/captions.py`.
 
 ## 3. Video (after the owner uploads the ElevenLabs mp3, voice "Pio – Friendly")
 1. **ASR:** Whisper word timings, then map each line to a shot.

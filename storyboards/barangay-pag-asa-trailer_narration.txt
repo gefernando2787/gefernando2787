@@ -1,36 +1,36 @@
-[whispers, terrified] Huwag kang gagalaw, anak.
+[young woman, soft voice] [whispers, terrified] Huwag kang gagalaw, anak.
 
-[shouting, angry, pounding] LIRA! BUKSAN MO 'TO!
+[adult man, rough threatening voice] [shouting, angry, pounding] LIRA! BUKSAN MO 'TO!
 
-[cold, dangerous, low] Hoy. Subukan mo.
+[middle-aged woman, sharp nosy voice] [cold, dangerous, low] Hoy. Subukan mo.
 
-[low, tense] Isang gabi… buong barangay ang humarang sa pinto niya.
+[adult male narrator, warm deep voice] [low, tense] Isang gabi… buong barangay ang humarang sa pinto niya.
 
 [bitter] …sila mismo ang gustong magpaalis sa kanya.
 
 [warm, nostalgic] Sa Barangay Pag-asa… lahat, magkakakilala.
 
-[scolding, funny] Bawal ang utang! Bukas, puwede.
+[older woman, loud scolding voice] [scolding, funny] Bawal ang utang! Bukas, puwede.
 
-[gruff, impatient] Sakay na! Bilisan n'yo!
+[older man, gruff raspy voice] [gruff, impatient] Sakay na! Bilisan n'yo!
 
-[gossiping, excited whisper] Alam n'yo na ba?
+[middle-aged woman, sharp nosy voice] [gossiping, excited whisper] Alam n'yo na ba?
 
-[curious] Kapag may dumating na bagong mukha…
+[adult male narrator, warm deep voice] [curious] Kapag may dumating na bagong mukha…
 
 [dry] …may kuwento na agad sila.
 
-[whispering, sure] Kabit 'yan. Sigurado.
+[middle-aged woman, sharp nosy voice] [whispering, sure] Kabit 'yan. Sigurado.
 
-[dismissive] Walang mararating 'yan.
+[middle-aged man, commanding voice] [dismissive] Walang mararating 'yan.
 
-[fearful, loud] Magnanakaw 'yan!
+[older woman, loud scolding voice] [fearful, loud] Magnanakaw 'yan!
 
-[pitying, mocking] Sira na ang ulo niyan.
+[middle-aged woman, sharp nosy voice] [pitying, mocking] Sira na ang ulo niyan.
 
-[angry] Napakasakim!
+[older man, gruff raspy voice] [angry] Napakasakim!
 
-[soft, emotional] May mga utang…
+[adult male narrator, warm deep voice] [soft, emotional] May mga utang…
 
 [voice catching] …na siya mismo ang bumura.
 
@@ -42,9 +42,9 @@
 
 [breaking] …ang anak na siya mismo ang nagpalayas.
 
-[confused, trembling, near tears] Sino… sino nga ulit ako?
+[elderly woman, frail gentle voice] [confused, trembling, near tears] Sino… sino nga ulit ako?
 
-[softly] May batang… tumigil nang magsalita.
+[adult male narrator, warm deep voice] [softly] May batang… tumigil nang magsalita.
 
 [hushed] At may matandang…
 
@@ -52,17 +52,17 @@
 
 [hushed] …sa iisang upuan.
 
-[old, frail, certain] Darating siya.
+[very old man, weak trembling voice] [frail, certain] Darating siya.
 
-[shouting over the storm] LUMIKAS NA KAYO!
+[middle-aged man, commanding voice] [shouting over the storm] LUMIKAS NA KAYO!
 
-[screaming] May tao pa sa loob!
+[older woman, loud scolding voice] [screaming] May tao pa sa loob!
 
-[panicked, crying] Lira! Nasaan ang anak mo?!
+[middle-aged woman, sharp nosy voice] [panicked, crying] Lira! Nasaan ang anak mo?!
 
-[screaming in panic] POPOY!
+[young woman, soft voice] [screaming in panic] POPOY!
 
-[building, powerful] Ang mga taong hinusgahan nila…
+[adult male narrator, warm deep voice] [building, powerful] Ang mga taong hinusgahan nila…
 
 [triumphant, emotional] …sila ang magliligtas sa lahat.
 
@@ -72,4 +72,4 @@
 
 [warm, proud] Barangay Pag-asa. Lahat, may kuwento. Hindi mo lang tinatanong.
 
-[trembling, hopeful, teary] …'Tay?
+[adult woman, tearful voice] [trembling, hopeful, teary] …'Tay?
