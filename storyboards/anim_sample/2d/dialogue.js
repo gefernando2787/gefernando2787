@@ -98,14 +98,15 @@ function frameSh(sec) {
   mama._breath = sob * .02 + Math.sin(sec * 2.2 + 1) * .01 + (sec > 17.4 ? Math.abs(Math.sin(sec * 6 + 1)) * .015 : 0);
   if (sec > 4.7 && sec < 6.0) mama.headDy -= Math.abs(Math.sin(sec * 6)) * 8;   // nodding "salamat"
   // ---- camera: hook push + crash zoom on "Pumasa ako!", cut-ins per speaker, dolly in on the tears, pull back on the hug ----
+  // WIDE coverage: whole bodies and the kitchen stay in frame; emphasis comes from slow drifts, not tight close-ups
   let cam;
-  if (sec < 3.1) { const k = eOut((sec - 1.2) / .25); cam = { x: lerp(-300, -230, seg(sec, 0, 1.2)), y: lerp(-640, -700, k), z: lerp(lerp(.95, 1.25, seg(sec, 0, 1.2)), 2.0, k), r: .04 * k };
-    if (sec > 1.2) { const sh = Math.max(0, 1 - (sec - 1.2) * 1.4) * 7; cam.x += Math.sin(sec * 31) * sh; cam.y += Math.sin(sec * 27) * sh; } }
-  else if (sec < 6.2) cam = { x: lerp(220, 210, seg(sec, 3.1, 6.2)), y: lerp(-620, -640, seg(sec, 3.1, 6.2)), z: lerp(1.75, 2.0, seg(sec, 3.1, 6.2)) };
-  else if (sec < 9.0) cam = { x: lerp(-60, 0, seg(sec, 6.2, 9)), y: -560, z: lerp(1.3, 1.4, seg(sec, 6.2, 9)) };                     // two-shot
-  else if (sec < 12.3) cam = { x: lerp(230, 225, seg(sec, 9, 12.3)), y: lerp(-600, -620, seg(sec, 9, 12.3)), z: lerp(1.7, 2.3, seg(sec, 9, 12.3)) };  // slow dolly into her tears
-  else if (sec < 15.6) cam = { x: lerp(-60, 10, seg(sec, 12.3, 15.6)), y: -590, z: lerp(1.6, 1.48, seg(sec, 12.3, 15.6)), r: -.02 };                // over his shoulder feel
-  else cam = { x: lerp(0, 0, 1), y: lerp(-580, -720, seg(sec, 16.5, 20)), z: lerp(1.5, .95, seg(sec, 16.3, 20)) };                                   // pull-back reveal
+  if (sec < 3.1) { const k = eOut((sec - 1.2) / .3); cam = { x: lerp(-420, -150, seg(sec, 0, 1.2)), y: lerp(-560, -600, k), z: lerp(lerp(.72, .86, seg(sec, 0, 1.2)), 1.0, k), r: .015 * k };
+    if (sec > 1.2) { const sh = Math.max(0, 1 - (sec - 1.2) * 1.6) * 5; cam.x += Math.sin(sec * 31) * sh; cam.y += Math.sin(sec * 27) * sh; } }   // small bump on "Pumasa ako!"
+  else if (sec < 6.2) cam = { x: lerp(60, 110, seg(sec, 3.1, 6.2)), y: -600, z: lerp(1.0, 1.08, seg(sec, 3.1, 6.2)) };          // leans to Mama
+  else if (sec < 9.0) cam = { x: lerp(0, -30, seg(sec, 6.2, 9)), y: -570, z: lerp(.92, .96, seg(sec, 6.2, 9)) };               // wide two-shot
+  else if (sec < 12.3) cam = { x: lerp(130, 160, seg(sec, 9, 12.3)), y: lerp(-660, -680, seg(sec, 9, 12.3)), z: lerp(.98, 1.08, seg(sec, 9, 12.3)) }; // gentle dolly toward her
+  else if (sec < 15.6) cam = { x: lerp(-40, 0, seg(sec, 12.3, 15.6)), y: -670, z: lerp(1.04, .98, seg(sec, 12.3, 15.6)) };
+  else cam = { x: 0, y: lerp(-590, -680, seg(sec, 16.3, 20)), z: lerp(1.0, .74, seg(sec, 16.3, 20)) };                         // pull back to the whole room
   const warm = sec < 9 ? .75 : sec < 12.3 ? .3 : seg(sec, 12.3, 15.5) * .75 + .25;
   return { set: 'kusinaJ', cam, chars: [paolo, mama], extra: (g) => { tears(g, mama, 3.6, 6.0, sec); tears(g, mama, 9.0, 12.3, sec); tears(g, paolo, 16.0, 18.5, sec); tears(g, paolo, 13.4, 15.4, sec); }, _warm: warm, vignette: .5 };
 }
