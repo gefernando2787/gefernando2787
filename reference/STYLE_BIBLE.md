@@ -255,3 +255,9 @@ Reference: `storyboards/anim_sample/camera_showcase.mp4` (`storyboards/anim_samp
 - Low-angle hero with crane up and sun rays: hope.
 - Pull-back reveal: endings.
 Keep calm push-ins between them, and put whoosh/boom SFX on the fast moves.
+
+## 15. Sets, props and lighting polish (required in every video)
+Reference: `storyboards/anim_sample/scenery_showcase.mp4` (`storyboards/anim_sample/2d/scenery.js`).
+- Every scene gets its own light layer: practical glows, rays, window shafts, flicker, dust, and a colour grade by mood and time of day.
+- Every frame gets the polish pass: bloom, floor contact shading and vignette.
+- No plain walls or empty floors. Reframe, and dress the set with plants, string lights, wires and poles, clouds, leaf shadows, parols, lamps and foreground props.

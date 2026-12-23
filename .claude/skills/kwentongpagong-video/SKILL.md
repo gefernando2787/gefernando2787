@@ -36,6 +36,39 @@ Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/a
 - Each video's hook uses at least one of: drone in, crash zoom, dolly zoom. Use a whip pan for each time jump. Use rack focus whenever an important object appears. End with a pull-back reveal.
 - Do not overuse: change trick per beat, keep calm push-ins between them so the big moves land. Add whoosh/boom SFX in `mix.py` on fast moves.
 
+## 1c. Sets, props and lighting (every scene must look polished)
+Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/anim_sample/2d/scenery.js` (copy the helpers).
+- **Light layer per scene**, drawn after the set. Positions are measured on a still at a reference cam, then turned into world coordinates with `toWorld`/`toScreen`/`at()`, so the lights follow the camera. Helpers:
+  - `glow`: practical lights (lamps, candles, bulbs, sun, moon)
+  - `rays`: sun, moon and doorway rays
+  - `shaft`: window or lamp light beams
+  - `motes`: dust and embers
+  - `grade`: multiply or soft-light colour grade
+  - `flick`: candle and lamp flicker
+- **Polish pass on every frame:** `polish(g, floorY)` adds bloom, floor contact shading and a soft vignette. Never leave a scene flat.
+- **Set dressing to fill empty areas:**
+  - `plant`: potted plants
+  - `pole` + `wires`: power lines outside
+  - `bulbs`: string lights
+  - `cloud`
+  - `dapple`: leaf shadows
+  - `parol`: Christmas
+  - `lamp`: bedside lamp on a nightstand
+  - plus railings and foreground props
+- **Framing:** No big blank walls or empty floors. Reframe (z/y) to show the detailed parts of the set, and dress whatever is still empty.
+- **Choose the light by mood and time:**
+  - morning window shaft + dust (hope, new day)
+  - noon sun + clouds + leaf shadows
+  - golden hour sun + rays + water sparkles (love, endings)
+  - blue hour + city lights (longing)
+  - warm pendant cones (cosy talks)
+  - midnight blue + fairy lights + moon shaft + bedside lamp (alone at night)
+  - rain + neon + puddle ripples (heartbreak)
+  - moonlight + candle flicker (wake, grief)
+  - church rays + candles (prayer)
+  - doorway glow + parols (Pasko)
+- **Check:** after rendering, look at a still of every set. If any scene looks plain or flat, add dressing and light before sending.
+
 ## 2. Storyboard
 - **Length:** 3–5 min as asked. One shot per narration line, each ~4 s.
 - **Hook:** an intense, curiosity-driving opening. Sensitive topics are handled gently, with no graphic content.
