@@ -77,4 +77,9 @@ export const STORIES = {
   'ang-huling-bus-pauwi': { layout: 'scene', grade: 'xmas', bg: { set: 'terminal', cy: 1000, blur: 2 },
     chars: [{ who: 'benC', ex: 'soft', x: .36, vx: .3, s: 1.05, look: 1 }, { who: 'lolaP', ex: 'laughcry', x: .64, vx: .7, s: .95, dy: 40, look: -1 }],
     card: [.83, .3, .07], cardV: [.78, .2], glows: [[.5, .25, .45, .55]] },
+  'ang-huling-bus-pauwi-b': { layout: 'split',
+    a: { label: '11:00 PM · CDO', grade: 'cold', bg: { set: 'terminal', cam: { y: -900, z: .7 }, cy: 1000, blur: 3 },
+      chars: [{ who: 'benC', ex: 'cry', x: .5, s: .9, look: 0, fx: ['tear1'] }] },
+    b: { label: '2:00 AM · BUKIDNON', grade: 'xmas', bg: { set: 'bakuran', cy: 1000, blur: 3 },
+      chars: [{ who: 'benCHome', ex: 'laughcry', x: .4, s: .9, look: 1, vy: .8 }, { who: 'mikaHome', ex: 'laughcry', x: .72, s: .62, look: -1, vy: .86 }] } },
 };
