@@ -90,7 +90,13 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
 5. **Music:** `mix.py` uses my own original score (`compose.py`), sad → hopeful, ducked under the voices ("balance lang", voices clearly louder). No music under shouts.
    - If the owner gives a track: use it unaltered, keep it out of git, and warn about copyright. Never alter copyrighted music to dodge detection.
 6. **Sound effects:** small SFX that match the actions.
-7. **Captions:** `captions.py` → KWENTONGPAGONG logo + word captions (`_kp.mp4`). Keep a plain version too.
+7. **Captions:** KWENTONGPAGONG logo + word captions (`_kp.mp4`). Keep a plain version too.
+   - **Always use `storyboards/captions_lib.py`** (`HDR`, `logo`, `cap`, `chunk_line`, `cta`). Its font, size, colours and motion are the same as every earlier video:
+     - 9:16: Bungee 215 at (540,1500)
+     - 16:9: Bungee 300 at (960,950)
+     - Logo: Bebas Neue 112 (9:16) or 84 (16:9), with the yellow bar sliding in
+   - Uppercase, 2 words per chunk (1 when the word ends a phrase), fade and blur in. Burn with ffmpeg `ass=…:fontsdir=storyboards/video_lola/fonts`.
+   - Never draw captions or the logo in the canvas, and never change the size. This also applies to teasers and tests.
 8. **Encode:** `encode.sh`, two-pass, under 100 MB.
    - **Every video is delivered in BOTH 16:9 (1920×1080) and 9:16 (1080×1920)**, each with a `_kp` (logo + captions) version and a plain version.
    - Re-render the shots for each frame size. Never just crop one into the other.

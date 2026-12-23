@@ -125,6 +125,6 @@ function subtitle(g, sec) { const L = LINES.find(([a, b]) => sec > a - .05 && se
   g.font = '900 64px Inter'; g.lineJoin = 'round'; lines.forEach((l, i) => { const y = y0 + 50 + i * 78; g.lineWidth = 14; g.strokeStyle = 'rgba(10,10,20,.9)'; g.strokeText(l, W / 2, y); g.fillStyle = '#fff'; g.fillText(l, W / 2, y); }); g.restore(); }
 function logo(g) { g.save(); g.fillStyle = '#ffd54a'; g.fillRect(30, 73, 20, 174 * .5); g.font = '400 84px Bebas, Inter'; g.fillStyle = '#fff'; g.textAlign = 'left'; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 10; g.font = '900 54px Inter'; g.fillText('KWENTONGPAGONG', 70, 136); g.restore(); }
 window.frame = async (sec) => { const g = document.getElementById('c').getContext('2d'); const sh = frameSh(sec); await renderShot(g, sh); lightLayer(g, sh.cam, sec, sh._warm); polish(g, .74);
-  subtitle(g, sec); logo(g); if (sec < .35) { g.fillStyle = `rgba(0,0,0,${1 - sec / .35})`; g.fillRect(0, 0, W, H); } if (sec > 19.3) { g.fillStyle = `rgba(0,0,0,${(sec - 19.3) / .7})`; g.fillRect(0, 0, W, H); }
+  if (sec < .35) { g.fillStyle = `rgba(0,0,0,${1 - sec / .35})`; g.fillRect(0, 0, W, H); } if (sec > 19.3) { g.fillStyle = `rgba(0,0,0,${(sec - 19.3) / .7})`; g.fillRect(0, 0, W, H); }
   return g.canvas.toDataURL('image/jpeg', .9); };
 (async () => { await document.fonts.load('900 40px Inter'); window.DONE = true; })();
