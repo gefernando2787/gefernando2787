@@ -79,4 +79,7 @@ export const POSTERS = {
   'ang-huling-bus-pauwi-b': { d: 'bus', L: { who: 'benC', ex: 'cry' }, R: { who: 'mikaHome', ex: 'laughcry' },
     card: { type: 'paper', lines: ['BUKIDNON EXPRESS', 'SEAT 44 · 11:00 PM', '🚌 HULING BIYAHE'], sign: '' },
     kicker: 'Ibinigay ko ang huling upuan…', text: ['PERO BINALIKAN', 'AKO NG PASKO.'] },
+  'ang-huling-bus-pauwi-c': { d: 'bus', L: { who: 'benC', ex: 'laughcry' }, R: { who: 'lolaP', ex: 'laughcry' },
+    card: { type: 'paper', lines: ['BUKIDNON EXPRESS', 'SEAT 44 · 11:00 PM', '🚌 HULING BIYAHE'], sign: '' },
+    kicker: 'Isang upuan na lang… dalawa kaming gustong umuwi.', text: ['ANG HULING', 'BUS PAUWI'] },
 };

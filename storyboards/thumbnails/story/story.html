@@ -93,7 +93,7 @@ const BOT = () => V ? titleBlock(W / 2, 1640, 1810, 150, 175, 1000, 1500) : titl
 // ---------------- layouts
 const L = S.layout;
 if (L === 'scene') {   // the story's real location, characters standing in it, title at the bottom
-  backdrop(S.bg, 0, 0, W, H, GK);
+  backdrop(V && S.bgV ? S.bgV : S.bg, 0, 0, W, H, GK);
   for (const [x, y, r, a] of (S.glows || [[.5, .35, .5, .45]])) glow(g, x * W, y * H, r * Math.max(W, H), G[2], a);
   if (S.ghost) hero({ ...S.ghost, x: (V ? .5 : S.ghost.x) * W, y: V ? 1130 : 1010, s: V ? 1150 : 1100, alpha: .5 }, RIM[GK]);
   const sc = V ? 1 : .7, base = V ? 1500 : 930;
