@@ -7,18 +7,38 @@ const BLINKABLE = new Set(['neutral', 'smile', 'soft', 'sad', 'worried', 'firm',
 // cam: start camera (partial; missing keys = end value). mv: { charIndex: [dx, dy] } start offset, character travels to its storyboard spot.
 // o: option tweens { key: [from, to] }. fn(sh, t, sec): custom changes.
 export const ANIM = {
-  '1a': { cam: { z: 1.0, r: 0 }, crash: [0, .2], camShake: 10, shake: [0, 8] },
-  '1b': { cam: { z: 1.6 }, crash: [0, .2], camShake: 8 },
-  '1c': { cam: { z: .8 } },
-  '2d': { mv: { 0: [-300, 0], 1: [-300, 0] } },
-  '4b': { cam: { x: -400, z: .5 } },
-  '5a': { mv: { 0: [0, 160], 1: [0, 160], 2: [0, 200] } },
-  '5d': { cam: { z: 1.6, r: 0 }, crash: [0, .2], camShake: 10, shake: [0, 8] },
-  '5e': { cam: { z: 1.6, r: 0 }, crash: [0, .2], camShake: 10, shake: [0, 8] },
-  '7b': { mv: { 0: [-260, 0] } },
-  '8a': { cam: { y: -900, z: .7 } },
-  '8e': { cam: { z: .9 } },
+  '1a': { cam: { y: -1900, z: .36 }, mv: { 0: [-520, 0], 1: [360, 0] } },                         // drone down into the terminal
+  '1b': { cam: { z: .75, r: 0 }, crash: [0, .16], camShake: 8 },                                  // crash zoom on the konduktor
+  '1d': { cam: { z: .8 }, mv: { 0: [-260, 0], 1: [240, 0] } },
+  '1e': { cam: { z: 1.35 } },                                                                       // slow dolly to Ben's eyes
+  '2a': { cam: { x: -300 }, mv: { 0: [-520, 0] }, walk: [0] },
+  '2f': { mv: { 0: [-260, 0] }, walk: [0] },
+  '2g': { o: {}, cam: { z: .82 } },
+  '2h': { cam: { x: -700 }, mv: { 0: [-700, 0] } },
+  '3a': { cam: { x: -900, z: .6 }, mv: { 0: [-800, 0] } },
+  '3b': { cam: { z: .8 }, crash: [0, .25], camShake: 5 },
+  '4a': { cam: { z: .9 }, mv: { 0: [-120, 0] } },
+  '4e': { o: { busX: [-300, 1900] }, cam: { x: -300 } },                                            // the bus pulls away
+  '4f': { cam: { y: -1300, z: .42 }, end: true },                                                   // pull-back: Ben alone
+  '4j': { cam: { z: 1.4 } },
+  '5a': { cam: { y: -1400, z: .4 } },
+  '6a': { cam: { z: .62 }, o: {} },
+  '6b': { o: { busX: [-2400, -200] }, cam: { x: -900 } },                                           // the bus comes back
+  '6c': { cam: { z: .7, r: 0 }, crash: [0, .16], camShake: 9 },
+  '6d': { cam: { z: 1.15 } },
+  '6e': { mv: { 1: [260, 0] } },
+  '7a': { o: { busX: [-1500, 300] }, cam: { x: -2200 }, crash: [0, .2] },                             // whip pan into Bukidnon
+  '7b': { mv: { 0: [-300, 0] }, walk: [0] },
+  '7e': { o: {}, mv: { 0: [-400, 0] }, walk: [0] },
+  '7f': { cam: { z: .85 } },
+  '7g': { cam: { z: .8 }, mv: { 0: [420, 0] } },
+  '7h': { cam: { z: 1.15 } },
+  '8a': { o: { busX: [-900, 400] }, cam: { x: -700 } },
+  '8b': { cam: { z: .75 } },
+  '8d': { mv: { 1: [300, 0] }, walk: [1] },
+  '8e': { o: { busX: [-700, 300] }, cam: { y: -650, z: .7 }, end: true },                          // final pull-back
 };
+const WET = new Set(['cry', 'sob', 'laughcry', 'closedSad']), JOY = new Set(['happy', 'laughcry', 'laugh', 'wacky']);
 // default motion: alternate push-in / drift, a bit faster than before so the cut feels alive
 const hid = id => [...id].reduce((a, c) => a + c.charCodeAt(0), 0);
 const defAnim = (sh, id) => { const i = hid(id); const z = sh.cam?.z ?? 1;
@@ -42,6 +62,7 @@ export function animShot(sh, id, t, sec) {
     const m = a.mv && a.mv[i];
     const moving = m && t < .999;
     if (m) { const k = 1 - ease(t); c.x += m[0] * k; c.y += m[1] * k; }
+    if (a.walk && a.walk.includes(i)) c.legs = moving ? 'walk' : (c0.legs === 'walk' ? 'stand' : c0.legs);
     const gait = c.legs === 'walk' || c.legs === 'run';
     if (gait && moving) { const step = Math.floor(sec * 7.5 + i) % 2; c.legs = step ? c.legs : 'stand'; c.y -= step ? 0 : c.s * .012; }
     else if (gait && !m) { c.legs = Math.floor(sec * 7.5 + i) % 2 ? c.legs : 'stand'; }
@@ -49,6 +70,13 @@ export function animShot(sh, id, t, sec) {
     const bt = (sec + ph) % 3.2;
     if (bt < .1 && BLINKABLE.has(c.ex || 'neutral') && !c.ghost) c.ex = 'closed';
     c._breath = Math.sin((sec + ph) * 2.2) * .012;
+    // acting: idle head sway, sobs, joyful bounce, waving arms, swaying hugs
+    c.headRot = (c.headRot || 0) + Math.sin((sec + ph) * 1.3) * .035;
+    if (c0.ex === 'sob' || c0.ex === 'cry') { c.headDy = (c.headDy || 0) + Math.abs(Math.sin(sec * 7)) * 5; c.headRot += Math.sin(sec * 7) * .03; }
+    if (JOY.has(c0.ex) && !c.legs?.startsWith?.('sit')) c.y -= c.s * .012 * Math.abs(Math.sin((sec + ph) * 5));
+    if (c0.pose === 'waveBoth' || c0.pose === 'wave') { const w = Math.sin((sec + ph) * 11) * 28; c.pose = c0.pose === 'wave' ? { l: [[-20, 70], [-30, 135]], r: [[55, -20], [70 + w, -110]] } : { l: [[-55, -20], [-70 - w, -110]], r: [[55, -20], [70 + w, -110]] }; }
+    if (c0.pose === 'hug') c.x += Math.sin(sec * 1.8) * c.s * .012;
+    if (c0.pose === 'give') { const k = Math.min(1, t * 2.5); c.pose = { l: [[-20, 70], [-30, 135]], r: [[30 + 40 * k, 70 - 10 * k], [60 + 90 * k, 70 - 10 * k]] }; }
     if (a.nod && a.nod[0] === i && t > a.nod[1] && t < a.nod[2]) { c.y += c.s * .03 * Math.sin(Math.PI * (t - a.nod[1]) / (a.nod[2] - a.nod[1])); if (c.ex === 'closed') c.ex = c0.ex; }
     if (a.shake && a.shake[0] === i) c.x += Math.sin(sec * 38) * a.shake[1] + Math.sin(sec * 23) * a.shake[1] * .5;
     return c;
@@ -59,6 +87,6 @@ export function animShot(sh, id, t, sec) {
   if (sh.uiBlink && Math.floor(sec / sh.uiBlink.every) % 2) ui = sh.uiBlink.ui;
   if (ui && sh.set === 'bokeh') ui = ui.map(u => ({ ...u, w: u.w * (.94 + .06 * e) }));
   let overlay = sh.overlayAt != null && t < sh.overlayAt ? null : sh.overlay;
-  if (overlay && sh.set === 'bokeh') { const ov = overlay, k = 1 + .07 * e; overlay = (g) => { g.save(); g.translate(540, 960); g.scale(k, k); g.translate(-540, -960); ov(g); g.restore(); }; }
+  if (overlay) { const ov = overlay, k = 1 + .08 * e; overlay = (g) => { g.save(); g.translate(540, 960); g.scale(k, k); g.translate(-540, -960); ov(g); g.restore(); }; }
   return { ...sh, cam, o, chars, ui, overlay, _cx: end.x, rainSeed: 9 + Math.floor(sec * 15) };
 }

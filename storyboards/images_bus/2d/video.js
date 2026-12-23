@@ -2,7 +2,7 @@
 // Each shot gets round(dur*30) frames, piped straight into ffmpeg (H.264, 1080x1920, 30 fps).
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
-const ROOT = __dirname, PORT = 8812, FPS = 30, WORKERS = +(process.env.WORKERS || 4);
+const ROOT = __dirname, PORT = 8864, FPS = 30, WORKERS = +(process.env.WORKERS || 4);
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png' };
 const server = http.createServer((req, res) => {
   const f = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]));

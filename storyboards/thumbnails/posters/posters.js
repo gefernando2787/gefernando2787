@@ -73,4 +73,7 @@ export const POSTERS = {
   'ang-recitation-c': { d: 'recitation', L: { who: 'benKidR', ex: 'cry' }, R: { who: 'maamL', ex: 'soft' },
     card: { type: 'paper', lines: ['TAK!  TAK!  TAK!', '✏️'], sign: '' },
     kicker: 'Nauutal ako. Tumawa silang lahat…', text: ['HUMINGA KA.', 'HIHINTAYIN KITA.'] },
+  'ang-huling-bus-pauwi': { d: 'bus', L: { who: 'benC', ex: 'soft' }, R: { who: 'lolaP', ex: 'laughcry' },
+    card: { type: 'paper', lines: ['BUKIDNON EXPRESS', 'SEAT 44 · 11:00 PM', '🚌 HULING BIYAHE'], sign: '' },
+    kicker: 'Isang upuan na lang… dalawa kaming gustong umuwi.', text: ['ISANG UPUAN', 'NA LANG.'] },
 };

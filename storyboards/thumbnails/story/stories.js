@@ -74,4 +74,7 @@ export const STORIES = {
     chars: [{ who: 'junKid', ex: 'happy', x: .14, vx: .14, s: .7, dy: 60, look: 1 }, { who: 'uniG2', ex: 'happy', x: .86, vx: .86, s: .7, dy: 60, look: -1 },
       { who: 'maamL', ex: 'soft', x: .66, vx: .7, s: 1.05, look: -1 }, { who: 'benKidR', ex: 'cry', x: .4, vx: .32, s: .85, dy: 60, look: 1, fx: ['tear1', 'sweat'] }],
     tags: [['HAHAHA', .1, .2, .16, .3], ['B-B-BEN!', .62, .18, .84, .33]], card: [.87, .24, .08], cardV: [.5, .12], glows: [[.55, .3, .45, .5]] },
+  'ang-huling-bus-pauwi': { layout: 'scene', grade: 'xmas', bg: { set: 'terminal', cy: 1000, blur: 2 },
+    chars: [{ who: 'benC', ex: 'soft', x: .36, vx: .3, s: 1.05, look: 1 }, { who: 'lolaP', ex: 'laughcry', x: .64, vx: .7, s: .95, dy: 40, look: -1 }],
+    card: [.83, .3, .07], cardV: [.78, .2], glows: [[.5, .25, .45, .55]] },
 };
