@@ -67,4 +67,10 @@ export const POSTERS = {
     L: { who: 'benKidR', ex: 'shock' }, R: { who: 'maamLOld', ex: 'soft' },
     card: { type: 'paper', lines: ['Huminga ka.', 'Hihintayin kita.', '✏️'], sign: "— Ma'am Lorna" },
     kicker: 'Pinagtawanan ako ng buong klase…', text: ['ANG', 'RECITATION'] },
+  'ang-recitation-b': { d: 'recitation', L: { who: 'benR', ex: 'laughcry' }, R: { who: 'maamLOld', ex: 'soft' },
+    card: { type: 'paper', lines: ['VIP · ROW A · SEAT 1', "Para kay Ma'am Lorna", '🎟️'], sign: '— Ben' },
+    kicker: '20 taon ang lumipas…', text: ["SI MA'AM LANG", 'ANG HINDI TUMAWA.'] },
+  'ang-recitation-c': { d: 'recitation', L: { who: 'benKidR', ex: 'cry' }, R: { who: 'maamL', ex: 'soft' },
+    card: { type: 'paper', lines: ['TAK!  TAK!  TAK!', '✏️'], sign: '' },
+    kicker: 'Nauutal ako. Tumawa silang lahat…', text: ['HUMINGA KA.', 'HIHINTAYIN KITA.'] },
 };

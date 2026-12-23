@@ -66,4 +66,12 @@ export const STORIES = {
       chars: [{ who: 'junKid', ex: 'happy', x: .2, s: .55, look: 1, vy: 1.05 }, { who: 'benKidR', ex: 'shock', x: .56, s: .72, fx: ['sweat'], look: -1 }, { who: 'uniG1', ex: 'happy', x: .9, s: .55, look: -1, vy: 1.05 }] },
     b: { label: 'NGAYON', grade: 'gold', bg: { set: 'auditorium', o: { podium: 900, screen: 'SALAMAT PO', sub: "MA'AM LORNA" }, cam: { x: 0, y: -1050, z: .75 }, cy: 820, blur: 3 },
       chars: [{ who: 'maamLOld', ex: 'laughcry', x: .34, s: .72, look: 1, vy: .86, y: 1.08 }, { who: 'benR', ex: 'laughcry', x: .68, s: .85, look: -1, vy: .86, y: 1.12 }] } },
+  'ang-recitation-b': { layout: 'scene', grade: 'gold', bg: { set: 'auditorium', o: { podium: 900, screen: ' ', sub: ' ' }, cam: { x: 0, y: -1000, z: .7 }, cy: 900, blur: 3 },
+    ghost: { who: 'maamL', ex: 'soft', x: .5 },
+    chars: [{ who: 'benR', ex: 'laughcry', x: .64, vx: .64, s: 1.05, look: -1 }, { who: 'maamLOld', ex: 'laughcry', x: .38, vx: .32, s: .9, dy: 40, look: 1 }],
+    card: [.14, .32, -.08], cardV: [.8, .2], glows: [[.5, .3, .45, .55]] },
+  'ang-recitation-c': { layout: 'scene', grade: 'sepia', bg: { set: 'classroom', o: { board: 'ARALING PANLIPUNAN', board2: 'Mga Kabisera · Grade 5' }, cam: { y: -800, z: .8 }, cy: 950, blur: 4 },
+    chars: [{ who: 'junKid', ex: 'happy', x: .14, vx: .14, s: .7, dy: 60, look: 1 }, { who: 'uniG2', ex: 'happy', x: .86, vx: .86, s: .7, dy: 60, look: -1 },
+      { who: 'maamL', ex: 'soft', x: .66, vx: .7, s: 1.05, look: -1 }, { who: 'benKidR', ex: 'cry', x: .4, vx: .32, s: .85, dy: 60, look: 1, fx: ['tear1', 'sweat'] }],
+    tags: [['HAHAHA', .1, .2, .16, .3], ['B-B-BEN!', .62, .18, .84, .33]], card: [.87, .24, .08], cardV: [.5, .12], glows: [[.55, .3, .45, .5]] },
 };
