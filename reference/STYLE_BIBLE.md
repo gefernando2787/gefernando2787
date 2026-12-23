@@ -243,3 +243,15 @@ Start each new story's engine from `storyboards/anim_sample/2d/`, and act every 
 - Breathing always. Sobbing shakes the shoulders. A deep breath comes before a change of heart.
 - Tears fall as animated drops. Walk-ins bounce. Hugs lean in, sway and pat.
 - Expressions change on the beat. Light moves from cool blue (sad) to golden rays and warm dust (hope).
+
+## 14. Camera tricks (required in every video)
+Reference: `storyboards/anim_sample/camera_showcase.mp4` (`storyboards/anim_sample/2d/showcase.js`). Choose by beat:
+- Flying camera / drone in: openings.
+- Crash zoom + dutch angle: hooks and shocks.
+- Rack focus: important objects.
+- Parallax truck / orbit: reflection.
+- Dolly zoom: realization.
+- Whip pan: time jumps.
+- Low-angle hero with crane up and sun rays: hope.
+- Pull-back reveal: endings.
+Keep calm push-ins between them, and put whoosh/boom SFX on the fast moves.

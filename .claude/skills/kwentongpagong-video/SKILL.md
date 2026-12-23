@@ -21,6 +21,21 @@ Reply to the owner in Tagalog/Taglish.
   - Light tells the emotion: cool night-blue multiply for sadness, golden light rays and rising warm dust for hope.
 - Camera on every shot: push-in, pan, pull-back. Crash zoom, shake and dutch angle for shouting. Hooks zoom into the main character.
 
+## 1b. Camera tricks (use them in every video, matched to the beat)
+Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/anim_sample/2d/showcase.js` (copy the beat functions and the `post` effects).
+| Trick | How (showcase.js) | Use it for |
+|---|---|---|
+| Flying camera (drone) | cam from high/wide (y ≈ -1700, z ≈ .45) easing down to the face | opening shot, establishing a place |
+| Crash zoom + dutch angle | snap z ×2 in the first ~18% of the shot, r ≈ .07, decaying shake, boom SFX | hook, shock, sudden realization |
+| Rack focus | render the scene to an offscreen canvas; blur scene vs a sharp foreground object, then swap | a letter, photo or phone that matters |
+| Parallax truck / orbit | slide cam.x with slight r; blurred dark foreground posts move fast (`post: 'posts'`) | reflection, quiet crying, wiping tears |
+| Dolly zoom (vertigo) | raise cam.z while setting character s = const / z (cam.y follows the head) | the moment the truth sinks in |
+| Whip pan | big cam.x sweep out of scene A and into scene B with a 10-copy horizontal motion blur, whoosh SFX | time jump or change of place |
+| Low-angle hero + crane up | low camera, character bigger, cam rises; sun rays and lens flare (`post: 'rays'`) | hope, decision, inspiring turn |
+| Pull-back reveal | someone walks in, then cam pulls back and up to a wide, fade out | endings, reunions |
+- Each video's hook uses at least one of: drone in, crash zoom, dolly zoom. Use a whip pan for each time jump. Use rack focus whenever an important object appears. End with a pull-back reveal.
+- Do not overuse: change trick per beat, keep calm push-ins between them so the big moves land. Add whoosh/boom SFX in `mix.py` on fast moves.
+
 ## 2. Storyboard
 - **Length:** 3–5 min as asked. One shot per narration line, each ~4 s.
 - **Hook:** an intense, curiosity-driving opening. Sensitive topics are handled gently, with no graphic content.
