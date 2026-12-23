@@ -329,12 +329,10 @@ function face(g, sp, ex, R, o) {
   const frown = () => curve(g, [[mx - R * .16, my + R * .07], [mx, my - R * .08], [mx + R * .16, my + R * .07]], INK, lw);
   const smile = (w = .2) => curve(g, [[mx - R * w, my - R * .05], [mx, my + R * .13], [mx + R * w, my - R * .05]], INK, lw);
   const openMouth = (w = .26, h = .34) => { g.beginPath(); g.moveTo(mx - R * w, my - R * .06); g.quadraticCurveTo(mx, my + R * h, mx + R * w, my - R * .06); g.closePath(); fillStroke(g, '#c0302e', INK, lw); g.save(); g.clip(); ell(g, mx, my + R * h * .55, R * w * .6, R * .1, '#f07a7a'); g.restore(); };
-  // small tear: a thin wet streak from the lower lid plus a small drop on the cheek
-  const tear = (x, big = 1) => { const y0 = ey + R * .14, len = R * .5 * big;   // chunky outlined tear stream + drop
-    curve(g, [[x, y0], [x + R * .03, y0 + len * .5], [x + R * .01, y0 + len]], INK, R * .1 * big); curve(g, [[x, y0], [x + R * .03, y0 + len * .5], [x + R * .01, y0 + len]], '#a8dcf6', R * .07 * big);
-    curve(g, [[x - R * .012, y0 + R * .04], [x + R * .01, y0 + len * .45]], 'rgba(255,255,255,.85)', R * .02);
-    const tx = x + R * .01, dy = y0 + len; ell(g, tx, dy + R * .04 * big, R * .065 * big, R * .075 * big, '#a8dcf6', INK, lw * .45); circ(g, tx - R * .02, dy + R * .02 * big, R * .018, '#fff');
-    ell(g, x, y0, R * .1 * big, R * .04, '#a8dcf6', INK, lw * .4); };
+  // tear: no long stream any more, just a wet lower lid and a small drop under the eye (the falling drops are animated per shot)
+  const tear = (x, big = 1) => { const y0 = ey + R * .14, tx = x + R * .01, dy = y0 + R * .12 * big;
+    ell(g, x, y0, R * .1 * big, R * .04, '#a8dcf6', INK, lw * .4);
+    ell(g, tx, dy, R * .06 * big, R * .072 * big, '#a8dcf6', INK, lw * .45); circ(g, tx - R * .02, dy - R * .02 * big, R * .017, '#fff'); };
   const fx = new Set(o.fx || []);
   switch (ex) {
     case 'neutral': dots(); brow(0); mouthLine(); break;

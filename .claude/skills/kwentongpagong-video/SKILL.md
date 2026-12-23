@@ -21,6 +21,8 @@ Reply to the owner in Tagalog/Taglish.
   - Light tells the emotion: cool night-blue multiply for sadness, golden light rays and rising warm dust for hope.
 - Camera on every shot: push-in, pan, pull-back. Crash zoom, shake and dutch angle for shouting. Hooks zoom into the main character.
 
+- **Tears:** never draw long tear streams. Draw a wet lower lid, a small drop under the eye, and animated falling drops (`tears()` particles). The `anim_sample/2d/gfx.js` `tear()` already does this.
+
 ## 1b. Camera tricks (use them in every video, matched to the beat)
 Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/anim_sample/2d/showcase.js` (copy the beat functions and the `post` effects).
 | Trick | How (showcase.js) | Use it for |
