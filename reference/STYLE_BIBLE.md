@@ -275,3 +275,6 @@ Every finished video comes with:
 
 ## 18. Wide framing by default
 Characters are shown full-body, with the set visible, in most shots. Close-ups are reserved for the hook and the heaviest line of a scene.
+
+## 19. End screen (required)
+Every video ends with the 8-second KwentongPagong end screen (`storyboards/endscreen/`): "SALAMAT SA PANONOOD!", SUBSCRIBE and FOLLOW buttons clicked, the cast waving.

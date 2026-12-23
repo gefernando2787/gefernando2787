@@ -1,0 +1,104 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Titan;src:url(../thumbnails/fonts/titan-one-latin-400-normal.woff2)}
+@font-face{font-family:Bebas;src:url(../video_lola/fonts/BebasNeue-Regular.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script type="module">
+// KwentongPagong end screen (8 s), ?ar=916 (1080x1920) or ?ar=169 (1920x1080).
+// Warm thumbnail look; the cast pops up and waves; a cursor clicks SUBSCRIBE (turns SUBSCRIBED, bell rings) then FOLLOW.
+// 16:9 leaves two empty frames on the right for YouTube end-screen video elements.
+import { drawChar, POSES, rng } from '../anim_sample/2d/gfx.js';
+const AR = new URLSearchParams(location.search).get('ar') || '916', V = AR === '916';
+const W = V ? 1080 : 1920, H = V ? 1920 : 1080, cv = document.getElementById('c'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
+const layer = document.createElement('canvas'); layer.width = W; layer.height = H; const L = layer.getContext('2d');
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), lerp = (a, b, t) => a + (b - a) * t, ease = t => { t = cl(t); return t * t * (3 - 2 * t); };
+const back = t => { t = cl(t); const c = 1.9; return 1 + (c + 1) * (t - 1) ** 3 + c * (t - 1) ** 2; }, seg = (s, a, b) => cl((s - a) / (b - a));
+const R = rng(11), BOK = Array.from({ length: 46 }, () => [R() * W, R() * H, 20 + R() * 80, R(), R() * 6]);
+function bg(sec) {
+  let gr = g.createRadialGradient(W / 2, H * .45, 60, W / 2, H * .45, Math.max(W, H) * .8); gr.addColorStop(0, '#ffcf7a'); gr.addColorStop(.45, '#e08a2e'); gr.addColorStop(1, '#4a1e08');
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  g.save(); g.globalCompositeOperation = 'lighter'; g.translate(W / 2, H * .42); g.rotate(sec * .05);   // slow turning rays
+  for (let i = 0; i < 16; i++) { g.rotate(Math.PI / 8); g.fillStyle = 'rgba(255,230,170,.05)'; g.beginPath(); g.moveTo(0, 0); g.lineTo(-90, -Math.max(W, H)); g.lineTo(90, -Math.max(W, H)); g.fill(); }
+  g.restore();
+  g.save(); g.globalCompositeOperation = 'lighter';
+  for (const [x, y, r, a, ph] of BOK) { const yy = (y - sec * (14 + r * .3)) % (H + 200), Y = yy < -100 ? yy + H + 200 : yy, al = .1 + a * .18 + Math.sin(sec * 2 + ph) * .05;
+    const b = g.createRadialGradient(x, Y, 0, x, Y, r); b.addColorStop(0, `rgba(255,220,150,${al})`); b.addColorStop(.7, 'rgba(255,190,100,.05)'); b.addColorStop(1, 'rgba(255,190,100,0)'); g.fillStyle = b; g.beginPath(); g.arc(x, Y, r, 0, 7); g.fill(); }
+  g.restore();
+  const v = g.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .35, W / 2, H / 2, Math.max(W, H) * .75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(40,10,0,.6)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+}
+function title(t, x, y, size, k = 1) {   // house title: Titan One, cream→gold, brown extrude, dark outline, orange glow
+  if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k * .86, k); g.textAlign = 'center'; g.lineJoin = 'round'; g.font = `400 ${size}px Titan`;
+  g.shadowColor = 'rgba(255,140,30,.9)'; g.shadowBlur = size * .35; g.fillStyle = '#3a1604'; g.fillText(t, 0, 0); g.shadowBlur = 0;
+  const d = Math.round(size * .1); for (let i = d; i > 0; i--) { g.fillStyle = '#4a1a06'; g.fillText(t, 0, i); }
+  g.lineWidth = size * .1; g.strokeStyle = '#2a0e02'; g.strokeText(t, 0, 0);
+  const lg = g.createLinearGradient(0, -size * .85, 0, 0); lg.addColorStop(0, '#fff6c8'); lg.addColorStop(.55, '#ffe066'); lg.addColorStop(1, '#f0a000'); g.fillStyle = lg; g.fillText(t, 0, 0); g.restore();
+}
+function sub(t, x, y, size, a) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = `400 ${size}px Bebas`; g.lineJoin = 'round';
+  g.lineWidth = size * .14; g.strokeStyle = 'rgba(42,14,2,.9)'; g.strokeText(t, x, y); g.fillStyle = '#fff6e0'; g.fillText(t, x, y); g.restore(); }
+function button(x, y, w, h, k, on, kind, press) {   // pill button; kind 'sub' (red→grey) or 'fol' (blue→grey)
+  if (k <= 0) return; g.save(); g.translate(x, y); const sc = k * (1 - press * .08); g.scale(sc, sc);
+  const col = on ? '#5b5b5b' : kind === 'sub' ? '#e62117' : '#1877f2';
+  g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 24; g.shadowOffsetY = 10; g.fillStyle = col; g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, h / 2); g.fill(); g.shadowColor = 'transparent';
+  g.lineWidth = 6; g.strokeStyle = 'rgba(255,255,255,.9)'; g.stroke();
+  const ic = h * .32, ix = -w / 2 + h * .55; g.fillStyle = '#fff';
+  if (kind === 'sub' && !on) { g.beginPath(); g.roundRect(ix - ic, -ic * .75, ic * 2, ic * 1.5, ic * .4); g.fill(); g.fillStyle = col; g.beginPath(); g.moveTo(ix - ic * .3, -ic * .4); g.lineTo(ix + ic * .45, 0); g.lineTo(ix - ic * .3, ic * .4); g.fill(); }
+  else if (!on) { g.lineWidth = h * .09; g.strokeStyle = '#fff'; g.lineCap = 'round'; g.beginPath(); g.moveTo(ix - ic * .7, 0); g.lineTo(ix + ic * .7, 0); g.moveTo(ix, -ic * .7); g.lineTo(ix, ic * .7); g.stroke(); }
+  else { g.lineWidth = h * .09; g.strokeStyle = '#fff'; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(ix - ic * .6, 0); g.lineTo(ix - ic * .1, ic * .5); g.lineTo(ix + ic * .7, -ic * .5); g.stroke(); }
+  g.fillStyle = '#fff'; g.font = `400 ${h * .62}px Bebas`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.fillText(kind === 'sub' ? (on ? 'SUBSCRIBED' : 'SUBSCRIBE') : (on ? 'FOLLOWING' : 'FOLLOW'), h * .3, h * .04); g.restore();
+}
+function bell(x, y, s, k, ring) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k * s, k * s); g.rotate(Math.sin(ring * 30) * .35 * Math.max(0, 1 - ring * 1.4));
+  g.fillStyle = '#fff'; g.strokeStyle = '#2a0e02'; g.lineWidth = 7; g.beginPath(); g.moveTo(-34, 22); g.quadraticCurveTo(-30, -40, 0, -42); g.quadraticCurveTo(30, -40, 34, 22); g.lineTo(44, 34); g.lineTo(-44, 34); g.closePath(); g.fill(); g.stroke();
+  g.beginPath(); g.arc(0, 42, 11, 0, 7); g.fill(); g.stroke(); g.beginPath(); g.arc(0, -46, 7, 0, 7); g.fill(); g.stroke();
+  if (ring > 0 && ring < 1) { g.strokeStyle = `rgba(255,255,255,${1 - ring})`; g.lineWidth = 6; g.lineCap = 'round'; for (const sd of [-1, 1]) for (const r of [62, 84]) { g.beginPath(); g.arc(0, -6, r, sd > 0 ? -.6 : Math.PI - .4, sd > 0 ? .4 : Math.PI + .6); g.stroke(); } }
+  g.restore(); }
+function cursor(x, y, press) { g.save(); g.translate(x, y); g.scale(1.25 - press * .12, 1.25 - press * .12); g.fillStyle = '#fff'; g.strokeStyle = '#111'; g.lineWidth = 4; g.lineJoin = 'round';
+  g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 62); g.lineTo(15, 48); g.lineTo(26, 72); g.lineTo(37, 67); g.lineTo(26, 44); g.lineTo(46, 44); g.closePath(); g.fill(); g.stroke(); g.restore(); }
+function ripple(x, y, t) { if (t <= 0 || t >= 1) return; g.save(); g.strokeStyle = `rgba(255,255,255,${1 - t})`; g.lineWidth = 8 * (1 - t); g.beginPath(); g.arc(x, y, 30 + t * 110, 0, 7); g.stroke(); g.restore(); }
+function turtle(x, y, s, sec) { g.save(); g.translate(x, y); g.scale(s, s); g.lineWidth = 7; g.strokeStyle = '#2b4a1a'; const st = Math.sin(sec * 9) * 8;
+  g.fillStyle = '#9bd36a'; for (const [fx, fy, p] of [[-95, 40, 1], [95, 40, -1], [-55, 62, -1], [55, 62, 1]]) { g.beginPath(); g.ellipse(fx + st * p, fy, 30, 20, 0, 0, 7); g.fill(); g.stroke(); }
+  g.beginPath(); g.arc(150, -10 + Math.sin(sec * 9) * 3, 50, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#2b2b2b'; g.beginPath(); g.arc(162, -22, 7, 0, 7); g.fill(); g.beginPath(); g.arc(138, -22, 7, 0, 7); g.fill();
+  g.beginPath(); g.arc(150, -2, 16, .2, Math.PI - .2); g.stroke(); g.fillStyle = 'rgba(255,120,140,.5)'; g.beginPath(); g.arc(178, -2, 9, 0, 7); g.fill();
+  g.fillStyle = '#5aa13a'; g.beginPath(); g.ellipse(0, 0, 130, 95, 0, Math.PI, 0); g.lineTo(130, 20); g.lineTo(-130, 20); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#7cc24f'; for (const [hx, hy] of [[0, -50], [-62, -22], [62, -22]]) { g.beginPath(); for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; g.lineTo(hx + 30 * Math.cos(a), hy + 26 * Math.sin(a)); } g.closePath(); g.fill(); g.stroke(); }
+  g.restore(); }
+const P = POSES, wavePose = (t, both) => { const b = both ? P.waveBoth : P.wave, w = Math.sin(t * 9) * 16;
+  return { l: both ? b.l.map(([x, y], i) => i ? [x - w, y] : [x, y]) : b.l, r: b.r.map(([x, y], i) => i ? [x + w, y] : [x, y]) }; };
+const CAST = V
+  ? [['lolaP', 150, 1740, 470, 'smile', 0], ['paoHome', 365, 1790, 560, 'happy', 1], ['carlaHome', 715, 1790, 540, 'happy', 1], ['kidBoy', 930, 1760, 390, 'happy', 0]]
+  : [['lolaP', 260, 1050, 330, 'smile', 0], ['paoHome', 470, 1075, 390, 'happy', 1], ['carlaHome', 770, 1075, 375, 'happy', 1], ['kidBoy', 970, 1060, 280, 'happy', 0]];
+window.frame = async (sec) => {
+  bg(sec); L.clearRect(0, 0, W, H);
+  CAST.forEach(([who, x, y, s, ex, both], i) => { const t0 = .25 + i * .12, k = back(seg(sec, t0, t0 + .55)); if (k <= 0) return;
+    const hop = Math.abs(Math.sin((sec + i * .4) * 3.2)) * 10;
+    drawChar(L, { who, x, y: y + (1 - k) * (s * 1.1) - hop, s, ex: sec > 6.2 && i === 1 ? 'wacky' : ex, pose: wavePose(sec + i * .3, both), look: (x < W / 2 ? .25 : -.25) * (V ? 1 : 1), shadow: false }); });
+  g.save(); g.filter = 'blur(14px) brightness(2) sepia(1) saturate(4)'; g.globalAlpha = .7; g.globalCompositeOperation = 'lighter'; g.drawImage(layer, 0, 0); g.restore(); g.drawImage(layer, 0, 0);
+  // titles
+  const tk = back(seg(sec, .8, 1.4));
+  if (V) { title('SALAMAT SA', 540, 270, 140, tk); title('PANONOOD!', 540, 440, 168, back(seg(sec, 1.0, 1.6))); }
+  else { title('SALAMAT SA PANONOOD!', 620, 150, 92, tk); }
+  // buttons
+  const BX = V ? 540 : 620, SY = V ? 650 : 290, FY = V ? 810 : 415, BW = V ? 640 : 520, BH = V ? 130 : 100;
+  const subOn = sec > 3.45, folOn = sec > 4.95, pS = Math.max(0, 1 - Math.abs(sec - 3.4) / .12), pF = Math.max(0, 1 - Math.abs(sec - 4.9) / .12);
+  button(BX, SY, BW, BH, back(seg(sec, 1.7, 2.2)), subOn, 'sub', pS); button(BX, FY, BW, BH, back(seg(sec, 2.0, 2.5)), folOn, 'fol', pF);
+  bell(BX + BW / 2 + (V ? 80 : 75), SY, V ? 1 : .9, back(seg(sec, 2.2, 2.6)), sec > 3.7 ? (sec - 3.7) / 1.2 : 0);
+  ripple(BX - BW * .15, SY, (sec - 3.4) / .55); ripple(BX - BW * .15, FY, (sec - 4.9) / .55);
+  sub(V ? 'I-SUBSCRIBE AT I-FOLLOW' : 'I-SUBSCRIBE AT I-FOLLOW PARA SA SUSUNOD NA KUWENTO', BX, FY + BH * .5 + (V ? 95 : 65), V ? 64 : 44, ease(seg(sec, 2.6, 3.0)) * (1 - ease(seg(sec, 5.4, 5.7))));
+  // cursor path: in → subscribe → follow → out
+  if (sec > 2.6 && sec < 6.2) { const p0 = [W + 60, H * .7], p1 = [BX - BW * .15, SY], p2 = [BX - BW * .15, FY], p3 = [W + 80, H * .2];
+    const [x, y] = sec < 3.4 ? [0, 1].map(j => lerp(p0[j], p1[j], ease(seg(sec, 2.6, 3.3)))) : sec < 4.9 ? [0, 1].map(j => lerp(p1[j], p2[j], ease(seg(sec, 4.1, 4.8)))) : [0, 1].map(j => lerp(p2[j], p3[j], ease(seg(sec, 5.4, 6.2))));
+    cursor(x, y, Math.max(pS, pF)); }
+  // turtle strolls across + sign-off
+  const tx = lerp(-260, W + 260, seg(sec, 5.0, 8.4)); turtle(tx, V ? 1850 : 1035, V ? .5 : .34, sec);
+  sub(V ? 'KITA-KITS SA SUSUNOD NA KUWENTO!' : 'KITA-KITS SA SUSUNOD NA KUWENTO!', BX, FY + BH * .5 + (V ? 95 : 65), V ? 64 : 48, ease(seg(sec, 5.7, 6.1)));
+  if (!V) {   // empty frames for YouTube end-screen video elements
+    const a = ease(seg(sec, 1.4, 2.0)); g.save(); g.globalAlpha = a;
+    for (const [y, lab] of [[150, 'PANOORIN DIN'], [580, 'SUSUNOD NA KUWENTO']]) { g.fillStyle = 'rgba(30,8,0,.35)'; g.strokeStyle = 'rgba(255,240,200,.85)'; g.lineWidth = 5; g.setLineDash([22, 14]);
+      g.beginPath(); g.roundRect(1250, y, 600, 338, 24); g.fill(); g.stroke(); g.setLineDash([]); g.fillStyle = '#fff6e0'; g.font = '400 46px Bebas'; g.textAlign = 'center'; g.fillText(lab, 1550, y + 186); }
+    g.restore(); }
+  if (sec < .4) { g.fillStyle = `rgba(0,0,0,${1 - sec / .4})`; g.fillRect(0, 0, W, H); }
+  if (sec > 7.5) { g.fillStyle = `rgba(0,0,0,${(sec - 7.5) / .5})`; g.fillRect(0, 0, W, H); }
+  return cv.toDataURL('image/jpeg', .92);
+};
+(async () => { await document.fonts.load('400 100px Titan'); await document.fonts.load('400 40px Bebas'); window.DONE = true; })();
+</script></body></html>

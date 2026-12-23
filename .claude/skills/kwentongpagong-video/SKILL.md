@@ -116,6 +116,9 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
 
 ## 3b. Every video ships as a full package (always, without being asked)
 When a video is finished, also deliver, in the same turn:
+0. **End screen on every video:** append `storyboards/endscreen/endscreen_16x9.mp4` or `endscreen_9x16.mp4` (8 s: "SALAMAT SA PANONOOD!", SUBSCRIBE and FOLLOW click, cast waving).
+   - Add it to both the `_kp` and plain versions, after the story's fade.
+   - Tell the user to set the YouTube end-screen elements over the last 8 s. The 16:9 version has two empty frames on the right for video elements.
 1. **Thumbnails:** 16:9 (1920×1080) and 9:16 (1080×1920), in the house thumbnail style (section 4).
 2. **Teaser, up to 15 seconds:** 16:9 and 9:16, with logo and captions:
    - Intense hook clip, then the twist or curiosity line.
