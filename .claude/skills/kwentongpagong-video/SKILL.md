@@ -1,0 +1,56 @@
+---
+name: kwentongpagong-video
+description: House workflow for every KwentongPagong video (Filipino emotional / inspiring animated stories, flat 2D bean characters). Use for any new storyboard, narration, video, teaser or thumbnail in this repo, so the character acting, voices, music, captions and pacing stay the same across all videos.
+---
+
+# KwentongPagong video workflow
+
+Follow `reference/STYLE_BIBLE.md` for the look. This skill adds the rules the owner set while we made the videos.
+Reply to the owner in Tagalog/Taglish.
+
+## 1. Engine: always start from the acting engine
+- Copy `storyboards/anim_sample/2d/` (NOT an older `images_*/2d`) into `storyboards/images_<story>/2d/`. Then add the story's cast to `gfx.js`, its sets to `sets.js`, and its shots to `shots.js`.
+- That engine has the character-acting features. Use them on every emotional shot (reference: `storyboards/anim_sample/2d/sample.js` and `animation_sample.mp4`):
+  - `headRot`, `headDx`, `headDy`: head tilt, nod, sob bob, looking up. They move separately from the body.
+  - `armsFront: true` draws the arms and hands over the face. Use it for covering the mouth, wiping tears, or a hand on the cheek.
+  - `lerpPose(p, q, t)`: arms move smoothly between POSES. Never jump from one pose to the next. Rubbing or patting = oscillate between two poses with `sin`.
+  - `_breath`: idle breathing always. Sobbing = fast shoulder shake (`|sin(sec*7.5)|`). A deep breath = a slow rise and fall before a change of heart.
+  - `tears()`: animated drops from both eyes for every crying beat.
+  - Walking in = alternate `legs: 'walk'/'stand'` with a small vertical bounce. Hugs = both characters lean in (`rot`), sway, and pat.
+  - Expressions change on the beat, e.g. sob → closedSad (wiping) → hopeful (looking up) → laughcry (reunion).
+  - Light tells the emotion: cool night-blue multiply for sadness, golden light rays and rising warm dust for hope.
+- Camera on every shot: push-in, pan, pull-back. Crash zoom, shake and dutch angle for shouting. Hooks zoom into the main character.
+
+## 2. Storyboard
+- **Length:** 3–5 min as asked. One shot per narration line, each ~4 s.
+- **Hook:** an intense, curiosity-driving opening. Sensitive topics are handled gently, with no graphic content.
+- **Sets:** detailed sets, and props held in the hands.
+- **Deliverables:**
+  - `storyboards/<story>.md` and the storyboard pages from `build_docs.py`
+  - `<story>_narration.txt`: ElevenLabs v3 emotion tags only, no titles or speaker labels
+  - `<story>_dialogue.txt`: `NAME:` labels for Text to Dialogue
+
+## 3. Video (after the owner uploads the ElevenLabs mp3, voice "Pio – Friendly")
+1. **ASR:** Whisper word timings, then map each line to a shot.
+2. **Character voices:** build them from the owner's own take with pyworld (`voices.py`: pitch, formant, tremor). Never clone a voice.
+   - narrator = Pio as-is
+   - old woman / old man: lower or tremulous
+   - woman: higher pitch and formants
+   - child: highest
+3. **Timing:** `clean.py` → timeline. No dead air (pauses ≤ ~1 s).
+4. **Acting:** every shot's motion matches the narration line, using the acting features above.
+5. **Music:** `mix.py` uses my own original score (`compose.py`), sad → hopeful, ducked under the voices ("balance lang", voices clearly louder). No music under shouts.
+   - If the owner gives a track: use it unaltered, keep it out of git, and warn about copyright. Never alter copyrighted music to dodge detection.
+6. **Sound effects:** small SFX that match the actions.
+7. **Captions:** `captions.py` → KWENTONGPAGONG logo + word captions (`_kp.mp4`). Keep a plain version too.
+8. **Encode:** `encode.sh`, two-pass, under 100 MB. 9:16 by default; 16:9 when asked.
+9. **Check:** look at frames of every shot before sending. Say that the audio could not be listened to.
+
+## 4. Thumbnails, teasers, posts
+- **Thumbnails:** `storyboards/thumbnails/story/` (per-story layout and set). Title in Titan One (condensed .86), cream → gold, brown extrude, dark outline, orange glow. Warm golden light and bokeh. Keep earlier wording. Make both 16:9 and 9:16.
+- **Teasers:** `storyboards/teasers/*_teaser.py`: hook clip + twist clip + thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO". Logo and captions included. To keep memory low, feed one ffmpeg input per segment.
+- **Feed posts / polls:** same warm thumbnail theme unless asked otherwise.
+
+## 5. Always
+- Commit and push to the session branch with the trailer lines. No PRs unless asked.
+- Never put the owner's email or personal details in files or external requests.

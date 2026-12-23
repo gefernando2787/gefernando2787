@@ -235,3 +235,11 @@ the brightest value in the frame.
 - 🎙️ VO: "<line>"   · Captions: word-by-word
 - ➡️ Transition: <hard cut / 0.3 s dissolve / whip / white flash>
 ```
+
+## 13. Character acting (required in every video)
+Start each new story's engine from `storyboards/anim_sample/2d/`, and act every emotional beat (sample: `storyboards/anim_sample/animation_sample.mp4`):
+- Head moves on its own: tilt, nod, sob bob, looking up (`headRot`, `headDx`, `headDy`).
+- Arms ease between poses (`lerpPose`). Hands can come in front of the face (`armsFront`) to cover the mouth or wipe tears.
+- Breathing always. Sobbing shakes the shoulders. A deep breath comes before a change of heart.
+- Tears fall as animated drops. Walk-ins bounce. Hugs lean in, sway and pat.
+- Expressions change on the beat. Light moves from cool blue (sad) to golden rays and warm dust (hope).
