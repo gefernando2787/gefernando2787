@@ -1,0 +1,60 @@
+[tense, urgent] Alas-onse ng gabi. Disyembre beinte-kuwatro.
+[shouting] Huling biyahe na! Bukidnon! Isa na lang! Isa na lang!
+[breathless] Isang upuan na lang ang natitira.
+[tense, quiet] At dalawa kaming gustong umuwi.
+[softly, curious] Hindi ko alam… na ang upuang 'yon ang magtuturo sa akin kung ano talaga ang Pasko.
+[tired, warm] Ako si Ben. Construction worker sa Cagayan de Oro.
+[sad] Labing-isang buwan na akong hindi nakakauwi sa Bukidnon.
+[gentle] Bawat sweldo, may itinatabi ako sa sobre na may nakasulat na "PAUWI."
+[childlike, excited] Pa! Uuwi ka ba sa Pasko?
+[smiling, promising] Oo, anak. Bago mag-Noche Buena, nandiyan na si Papa. Promise.
+[happy] Bumili ako ng laruang trak para kay Jun-jun… at bestida para kay Mika.
+[frustrated] Pero noong bisperas, alas-nuwebe na ng gabi nang ibigay ang sweldo namin.
+[urgent, running] Tumakbo ako papuntang terminal, bitbit ang mga regalo.
+[breathless] Pagdating ko, isang bus na lang. Isang upuan na lang.
+[surprised] Sabay kaming dumating sa bintana ng tiket. Ako… at isang Lola.
+[softly] Nanginginig ang kamay niya habang binibilang ang barya.
+[elderly, pleading] Iha, kulang ba? May bente pa ako dito…
+[moved] May dala siyang maliit na kahon ng bibingka. May nakasulat: "Para kay Baby Ella."
+[elderly, teary] Unang Pasko ng apo ko. Hindi ko pa siya nakikita.
+[conflicted] Tumingin ako sa tiket. Tapos sa mga regalo ko. Tapos sa kanya.
+[quiet] Labing-isang buwan akong naghintay.
+[softly] Pero siya… baka hindi na marami ang Paskong natitira sa kanya.
+[gentle, smiling] Kayo na po, La. Sa inyo na po ang upuan.
+[elderly, worried] E ikaw, iho? Paano ka?
+[gently lying] May susunod pa po. Ayos lang po ako.
+[sad, honest] Wala nang susunod. Huling biyahe na 'yon.
+[sad] Kumaway ako habang umaalis ang bus. Kumaway rin siya, umiiyak.
+[sad, quiet] Tapos, tahimik na ang buong terminal.
+[voice breaking] Tinawagan ko si Mika.
+[holding back tears] Anak… pasensya na. Hindi makakauwi si Papa ngayong gabi.
+[crying, childlike] Pero Pa… nag-promise ka…
+[crying softly] 'Yon ang pinakamabigat na tawag sa buong buhay ko.
+[lonely] Hatinggabi. May nagpapaputok na sa malayo.
+[lonely, wry] Ang Noche Buena ko: isang pandesal at kape sa terminal.
+[warm] Tumabi sa akin si Mang Kanor, ang guwardiya.
+[kind, older man] Merry Christmas, iho. Hati tayo sa keso de bola ko.
+[softly] Nakatingin lang ako sa trak at bestida na hindi ko maibibigay ngayong gabi.
+[surprised] Tapos… may ilaw na papalapit.
+[shocked] Ang bus. Bumalik ang bus.
+[shouting, happy] Hoy, ikaw! Sakay na! Ayaw tumigil ni Lola sa kakaiyak!
+[stunned] Hindi ako makapaniwala.
+[moved] Pagpasok ko, tumayo ang konduktor. Ibinigay niya ang sarili niyang upuan.
+[cheerful] Sanay akong tumayo, pre. Ikaw, labing-isang buwan kang hindi nakauwi.
+[moved] At si Lola… nakangiti, hawak pa rin ang bibingka.
+[elderly, warm] Ikinuwento kita sa kanilang lahat. Hindi ako papayag na ako lang ang uuwi.
+[laughing, crying] Nagpalakpakan ang buong bus. "Merry Christmas!"
+[warm] Alas-dos na ng madaling-araw nang makarating kami sa Bukidnon.
+[warm] Sa terminal, sinalubong si Lola ng anak niya… at ng apo niyang si Baby Ella.
+[elderly, crying with joy] Apo ko… sa wakas.
+[emotional] Kumaway siya sa akin. "Salamat, iho."
+[excited] Sumakay ako ng habal-habal pauwi.
+[crying] Sa tapat ng bahay namin, may parol na nakasindi. At si Mika, gising pa.
+[shouting with joy] PAPA!
+[crying, happy] Niyakap ko sila nang mahigpit.
+[warm] Alas-tres ng umaga ang Noche Buena namin. Malamig na ang spaghetti… pero 'yon ang pinakamasarap.
+[reflective] Hanggang ngayon, naiisip ko pa rin ang gabing 'yon.
+[soft, wise] Ibinigay ko ang upuan. Akala ko, mawawalan ako ng Pasko.
+[warm] Pero binalikan ako ng Pasko… sakay ng isang bus na puno ng mabubuting tao.
+[inspiring] Kaya ngayong Pasko… kung may pagkakataon kang pauwiin ang iba, gawin mo.
+[warm, final] Dahil ang kabutihan… laging may biyaheng pabalik.
