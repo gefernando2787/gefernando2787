@@ -1,7 +1,7 @@
 # ≤15 s teaser of the "Barangay Pag-asa" trailer: the hook at Lira's door, then the poster. House captions (captions_lib).
 import json, re, subprocess, sys, numpy as np, scipy.io.wavfile as wf
 sys.path.insert(0, '..'); sys.path.insert(0, '../video_pagasa')
-from captions_lib import HDR, logo, cap, cta, chunk_line
+from captions_lib import HDR, film, logo, cap, cta, chunk_line
 D = '../video_pagasa/'; tl = json.load(open(D + 'timeline.json')); S = {s['id']: s for s in tl['shots']}
 st = lambda k: S[k]['start']; en = lambda k: S[k]['start'] + S[k]['dur']
 PARTS = [(st('a3'), en('a4')), (st('a6'), en('a6')), (st('a7'), st('a7') + 4.6)]   # hide → the door → the flashlight → the whole barangay
@@ -23,7 +23,7 @@ a_ = np.concatenate(aud + [tail]); a_ = a_ / np.abs(a_).max() * .9; wf.write('pa
 for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa_trailer_9x16.png', D + 'barangay-pag-asa-trailer_916.mp4'),
                             ('169', 1920, 1080, '../thumbnails/barangay-pag-asa_trailer_16x9.png', D + 'barangay-pag-asa-trailer_169.mp4')] if __import__('os').path.exists(v[4])]:
     ev = logo(T, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar).replace('KUWENTO', 'TRAILER')]
-    open(f'pagasa_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n')
+    open(f'pagasa_teaser_{ar}.ass', 'w').write((film(HDR[ar]) if ar == '169' else HDR[ar]) + '\n'.join(ev) + '\n')
     N = int(round(CARD * 30)); fc = ''
     for i, (a, b) in enumerate(PARTS): fc += f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H},setsar=1,fps=30[p{i}];"
     fc += (f"[1:v]scale={W*2}:{H*2},zoompan=z='1+0.06*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps=30,setsar=1,fade=in:st=0:d=0.15:color=white[c];"

@@ -39,6 +39,8 @@ Style: Cta,Bebas Neue,64,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """}
+# Film caption style, chosen by the owner for the 16:9 "Barangay Pag-asa" trailer: Bebas Neue, small (size "C"). The house default above is unchanged.
+def film(hdr): return hdr.replace('Style: Cap,Bungee,300,', 'Style: Cap,Bebas Neue,106,').replace('100,100,1,0,1,6,6,5,40', '100,100,2,0,1,5,4,5,40')
 CAP_POS = {'916': (540, 1500), '169': (960, 950)}
 def ts(x): x = max(0, x); return f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
 def logo(T, ar):
