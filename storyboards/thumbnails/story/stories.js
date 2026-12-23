@@ -61,4 +61,9 @@ export const STORIES = {
   'lihim-na-sulat-ni-lola': { layout: 'scene', grade: 'night', bg: { set: 'burol2', o: { name: 'PACITA "PACING" REYES', years: '1941 – 2026', photoWho: 'lolaP', flower: 'MAHAL KA NAMIN, LA' }, cy: 780, blur: 2 }, ghost: { who: 'lolaP', ex: 'soft', x: .5 },
     chars: [{ who: 'benT', ex: 'angry', x: .2, vx: .16, s: .9, dy: 120, look: 1 }, { who: 'gabBlack', ex: 'cry', x: .5, vx: .5, s: 1, dy: 220 }, { who: 'lornaT', ex: 'angry', x: .8, vx: .84, s: .9, dy: 120, look: -1 }],
     card: [.83, .3, .08], cardV: [.78, .17], glows: [[.5, .25, .45, .55]] },
+  'ang-recitation': { layout: 'split',
+    a: { label: 'GRADE 5', grade: 'sepia', bg: { set: 'classroom', o: { board: 'ARALING PANLIPUNAN', board2: 'Mga Kabisera' }, cam: { y: -800, z: .8 }, cy: 1000, blur: 3 },
+      chars: [{ who: 'junKid', ex: 'happy', x: .2, s: .55, look: 1, vy: 1.05 }, { who: 'benKidR', ex: 'shock', x: .56, s: .72, fx: ['sweat'], look: -1 }, { who: 'uniG1', ex: 'happy', x: .9, s: .55, look: -1, vy: 1.05 }] },
+    b: { label: 'NGAYON', grade: 'gold', bg: { set: 'auditorium', o: { podium: 900, screen: 'SALAMAT PO', sub: "MA'AM LORNA" }, cam: { x: 0, y: -1050, z: .75 }, cy: 820, blur: 3 },
+      chars: [{ who: 'maamLOld', ex: 'laughcry', x: .34, s: .72, look: 1, vy: .86, y: 1.08 }, { who: 'benR', ex: 'laughcry', x: .68, s: .85, look: -1, vy: .86, y: 1.12 }] } },
 };

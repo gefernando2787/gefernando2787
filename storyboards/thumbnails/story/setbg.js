@@ -1,6 +1,8 @@
 // Draws one engine set (no characters) into a 1080x1920 canvas: set background, its own props, foreground, tint and lights,
 // plus the engine's warm grade, so a thumbnail can use the story's real location as its backdrop.
-const E = await import('../../images_lola/2d/gfx.js'); const S = await import('../../images_lola/2d/sets.js');
+// most stories use the Lola engine's sets; a story with its own sets/cast (Ang Recitation) loads its engine instead
+const ENG = { 'ang-recitation': '../../images_recitation/2d_916' }[new URLSearchParams(location.search).get('s')] || '../../images_lola/2d';
+const E = await import(ENG + '/gfx.js'); const S = await import(ENG + '/sets.js'); if (ENG.includes('recitation')) await import(ENG + '/shots.js');   // shots.js adds the story's cast
 export const { drawChar, glow, CAST } = E; export const SETS = S.SETS;
 export function setBG(name, o = {}, cam = {}) {
   const c = document.createElement('canvas'); c.width = E.W; c.height = E.H; const g = c.getContext('2d');
