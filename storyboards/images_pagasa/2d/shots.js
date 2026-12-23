@@ -46,7 +46,7 @@ export const SHOTS = {
   a3: { d: 3.0, set: 'loob', look: 'cold', tint: '#6f7fb8', o: { night: true, shadow: true, candle: [-120, 120], trike: false }, bolt: [1.7], cam: { x: 60, y: -260, z: 1.05 }, a: { cam: { z: .86 } }, chars: [C('lira', -60, 380, 700, 'worried', 'hug', { look: 1 }), C('popoy', 90, 392, 440, 'worried', 'hug', { look: -1 })], sp: 'LIRA', ln: '[whispers, terrified] Huwag kang gagalaw, anak.' },
   a4: { d: 2.4, set: 'loob', look: 'cold', tint: '#7a86b4', o: { night: true, door: 16, shadow: true }, bolt: [.1], cam: { x: 420, y: -500, z: 1.35, r: .06 }, a: { cam: { z: .7, r: 0 }, crash: [0, .2], camShake: 16 }, sp: 'LALAKI', ln: '[shouting, angry, pounding] LIRA! BUKSAN MO \'TO!' },
   a5: { d: 2.2, set: 'loob', look: 'cold', tint: '#7a86b4', o: { night: true, candle: [-200, 0] }, cam: { x: 0, y: -60, z: 2.1 }, a: { cam: { z: 1.6 }, shake: [0, 2] }, chars: [C('popoy', 0, 400, 640, 'shock', 'hug', { noTicks: true })], extra: (g, c, o) => bagal(g, 10, 210, 1.05, 1, o.sec) },
-  a6: { d: 2.6, ...ST, o: storm({ trike: false }), cam: { x: -660, y: -240, z: 1.3 }, a: { cam: { z: 1.0 } }, bolt: [1.6], chars: [C('cora', -640, 340, 700, 'firm', 'point', { look: -1, flip: true, hold: 'flashlight' })], lights: torch(-800, -70, Math.PI - .04), sp: 'CORA', ln: '[cold, dangerous, low] Hoy. Subukan mo.' },
+  a6: { d: 2.6, ...ST, o: storm({ trike: false }), cam: { x: -660, y: -240, z: 1.3 }, a: { cam: { z: 1.0 } }, bolt: [1.6], chars: [C('cora', -640, 340, 700, 'firm', 'point', { look: -1, flip: true, noBlink: true })], extra: (g) => { g.save(); g.translate(-905, -126); g.rotate(-.04); rect(g, -104, -20, 110, 40, '#d8342a', INK, 6, 8); rect(g, -140, -32, 42, 64, '#c9ced6', INK, 6, 6); g.restore(); }, lights: torch(-1045, -121, Math.PI - .04), sp: 'CORA', ln: '[cold, dangerous, low] Hoy. Subukan mo.' },
   a7: { d: 5.0, ...ST, o: storm({ trike: false }), cam: { x: LX + 160, y: -330, z: .72 }, camW: { x: LX + 200, z: .8 }, a: { cam: { y: -180, z: 1.05 } }, bolt: [.25, 2.6], chars: [C('lira', LX + 10, 60, 560, 'cry', 'handsMouth'), C('dante', LX - 330, 320, 730, 'firm', 'fists', { look: 1 }), C('baby', LX - 120, 350, 670, 'angry', 'fists', { look: 1 }), C('cora', LX + 100, 380, 690, 'firm', 'point', { look: 1 }), C('tonyo', LX + 330, 350, 720, 'firm', 'fists', { look: 1 }), C('jepoy', LX + 560, 320, 720, 'angry', 'fists', { look: 1 }), C('bong', LX - 560, 340, 750, 'firm', 'fists', { look: 1 })], tint: '#b9c6d4', fore: (g) => { g.fillStyle = '#04050a'; g.beginPath(); g.ellipse(W * (WIDE ? .9 : .98), H * .52, WIDE ? 105 : 170, WIDE ? 120 : 190, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(W * (WIDE ? .92 : 1.0), H * .98, WIDE ? 250 : 380, H * .36, 0, 0, 7); g.fill(); }, foreBlur: 7, extra: (g, c, o) => { glow(g, LX + 100, -120, 900, '#ffe9b0', .38); torch(LX + 270, 95, -.06, 1500, 200)(g, c, o); }, ln: '[narrator, low, tense] Isang gabi… buong barangay ang humarang sa pinto niya.' },
   a8: { d: 2.6, set: 'none', overlay: card(['ISANG BUWAN', 'BAGO NITO…'], { cold: true }) },
   a9: { d: 4.0, set: 'brgy', o: DAY({ trike: false }), cam: { x: -1000, y: -300, z: .82 }, a: { cam: { x: -900, z: .98 } }, chars: [C('lira', -1080, 360, 690, 'sad', 'hold', { hold: 'bag' }), C('popoy', -900, 372, 440, 'worried', 'relaxed', { look: -1 }), C('baby', -560, 290, 640, 'gossip', 'handMouth', { look: -1 }), C('cora', -1420, 300, 660, 'gossip', 'fan', { look: 1, hold: 'fan' }), C('dante', -360, 320, 690, 'firm', 'relaxed', { look: -1 })], ln: '[narrator, bitter] …sila mismo ang gustong magpaalis sa kanya.' },
@@ -104,6 +104,61 @@ export const SHOTS = {
   h5: { d: 3.8, set: 'none', overlay: card(['SINO SA KANILA', 'ANG TATAY NIYA?'], {}) },
   h6: { d: 5.4, set: 'none', overlay: card(['ABANGAN'], { size: WIDE ? 210 : 190, small: 'EPISODE 1 · ANG BAGONG LIPAT' }) },
 };
+// ---------- 16:9 CINEMATOGRAPHY ----------
+// Scope framing (2.35:1): subjects on the thirds, look-room, shallow focus (dof), out-of-focus foregrounds (fore), motivated key light
+// (key = [x, y, radius, darkness]), negative space for loneliness, low angles for courage. fromW = where the move starts.
+const leafF = (x0, y0, k = 1, col = '#0d2a18', dx = -50, up = 1) => (g, sec, t) => { g.save(); g.translate(W * x0 + dx * t, H * y0); g.scale(k, k * up); for (let i = 0; i < 9; i++) { g.save(); g.rotate(-1.2 + i * .3 + Math.sin(sec * 1.3 + i) * .02); g.fillStyle = i % 2 ? col : '#17402a'; g.beginPath(); g.ellipse(0, -230, 52, 230, 0, 0, 7); g.fill(); g.restore(); } g.restore(); };
+const headF = (x, y, s, col = '#0b0a10', body = '#14121c', dx = -40) => (g, sec, t) => { const X = W * x + dx * t, Y = H * y; g.fillStyle = body; g.beginPath(); g.ellipse(X, Y + s * 2.35, s * 1.55, s * 1.6, 0, 0, 7); g.fill(); g.fillStyle = col; g.beginPath(); g.arc(X, Y, s, 0, 7); g.fill(); };
+const jarsF = (x0, n = 3, dx = -70) => (g, sec, t) => { for (let i = 0; i < n; i++) { const x = W * x0 + i * 250 + dx * t; rect(g, x, H * .6, 215, 520, 'rgba(120,140,150,.75)', null, 0, 40); rect(g, x - 8, H * .56, 231, 60, ['#8a1f16', '#1d4c96', '#b98a1a'][i % 3], null, 0, 10); for (let k = 0; k < 12; k++) circ(g, x + 40 + (k % 3) * 66, H * .72 + Math.floor(k / 3) * 58, 29, ['#c0392b', '#d9a92a', '#27834d', '#b86a88'][(k + i) % 4]); } };
+const grillF = (dx = -60) => (g, sec, t) => { for (let i = 0; i < 9; i++) rect(g, i * 260 - 60 + dx * t, 0, 24, H, '#0c0c10'); rect(g, 0, H * .24, W, 22, '#0c0c10'); };
+const doorF = (l = .16, r = .84) => (g, sec, t) => { rect(g, -50, 0, W * l + 50 + 26 * t, H, '#0a0709'); rect(g, W * r - 26 * t, 0, W, H, '#0a0709'); };
+const bokF = (cols, seed = 3, n = 16) => (g, sec) => { const r = rng(seed); g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < n; i++) { const x = r() * W + Math.sin(sec * .4 + i) * 20, y = r() * H, q = 22 + r() * 60; g.fillStyle = `rgba(${cols[i % cols.length]},${.06 + r() * .12})`; g.beginPath(); g.ellipse(x, y, q * .72, q, 0, 0, 7); g.fill(); } g.restore(); };   // oval anamorphic bokeh
+const F2 = (...f) => (g, s, t) => f.forEach(h => h(g, s, t)); const WARM = ['255,190,100', '255,150,80'], COOL = ['110,170,230', '255,200,120'];
+const WX = {
+  a2: { camW: { x: LX + 380, y: -190, z: 1.55 }, fromW: { x: LX + 520, y: -260, z: 1.1 }, dof: 4, key: [.32, .45, .62, .72], fore: F2(leafF(.96, 1.08, 1.5), bokF(COOL)) },
+  a3: { camW: { x: 330, y: -30, z: 1.75 }, fromW: { x: 420, y: -80, z: 1.4 }, dof: 4, key: [.28, .5, .5, .82], fore: (g, s, t) => { rect(g, W * .86 - 40 * t, H * .3, W * .3, H, '#07070c', null, 0, 20); } },
+  a5: { camW: { x: 210, y: 20, z: 2.35 }, dof: 9, key: [.36, .5, .46, .8] },
+  a6: { camW: { x: -930, y: -190, z: 2.0 }, fromW: { x: -870, y: -120, z: 1.6 }, dof: 7, key: [.6, .42, .6, .7], fore: bokF(COOL, 8) },
+  a7: { camW: { x: LX + 190, y: -90, z: .98 }, fromW: { x: LX + 250, y: -250, z: .74 }, key: [.42, .5, .66, .6] },
+  a9: { camW: { x: -930, y: -90, z: 1.5 }, fromW: { x: -860, y: -90, z: 1.3 }, dof: 5, charsW: [C('lira', -1010, 360, 690, 'sad', 'hold', { hold: 'bag', look: 1 }), C('popoy', -820, 372, 440, 'worried', 'relaxed', { look: 1 })], fore: F2(headF(.07, .56, 185, '#2c120c', '#5a1f3c', 40), headF(.93, .6, 200, '#1f1a18', '#1c3a28', -40)), foreBlur: 14 },
+  c1: { camW: { x: 330, y: -270, z: .92 }, fromW: { x: -1700, y: -1250, z: .55 }, fore: F2(leafF(.02, -.06, 1.7, '#3a2a0c', -260, -1), bokF(WARM, 5)), foreBlur: 12 },
+  c2: { camW: { x: 80, y: -170, z: 1.8 }, fromW: { x: 40, y: -170, z: 1.6 }, dof: 5, fore: jarsF(.62, 3), foreBlur: 16 },
+  c3: { camW: { x: 2180, y: -110, z: 1.6 }, fromW: { x: 1500, y: -110, z: 1.45 }, dof: 5, fore: bokF(WARM, 6) },
+  c4: { camW: { x: -470, y: -170, z: 2.0 }, fromW: { x: -400, y: -170, z: 1.8 }, dof: 7, fore: leafF(.98, 1.1, 1.4, '#17301c'), foreBlur: 14 },
+  c5: { camW: { x: -1860, y: -40, z: 1.45 }, fromW: { x: -2180, y: -40, z: 1.35 }, dof: 4, fore: F2(leafF(.1, 1.14, 1.3, '#17301c', -380), leafF(.8, 1.16, 1.5, '#17301c', -460)), foreBlur: 13 },
+  c6: { camW: { x: 60, y: -180, z: 1.75 }, fromW: { x: 130, y: -180, z: 1.6 }, dof: 6, fore: headF(.88, .55, 230, '#1a100e', '#4a3e66', -60), foreBlur: 15 },
+  d1: { camW: { x: -1260, y: -170, z: 2.2 }, dof: 8, key: [.33, .45, .6, .6] },
+  d2: { camW: { x: 640, y: -180, z: 2.2 }, dof: 8, key: [.67, .45, .6, .6] },
+  d3: { camW: { x: 1800, y: -170, z: 2.0 }, dof: 7, key: [.33, .45, .6, .55] },
+  d4: { camW: { x: -3150, y: -230, z: 1.05 }, key: [.67, .5, .55, .65] },
+  d5: { camW: { x: -360, y: -140, z: 2.1 }, dof: 8, key: [.62, .45, .6, .6], fore: grillF(), foreBlur: 8 },
+  e1: { camW: { x: 60, y: -80, z: 2.0 }, fromW: { x: 90, y: -80, z: 1.7 }, dof: 7, key: [.36, .5, .55, .72], fore: F2(jarsF(.76, 2, -40), bokF(WARM, 9)), foreBlur: 16 },
+  e3: { camW: { x: 980, y: -60, z: 1.6 }, fromW: { x: 760, y: -560, z: .85 }, dof: 3, key: [.36, .5, .55, .7], fore: bokF(WARM, 4) },
+  e4: { camW: { x: 40, y: -70, z: 1.45 }, fromW: { x: 40, y: -110, z: 1.15 }, key: [.36, .5, .55, .72], fore: doorF(.12, .88), foreBlur: 18 },
+  e6: { camW: { x: 1960, y: -130, z: 1.9 }, fromW: { x: 2020, y: -130, z: 1.65 }, dof: 6, key: [.34, .45, .62, .55], fore: bokF(WARM, 7) },
+  e7: { camW: { x: -430, y: -330, z: 1.15 }, fromW: { x: -380, y: -380, z: 1.0 }, dof: 2, key: [.66, .55, .55, .6], fore: (g, s, t) => { for (const x of [.03, .34]) { rect(g, W * x - 40 * t, H * .7, 330, 46, '#1c0f07', null, 0, 10); rect(g, W * x + 20 - 40 * t, H * .7, 36, 500, '#1c0f07'); } }, foreBlur: 12 },
+  e8: { camW: { x: -1330, y: 90, z: 1.95 }, fromW: { x: -1290, y: 70, z: 1.7 }, dof: 6, key: [.34, .5, .6, .55], fore: leafF(1.0, 1.05, 1.1, '#241826'), foreBlur: 13 },
+  e9: { camW: { x: -2330, y: -190, z: 1.05 }, fromW: { x: -2330, y: -190, z: 1.0 } }, e10: { camW: { x: -2330, y: -190, z: 1.1 }, fromW: { x: -2330, y: -190, z: 1.05 }, key: [.36, .5, .6, .6] }, e11: { camW: { x: -2330, y: -190, z: 1.15 }, fromW: { x: -2330, y: -190, z: 1.1 }, key: [.35, .5, .55, .65] },
+  e12: { camW: { x: -2510, y: -100, z: 2.8 }, fromW: { x: -2480, y: -90, z: 2.2 }, dof: 10, key: [.33, .5, .5, .75] },
+  f2: { camW: { x: -60, y: -160, z: .95 }, fromW: { x: -420, y: -520, z: .7 }, fore: headF(.9, .72, 170, '#06080c', '#080a10', -90), foreBlur: 12 },
+  f3: { camW: { x: 3110, y: -180, z: 1.9 }, fromW: { x: 3080, y: -110, z: 1.6 }, dof: 7, key: [.33, .45, .65, .55] },
+  f4: { camW: { x: 540, y: -80, z: 1.55 }, fromW: { x: -350, y: -80, z: 1.5 }, dof: 5 },
+  f5: { camW: { x: 1640, y: -330, z: 1.0 }, fromW: { x: 1600, y: -300, z: .86 }, fore: F2(headF(.06, .8, 150, '#0a0506', '#0c0608'), headF(.95, .76, 165, '#0a0506', '#0c0608')), foreBlur: 11 },
+  f6: { camW: { x: 1640, y: -130, z: 1.45 }, fromW: { x: 1000, y: -130, z: 1.3 }, dof: 4 },
+  f7: { camW: { x: 1720, y: -140, z: 1.9 }, fromW: { x: 1760, y: -110, z: 1.55 }, dof: 7, key: [.4, .45, .7, .5] },
+  f8: { camW: { x: -570, y: -160, z: 1.9 }, fromW: { x: -560, y: -160, z: 1.7 }, dof: 6, key: [.5, .45, .65, .5] },
+  f9: { camW: { x: -400, y: -190, z: 2.8 }, fromW: { x: -400, y: -190, z: 1.1 }, dof: 9, key: [.5, .45, .55, .6] },
+  f10: { camW: { x: -2320, y: -190, z: 1.15 }, fromW: { x: -2320, y: -560, z: .75 }, key: [.35, .45, .55, .7] },
+  f11: { camW: { x: -1720, y: -110, z: 1.25 }, fromW: { x: -1250, y: -110, z: 1.25 }, dof: 4, key: [.5, .48, .7, .5] },
+  f12: { camW: { x: -2390, y: -90, z: 1.8 }, fromW: { x: -2390, y: -110, z: 1.45 }, dof: 6, key: [.5, .45, .62, .5] },
+  f13: { camW: { x: -1330, y: 40, z: 2.0 }, fromW: { x: -1330, y: 0, z: 1.5 }, dof: 7, key: [.34, .5, .5, .78] },
+  f14: { camW: { x: -1560, y: -60, z: 3.7 }, fromW: { x: -1560, y: -40, z: 2.6 }, dof: 12, key: [.5, .5, .5, .7] },
+  h1: { camW: { x: -2300, y: -200, z: 1.1 }, fromW: { x: -2100, y: -420, z: .82 }, fore: F2(leafF(1.0, -.08, 1.6, '#4a2f18', -80, -1), bokF(WARM, 5)), foreBlur: 13 },
+  h2: { camW: { x: -1720, y: -90, z: 1.45 }, fromW: { x: -1600, y: -90, z: 1.3 }, dof: 4 },
+  h3: { camW: { x: -1700, y: -120, z: 2.0 }, fromW: { x: -1680, y: -60, z: 1.7 }, dof: 9 },
+  h4: { camW: { x: -2690, y: -130, z: 2.1 }, fromW: { x: -2690, y: -130, z: 1.1 }, dof: 5, fore: headF(.06, .62, 210, '#120c12', '#1a1218', -20), foreBlur: 16 },
+};
+if (WIDE) for (const k in WX) Object.assign(SHOTS[k], WX[k]);
 export const ORDER = Object.keys(SHOTS);
 for (const k of ORDER) SHOTS[k].dur = SHOTS[k].d;
 // ---------- thumbnail / poster (not part of ORDER): node render.cjs poster, AR=169 node render.cjs poster ----------

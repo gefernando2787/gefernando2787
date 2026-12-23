@@ -15,7 +15,9 @@ const defAnim = (sh, id) => { const i = hid(id); const z = sh.cam?.z ?? 1;
   return i % 3 === 0 ? { cam: { z: z * .86 } } : i % 3 === 1 ? { cam: { x: (sh.cam?.x ?? 0) - 70, z: z * .94 } } : { cam: { x: (sh.cam?.x ?? 0) + 70, z: z * .94 } }; };
 
 export function animShot(sh, id, t, sec) {
-  const wcam = { ...(sh.cam || {}), ...(WIDE ? sh.camW || {} : {}) }; sh = { ...sh, cam: wcam }; const a = sh.a || defAnim(sh, id);
+  const wcam = { ...(sh.cam || {}), ...(WIDE ? sh.camW || {} : {}) }; sh = { ...sh, cam0: sh.cam, cam: wcam }; let a = sh.a || defAnim(sh, id);
+  if (WIDE && sh.camW && a.cam) { const B = { x: 0, y: -420, z: 1, r: 0, ...(sh.cam0 || {}) }, E = { ...B, ...sh.camW }, f = {}; for (const k in a.cam) f[k] = sh.fromW?.[k] ?? (k === 'z' ? E.z * a.cam.z / B.z : k === 'r' ? a.cam.r : E[k] + a.cam[k] - B[k]); a = { ...a, cam: { ...f, ...(sh.fromW || {}) } }; }
+  if (WIDE && sh.charsW) sh = { ...sh, chars: sh.charsW };
   const tc = a.crash ? (t - a.crash[0]) / (a.crash[1] - a.crash[0]) : t;   // crash: a fast snap zoom inside [t0, t1] of the shot
   const e = ease(Math.min(1, Math.max(0, tc)));
   const end = { x: 0, y: -420, z: 1, ...(sh.cam || {}) };
@@ -23,6 +25,7 @@ export function animShot(sh, id, t, sec) {
   // 22a pulls back: storyboard cam is the start, ANIM cam is the end
   const cam = a.end ? { x: lerp(end.x, from.x, e), y: lerp(end.y, from.y, e), z: lerp(end.z, from.z, e), r: lerp(end.r || 0, from.r || 0, e) }
     : { x: lerp(from.x, end.x, e), y: lerp(from.y, end.y, e), z: lerp(from.z, end.z, e), r: lerp(from.r || 0, end.r || 0, e) };
+  if (WIDE && sh.set !== 'none') { const q = 1 / cam.z; cam.x += (Math.sin(sec * 1.1) * 5 + Math.sin(sec * 2.7 + 1) * 2.4) * q; cam.y += (Math.sin(sec * .9 + 2) * 4 + Math.sin(sec * 2.3) * 2) * q; cam.r = (cam.r || 0) + Math.sin(sec * .8 + 1) * .0022; }   // operator breathing
   if (a.camShake) { const k = a.camShake * (a.crash ? Math.max(.35, 1 - t) : 1); cam.x += (Math.sin(sec * 31) + Math.sin(sec * 17.3) * .6) * k; cam.y += (Math.sin(sec * 27.1) + Math.sin(sec * 13.7) * .5) * k * .7; cam.r += Math.sin(sec * 19.3) * k * .0012; }
   const o = { ...(sh.o || {}), sec };
   for (const [k, [p, q]] of Object.entries(a.o || {})) o[k] = lerp(p, q, t);

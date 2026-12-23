@@ -138,3 +138,10 @@ Commit all of it, then send the videos, thumbnails and teasers with SendUserFile
 ## 5. Always
 - Commit and push to the session branch with the trailer lines. No PRs unless asked.
 - Never put the owner's email or personal details in files or external requests.
+
+## 6. Movie look for 16:9 (when the owner asks for "pang-movie" / cinematic)
+Reference: `storyboards/images_pagasa/2d/` (`WX` in `shots.js`, `softBg` / `wet` / `film` in `main.js`).
+- 2.35:1 bars, teal shadows and amber highlights, bloom, grain, anamorphic streaks.
+- Subjects on the thirds with look-room, never dead centre by default. Negative space for loneliness.
+- Shallow focus (`dof`), out-of-focus foregrounds (`fore`: heads, jars, leaves, door frames, grilles), a motivated `key` light, wet-street reflections at night.
+- Medium shots and close-ups carry the emotion here, mixed with wides. This overrides "wide by default" for film-style pieces only.
