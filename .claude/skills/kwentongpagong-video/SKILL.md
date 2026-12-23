@@ -91,12 +91,19 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
    - If the owner gives a track: use it unaltered, keep it out of git, and warn about copyright. Never alter copyrighted music to dodge detection.
 6. **Sound effects:** small SFX that match the actions.
 7. **Captions:** `captions.py` → KWENTONGPAGONG logo + word captions (`_kp.mp4`). Keep a plain version too.
-8. **Encode:** `encode.sh`, two-pass, under 100 MB. 9:16 by default; 16:9 when asked.
+8. **Encode:** `encode.sh`, two-pass, under 100 MB.
+   - **Every video is delivered in BOTH 16:9 (1920×1080) and 9:16 (1080×1920)**, each with a `_kp` (logo + captions) version and a plain version.
+   - Re-render the shots for each frame size. Never just crop one into the other.
+   - Keep one engine copy per aspect, e.g. `2d/` (9:16) and `2d_169/` (16:9), by setting `W`/`H` in `gfx.js`. See `storyboards/images_recitation/2d` and `2d_916` for how inserts, overlays and the per-shot zoom factor were adapted.
+   - Captions and logo need their own `.ass` for each size:
+     - 16:9: PlayRes 1920x1080, Bungee 300 at (960,950)
+     - 9:16: PlayRes 1080x1920, Bungee 215 at (540,1500)
+   - Check frames of both versions so faces and key props are in frame.
 9. **Check:** look at frames of every shot before sending. Say that the audio could not be listened to.
 
 ## 4. Thumbnails, teasers, posts
 - **Thumbnails:** `storyboards/thumbnails/story/` (per-story layout and set). Title in Titan One (condensed .86), cream → gold, brown extrude, dark outline, orange glow. Warm golden light and bokeh. Keep earlier wording. Make both 16:9 and 9:16.
-- **Teasers:** `storyboards/teasers/*_teaser.py`: hook clip + twist clip + thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO". Logo and captions included. To keep memory low, feed one ffmpeg input per segment.
+- **Teasers:** make both 16:9 and 9:16. `storyboards/teasers/*_teaser.py`: hook clip + twist clip + thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO". Logo and captions included. To keep memory low, feed one ffmpeg input per segment.
 - **Feed posts / polls:** same warm thumbnail theme unless asked otherwise.
 
 ## 5. Always
