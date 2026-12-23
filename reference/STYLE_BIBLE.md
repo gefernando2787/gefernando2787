@@ -265,3 +265,10 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4` (`storyboards/anim_sam
 ## 16. Two aspect ratios (required)
 Every video and teaser is delivered in both 16:9 (1920×1080, YouTube) and 9:16 (1080×1920, Reels, Shorts, TikTok).
 Re-render the shots for each frame size rather than cropping, and give each size its own captions and logo layout.
+
+## 17. Full package per video (required)
+Every finished video comes with:
+- thumbnails in 16:9 and 9:16
+- a teaser of up to 15 seconds in 16:9 and 9:16 (hook, then twist, then thumbnail card with "▶ PANOORIN ANG BUONG KUWENTO")
+- a YouTube description with timestamps and tags
+- a Facebook/Shorts caption

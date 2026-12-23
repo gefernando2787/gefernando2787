@@ -101,9 +101,20 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
    - Check frames of both versions so faces and key props are in frame.
 9. **Check:** look at frames of every shot before sending. Say that the audio could not be listened to.
 
+## 3b. Every video ships as a full package (always, without being asked)
+When a video is finished, also deliver, in the same turn:
+1. **Thumbnails:** 16:9 (1920×1080) and 9:16 (1080×1920), in the house thumbnail style (section 4).
+2. **Teaser, up to 15 seconds:** 16:9 and 9:16, with logo and captions:
+   - Intense hook clip, then the twist or curiosity line.
+   - End on the thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO".
+   - Hard cap 15.0 s. Trim the lines rather than going over.
+3. **YouTube description**, with timestamps from the timeline, and copy-ready tags.
+4. **Facebook/Shorts caption.**
+Commit all of it, then send the videos, thumbnails and teasers with SendUserFile.
+
 ## 4. Thumbnails, teasers, posts
 - **Thumbnails:** `storyboards/thumbnails/story/` (per-story layout and set). Title in Titan One (condensed .86), cream → gold, brown extrude, dark outline, orange glow. Warm golden light and bokeh. Keep earlier wording. Make both 16:9 and 9:16.
-- **Teasers:** make both 16:9 and 9:16. `storyboards/teasers/*_teaser.py`: hook clip + twist clip + thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO". Logo and captions included. To keep memory low, feed one ffmpeg input per segment.
+- **Teasers:** up to 15 s, always made, both 16:9 and 9:16. `storyboards/teasers/*_teaser.py`: hook clip + twist clip + thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO". Logo and captions included. To keep memory low, feed one ffmpeg input per segment.
 - **Feed posts / polls:** same warm thumbnail theme unless asked otherwise.
 
 ## 5. Always
