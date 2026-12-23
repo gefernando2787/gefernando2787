@@ -76,6 +76,8 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
   - doorway glow + parols (Pasko)
 - **Check:** after rendering, look at a still of every set. If any scene looks plain or flat, add dressing and light before sending.
 
+- **Series "Barangay Pag-asa":** read `storyboards/barangay-pag-asa.md` first (cast, street, episodes, what not to reveal). Start from `storyboards/images_pagasa/2d/`, not from `anim_sample`.
+
 ## 2. Storyboard
 - **Length:** 3–5 min as asked. One shot per narration line, each ~4 s.
 - **Hook:** an intense, curiosity-driving opening. Sensitive topics are handled gently, with no graphic content.

@@ -1,0 +1,518 @@
+{
+ "total": 180,
+ "shots": [
+  {
+   "id": "a1",
+   "start": 0,
+   "dur": 3,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "a2",
+   "start": 3,
+   "dur": 3.2,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "a3",
+   "start": 6.2,
+   "dur": 3,
+   "sp": "LIRA",
+   "ln": "[whispers, terrified] Huwag kang gagalaw, anak.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "a4",
+   "start": 9.2,
+   "dur": 2.4,
+   "sp": "LALAKI",
+   "ln": "[shouting, angry, pounding] LIRA! BUKSAN MO 'TO!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "a5",
+   "start": 11.6,
+   "dur": 2.2,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "a6",
+   "start": 13.8,
+   "dur": 2.6,
+   "sp": "CORA",
+   "ln": "[cold, dangerous, low] Hoy. Subukan mo.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "a7",
+   "start": 16.4,
+   "dur": 5,
+   "sp": "NARRATOR",
+   "ln": "[narrator, low, tense] Isang gabi… buong barangay ang humarang sa pinto niya.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "a8",
+   "start": 21.4,
+   "dur": 2.6,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "a9",
+   "start": 24,
+   "dur": 4,
+   "sp": "NARRATOR",
+   "ln": "[narrator, bitter] …sila mismo ang gustong magpaalis sa kanya.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "b1",
+   "start": 28,
+   "dur": 3.2,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "c1",
+   "start": 31.2,
+   "dur": 6,
+   "sp": "NARRATOR",
+   "ln": "[narrator, warm, nostalgic] Sa Barangay Pag-asa… lahat, magkakakilala.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "c2",
+   "start": 37.2,
+   "dur": 3,
+   "sp": "BABY",
+   "ln": "[scolding, funny] Bawal ang utang! Bukas, puwede.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "c3",
+   "start": 40.2,
+   "dur": 2.8,
+   "sp": "TONYO",
+   "ln": "[gruff, impatient] Sakay na! Bilisan n'yo!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "c4",
+   "start": 43,
+   "dur": 3,
+   "sp": "CORA",
+   "ln": "[gossiping, excited whisper] Alam n'yo na ba?",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "c5",
+   "start": 46,
+   "dur": 3.6,
+   "sp": "NARRATOR",
+   "ln": "[narrator, curious] Kapag may dumating na bagong mukha…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "c6",
+   "start": 49.6,
+   "dur": 3,
+   "sp": "NARRATOR",
+   "ln": "[narrator, dry] …may kuwento na agad sila.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "d1",
+   "start": 52.6,
+   "dur": 2.2,
+   "sp": "CORA",
+   "ln": "[whispering, sure] Kabit 'yan. Sigurado.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "d2",
+   "start": 54.8,
+   "dur": 2.2,
+   "sp": "DANTE",
+   "ln": "[dismissive] Walang mararating 'yan.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "d3",
+   "start": 57,
+   "dur": 2.4,
+   "sp": "BABY",
+   "ln": "[fearful, loud] Magnanakaw 'yan!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "d4",
+   "start": 59.4,
+   "dur": 2.4,
+   "sp": "CORA",
+   "ln": "[pitying, mocking] Sira na ang ulo niyan.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "d5",
+   "start": 61.8,
+   "dur": 2.2,
+   "sp": "TONYO",
+   "ln": "[angry] Napakasakim!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "d6",
+   "start": 64,
+   "dur": 2.8,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "d7",
+   "start": 66.8,
+   "dur": 3.4,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "e1",
+   "start": 70.2,
+   "dur": 3.2,
+   "sp": "NARRATOR",
+   "ln": "[narrator, soft, emotional] May mga utang…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e2",
+   "start": 73.4,
+   "dur": 3.4,
+   "sp": "NARRATOR",
+   "ln": "[narrator, voice catching] …na siya mismo ang bumura.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e3",
+   "start": 76.8,
+   "dur": 4.2,
+   "sp": "NARRATOR",
+   "ln": "[narrator, gently] May pangarap na nag-aaral… sa ilalim ng poste.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e4",
+   "start": 81,
+   "dur": 4.6,
+   "sp": "NARRATOR",
+   "ln": "[narrator, quiet, sad] May tsismosang takot lang pala… sa tahimik na bahay.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e5",
+   "start": 85.6,
+   "dur": 2.2,
+   "sp": "NARRATOR",
+   "ln": "[narrator, breaking] May amang hinahanap…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e6",
+   "start": 87.8,
+   "dur": 4.2,
+   "sp": "NARRATOR",
+   "ln": "[narrator, breaking] …ang anak na siya mismo ang nagpalayas.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e7",
+   "start": 92,
+   "dur": 3.8,
+   "sp": "TESS",
+   "ln": "[confused, trembling, near tears] Sino… sino nga ulit ako?",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e8",
+   "start": 95.8,
+   "dur": 3.8,
+   "sp": "NARRATOR",
+   "ln": "[narrator, softly] May batang… tumigil nang magsalita.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e9",
+   "start": 99.6,
+   "dur": 2.2,
+   "sp": "NARRATOR",
+   "ln": "[narrator, hushed] At may matandang…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e10",
+   "start": 101.8,
+   "dur": 2.2,
+   "sp": "NARRATOR",
+   "ln": "[narrator, hushed] …tatlumpung taon nang naghihintay…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e11",
+   "start": 104,
+   "dur": 2.4,
+   "sp": "NARRATOR",
+   "ln": "[narrator, hushed] …sa iisang upuan.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "e12",
+   "start": 106.4,
+   "dur": 3.6,
+   "sp": "ISING",
+   "ln": "[old, frail, certain] Darating siya.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f1",
+   "start": 110,
+   "dur": 3,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "f2",
+   "start": 113,
+   "dur": 3,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f3",
+   "start": 116,
+   "dur": 2.2,
+   "sp": "DANTE",
+   "ln": "[shouting over the storm] LUMIKAS NA KAYO!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f4",
+   "start": 118.2,
+   "dur": 2,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f5",
+   "start": 120.2,
+   "dur": 2.4,
+   "sp": "BABY",
+   "ln": "[screaming] May tao pa sa loob!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f6",
+   "start": 122.6,
+   "dur": 2,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f7",
+   "start": 124.6,
+   "dur": 2.6,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f8",
+   "start": 127.2,
+   "dur": 2.2,
+   "sp": "CORA",
+   "ln": "[panicked, crying] Lira! Nasaan ang anak mo?!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f9",
+   "start": 129.4,
+   "dur": 2.2,
+   "sp": "LIRA",
+   "ln": "[screaming in panic] POPOY!",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f10",
+   "start": 131.6,
+   "dur": 3,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f11",
+   "start": 134.6,
+   "dur": 3.8,
+   "sp": "NARRATOR",
+   "ln": "[narrator, building, powerful] Ang mga taong hinusgahan nila…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f12",
+   "start": 138.4,
+   "dur": 3.4,
+   "sp": "NARRATOR",
+   "ln": "[narrator, triumphant, emotional] …sila ang magliligtas sa lahat.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f13",
+   "start": 141.8,
+   "dur": 4,
+   "sp": "NARRATOR",
+   "ln": "[narrator, whispering] At ang batang hindi nagsasalita…",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "f14",
+   "start": 145.8,
+   "dur": 2.6,
+   "sp": "NARRATOR",
+   "ln": "[narrator, whispering, breath held] …magsasalita na.",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "g1",
+   "start": 148.4,
+   "dur": 1.2,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "g2",
+   "start": 149.6,
+   "dur": 8,
+   "sp": "NARRATOR",
+   "ln": "[narrator, warm, proud] Barangay Pag-asa. Lahat, may kuwento. Hindi mo lang tinatanong.",
+   "card": false,
+   "quiet": true
+  },
+  {
+   "id": "h1",
+   "start": 157.6,
+   "dur": 4.2,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "h2",
+   "start": 161.8,
+   "dur": 3,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "h3",
+   "start": 164.8,
+   "dur": 2.6,
+   "sp": "BABAE",
+   "ln": "[trembling, hopeful, teary] …'Tay?",
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "h4",
+   "start": 167.4,
+   "dur": 3.4,
+   "sp": null,
+   "ln": null,
+   "card": false,
+   "quiet": false
+  },
+  {
+   "id": "h5",
+   "start": 170.8,
+   "dur": 3.8,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  },
+  {
+   "id": "h6",
+   "start": 174.6,
+   "dur": 5.4,
+   "sp": null,
+   "ln": null,
+   "card": true,
+   "quiet": false
+  }
+ ]
+}
