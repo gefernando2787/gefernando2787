@@ -39,3 +39,9 @@ Light positions are measured on a still and converted to world coordinates, so t
 9. Simbahan: sacred rays + candles + dust.
 10. Simbang gabi: warm doorway glow, string lights, three glowing parols.
 Every scene also gets `polish()`: bloom, floor contact shading and a soft vignette. Dressing helpers: `plant`, `pole`, `wires`, `bulbs`, `cloud`, `dapple`, `parol`, `lamp`. Light helpers: `glow`, `rays`, `shaft`, `motes`, `grade`, `vgrad`, `flick`.
+
+# Dialogue test (20 s, 9:16)
+
+`dialogue_test.mp4` (`2d/dialogue.js`, render with `node render_dialogue.js`): the 6-line Paolo/Mama test dialogue, fully acted.
+No voice yet: the lines are on screen as subtitles with speaker tags. Re-time `LINES` to the mp3 when it arrives.
+Mouths flap while a character speaks (`talk()`). Acting, camera and light (sad → warm) follow the skill.
