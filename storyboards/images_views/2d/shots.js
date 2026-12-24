@@ -48,7 +48,7 @@ const ST = { set: 'studio', noBars: true, vignette: .3 }, CUT = { noBars: true, 
 const S = (F0, chars, o = {}) => ({ ...ST, ...F0, a: { cam: { z: F0.cam.z * .9 } }, chars, props: [B(o.b)], ...o });
 const L = (led, o = {}) => ({ ...ST, ...LED, a: { cam: { z: .76 } }, o: { led }, chars: [T('smile', 'hold'), P('worried', 'relaxed')], props: [B()], ...o });
 
-const VID = (page, k) => ({ ...ST, cam: { x: 0, y: -760, z: .85 }, camW: { x: 0, y: -575, z: .92 }, a: { cam: { z: .85 * k } }, o: { led: 'vids', page }, props: [B()] });
+const VID = (page, k) => ({ ...ST, cam: { x: 0, y: -540, z: .85 }, camW: { x: 0, y: -575, z: .92 }, a: { cam: { z: .85 * k } }, o: { led: 'vids', page }, props: [B()] });
 export const SHOTS = {
   // 1 ---- HOOK
   '1a': { act: 'Malapit kay Trina, may binabasa sa notes, magaan ang tono', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[curious, friendly] KP, nabasa ko \'to sa notes ko… \'yung unang video mo, dalawang views lang?' },
