@@ -21,7 +21,7 @@ lo, hi = int(st('1i') * SR), int((st('1i') + CARD) * SR); mu = wf.read(D + 'musi
 a_ = np.concatenate(aud + [tail]); a_ = a_ / np.abs(a_).max() * .9; wf.write('pagasa_ep3_teaser.wav', SR, (a_ * 32767).astype(np.int16))
 for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa-ep3_9x16.png', D + 'barangay-pag-asa-ep3_916.mp4'),
                             ('169', 1920, 1080, '../thumbnails/barangay-pag-asa-ep3_16x9.png', D + 'barangay-pag-asa-ep3_169.mp4')] if __import__('os').path.exists(v[4])]:
-    ev = logo(CUT, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar).replace('KUWENTO', 'EPISODE')]
+    ev = logo(CUT, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar, (330, 90) if ar == '169' else None).replace('KUWENTO', 'EPISODE')]
     open(f'pagasa_ep3_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n')
     N = int(round(CARD * 30)); fc = ''
     for i, (a, b) in enumerate(PARTS): fc += f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H},setsar=1,fps=30[p{i}];"
