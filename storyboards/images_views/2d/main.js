@@ -3,7 +3,7 @@
 import { W, H, WIDE, CAST, circ, ell, drawChar, finish, glow, phoneUI } from './gfx.js';
 import { SETS, withCam } from './sets.js';
 import { SHOTS } from './shots.js';
-import './studio.js';
+import { loadClips } from './studio.js';
 import { animShot } from './anim.js';
 
 const WETX = new Set(['cry', 'sob', 'laughcry', 'closedSad']);
@@ -20,7 +20,7 @@ function drawCharC(g, c) {
 export async function renderShot(g, sh) {
   const cam0 = { x: 0, y: -420, z: 1, ...(sh.cam || {}) }; const cam = { ...cam0, z: cam0.z * (WIDE ? .66 : 1) };
   g.setTransform(1, 0, 0, 1, 0, 0); g.save(); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.restore();
-  const set = SETS[sh.set]; const o = sh.o || {};
+  const set = SETS[sh.set]; const o = sh.o || {}; await loadClips(o);
   if (set) set.bg(g, cam, o);
   if (WIDE && sh.dof) softBg(g, sh.dof);
   withCam(g, cam, 1, () => {

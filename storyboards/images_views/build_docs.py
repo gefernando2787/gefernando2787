@@ -4,7 +4,7 @@ Writes the shot list, both ElevenLabs scripts, the small frames and storyboard.h
 import json, re, os
 from PIL import Image
 tl = json.load(open('timeline.json')); S = tl['shots']
-SEQ = {1: 'HOOK: DALAWANG VIEWS?', 2: 'PAANO NAGSIMULA', 3: 'ANG MGA COMMENT', 4: 'MAY TAMA SIYA', 5: 'ANG BAGONG LUTO', 6: 'SALAMAT, AT BITIN'}
+SEQ = {1: 'HOOK: DALAWANG VIEWS?', 2: 'PAANO NAGSIMULA', 3: 'ANG MGA COMMENT', 4: 'MAY TAMA SIYA', 5: 'ANG SARILING KUWENTO', 6: 'SALAMAT, AT BITIN'}
 V = {'TRINA': ('TRINA, HOST (BABAE, 30)', 'lively young woman, bright TV host voice'), 'KP': ('KP (LALAKI, 27)', 'young man, friendly playful voice'),
      'MAMA': ('MAMA (BABAE, 52)', 'middle-aged woman, loud motherly voice')}
 tc = lambda s: f'{int(s // 60)}:{int(s % 60):02d}'; plain = lambda t: re.sub(r'\[[^\]]*\]\s*', '', t or '')

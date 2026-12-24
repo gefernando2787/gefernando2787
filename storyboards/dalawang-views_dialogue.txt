@@ -12,13 +12,13 @@ KP (LALAKI, 27): [warm, a little nervous] Hi po! Salamat sa pag-imbita.
 
 TRINA, HOST (BABAE, 30): [friendly] Kuwentuhan lang tayo, ha. Paano ka ba nagsimula?
 
-KP (LALAKI, 27): [relaxed] Sa kuwarto lang. Pag-uwi ko galing trabaho, doon ako nagre-record.
+KP (LALAKI, 27): [relaxed] Sa kuwarto lang. Pag-uwi ko galing trabaho, gumagawa ako ng maiikling kuwento.
 
-KP (LALAKI, 27): [amused] Kung ano'ng uso, 'yon ang ginagawa ko. Kaya sumayaw ako.
+TRINA, HOST (BABAE, 30): [warm, curious] Ito 'yung mga una mong video, 'di ba?
 
-KP (LALAKI, 27): [laughing a little] Nagluto rin ako. Nasunog, pero in-upload ko pa rin.
+KP (LALAKI, 27): [laughing shyly] Oo, 'yan nga! Nakakahiya panoorin ngayon. Ang tigas pa ng galaw nila.
 
-KP (LALAKI, 27): [playful] Pati prank, sinubukan ko kay Bagal. Hindi naman siya nagulat.
+KP (LALAKI, 27): [fond, proud] Pero pinagpuyatan ko 'yan lahat. Doon ako natuto.
 
 TRINA, HOST (BABAE, 30): [gentle] Nagbasa kami ng comments sa videos mo. Okay lang bang basahin natin?
 
@@ -44,7 +44,7 @@ KP (LALAKI, 27): [thoughtful] Pero bago ko i-send, pinanood ko ulit 'yung videos
 
 KP (LALAKI, 27): [sincere, soft] Tapos naisip ko… may punto siya.
 
-KP (LALAKI, 27): [reflective] Puro gaya lang ako sa uso. Wala akong sariling kuwento.
+KP (LALAKI, 27): [reflective] Ang dami ko nang nagawa, pero wala pang galing sa sarili kong buhay.
 
 KP (LALAKI, 27): [calm, relieved] Kaya binura ko 'yung sagot ko. Nagpasalamat na lang ako.
 
@@ -54,9 +54,9 @@ TRINA, HOST (BABAE, 30): [curious] Gumagamit ka pa rin ba ng AI ngayon?
 
 KP (LALAKI, 27): [straightforward] Oo, nakakatulong siya sa paggawa. Pero 'yung kuwento, sa akin na galing.
 
-TRINA, HOST (BABAE, 30): [interested] Ah, okay. Ano 'yung unang kuwentong ginawa mo?
+TRINA, HOST (BABAE, 30): [interested] Ah, okay. Ano 'yung sumunod mong ginawa?
 
-KP (LALAKI, 27): [fond] Tungkol kay Mama. Lagi siyang galit habang nagluluto, pero kami pa rin ang inuuna niyang pakainin.
+KP (LALAKI, 27): [fond] Totoong kuwento namin ni Mama. Lagi siyang galit habang nagluluto, pero kami pa rin ang inuuna niyang pakainin.
 
 MAMA (BABAE, 52): [surprised, loud] Uy, ako ba 'yan? Gan'yan ba ako kaingay?
 

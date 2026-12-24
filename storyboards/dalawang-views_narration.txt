@@ -12,13 +12,13 @@
 
 [lively young woman, bright TV host voice] [friendly] Kuwentuhan lang tayo, ha. Paano ka ba nagsimula?
 
-[young man, friendly playful voice] [relaxed] Sa kuwarto lang. Pag-uwi ko galing trabaho, doon ako nagre-record.
+[young man, friendly playful voice] [relaxed] Sa kuwarto lang. Pag-uwi ko galing trabaho, gumagawa ako ng maiikling kuwento.
 
-[amused] Kung ano'ng uso, 'yon ang ginagawa ko. Kaya sumayaw ako.
+[lively young woman, bright TV host voice] [warm, curious] Ito 'yung mga una mong video, 'di ba?
 
-[laughing a little] Nagluto rin ako. Nasunog, pero in-upload ko pa rin.
+[young man, friendly playful voice] [laughing shyly] Oo, 'yan nga! Nakakahiya panoorin ngayon. Ang tigas pa ng galaw nila.
 
-[playful] Pati prank, sinubukan ko kay Bagal. Hindi naman siya nagulat.
+[fond, proud] Pero pinagpuyatan ko 'yan lahat. Doon ako natuto.
 
 [lively young woman, bright TV host voice] [gentle] Nagbasa kami ng comments sa videos mo. Okay lang bang basahin natin?
 
@@ -44,7 +44,7 @@
 
 [sincere, soft] Tapos naisip ko… may punto siya.
 
-[reflective] Puro gaya lang ako sa uso. Wala akong sariling kuwento.
+[reflective] Ang dami ko nang nagawa, pero wala pang galing sa sarili kong buhay.
 
 [calm, relieved] Kaya binura ko 'yung sagot ko. Nagpasalamat na lang ako.
 
@@ -54,9 +54,9 @@
 
 [young man, friendly playful voice] [straightforward] Oo, nakakatulong siya sa paggawa. Pero 'yung kuwento, sa akin na galing.
 
-[lively young woman, bright TV host voice] [interested] Ah, okay. Ano 'yung unang kuwentong ginawa mo?
+[lively young woman, bright TV host voice] [interested] Ah, okay. Ano 'yung sumunod mong ginawa?
 
-[young man, friendly playful voice] [fond] Tungkol kay Mama. Lagi siyang galit habang nagluluto, pero kami pa rin ang inuuna niyang pakainin.
+[young man, friendly playful voice] [fond] Totoong kuwento namin ni Mama. Lagi siyang galit habang nagluluto, pero kami pa rin ang inuuna niyang pakainin.
 
 [middle-aged woman, loud motherly voice] [surprised, loud] Uy, ako ba 'yan? Gan'yan ba ako kaingay?
 

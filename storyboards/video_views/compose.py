@@ -141,9 +141,9 @@ def boink(v=.3): t = tt(.5); return np.sin(2 * np.pi * np.cumsum(210 + 130 * np.
 for a, b in (('1a', '3b'), ('5a', '5c'), ('5g', '6g')): put(X, murmur(en(b) - st(a), .008), st(a))
 put(X, whoosh(.2, .45), st('1d') - .15); put(X, pop(), st('1d') + .15); put(X, whoosh(.25, .6), st('1e') - .25); put(X, clap(S['1e']['dur'] - .4, .05), st('1e') + .3)
 put(X, clap(S['2a']['dur'] * .6, .1, 90), st('2a')); put(X, clap(S['2b']['dur'] * .6, .06), st('2b'))
-for k in ('2d', '2e', '2f', '2g', '3d', '5d'): put(X, whoosh(.14, .5), st(k) - .1); put(X, click(.4), st(k) + .1)
-steps('2e', .628, .16); t = tt(S['2f']['dur'] - .2); put(X, fade(hp(R.normal(0, 1, len(t)), 2600) * (.6 + .4 * np.sin(2 * np.pi * 7 * t)), .2, .3) * .05, st('2f') + .1)
-t = tt(1.5); put(X, np.sin(2 * np.pi * (420 * t + 22 * np.sin(2 * np.pi * 1.1 * t))) * np.sin(np.pi * t / 1.5) * .06, st('2g') + .5)
+for k in ('2d', '3d', '5d'): put(X, whoosh(.14, .5), st(k) - .1); put(X, click(.4), st(k) + .1)
+for k in ('2e', '2f', '2g', '4c'):   # clips flash onto the LED wall
+    for i in range(3): put(X, whoosh(.1, .25), st(k) + .05 + i * .28); put(X, pop(.2), st(k) + .2 + i * .28)
 for k in ('3c', '3e', '6f'): ting(st(k) + .22)
 ting(st('3g') + .2, .08); put(X, boink(), st('3h') + .2)
 for y in np.arange(st('4b') + .3, en('4b') - .5, .115): put(X, click(R.uniform(.1, .22)), y + R.uniform(-.02, .02))
