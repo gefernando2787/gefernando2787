@@ -17,11 +17,11 @@ for a, b in PARTS:
     t += b - a
 CUT = t; T = CUT + CARD; assert T <= 15.0, T
 tt = np.arange(int(CARD * SR)) / SR; tail = np.zeros((len(tt), 2)); boom = np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 3.5) * .5; tail += boom[:, None]
-lo, hi = int(st('1h') * SR), int((st('1h') + CARD) * SR); mu = wf.read(D + 'music.wav')[1].astype(np.float64) / 32768; tail += mu[lo:hi][:len(tail)] * .5 * np.linspace(1, 0, len(tail))[:, None]   # warm music under the card
+lo, hi = int(st('1h') * SR), int((st('1h') + CARD) * SR); mu = wf.read(D + 'music.wav')[1].astype(np.float64) / 32768; mu = mu[lo:lo + len(tail)]; tail += mu * .5 * np.linspace(1, 0, len(tail))[:, None]   # warm music under the card
 a_ = np.concatenate(aud + [tail]); a_ = a_ / np.abs(a_).max() * .9; wf.write('pagasa_ep1_teaser.wav', SR, (a_ * 32767).astype(np.int16))
 for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa-ep1_9x16.png', D + 'barangay-pag-asa-ep1_916.mp4'),
                             ('169', 1920, 1080, '../thumbnails/barangay-pag-asa-ep1_16x9.png', D + 'barangay-pag-asa-ep1_169.mp4')] if __import__('os').path.exists(v[4])]:
-    ev = logo(T, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar).replace('KUWENTO', 'EPISODE')]
+    ev = logo(CUT, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar).replace('KUWENTO', 'EPISODE')]
     open(f'pagasa_ep1_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n')
     N = int(round(CARD * 30)); fc = ''
     for i, (a, b) in enumerate(PARTS): fc += f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H},setsar=1,fps=30[p{i}];"
