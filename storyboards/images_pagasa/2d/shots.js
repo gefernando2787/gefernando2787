@@ -205,3 +205,32 @@ SHOTS.mystery = { d: 3, noBars: true, ...ST, o: storm({ trike: false }), tint: '
     cap('LAHAT SILA, MAY TINATAGO.', SQ ? 62 : 84, 66, '#fff4da'); cap('SINO ANG UNA MONG HUHUSGAHAN?', SQ ? 130 : 164, 50, '#ff7a5c', .84);
     cap('MALAPIT NA', H - (SQ ? 104 : 136), 118, '#ffd98a', .8); g.save(); g.textAlign = 'center'; g.font = '700 28px Cinzel'; g.letterSpacing = '8px'; g.fillStyle = 'rgba(255,233,189,.75)'; g.fillText('KWENTONGPAGONG', W / 2, H - (SQ ? 22 : 36)); g.restore(); } };
 const WN = [PX - 325, -470, 165, 126];   // Lira's window: centre x, y, half width, half height
+
+// Mystery-drama teaser: one door ajar in the rain, a woman and a child against the light, neighbours watching from the dark, a torn family photo on the wet ground.
+SHOTS.drama = { d: 3, noBars: true, set: 'none', warmInsert: true, look: 'cold', rain: true, vignette: .75, a: { cam: {} }, o: {},
+  overlay: (g) => { const fy = H * (SQ ? .60 : .615), dw = SQ ? 200 : 250, dh = SQ ? 400 : 520, x0 = W / 2 - dw / 2, x1 = W / 2 + dw / 2, top = fy - dh, none = 'rgba(0,0,0,0)';
+    g.fillStyle = lingrad(g, 0, 0, 0, fy, [[0, '#070d18'], [1, '#1b2c3c']]); g.fillRect(0, 0, W, fy);
+    for (let y = fy - 44; y > 0; y -= 44) line(g, 0, y, W, y, 'rgba(0,0,0,.34)', 4);                                       // plank wall
+    g.fillStyle = lingrad(g, 0, fy, 0, H, [[0, '#142231'], [1, '#04070d']]); g.fillRect(0, fy, W, H - fy);
+    for (const wx of [W * .17, W * .83]) { rect(g, wx - 88, top + 70, 176, 210, '#0a121d', '#04070c', 9, 4); line(g, wx, top + 70, wx, top + 280, '#04070c', 8); line(g, wx - 88, top + 175, wx + 88, top + 175, '#04070c', 8); }
+    g.save(); g.globalCompositeOperation = 'lighter'; glow(g, W / 2, fy - dh * .45, SQ ? 560 : 700, '#ff9c42', .5); g.restore();
+    rect(g, x0 - 22, top - 22, dw + 44, dh + 22, '#2a180e', '#060302', 7, 3);
+    g.fillStyle = lingrad(g, 0, top, 0, fy, [[0, '#ffc569'], [.6, '#ffdf9c'], [1, '#ffb04e']]); g.fillRect(x0, top, dw, dh);
+    poly(g, [[x1, top], [x1 + dw * .42, top - 26], [x1 + dw * .42, fy + 34], [x1, fy]], '#3a2112', '#060302', 7); line(g, x1 + 5, top, x1 + 5, fy, '#ffcf80', 6); circ(g, x1 + dw * .33, fy - dh * .45, 9, '#d9a441');
+    // light spilling over the wet ground, and their long shadows in it
+    g.save(); g.globalCompositeOperation = 'lighter'; g.filter = 'blur(14px)'; g.fillStyle = lingrad(g, 0, fy, 0, H * .97, [[0, 'rgba(255,176,84,.85)'], [.5, 'rgba(255,140,60,.34)'], [1, 'rgba(255,120,50,0)']]); g.beginPath(); g.moveTo(x0, fy); g.lineTo(x1, fy); g.lineTo(W * .86, H); g.lineTo(W * .14, H); g.fill(); g.filter = 'none';
+    const r = rng(4); for (let i = 0; i < 60; i++) { const y = fy + 12 + r() * (H - fy) * .6, sp = dw * .5 + (y - fy) * .8; g.fillStyle = `rgba(255,205,130,${.05 + r() * .16})`; g.fillRect(W / 2 + (r() * 2 - 1) * sp - 40, y, 30 + r() * 90, 3); } g.restore();
+    const s1 = dh * .8, pair = [C('lira', W / 2 - 34, 0, s1, 'neutral', 'hug'), C('popoy', W / 2 + 52, 0, s1 * .68, 'neutral', 'hug')];
+    g.save(); g.globalAlpha = .6; g.filter = 'blur(7px)'; g.translate(0, fy + 4); g.scale(1, -.62); shade(g, pair, false, none, '#05070c'); g.restore();
+    g.save(); g.translate(0, fy + 6); shade(g, pair, false, 'rgba(255,214,140,.9)', '#100a0a'); g.restore();
+    // the clue: a family photo torn down the middle
+    g.save(); g.translate(W / 2 + (SQ ? 8 : 0), H * (SQ ? .74 : .738)); g.transform(1, 0, -.18, .62, 0, 0); g.rotate(-.12); const k = SQ ? .74 : .98; g.scale(k, k); g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 18;
+    for (const [dx, ro, pts, who] of [[-62, -.05, [[-105, -100], [52, -100], [30, -55], [56, -10], [28, 40], [50, 100], [-105, 100]], [C('jun', -44, 104, 190, 'happy'), C('mika', 12, 104, 120, 'happy')]], [66, .13, [[-44, -100], [105, -100], [105, 100], [-46, 100], [-68, 40], [-40, -10], [-66, -55]], []]]) { g.save(); g.translate(dx, 0); g.rotate(ro); poly(g, pts, '#f3e6c4', '#1a120c', 4); g.shadowBlur = 0; g.save(); g.beginPath(); pts.forEach(([a, b], i) => g[i ? 'lineTo' : 'moveTo'](a, b)); g.clip(); g.fillStyle = '#b98d58'; g.fillRect(-90, -84, 180, 150); if (who.length) { ell(g, -40, -30, 26, 30, '#3a2416'); ell(g, -40, 38, 36, 44, '#3a2416'); ell(g, 18, 6, 17, 19, '#3a2416'); ell(g, 18, 52, 22, 30, '#3a2416'); } else { ell(g, 24, -34, 26, 30, '#3a2416'); ell(g, 24, 36, 36, 46, '#3a2416'); g.lineCap = 'round'; for (let i = 0; i < 9; i++) line(g, -8 + (i % 2) * 62, -66 + i * 7, 54 - (i % 2) * 62, -60 + i * 7, '#14090a', 7); } g.restore(); g.restore(); } g.restore();
+    // the neighbours, close to us and out of focus
+    g.save(); g.filter = 'blur(3px)'; const by = H * (SQ ? .97 : .93), bs = H * (SQ ? .62 : .54);
+    shade(g, [C('ising', W * .235, by - H * .1, bs * .74, 'neutral'), C('tess', W * .785, by - H * .1, bs * .72, 'neutral')], false, 'rgba(255,150,70,.7)', '#070b14');
+    shade(g, [C('cora', W * .03, by, bs, 'neutral'), C('jepoy', W * .98, by, bs, 'neutral')], false, 'rgba(255,150,70,.7)', '#03050a'); g.restore();
+    g.save(); g.fillStyle = lingrad(g, 0, 0, 0, H, [[0, 'rgba(2,4,9,.92)'], [.17, 'rgba(2,4,9,.45)'], [.3, 'rgba(2,4,9,0)'], [.74, 'rgba(2,4,9,0)'], [.87, 'rgba(2,4,9,.86)'], [1, 'rgba(2,4,9,.97)']]); g.fillRect(0, 0, W, H); g.restore(); },
+  post: (g) => { const cap = (s, y, z, col, m = .92, sp = .04) => { g.save(); g.textAlign = 'center'; g.textBaseline = 'middle'; fit(g, s, 900, z, W * m, 'Cinzel', sp); g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 18; g.fillStyle = col; g.fillText(s, W / 2, y); g.restore(); };
+    cap('SA LIKOD NG BAWAT PINTO,', SQ ? 58 : 80, 56, '#efe3cb', .8); cap('MAY LIHIM.', SQ ? 134 : 172, SQ ? 88 : 108, '#ffd98a', .8);
+    cap('ISANG MYSTERY DRAMA SERIES', H - (SQ ? 158 : 208), 34, '#e9b98a', .8, .2); cap('MALAPIT NA', H - (SQ ? 92 : 124), SQ ? 82 : 104, '#fff1cf', .8); cap('KWENTONGPAGONG', H - (SQ ? 30 : 42), 26, 'rgba(255,233,189,.72)', .6, .3); } };
