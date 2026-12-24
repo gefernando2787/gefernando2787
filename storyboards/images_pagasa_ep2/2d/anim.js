@@ -29,7 +29,7 @@ export function animShot(sh, id, t, sec) {
     : { x: lerp(from.x, end.x, e), y: lerp(from.y, end.y, e), z: lerp(from.z, end.z, e), r: lerp(from.r || 0, end.r || 0, e) };
   if (WIDE && sh.set !== 'none') { const q = 1 / cam.z; cam.x += (Math.sin(sec * 1.1) * 5 + Math.sin(sec * 2.7 + 1) * 2.4) * q; cam.y += (Math.sin(sec * .9 + 2) * 4 + Math.sin(sec * 2.3) * 2) * q; cam.r = (cam.r || 0) + Math.sin(sec * .8 + 1) * .0022; }   // operator breathing
   if (a.camShake) { const k = a.camShake * (a.crash ? Math.max(.35, 1 - t) : 1); cam.x += (Math.sin(sec * 31) + Math.sin(sec * 17.3) * .6) * k; cam.y += (Math.sin(sec * 27.1) + Math.sin(sec * 13.7) * .5) * k * .7; cam.r += Math.sin(sec * 19.3) * k * .0012; }
-  const o = { ...(sh.o || {}), sec };
+  const o = { ...(sh.o || {}), sec, mk: 1 - ease(t) };
   for (const [k, [p, q]] of Object.entries(a.o || {})) o[k] = lerp(p, q, t);
   const chars = (sh.chars || []).map((c0, i) => {
     const c = { ...c0, _sec: sec };
