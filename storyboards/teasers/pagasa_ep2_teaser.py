@@ -25,7 +25,7 @@ for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/baran
     open(f'pagasa_ep2_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n')
     N = int(round(CARD * 30)); fc = ''
     for i, (a, b) in enumerate(PARTS): fc += f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H},setsar=1,fps=30[p{i}];"
-    fc += (f"[1:v]scale={W*2}:{H*2},zoompan=z='1+0.06*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps=30,setsar=1,fade=in:st=0:d=0.15:color=white[c];"
+    fc += (f"[1:v]scale={W*2}:{H*2},zoompan=z='1+0.015*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps=30,setsar=1,fade=in:st=0:d=0.15:color=white[c];"
            f"[p0][p1][p2][c]concat=n=4:v=1:a=0[v];[v]ass=pagasa_ep2_teaser_{ar}.ass:fontsdir=fonts[out]")
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-loop', '1', '-t', str(CARD), '-i', card, '-i', 'pagasa_ep2_teaser.wav', '-filter_complex', fc,
                     '-map', '[out]', '-map', '2:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', f'{T:.2f}',
