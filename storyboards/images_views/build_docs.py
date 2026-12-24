@@ -4,7 +4,7 @@ Writes the shot list, both ElevenLabs scripts, the small frames and storyboard.h
 import json, re, os
 from PIL import Image
 tl = json.load(open('timeline.json')); S = tl['shots']
-SEQ = {1: 'HOOK: DALAWANG VIEWS?', 2: 'PAANO NAGSIMULA', 3: 'ANG MGA COMMENT', 4: 'MAY TAMA SIYA', 5: 'ANG SARILING KUWENTO', 6: 'SALAMAT, AT BITIN'}
+SEQ = {1: 'HOOK', 2: 'KUMUSTA, KP?', 3: 'ANG MGA COMMENT', 4: 'PAANO SIYA GUMAGAWA', 5: 'MGA UNANG VIDEO AT PLANO', 6: 'ANG BAGONG SERYE'}
 V = {'TRINA': ('TRINA, HOST (BABAE, 30)', 'lively young woman, bright TV host voice'), 'KP': ('KP (LALAKI, 27)', 'young man, friendly playful voice'),
      'MAMA': ('MAMA (BABAE, 52)', 'middle-aged woman, loud motherly voice')}
 tc = lambda s: f'{int(s // 60)}:{int(s % 60):02d}'; plain = lambda t: re.sub(r'\[[^\]]*\]\s*', '', t or '')
@@ -28,7 +28,7 @@ Hango sa mga totoong comment, pero binago ang salita at gawa-gawa ang mga pangal
 
 ## Musika at tunog
 - Talk-show na tugtog: masayang bass, brass at palakpak ng audience. TING sa bawat comment, boink sa ARAY.
-- **Seq 4:** humihina ang banda, malambot na piano hanggang 4f. **5h:** drumroll. **6d-6e:** palakpakan at confetti. **6g:** humihina ang tugtog.
+- **3i-3j:** humihina ang banda, malambot na piano. **4c-4d:** pop sa bawat topic, ding sa napili. **4h:** tatak ng ULITIN at OK NA. **6b-6e:** ulan, mababang ugong at tibok ng puso. **6h:** palakpakan at confetti. **6i:** ulan at boom.
 - Laging mas malinaw ang boses kaysa sa musika.
 """]
 cur = None
