@@ -1,7 +1,8 @@
 // 2D cartoon toolkit for "Ang Huling Voice Message" (copied from "Ang Pangalawang Pamilya"): flat vector look (round white heads, thick ink
 // outline, bean bodies, stick limbs), the same house style as "Ang Ninang na Nagtago".
 export const WIDE = new URLSearchParams(location.search).get('ar') === '169';   // one engine, two aspects: ?ar=169
-export const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : 1920;
+const PH = { 45: 1350, 11: 1080 }[new URLSearchParams(location.search).get('ar')];   // still posters: ?ar=45 (Facebook 4:5), ?ar=11 (square)
+export const W = WIDE ? 1920 : 1080, H = WIDE ? 1080 : PH || 1920;
 export const INK = '#1d1818';
 export const FONT = 'Inter, Arial, sans-serif';
 

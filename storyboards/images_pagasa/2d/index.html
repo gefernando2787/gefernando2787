@@ -4,4 +4,5 @@
 html,body{margin:0;background:#000}canvas{display:block;width:540px}</style>
 </head><body><canvas id="c" width="1080" height="1920"></canvas>
 <script>if(new URLSearchParams(location.search).get("ar")==="169"){c.width=1920;c.height=1080;}</script>
+<script>{const h={45:1350,11:1080}[new URLSearchParams(location.search).get("ar")];if(h)c.height=h;}</script>
 <script type="module" src="./main.js"></script></body></html>

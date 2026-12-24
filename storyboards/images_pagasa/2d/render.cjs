@@ -1,7 +1,7 @@
 // Render frames to out/<id>.png (1080x1920) with headless Chromium. Usage: node render.js [ids...]
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
-const ROOT = __dirname, PORT = process.env.AR === '169' ? 8872 : 8871;
+const ROOT = __dirname, PORT = { 169: 8872, 45: 8876, 11: 8877 }[process.env.AR] || 8871;
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png' };
 const server = http.createServer((req, res) => {
   const f = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]));
@@ -18,7 +18,7 @@ const server = http.createServer((req, res) => {
     await p.goto(`http://localhost:${PORT}/index.html?shot=${id}&ar=${AR}&t=${T}`); await p.waitForFunction(() => window.DONE, null, { timeout: 60000 });
     if (await p.evaluate(() => window.DONE === 'err')) { console.log(id, await p.title()); continue; }
     const data = await p.evaluate(() => document.getElementById('c').toDataURL('image/png'));
-    fs.writeFileSync(path.join(ROOT, 'out', (AR === '169' ? 'w_' : '') + id + '.png'), Buffer.from(data.split(',')[1], 'base64')); console.log(id, 'ok');
+    fs.writeFileSync(path.join(ROOT, 'out', ({ 169: 'w_', 45: 'fb_', 11: 'sq_' }[AR] || '') + id + '.png'), Buffer.from(data.split(',')[1], 'base64')); console.log(id, 'ok');
   }
   await b.close(); server.close();
 })();
