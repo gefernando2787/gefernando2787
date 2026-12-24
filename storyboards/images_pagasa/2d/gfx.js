@@ -339,6 +339,7 @@ function hairFront(g, sp, R) {
 // expression library (style: dot eyes, thick brows, tiny mouth; tears, sweat, shock ticks, anger vein)
 function face(g, sp, ex, R, o) {
   const lk = (o.look || 0) * R * .12, e1 = -R * .34 + lk, e2 = R * .34 + lk, ey = R * .1, mx = lk * .8, my = R * .5, lw = R * .075;
+  if (o.eyeLog) o.eyeLog.push({ m: g.getTransform(), e1, e2, ey, R });   // silhouettes: remember where the eyes are
   const brow = (a, dy = 0) => { line(g, e1 - R * .17, ey - R * .33 + dy, e1 + R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); line(g, e2 + R * .17, ey - R * .33 + dy, e2 - R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); };
   const wet = ['cry', 'sob', 'sad', 'closedSad'].includes(ex) || (o.fx || []).includes('tear1');
   const lash = (e, side) => { if (!sp.lashes) return; const ox = e + side * R * .1; line(g, ox, ey - R * .06, ox + side * R * .07, ey - R * .11, INK, lw * .55); line(g, ox + side * R * .01, ey - R * .01, ox + side * R * .08, ey - R * .03, INK, lw * .5); };
