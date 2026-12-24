@@ -44,6 +44,8 @@
 - **Build-up:** Tambay ang tingin sa kanya, pero sa ilalim ng poste siya nag-aaral dahil putol ang kuryente nila. Tinuturuan siya ni Ma'am Tess, na inuulit ang parehong aralin (clue). Kapag isinauli niya ang sulat, malalaman ng lahat kung sino ang nagnakaw. Bukas ang exam niya sa scholarship.
 - **Cliffhanger:** Binuksan niya ang sulat. Burado ng tubig ang halos lahat, maliban sa: "Buhay pa po ako. — L." Sa likod niya, may ilaw ng phone. Nakita ni Tita Cora.
 
+- **Naidagdag sa storyboard (panatilihin sa susunod na episode):** buhay pa ang nanay ni Jepoy at nasa bahay (No. 22, putol ang kuryente). Binigyan siya ni Ising ng bente: "Ako ang unang papalakpak" (balikan kapag lumabas ang resulta). Pulang bolpen ni Ma'am Tess. Sagot niya sa exam: "Ang umamin." Hindi pa alam ng manonood kung sino ang nagbayad sa kasalanan niya (Bong, Ep 6). Nasa kay Jepoy pa rin ang sulat, at nakunan ito ng litrato ni Cora.
+
 ### 4 · Ang Tsismosa (Tita Cora)
 - **Hook:** "Alam n'yo na ba?" Hawak ni Cora ang pinakamalaking tsismis ng buhay niya. Pero tumunog ang phone: isang milyon na ang nakakita ng video niya kay Lira.
 - **Build-up:** Masaya siya, may pumapansin na sa kanya. Birthday niya, at walang tumawag na anak. Si Lira lang ang kumatok, may dalang sopas. Nang makita ni Lira ang video, namutla ito: "Burahin n'yo po. Hahanapin niya kami." Hindi siya kabit. Tumatakas siya.
