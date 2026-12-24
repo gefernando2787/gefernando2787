@@ -28,7 +28,7 @@ Hango sa mga totoong comment, pero binago ang salita at gawa-gawa ang mga pangal
 
 ## Musika at tunog
 - Talk-show na tugtog: masayang bass, brass at palakpak ng audience. TING sa bawat comment, boink sa ARAY.
-- **Seq 4:** humihina ang banda, malambot na piano hanggang 4g. **5h:** drumroll. **6d-6e:** palakpakan at confetti. **6g:** biglang putol.
+- **Seq 4:** humihina ang banda, malambot na piano hanggang 4f. **5h:** drumroll. **6d-6e:** palakpakan at confetti. **6g:** humihina ang tugtog.
 - Laging mas malinaw ang boses kaysa sa musika.
 """]
 cur = None

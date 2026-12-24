@@ -1,6 +1,6 @@
 # Dalawang Views: Isang Panayam kay KP (storyboard)
 
-**Haba:** 3:04, dagdag ang 8 s na end screen · **50 shots** · 16:9 at 9:16 · magaan at nakakatawa
+**Haba:** 3:21, dagdag ang 8 s na end screen · **44 shots** · 16:9 at 9:16 · magaan at nakakatawa
 **Script:** `dalawang-views_narration.txt` (iisang boses) · `dalawang-views_dialogue.txt` (may label)
 **Engine:** `images_views/2d/` (`AR=169` o `AR=916 node render.cjs <shot>`), studio set: `studio.js`
 
@@ -8,7 +8,7 @@ Hango sa mga totoong comment, pero binago ang salita at gawa-gawa ang mga pangal
 
 ## Musika at tunog
 - Talk-show na tugtog: masayang bass, brass at palakpak ng audience. TING sa bawat comment, boink sa ARAY.
-- **Seq 4:** humihina ang banda, malambot na piano hanggang 4g. **5h:** drumroll. **6d-6e:** palakpakan at confetti. **6g:** biglang putol.
+- **Seq 4:** humihina ang banda, malambot na piano hanggang 4f. **5h:** drumroll. **6d-6e:** palakpakan at confetti. **6g:** humihina ang tugtog.
 - Laging mas malinaw ang boses kaysa sa musika.
 
 
@@ -16,78 +16,72 @@ Hango sa mga totoong comment, pero binago ang salita at gawa-gawa ang mga pangal
 
 | Shot | Oras | Eksena | Nagsasalita | Linya |
 |---|---|---|---|---|
-| **1a** | 0:00<br>3.2 s | Malapit kay Trina, seryosong-seryoso, parang imbestigasyon | TRINA | KP… totoo ba? Dalawang views? |
-| **1b** | 0:03<br>2.9 s | Si KP, taas-noo | KP | Opo. Ako po 'yung isa. |
-| **1c** | 0:06<br>2.5 s | Lumapit si Trina | TRINA | At 'yung isa pa? |
-| **1d** | 0:08<br>1.8 s | CRASH ZOOM sa pagong, naka-ribbon, katabi ni KP sa sofa | KP | Siya po. |
-| **1e** | 0:10<br>3.4 s | TITLE CARD: DALAWANG VIEWS | — | *(walang boses)* |
+| **1a** | 0:00<br>6.6 s | Malapit kay Trina, may binabasa sa notes, magaan ang tono | TRINA | KP, nabasa ko 'to sa notes ko… 'yung unang video mo, dalawang views lang? |
+| **1b** | 0:06<br>5.2 s | Si KP, natatawa sa sarili | KP | Oo, dalawa lang. 'Yung isa, ako. Chineck ko lang kung na-upload. |
+| **1c** | 0:11<br>2.1 s | Lumapit si Trina | TRINA | Eh, 'yung isa? |
+| **1d** | 0:14<br>2.0 s | VTR: si Mama, nakatutok sa phone, proud na proud | KP | Si Mama. |
+| **1e** | 0:16<br>3.4 s | TITLE CARD: DALAWANG VIEWS | — | *(walang boses)* |
 
-## SEQUENCE 2 · PAANO NAGSIMULA (0:13)
-
-| Shot | Oras | Eksena | Nagsasalita | Linya |
-|---|---|---|---|---|
-| **2a** | 0:13<br>7.4 s | CRANE pababa sa studio: ilaw, LED, palakpakan ng audience | TRINA | Magandang gabi! Kasama natin ang content creator na si KP… at ang manager niyang si Bagal! |
-| **2b** | 0:21<br>3.7 s | Kumakaway si KP | KP | Hello po! Pasensya na, mabagal siyang mag-reply. |
-| **2c** | 0:24<br>2.1 s | Tanong ni Trina | TRINA | Paano ka nagsimula? |
-| **2d** | 0:27<br>5.2 s | VTR: ang kuwarto ni KP, may ring light at cellphone | KP | Sa kuwarto ko po. Studio ko na rin. Kainan na rin. |
-| **2e** | 0:32<br>3.2 s | VTR: sumasayaw nang todo, kaliwa kanan | KP | Sumayaw po ako… kasi uso. |
-| **2f** | 0:35<br>3.6 s | VTR: nagluluto, umuusok, may apoy ang kawali | KP | Nagluto po ako… kasi uso. Nasunog. |
-| **2g** | 0:39<br>3.7 s | VTR: multo si KP sa kumot. Walang reaksiyon si Bagal | KP | Prinank ko po si Bagal. Hindi nagulat. |
-| **2h** | 0:42<br>1.8 s | Natatawa si Trina | TRINA | Kailan 'yan? |
-| **2i** | 0:44<br>4.1 s | Two-shot: si KP, seryoso. Dahan-dahang lumingon kay Bagal | KP | Last year pa po. Hinihintay ko pa rin. |
-
-## SEQUENCE 3 · ANG MGA COMMENT (0:48)
+## SEQUENCE 2 · PAANO NAGSIMULA (0:19)
 
 | Shot | Oras | Eksena | Nagsasalita | Linya |
 |---|---|---|---|---|
-| **3a** | 0:48<br>4.3 s | Itinaas ni Trina ang cue cards | TRINA | May dala kami. Mga comment… sa videos mo. |
-| **3b** | 0:52<br>3.2 s | Kinabahan si KP | KP | Lahat po? Kasama 'yung… masakit? |
-| **3c** | 0:56<br>3.7 s | Ngiting may balak | TRINA | Lalo na 'yung masakit. Pero ito muna. |
-| **3d** | 0:59<br>2.9 s | LED: unang comment. TING! | TRINA | "Kalma lang, boss. Tuloy-tuloy lang!" |
-| **3e** | 1:02<br>4.1 s | VTR: naka-polo si KP kinabukasan, nakapamewang na parang CEO | KP | Tinawag niya po akong boss. Nag-polo ako kinabukasan. |
-| **3f** | 1:06<br>2.9 s | LED: ikalawang comment, pink at may puso | TRINA | "Nanood ako. May aral kasi." |
-| **3g** | 1:09<br>4.3 s | Naluluha si KP, ayaw umamin | KP | Hindi po ako umiiyak. Malakas lang… ang aircon. |
-| **3h** | 1:13<br>4.5 s | Namula ang ilaw. LED: ikatlong comment | TRINA | "AI slop. Mediocre. Gamitin mo ang sarili mong galing." |
-| **3i** | 1:18<br>1.4 s | CRASH ZOOM: ang mukha ni KP | KP | Aray. |
-| **3j** | 1:19<br>3.2 s | Pumasok si Bagal sa shell niya | KP | Pati po si Bagal… nasaktan. |
+| **2a** | 0:19<br>7.5 s | CRANE pababa sa studio: ilaw, LED, palakpakan ng audience | TRINA | Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Bagal. |
+| **2b** | 0:26<br>2.9 s | Kumakaway si KP | KP | Hi po! Salamat sa pag-imbita. |
+| **2c** | 0:29<br>4.1 s | Tanong ni Trina | TRINA | Kuwentuhan lang tayo, ha. Paano ka ba nagsimula? |
+| **2d** | 0:33<br>4.8 s | VTR: ang kuwarto ni KP, may ring light at cellphone | KP | Sa kuwarto lang. Pag-uwi ko galing trabaho, doon ako nagre-record. |
+| **2e** | 0:38<br>4.8 s | VTR: sumasayaw nang todo, kaliwa kanan | KP | Kung ano'ng uso, 'yon ang ginagawa ko. Kaya sumayaw ako. |
+| **2f** | 0:43<br>4.5 s | VTR: nagluluto, umuusok, may apoy ang kawali | KP | Nagluto rin ako. Nasunog, pero in-upload ko pa rin. |
+| **2g** | 0:48<br>4.8 s | VTR: multo si KP sa kumot. Kalmado lang si Bagal | KP | Pati prank, sinubukan ko kay Bagal. Hindi naman siya nagulat. |
 
-## SEQUENCE 4 · MAY TAMA SIYA (1:22)
+## SEQUENCE 3 · ANG MGA COMMENT (0:52)
 
 | Shot | Oras | Eksena | Nagsasalita | Linya |
 |---|---|---|---|---|
-| **4a** | 1:22<br>2.1 s | Humina ang ilaw. Malumanay na si Trina | TRINA | Ano'ng ginawa mo? |
-| **4b** | 1:25<br>4.1 s | INSERT: ang haba ng reply niya, may footnotes | KP | Nag-type po ako ng reply. Mahaba. May footnotes. |
-| **4c** | 1:29<br>6.2 s | Tumahimik ang studio. Dahan-dahang lapit kay KP | KP | Pero bago ko pinindot… binasa ko ulit. At alam n'yo po ang pinakamasakit? |
-| **4d** | 1:35<br>2.1 s | Pinakamalapit na kuha | KP | May tama siya. |
-| **4e** | 1:37<br>1.8 s | Nagulat si Trina | TRINA | May tama? |
-| **4f** | 1:39<br>5.9 s | Two-shot, nakikinig si Trina | KP | Sumasayaw ako kasi uso. Nagluluto ako kasi uso. Nasaan po… ako doon? |
-| **4g** | 1:45<br>5.1 s | INSERT: binura ang reply, pinalitan ng "Salamat po." | KP | Kaya binura ko ang reply. Ang isinulat ko… "Salamat po." |
-| **4h** | 1:50<br>6.6 s | Bumalik ang ilaw. LED: ang mga natutunan niya, isa-isa | KP | Magtuloy-tuloy. Maglagay ng aral. Ikuwento ang sarili kong kuwento. 'Yung pang-apat… mamaya na po. |
+| **3a** | 0:52<br>5.6 s | Itinaas ni Trina ang cue cards | TRINA | Nagbasa kami ng comments sa videos mo. Okay lang bang basahin natin? |
+| **3b** | 0:58<br>4.1 s | Kinabahan si KP | KP | Sige. Pero may ilan do'n na masakit, ha. |
+| **3c** | 1:02<br>2.9 s | LED: unang comment. TING! | TRINA | "Kalma lang, boss. Tuloy-tuloy lang!" |
+| **3d** | 1:05<br>6.4 s | VTR: kinabukasan, nagre-record ulit si KP sa kuwarto | KP | Naalala ko 'yan. Titigil na sana ako no'n. Pero dahil d'yan, nag-upload ulit ako. |
+| **3e** | 1:11<br>3.7 s | LED: ikalawang comment, pink at may puso | TRINA | Ito pa. "Nanood ako. May aral kasi." |
+| **3f** | 1:15<br>4.8 s | Naantig si KP | KP | Ang simple lang, 'no? Pero ilang beses kong binalikan 'yan. |
+| **3g** | 1:20<br>5.5 s | Namula ang ilaw. LED: ikatlong comment | TRINA | Tapos… ito. "AI slop. Mediocre. Gamitin mo ang sarili mong galing." |
+| **3h** | 1:25<br>2.5 s | CRASH ZOOM: ang mukha ni KP | KP | Ayan. 'Yan 'yung masakit. |
 
-## SEQUENCE 5 · ANG BAGONG LUTO (1:56)
-
-| Shot | Oras | Eksena | Nagsasalita | Linya |
-|---|---|---|---|---|
-| **5a** | 1:56<br>3.7 s | Diretsong tanong | TRINA | Pero gumagamit ka pa rin ng AI? |
-| **5b** | 2:00<br>5.5 s | Hindi umiwas si KP | KP | Opo. Tool po siya, parang kaldero. Pero 'yung ulam… timpla ko. |
-| **5c** | 2:06<br>2.9 s | Tawanan | TRINA | At ano'ng unang niluto mo? |
-| **5d** | 2:09<br>5.5 s | VTR: si Mama, may sandok, nagluluto habang nanenermon | KP | Kuwento po ni Mama. Na kayang magluto at manermon… nang sabay. |
-| **5e** | 2:14<br>4.1 s | VTR: pinapanood ni Mama ang video sa phone | MAMA | Ako ba 'yan?! Bakit ang ingay ko d'yan?! |
-| **5f** | 2:18<br>2.9 s | Lumambot si Mama, naluluha | MAMA | Ulitin mo nga. 'Yung dulo. |
-| **5g** | 2:21<br>2.1 s | Sabik na si Trina | TRINA | Ilan ang views? |
-| **5h** | 2:23<br>2.1 s | LED: umaakyat ang bilang, 2 hanggang 57 | KP | Limampu't pito po! |
-| **5i** | 2:25<br>1.8 s | Malumanay si Trina | TRINA | Hindi milyon. |
-| **5j** | 2:27<br>6.4 s | Pinakamainit na linya. Dahan-dahang lapit | KP | Hindi nga po. Pero limampu't pitong tao 'yon. Hindi na kasya sa kuwarto ko. |
-
-## SEQUENCE 6 · SALAMAT, AT BITIN (2:34)
+## SEQUENCE 4 · MAY TAMA SIYA (1:28)
 
 | Shot | Oras | Eksena | Nagsasalita | Linya |
 |---|---|---|---|---|
-| **6a** | 2:34<br>2.9 s | Huling tanong | TRINA | Mensahe mo sa mga nag-comment? |
-| **6b** | 2:36<br>5.5 s | Tumingin si KP diretso sa camera | KP | Sa mga pumuri, salamat po. Sa mga pumuna… mas salamat po. |
-| **6c** | 2:42<br>5.9 s | Malapit, may kislap sa mata | KP | Hindi pa po ako magaling. Pero mas magaling na ako… kaysa kahapon. |
-| **6d** | 2:48<br>2.9 s | Palakpakan. Biglang TUMALON si Bagal! | TRINA | Ay! Ano'ng nangyari kay Bagal?! |
-| **6e** | 2:51<br>4.1 s | Tumayo si KP, tuwang-tuwa, may confetti | KP | Nagulat na siya! 'Yung prank ko! Gumana na! |
-| **6f** | 2:55<br>3.2 s | TING! LED: 1 bagong comment | TRINA | Teka… may humabol na comment. |
-| **6g** | 2:58<br>2.4 s | Binasa ni KP. Nanlaki ang mata | KP | Hala. Galing kay… |
-| **6h** | 3:00<br>3.7 s | ITIM. Tapos sumilip si KP, kumindat | KP | Bitin ba? Kayo po ang nagturo n'yan. |
+| **4a** | 1:28<br>3.3 s | Humina ang ilaw. Malumanay na si Trina | TRINA | Ano'ng ginawa mo no'ng nabasa mo? |
+| **4b** | 1:31<br>4.1 s | INSERT: ang mahaba niyang sagot, nakatutok na sa SEND | KP | Nainis ako, siyempre. Nag-type ako ng mahabang sagot. |
+| **4c** | 1:35<br>4.8 s | Tumahimik ang studio. Dahan-dahang lapit kay KP | KP | Pero bago ko i-send, pinanood ko ulit 'yung videos ko. |
+| **4d** | 1:40<br>3.6 s | Pinakamalapit na kuha | KP | Tapos naisip ko… may punto siya. |
+| **4e** | 1:44<br>4.8 s | Two-shot, nakikinig si Trina | KP | Puro gaya lang ako sa uso. Wala akong sariling kuwento. |
+| **4f** | 1:49<br>4.8 s | INSERT: binura ang reply, pinalitan ng "Salamat po." | KP | Kaya binura ko 'yung sagot ko. Nagpasalamat na lang ako. |
+| **4g** | 1:54<br>9.1 s | Bumalik ang ilaw. LED: ang mga natutunan niya, isa-isa | KP | Tapos inilista ko 'yung mga payo nila. Tuloy-tuloy lang. Lagyan ng aral. Sariling kuwento. At mag-iwan ng bitin, para may aabangan. |
+
+## SEQUENCE 5 · ANG BAGONG LUTO (2:03)
+
+| Shot | Oras | Eksena | Nagsasalita | Linya |
+|---|---|---|---|---|
+| **5a** | 2:03<br>4.1 s | Diretsong tanong | TRINA | Gumagamit ka pa rin ba ng AI ngayon? |
+| **5b** | 2:07<br>5.6 s | Diretso ang sagot ni KP | KP | Oo, nakakatulong siya sa paggawa. Pero 'yung kuwento, sa akin na galing. |
+| **5c** | 2:12<br>4.1 s | Tawanan | TRINA | Ah, okay. Ano 'yung unang kuwentong ginawa mo? |
+| **5d** | 2:16<br>7.2 s | VTR: si Mama, may sandok, nagluluto habang nanenermon | KP | Tungkol kay Mama. Lagi siyang galit habang nagluluto, pero kami pa rin ang inuuna niyang pakainin. |
+| **5e** | 2:24<br>4.1 s | VTR: pinapanood ni Mama ang video sa phone | MAMA | Uy, ako ba 'yan? Gan'yan ba ako kaingay? |
+| **5f** | 2:28<br>3.3 s | Lumambot si Mama, naluluha | MAMA | Ulitin mo nga, anak. 'Yung dulo. |
+| **5g** | 2:31<br>3.3 s | Sabik na si Trina | TRINA | Ang sweet naman! Kumusta 'yung views? |
+| **5h** | 2:34<br>2.5 s | LED: umaakyat ang bilang, 2 hanggang 57 | KP | Umabot ng limampu't pito! |
+| **5i** | 2:37<br>7.9 s | Pinakamainit na linya. Dahan-dahang lapit | KP | Dati, kami lang ni Mama ang nanood. Ngayon, may mga taong hindi ko kilala na naglaan ng oras. |
+
+## SEQUENCE 6 · SALAMAT, AT BITIN (2:45)
+
+| Shot | Oras | Eksena | Nagsasalita | Linya |
+|---|---|---|---|---|
+| **6a** | 2:45<br>3.7 s | Huling tanong | TRINA | Ano'ng gusto mong sabihin sa mga nag-comment? |
+| **6b** | 2:48<br>6.8 s | Tumingin si KP diretso sa camera | KP | Salamat sa mga nagpalakas ng loob ko. Pati sa mga nagsabi ng totoo, kahit masakit. |
+| **6c** | 2:55<br>6.8 s | Malapit, may kislap sa mata | KP | Marami pa akong dapat matutunan. Pero mas maayos na 'yung gawa ko ngayon kaysa dati. |
+| **6d** | 3:02<br>4.1 s | Palakpakan ang audience | TRINA | At 'yon ang mahalaga. Palakpakan natin si KP! |
+| **6e** | 3:06<br>2.9 s | Tumayo si KP, tuwang-tuwa, may confetti | KP | Salamat po sa inyong lahat! |
+| **6f** | 3:09<br>4.5 s | TING! LED: 1 bagong comment | TRINA | Ay, sandali. May bagong comment na pumasok, ngayon lang. |
+| **6g** | 3:13<br>3.2 s | Binasa ni KP. Nanlaki ang mata | KP | Patingin? Teka… kilala ko 'to. |
+| **6h** | 3:17<br>4.1 s | ITIM. Tapos sumilip si KP, kumindat | KP | Sa susunod na video ko na lang ikukuwento. |
