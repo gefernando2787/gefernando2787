@@ -28,6 +28,8 @@ Reply to the owner in Tagalog/Taglish.
   - Use a close-up only for the hook and the single heaviest line of a scene, at most one or two per minute.
   - Check stills: heads and feet must be inside the frame. Reference: `storyboards/anim_sample/dialogue_test_wide.mp4`.
 
+- **Smooth movement (owner's request):** start every new video from the `storyboards/images_views/2d/` engine and render at **60 fps** (`FPS=60`, the default there; `video_views/encode.sh` keeps 60). It eases poses in, closes eyelids gradually, moves hands and head with the loudness of the voice, makes listeners nod, has slow sways in place of fast shakes, and dissolves softly when the place changes (`mixFrom`). No sudden pops, no jittery `shake`.
+
 ## 1b. Camera tricks (use them in every video, matched to the beat)
 Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/anim_sample/2d/showcase.js` (copy the beat functions and the `post` effects).
 | Trick | How (showcase.js) | Use it for |

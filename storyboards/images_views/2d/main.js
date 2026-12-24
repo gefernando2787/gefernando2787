@@ -34,7 +34,7 @@ export async function renderShot(g, sh) {
   // out-of-focus foreground layer (over-the-shoulder heads, door frames, plants): nearer than the scene, so it moves faster
   if (WIDE && sh.set === 'brgy' && ['night', 'storm', 'dusk'].includes(o.time) && !o.flood && !sh.noBars) wet(g, cam, o.sec || 0);
   if (sh.key) { const [kx, ky, kr, ka] = sh.key; g.save(); g.globalCompositeOperation = 'multiply'; const gr = g.createRadialGradient(kx * W, ky * H, kr * W * .35, kx * W, ky * H, kr * W); gr.addColorStop(0, 'rgba(255,255,255,1)'); const v = Math.round(255 * (1 - ka)); gr.addColorStop(1, `rgb(${v},${v},${Math.min(255, v + 14)})`); g.fillStyle = gr; g.fillRect(0, 0, W, H); g.restore(); }
-  if (sh.fore) { g.save(); g.filter = `blur(${sh.foreBlur ?? 9}px)`; sh.fore(g, o.sec || 0, sh._t ?? .7); g.restore(); } // out-of-focus foreground, screen space
+  if (sh.fore) { const q = 1 / 7; fg2.setTransform(1, 0, 0, 1, 0, 0); fg2.clearRect(0, 0, foreC.width, foreC.height); fg2.setTransform(q, 0, 0, q, 0, 0); sh.fore(fg2, o.sec || 0, sh._t ?? .7); g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.imageSmoothingQuality = 'high'; g.drawImage(foreC, 0, 0, foreC.width * 7, foreC.height * 7); g.restore(); } // out-of-focus foreground, screen space
   finish(g, { tint: sh.tint ?? (sh.set === 'brgy' ? BT[o.time || 'day'] : set?.tint), warm: sh.warm, vignette: -1, grain: 0 });
   if (set && set.lights) set.lights(g, cam, o);
   if (sh.lights) withCam(g, cam, 1, () => sh.lights(g, cam, o));
@@ -49,6 +49,7 @@ export async function renderShot(g, sh) {
 
 const BT = { day: '#fff4e2', gold: '#ffe6c0', dusk: '#c49ab4', night: '#7f8fcc', storm: '#95a9b9', dawn: '#ffe2d0' };
 // ---- the film look: bloom, teal shadows / amber highlights, anamorphic streaks, lightning, gate weave, cinema bars ----
+const foreC = document.createElement('canvas'); foreC.width = Math.ceil(W / 7); foreC.height = Math.ceil(H / 7); const fg2 = foreC.getContext('2d');
 const small = document.createElement('canvas'); small.width = W / 4; small.height = H / 4; const sg = small.getContext('2d');
 export const BAR = WIDE ? 131 : 150;
 // shallow focus: the set goes soft, the people stay sharp
@@ -58,8 +59,8 @@ function softBg(g, px) { dg.filter = `blur(${px / 2}px)`; dg.drawImage(g.canvas,
 function wet(g, cam, sec) { const y0 = H / 2 + (372 - cam.y) * cam.z, h = H - y0; if (h < 24) return; dg.filter = 'blur(2.5px)'; dg.drawImage(g.canvas, 0, 0, df.width, df.height); dg.filter = 'none'; g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.beginPath(); g.rect(0, y0, W, h); g.clip(); g.globalAlpha = .34; g.globalCompositeOperation = 'screen';
   for (let y = 0; y < h; y += 8) { const sy = (y0 - y - 8) / 2; if (sy < 0) break; g.drawImage(df, 0, sy, df.width, 4, Math.sin(y * .09 + sec * 3) * (2 + y * .02), y0 + y, W, 8); } g.restore(); }
 function film(g, sh) {
-  sg.filter = 'brightness(.8) contrast(2.3) blur(3px)'; sg.clearRect(0, 0, small.width, small.height); sg.drawImage(g.canvas, 0, 0, small.width, small.height); sg.filter = 'none';
-  g.save(); g.globalCompositeOperation = 'screen'; g.globalAlpha = .3; g.filter = 'blur(12px)'; g.drawImage(small, 0, 0, W, H); g.restore();
+  sg.filter = 'brightness(.8) contrast(2.3) blur(4.3px)'; sg.clearRect(0, 0, small.width, small.height); sg.drawImage(g.canvas, 0, 0, small.width, small.height); sg.filter = 'none';
+  g.save(); g.globalCompositeOperation = 'screen'; g.globalAlpha = .3; g.drawImage(small, 0, 0, W, H); g.restore();
   const cold = sh.look === 'cold', sec = sh.o?.sec || 0;
   g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = cold ? 'rgba(40,110,150,.42)' : 'rgba(255,170,90,.34)'; g.fillRect(0, 0, W, H);
   g.globalCompositeOperation = 'lighten'; g.fillStyle = cold ? 'rgb(10,22,34)' : 'rgb(20,20,30)'; g.fillRect(0, 0, W, H);          // lifted, slightly blue blacks
@@ -69,6 +70,7 @@ function film(g, sh) {
 }
 function bars(g) { g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, BAR); g.fillRect(0, H - BAR, W, BAR); }
 
+const MIX = .4, mixC = document.createElement('canvas'); mixC.width = W; mixC.height = H;
 // video mode: window.frame(id, t, sec) renders one animated frame and returns a JPEG data URL
 window.frame = async (id, t, sec) => {
   const g = document.getElementById('c').getContext('2d'); const sh = SHOTS[id];
@@ -77,6 +79,10 @@ window.frame = async (id, t, sec) => {
     for (let i = 0; i < sh.split.length; i++) { const k = sh.split[i]; await renderShot(tg, animShot(SHOTS[k], k, t, sec)); g.drawImage(tmp, 0, H * .25, W, H / 2, 0, i * H / 2, W, H / 2); }
     g.fillStyle = 'rgba(255,255,255,.9)'; g.fillRect(0, H / 2 - 2, W, 4);
   } else await renderShot(g, animShot(sh, id, t, sec));
+  if (sh.mixFrom && sec < MIX) {   // soft dissolve out of the previous shot, which keeps moving underneath
+    const p = SHOTS[sh.mixFrom], k = sec / MIX, m = mixC.getContext('2d'); await renderShot(m, animShot(p, sh.mixFrom, 1, p.d + sec));
+    g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1 - k * k * (3 - 2 * k); g.drawImage(mixC, 0, 0); g.restore();
+  }
   return g.canvas.toDataURL('image/jpeg', .92);
 };
 

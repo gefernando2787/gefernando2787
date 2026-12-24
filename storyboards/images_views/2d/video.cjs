@@ -1,8 +1,8 @@
 // Render animated shots to MP4 segments: node video.js <timeline.json> <outdir> [ids...]
-// Each shot gets round(dur*30) frames, piped straight into ffmpeg (H.264, 30 fps; AR=916 or AR=169).
+// Each shot gets round(dur*30) frames, piped straight into ffmpeg (H.264, 60 fps by default; AR=916 or AR=169).
 const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
-const ROOT = __dirname, AR = process.env.AR || '916', PORT = AR === '169' ? 8874 : 8873, FPS = 30, WORKERS = +(process.env.WORKERS || 4);
+const ROOT = __dirname, AR = process.env.AR || '916', PORT = AR === '169' ? 8874 : 8873, FPS = +(process.env.FPS || 60), WORKERS = +(process.env.WORKERS || 4);
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.png': 'image/png' };
 const server = http.createServer((req, res) => {
   const f = path.join(ROOT, decodeURIComponent(req.url.split('?')[0]));

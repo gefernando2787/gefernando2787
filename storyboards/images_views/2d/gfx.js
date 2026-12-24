@@ -345,15 +345,15 @@ function face(g, sp, ex, R, o) {
   const brow = (a, dy = 0) => { line(g, e1 - R * .17, ey - R * .33 + dy, e1 + R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); line(g, e2 + R * .17, ey - R * .33 + dy, e2 - R * .15, ey - R * .33 - a + dy, INK, lw * 1.25); };
   const wet = ['cry', 'sob', 'sad', 'closedSad'].includes(ex) || (o.fx || []).includes('tear1');
   const lash = (e, side) => { if (!sp.lashes) return; const ox = e + side * R * .1; line(g, ox, ey - R * .06, ox + side * R * .07, ey - R * .11, INK, lw * .55); line(g, ox + side * R * .01, ey - R * .01, ox + side * R * .08, ey - R * .03, INK, lw * .5); };
-  const dots = (k = 1) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => {   // big glossy brown eyes with two catchlights
+  const lid = o.lid || 0; const dots = (k = 1) => { if (lid > .82) return arcs(false); [[e1, -1], [e2, 1]].forEach(([e, side]) => { g.save(); g.translate(0, ey + R * .05 * lid); g.scale(1, 1 - lid * .92); g.translate(0, -ey);   // big glossy brown eyes with two catchlights
     ell(g, e, ey, R * .145 * k, R * .17 * k, '#2a1810', INK, lw * .5); ell(g, e, ey + R * .05 * k, R * .1 * k, R * .08 * k, '#5a3422');
     circ(g, e + R * .05 * k, ey - R * .06 * k, R * .06 * k, '#fff'); circ(g, e - R * .05 * k, ey + R * .07 * k, R * .028 * k, 'rgba(255,255,255,.9)');
-    curve(g, [[e - R * .16 * k, ey - R * .1 * k], [e, ey - R * .22 * k], [e + R * .16 * k, ey - R * .1 * k]], INK, lw * .7); lash(e, side); }); };
+    curve(g, [[e - R * .16 * k, ey - R * .1 * k], [e, ey - R * .22 * k], [e + R * .16 * k, ey - R * .1 * k]], INK, lw * .7); lash(e, side); g.restore(); }); };
   const arcs = (up = true) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => { curve(g, up ? [[e - R * .15, ey + R * .04], [e, ey - R * .16], [e + R * .15, ey + R * .04]] : [[e - R * .15, ey], [e, ey + R * .1], [e + R * .15, ey]], INK, lw); if (sp.lashes && !up) line(g, e + side * R * .15, ey, e + side * R * .21, ey - R * .04, INK, lw * .55); }); };
   const T = o.talk; const mouthLine = (w = .12) => T == null && line(g, mx - R * w, my, mx + R * w, my, INK, lw);
   const frown = () => T == null && curve(g, [[mx - R * .16, my + R * .07], [mx, my - R * .08], [mx + R * .16, my + R * .07]], INK, lw);
   const smile = (w = .2) => T == null && curve(g, [[mx - R * w, my - R * .05], [mx, my + R * .13], [mx + R * w, my - R * .05]], INK, lw);
-  const openMouth = (w = .26, h = .34) => { g.beginPath(); g.moveTo(mx - R * w, my - R * .06); g.quadraticCurveTo(mx, my + R * h, mx + R * w, my - R * .06); g.closePath(); fillStroke(g, '#c0302e', INK, lw); g.save(); g.clip(); ell(g, mx, my + R * h * .55, R * w * .6, R * .1, '#f07a7a'); g.restore(); };
+  const openMouth = (w = .26, h = .34) => { if (T != null) h *= .5 + .75 * T; g.beginPath(); g.moveTo(mx - R * w, my - R * .06); g.quadraticCurveTo(mx, my + R * h, mx + R * w, my - R * .06); g.closePath(); fillStroke(g, '#c0302e', INK, lw); g.save(); g.clip(); ell(g, mx, my + R * h * .55, R * w * .6, R * .1, '#f07a7a'); g.restore(); };
   // tear: no long stream any more, just a wet lower lid and a small drop under the eye (the falling drops are animated per shot)
   const tear = (x, big = 1) => { const y0 = ey + R * .14, tx = x + R * .01, dy = y0 + R * .12 * big;
     ell(g, x, y0, R * .1 * big, R * .04, '#a8dcf6', INK, lw * .4);
