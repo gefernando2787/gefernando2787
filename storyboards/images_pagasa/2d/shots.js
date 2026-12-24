@@ -1,5 +1,6 @@
 // BARANGAY PAG-ASA · series trailer (3:00, 9:16 + 16:9). Every shot: d = seconds, sp = speaker, ln = spoken line (ElevenLabs tags),
 // a = camera / motion (start values), o = set options. Cards have no caption because the text is already on screen.
+import { DUR } from './voice.js';
 import { W, H, WIDE, INK, drawChar, circ, ell, rect, line, curve, text, glow, lingrad, radgrad, poly, rng } from './gfx.js';
 import { backHead, bagal, coneG, tubig, monobloc } from './sets.js';
 
@@ -159,6 +160,7 @@ const WX = {
   h4: { camW: { x: -2690, y: -130, z: 2.1 }, fromW: { x: -2690, y: -130, z: 1.1 }, dof: 5, fore: headF(.06, .62, 210, '#120c12', '#1a1218', -20), foreBlur: 16 },
 };
 if (WIDE) for (const k in WX) Object.assign(SHOTS[k], WX[k]);
+for (const k in DUR) SHOTS[k].d = DUR[k];   // lengths follow the recorded narration
 export const ORDER = Object.keys(SHOTS);
 for (const k of ORDER) SHOTS[k].dur = SHOTS[k].d;
 // ---------- thumbnail / poster (not part of ORDER): node render.cjs poster, AR=169 node render.cjs poster ----------

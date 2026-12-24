@@ -7,6 +7,8 @@ const BLINKABLE = new Set(['neutral', 'smile', 'soft', 'sad', 'worried', 'firm',
 // cam: start camera (partial; missing keys = end value). mv: { charIndex: [dx, dy] } start offset, character travels to its storyboard spot.
 // o: option tweens { key: [from, to] }. fn(sh, t, sec): custom changes.
 import { W, H, WIDE } from './gfx.js';
+import { VOICE } from './voice.js';
+const TALK = { a3: 0, a6: 0, c2: 0, c3: 0, c4: 0, e7: 0, e12: 0, f3: 0, f5: 1, f8: 0, f9: 0 };   // which character on screen speaks
 export const ANIM = {};   // motion lives inside each shot (sh.a)
 const WET = new Set(['cry', 'sob', 'laughcry', 'closedSad']), JOY = new Set(['happy', 'laughcry', 'laugh', 'wacky']);
 // default motion: alternate push-in / drift, a bit faster than before so the cut feels alive
@@ -40,6 +42,7 @@ export function animShot(sh, id, t, sec) {
     const gait = c.legs === 'walk' || c.legs === 'run';
     if (gait && moving) { const step = Math.floor(sec * 7.5 + i) % 2; c.legs = step ? c.legs : 'stand'; c.y -= step ? 0 : c.s * .012; }
     else if (gait && !m) { c.legs = Math.floor(sec * 7.5 + i) % 2 ? c.legs : 'stand'; }
+    if (TALK[id] === i && VOICE[id]) c.talk = VOICE[id][Math.min(VOICE[id].length - 1, Math.round(sec * 30))];
     // blink: 3 frames every ~3.2 s
     const bt = (((sec + ph) % 3.2) + 3.2) % 3.2;
     if (bt < .1 && BLINKABLE.has(c.ex || 'neutral') && !c.ghost && !c.noBlink) c.ex = 'closed';

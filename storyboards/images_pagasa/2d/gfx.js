@@ -346,15 +346,16 @@ function face(g, sp, ex, R, o) {
     circ(g, e + R * .05 * k, ey - R * .06 * k, R * .06 * k, '#fff'); circ(g, e - R * .05 * k, ey + R * .07 * k, R * .028 * k, 'rgba(255,255,255,.9)');
     curve(g, [[e - R * .16 * k, ey - R * .1 * k], [e, ey - R * .22 * k], [e + R * .16 * k, ey - R * .1 * k]], INK, lw * .7); lash(e, side); }); };
   const arcs = (up = true) => { [[e1, -1], [e2, 1]].forEach(([e, side]) => { curve(g, up ? [[e - R * .15, ey + R * .04], [e, ey - R * .16], [e + R * .15, ey + R * .04]] : [[e - R * .15, ey], [e, ey + R * .1], [e + R * .15, ey]], INK, lw); if (sp.lashes && !up) line(g, e + side * R * .15, ey, e + side * R * .21, ey - R * .04, INK, lw * .55); }); };
-  const mouthLine = (w = .12) => line(g, mx - R * w, my, mx + R * w, my, INK, lw);
-  const frown = () => curve(g, [[mx - R * .16, my + R * .07], [mx, my - R * .08], [mx + R * .16, my + R * .07]], INK, lw);
-  const smile = (w = .2) => curve(g, [[mx - R * w, my - R * .05], [mx, my + R * .13], [mx + R * w, my - R * .05]], INK, lw);
+  const T = o.talk; const mouthLine = (w = .12) => T == null && line(g, mx - R * w, my, mx + R * w, my, INK, lw);
+  const frown = () => T == null && curve(g, [[mx - R * .16, my + R * .07], [mx, my - R * .08], [mx + R * .16, my + R * .07]], INK, lw);
+  const smile = (w = .2) => T == null && curve(g, [[mx - R * w, my - R * .05], [mx, my + R * .13], [mx + R * w, my - R * .05]], INK, lw);
   const openMouth = (w = .26, h = .34) => { g.beginPath(); g.moveTo(mx - R * w, my - R * .06); g.quadraticCurveTo(mx, my + R * h, mx + R * w, my - R * .06); g.closePath(); fillStroke(g, '#c0302e', INK, lw); g.save(); g.clip(); ell(g, mx, my + R * h * .55, R * w * .6, R * .1, '#f07a7a'); g.restore(); };
   // tear: no long stream any more, just a wet lower lid and a small drop under the eye (the falling drops are animated per shot)
   const tear = (x, big = 1) => { const y0 = ey + R * .14, tx = x + R * .01, dy = y0 + R * .12 * big;
     ell(g, x, y0, R * .1 * big, R * .04, '#a8dcf6', INK, lw * .4);
     ell(g, tx, dy, R * .06 * big, R * .072 * big, '#a8dcf6', INK, lw * .45); circ(g, tx - R * .02, dy - R * .02 * big, R * .017, '#fff'); };
   const fx = new Set(o.fx || []);
+  if (T != null && ex !== 'shout') { if (T < .08) line(g, mx - R * .12, my, mx + R * .12, my, INK, lw); else ell(g, mx, my + R * .02, R * (.1 + .05 * T), R * (.03 + .14 * T), '#5a1b1b', INK, lw * .8); }   // talking mouth, driven by the recorded voice
   switch (ex) {
     case 'neutral': dots(); brow(0); mouthLine(); break;
     case 'smile': dots(); brow(R * .03); smile(); break;
@@ -363,17 +364,17 @@ function face(g, sp, ex, R, o) {
     case 'laughcry': arcs(); brow(R * .1, -R * .04); openMouth(); tear(e1); tear(e2); break;
     case 'sad': dots(); brow(R * .11); frown(); break;
     case 'cry': dots(); brow(R * .13); frown(); tear(e1); tear(e2); break;
-    case 'sob': arcs(false); brow(R * .14); curve(g, [[mx - R * .2, my + R * .05], [mx - R * .1, my - R * .05], [mx, my + R * .05], [mx + R * .1, my - R * .05], [mx + R * .2, my + R * .05]], INK, lw); tear(e1, 1.25); tear(e2, 1.25); break;
+    case 'sob': arcs(false); brow(R * .14); if (T == null) curve(g, [[mx - R * .2, my + R * .05], [mx - R * .1, my - R * .05], [mx, my + R * .05], [mx + R * .1, my - R * .05], [mx + R * .2, my + R * .05]], INK, lw); tear(e1, 1.25); tear(e2, 1.25); break;
     case 'shock': for (const e of [e1, e2]) { circ(g, e, ey, R * .21, '#fff', INK, lw * .8); circ(g, e, ey, R * .06, INK); } ell(g, mx, my + R * .05, R * .1, R * .15, '#5a1b1b', INK, lw * .7); if (!o.noTicks) fx.add('ticks'); break;
     case 'stunned': for (const e of [e1, e2]) { circ(g, e, ey, R * .17, '#fff', INK, lw * .7); circ(g, e, ey, R * .05, INK); } mouthLine(.08); break;
     case 'angry': dots(); brow(-R * .14); rect(g, mx - R * .22, my - R * .08, R * .44, R * .18, '#fff', INK, lw * .8, R * .04); line(g, mx - R * .22, my + R * .01, mx + R * .22, my + R * .01, INK, lw * .5); fx.add('vein'); break;
-    case 'shout': dots(.9); brow(-R * .16); g.beginPath(); g.ellipse(mx, my + R * .06, R * .2, R * .17, 0, 0, Math.PI * 2); fillStroke(g, '#5a1b1b', INK, lw * .8); rect(g, mx - R * .14, my - R * .08, R * .28, R * .06, '#fff'); fx.add('vein'); break;
+    case 'shout': dots(.9); brow(-R * .16); g.beginPath(); g.ellipse(mx, my + R * .06, R * .2, R * (T == null ? .17 : .04 + .17 * T), 0, 0, Math.PI * 2); fillStroke(g, '#5a1b1b', INK, lw * .8); if (T == null || T > .55) rect(g, mx - R * .14, my - R * .08, R * .28, R * .06, '#fff'); fx.add('vein'); break;
     case 'firm': dots(); brow(-R * .04); mouthLine(.14); break;
-    case 'worried': dots(.85); brow(R * .13); curve(g, [[mx - R * .18, my], [mx - R * .09, my - R * .06], [mx, my], [mx + R * .09, my - R * .06], [mx + R * .18, my]], INK, lw); fx.add('sweat'); break;
+    case 'worried': dots(.85); brow(R * .13); if (T == null) curve(g, [[mx - R * .18, my], [mx - R * .09, my - R * .06], [mx, my], [mx + R * .09, my - R * .06], [mx + R * .18, my]], INK, lw); fx.add('sweat'); break;
     case 'closed': arcs(false); brow(R * .06); mouthLine(.1); break;
     case 'closedSad': arcs(false); brow(R * .13); frown(); break;
     case 'tired': for (const e of [e1, e2]) { g.beginPath(); g.moveTo(e - R * .15, ey); g.arc(e, ey, R * .15, 0, Math.PI); g.closePath(); fillStroke(g, INK); line(g, e - R * .19, ey, e + R * .19, ey, INK, lw); } brow(0); mouthLine(); break;
-    case 'gossip': for (const e of [e1, e2]) { g.beginPath(); g.moveTo(e - R * .15, ey); g.arc(e, ey, R * .15, 0, Math.PI); g.closePath(); fillStroke(g, INK); line(g, e - R * .19, ey, e + R * .19, ey, INK, lw); } line(g, e1 - R * .17, ey - R * .3, e1 + R * .15, ey - R * .3, INK, lw * 1.25); line(g, e2 - R * .15, ey - R * .42, e2 + R * .17, ey - R * .48, INK, lw * 1.25); curve(g, [[mx - R * .16, my], [mx + R * .02, my + R * .1], [mx + R * .2, my - R * .08]], INK, lw); break;
+    case 'gossip': for (const e of [e1, e2]) { g.beginPath(); g.moveTo(e - R * .15, ey); g.arc(e, ey, R * .15, 0, Math.PI); g.closePath(); fillStroke(g, INK); line(g, e - R * .19, ey, e + R * .19, ey, INK, lw); } line(g, e1 - R * .17, ey - R * .3, e1 + R * .15, ey - R * .3, INK, lw * 1.25); line(g, e2 - R * .15, ey - R * .42, e2 + R * .17, ey - R * .48, INK, lw * 1.25); if (T == null) curve(g, [[mx - R * .16, my], [mx + R * .02, my + R * .1], [mx + R * .2, my - R * .08]], INK, lw); break;
     case 'wacky': { // wink + one huge goofy eye, crooked brows, big grin with the tongue out
       line(g, e1 - R * .16, ey - R * .1, e1 + R * .12, ey, INK, lw * 1.1); line(g, e1 - R * .16, ey + R * .1, e1 + R * .12, ey, INK, lw * 1.1);
       circ(g, e2, ey - R * .02, R * .23, '#fff', INK, lw * .8); circ(g, e2 - R * .07, ey + R * .03, R * .085, INK); circ(g, e2 - R * .04, ey, R * .03, '#fff');

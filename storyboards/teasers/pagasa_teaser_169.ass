@@ -14,19 +14,19 @@ Style: Cta,Bebas Neue,64,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:00:14.90,Bar,,0,0,0,,{\fad(200,1200)\p1\pos(40,30)}m 0 0 l 16 0 16 120 0 120{\p0}
-Dialogue: 1,0:00:00.05,0:00:14.90,Logo,,0,0,0,,{\fad(0,1200)\clip(56,0,1920,300)\move(-512,90,88,90,0,450)}KWENTONGPAGONG
-Dialogue: 3,0:00:00.15,0:00:01.28,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HUWAG KANG
-Dialogue: 3,0:00:01.28,0:00:02.22,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}GAGALAW,
-Dialogue: 3,0:00:02.22,0:00:02.88,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK.
-Dialogue: 3,0:00:03.15,0:00:03.77,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}LIRA!
-Dialogue: 3,0:00:03.77,0:00:04.75,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BUKSAN MO
-Dialogue: 3,0:00:04.75,0:00:05.28,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}'TO!
-Dialogue: 3,0:00:05.55,0:00:06.29,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HOY.
-Dialogue: 3,0:00:06.29,0:00:07.88,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SUBUKAN MO.
-Dialogue: 3,0:00:08.15,0:00:09.17,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG GABI…
-Dialogue: 3,0:00:09.17,0:00:10.44,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BUONG BARANGAY
-Dialogue: 3,0:00:10.44,0:00:11.54,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ANG HUMARANG
-Dialogue: 3,0:00:11.54,0:00:12.33,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SA PINTO
-Dialogue: 3,0:00:12.33,0:00:12.60,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA.
-Dialogue: 4,0:00:13.00,0:00:14.90,Cta,,0,0,0,,{\pos(960,140)\fad(250,0)}▶ PANOORIN ANG BUONG TRAILER
+Dialogue: 2,0:00:00.00,0:00:14.98,Bar,,0,0,0,,{\fad(200,1200)\p1\pos(40,30)}m 0 0 l 16 0 16 120 0 120{\p0}
+Dialogue: 1,0:00:00.05,0:00:14.98,Logo,,0,0,0,,{\fad(0,1200)\clip(56,0,1920,300)\move(-512,90,88,90,0,450)}KWENTONGPAGONG
+Dialogue: 3,0:00:00.10,0:00:00.93,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HUWAG KANG
+Dialogue: 3,0:00:00.93,0:00:01.55,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}GAGALAW,
+Dialogue: 3,0:00:01.55,0:00:02.28,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK.
+Dialogue: 3,0:00:03.02,0:00:03.54,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}LIRA!
+Dialogue: 3,0:00:03.54,0:00:04.51,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BUKSAN MO
+Dialogue: 3,0:00:04.51,0:00:04.99,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}'TO!
+Dialogue: 3,0:00:05.53,0:00:06.03,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HOY.
+Dialogue: 3,0:00:06.03,0:00:07.55,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SUBUKAN MO.
+Dialogue: 3,0:00:08.33,0:00:09.35,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG GABI…
+Dialogue: 3,0:00:09.35,0:00:10.61,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BUONG BARANGAY
+Dialogue: 3,0:00:10.61,0:00:11.32,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ANG HUMARANG
+Dialogue: 3,0:00:11.32,0:00:11.83,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SA PINTO
+Dialogue: 3,0:00:11.83,0:00:12.26,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA.
+Dialogue: 4,0:00:13.23,0:00:14.98,Cta,,0,0,0,,{\pos(960,140)\fad(250,0)}▶ PANOORIN ANG BUONG TRAILER

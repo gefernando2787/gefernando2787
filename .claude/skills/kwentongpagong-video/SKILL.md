@@ -90,7 +90,8 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
 
 ## 3. Video (after the owner uploads the ElevenLabs mp3, voice "Pio – Friendly")
 1. **ASR:** Whisper word timings, then map each line to a shot.
-2. **Character voices:** build them from the owner's own take with pyworld (`voices.py`: pitch, formant, tremor). Never clone a voice.
+2. **Voices:** keep the owner's take exactly as recorded: no pitch, formant, speed or EQ change (owner's rule since the Barangay Pag-asa trailer). Only cut the pauses, add short fades and level the volume, as in `video_pagasa/clean.py`. Build converted character voices (`voices.py`) only if the owner asks. Never clone a voice.
+   - The speaking character's mouth follows the recorded voice (`voice.js`, `TALK` in `images_pagasa/2d/anim.js`).
    - narrator = Pio as-is
    - old woman / old man: lower or tremulous
    - woman: higher pitch and formants

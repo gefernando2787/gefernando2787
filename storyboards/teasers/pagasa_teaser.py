@@ -4,11 +4,10 @@ sys.path.insert(0, '..'); sys.path.insert(0, '../video_pagasa')
 from captions_lib import HDR, logo, cap, cta, chunk_line
 D = '../video_pagasa/'; tl = json.load(open(D + 'timeline.json')); S = {s['id']: s for s in tl['shots']}
 st = lambda k: S[k]['start']; en = lambda k: S[k]['start'] + S[k]['dur']
-PARTS = [(st('a3'), en('a4')), (st('a6'), en('a6')), (st('a7'), st('a7') + 4.6)]   # hide → the door → the flashlight → the whole barangay
-CARD = 2.3
-events = []
-for s_ in tl['shots']:
-    if s_['ln'] and not s_['quiet']: events += [(a, b, re.sub('^…', '', t)) for a, b, t in chunk_line(s_['start'] + .15, s_['start'] + s_['dur'] - .12, re.sub(r'\[[^\]]*\]\s*', '', s_['ln']))]
+PARTS = [(st('a3') + .1, en('a4')), (st('a6'), en('a6')), (st('a7'), st('a7') + 4.9)]   # hide → the door → the flashlight → the whole barangay
+CARD = round(14.98 - sum(b - a for a, b in PARTS), 2)
+sec = lambda x: sum(float(v) * k for v, k in zip(x.split(':'), (3600, 60, 1)))   # caption timing comes from the trailer (matched to the voice)
+events = [(sec(p[1]), sec(p[2]), p[9].split('}')[-1].strip()) for p in (l.split(',', 9) for l in open(D + 'captions_169.ass') if l.startswith('Dialogue: 3'))]
 SR = 48000; sr, m = wf.read(D + 'mix.wav'); m = m.astype(np.float64) / 32768
 aud, caps, t = [], [], 0.0
 for a, b in PARTS:
@@ -18,7 +17,7 @@ for a, b in PARTS:
     t += b - a
 CUT = t; T = CUT + CARD; assert T <= 15.0, T
 tt = np.arange(int(CARD * SR)) / SR; tail = np.zeros((len(tt), 2)); boom = np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 3.5) * .5; tail += boom[:, None]
-lo, hi = int(st('g2') * SR), int((st('g2') + CARD) * SR); tail += m[lo:hi][:len(tail)] * .6 * np.linspace(1, 0, len(tail))[:, None]   # warm music under the card
+lo, hi = int(st('g2') * SR), int((st('g2') + CARD) * SR); mu = wf.read(D + 'music.wav')[1].astype(np.float64) / 32768; tail += mu[lo:hi][:len(tail)] * .5 * np.linspace(1, 0, len(tail))[:, None]   # warm music under the card
 a_ = np.concatenate(aud + [tail]); a_ = a_ / np.abs(a_).max() * .9; wf.write('pagasa_teaser.wav', SR, (a_ * 32767).astype(np.int16))
 for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa_trailer_9x16.png', D + 'barangay-pag-asa-trailer_916.mp4'),
                             ('169', 1920, 1080, '../thumbnails/barangay-pag-asa_trailer_16x9.png', D + 'barangay-pag-asa-trailer_169.mp4')] if __import__('os').path.exists(v[4])]:
