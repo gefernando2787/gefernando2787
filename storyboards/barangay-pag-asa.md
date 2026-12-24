@@ -18,16 +18,18 @@ Tagline: "Lahat may kuwento. Hindi mo lang tinatanong."
 | `tess` | Ma'am Tess, 65, retired teacher | Mataray | Slowly forgetting |
 | `ising` | Lolo Ising, 78, waiting shed | Sira ang ulo | Has waited there for 30 years |
 | `bong` | Bong, 35, just released | Magnanakaw | Took the blame for his brother |
-| `sino` | The woman at the end (silhouette only) | | Keep her face hidden until Ep 10 |
+| `sino` | The woman at the end (silhouette only) | | Joy / Ligaya, 35. Keep her face hidden until the end of Ep 9 |
 
 ## The street (`brgy`, world x)
 Waiting shed -2700 · Lira's house (no. 7) -1500 · store 0 · street lamp 730 · house no. 15 at 1650 (burns in Ep 6) · barangay hall 2950.
 `o.time`: day, gold, dusk, night, storm, dawn. `o.flood`, `o.fire`, `o.trikeX`.
 
 ## Episodes
-1. Ang Bagong Lipat (Lira) · 2. Ang Listahan ni Aling Baby · 3. Ang Tambay sa Kanto (Jepoy) · 4. Ang Tsismosa (Cora) · 5. Ang Pasahero ni Mang Tonyo · 6. Ang Dating Preso (Bong) · 7. Ang Guro na Nakakalimot (Tess) · 8. Ang Unang Salita ni Popoy · 9. Ang Waiting Shed (Ising) · 10. Ang Bagyo (finale)
+Full plot, truth timeline, clues and cliffhangers: **`barangay-pag-asa_season1-plot.md`** (mystery drama; every episode opens on the previous cliffhanger).
 
-Season mystery: who is Lolo Ising waiting for, and where is Mang Tonyo's daughter? The trailer ends on "Sino sa kanila ang tatay niya?" Do not answer it before Ep 9 and 10.
+1. Ang Bagong Lipat (Lira) · 2. Ang Listahan (Baby) · 3. Ang Tambay sa Kanto (Jepoy) · 4. Ang Tsismosa (Cora) · 5. Ang Pasahero (Tonyo) · 6. Ang Dating Preso (Bong) · 7. Ang Guro na Nakakalimot (Tess) · 8. Ang Kalabog (everyone) · 9. Ang Bagyo · 10. Ang Waiting Shed (finale)
+
+The trailer's last scene ("'Tay?", both men turn) is the end of Ep 9. The answer, in Ep 10 only: both of them.
 Domestic violence is never shown on screen; only the knocking and the silhouette.
 
 ## Trailer (3:00)
