@@ -1,4 +1,4 @@
-[lively young woman, bright TV host voice] [careful, slower] "AI slop. Mediocre. Gamitin mo ang sarili mong galing."
+[lively young woman, bright TV host voice] [careful, slower] "Masyadong AI slop, sobrang mediocre."
 
 [young man, friendly playful voice] [exhales, honest] Dahil d'yan… muntik na akong tumigil.
 
@@ -22,13 +22,17 @@
 
 [young man, friendly playful voice] [honest, a little nervous] Sige. Pero may ilan do'n na masakit, ha.
 
-[lively young woman, bright TV host voice] [reading, friendly] "Kalma lang, boss. Tuloy-tuloy lang!"
+[lively young woman, bright TV host voice] [reading, friendly] "Kalma ka lang boss, be consistent lang."
 
 [young man, friendly playful voice] [fond] Naalala ko 'yan. Titigil na sana ako no'n. Dahil d'yan, nag-upload ulit ako.
 
-[lively young woman, bright TV host voice] [reading, warm] Ito pa. "Nanood ako. May aral kasi."
+[lively young woman, bright TV host voice] [reading, warm] Ito pa. "Tiwala ka lang. Nanood din ako ng video mo, may aral kasi."
 
 [young man, friendly playful voice] [touched] Ang simple lang, 'no? Pero ilang beses kong binalikan 'yan.
+
+[lively young woman, bright TV host voice] [reading, interested] "Gawa ka ng video na may cliffhanger. Aabangan nila 'yung next part."
+
+[young man, friendly playful voice] [playful] Magandang payo 'yan. Gagamitin ko 'yan mamaya.
 
 [lively young woman, bright TV host voice] [careful, softer] Tapos… ito. 'Yung "AI slop."
 
@@ -36,7 +40,7 @@
 
 [honest] Nainis ako, siyempre. Nag-type ako ng mahabang sagot.
 
-[calm, sincere] Pero binura ko rin. May punto siya, eh. Kaya nagpasalamat na lang ako.
+[calm, sincere] Pero binura ko rin. Sabi niya kasi, "nothing beats authentic content." May punto siya, eh. Kaya nagpasalamat na lang ako.
 
 [lively young woman, bright TV host voice] [curious, warm] Sige nga, ikuwento mo sa 'kin. Paano ka ba gumagawa ng video?
 

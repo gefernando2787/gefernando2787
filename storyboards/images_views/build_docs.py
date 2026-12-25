@@ -24,11 +24,11 @@ md = [f"""# Dalawang Views: Isang Panayam kay KP (storyboard)
 **Script:** `dalawang-views_narration.txt` (iisang boses) · `dalawang-views_dialogue.txt` (may label)
 **Engine:** `images_views/2d/` (`AR=169` o `AR=916 node render.cjs <shot>`), studio set: `studio.js`
 
-Hango sa mga totoong comment, pero binago ang salita at gawa-gawa ang mga pangalan at larawan.
+Totoong screenshot ang mga comment; permanenteng tinakpan ang pangalan at larawan ng nag-comment.
 
 ## Musika at tunog
 - Talk-show na tugtog: masayang bass, brass at palakpak ng audience. TING sa bawat comment, boink sa ARAY.
-- **2e:** tawanan. **3i-3j:** humihina ang banda, malambot na piano. **4c-4d:** pop sa bawat topic, ding sa napili. **4i:** tatak ng ULITIN at OK NA. **5k-5m:** kutitap ng ilaw, nakakatakot na tugtog, tili, tapos tawanan. **6b-6e:** ulan, mababang ugong at tibok ng puso. **6j:** palakpakan at confetti. **6k:** ulan at boom.
+- **2e:** tawanan. **3k-3l:** humihina ang banda, malambot na piano. **4c-4d:** pop sa bawat topic, ding sa napili. **4i:** tatak ng ULITIN at OK NA. **5k-5m:** kutitap ng ilaw, nakakatakot na tugtog, tili, tapos tawanan. **6b-6e:** ulan, mababang ugong at tibok ng puso. **6j:** palakpakan at confetti. **6k:** ulan at boom.
 - Laging mas malinaw ang boses kaysa sa musika.
 """]
 cur = None

@@ -1,4 +1,4 @@
-TRINA, HOST (BABAE, 30): [careful, slower] "AI slop. Mediocre. Gamitin mo ang sarili mong galing."
+TRINA, HOST (BABAE, 30): [careful, slower] "Masyadong AI slop, sobrang mediocre."
 
 KP (LALAKI, 27): [exhales, honest] Dahil d'yan… muntik na akong tumigil.
 
@@ -22,13 +22,17 @@ TRINA, HOST (BABAE, 30): [gentle] May dala kaming ilan. Okay lang bang basahin n
 
 KP (LALAKI, 27): [honest, a little nervous] Sige. Pero may ilan do'n na masakit, ha.
 
-TRINA, HOST (BABAE, 30): [reading, friendly] "Kalma lang, boss. Tuloy-tuloy lang!"
+TRINA, HOST (BABAE, 30): [reading, friendly] "Kalma ka lang boss, be consistent lang."
 
 KP (LALAKI, 27): [fond] Naalala ko 'yan. Titigil na sana ako no'n. Dahil d'yan, nag-upload ulit ako.
 
-TRINA, HOST (BABAE, 30): [reading, warm] Ito pa. "Nanood ako. May aral kasi."
+TRINA, HOST (BABAE, 30): [reading, warm] Ito pa. "Tiwala ka lang. Nanood din ako ng video mo, may aral kasi."
 
 KP (LALAKI, 27): [touched] Ang simple lang, 'no? Pero ilang beses kong binalikan 'yan.
+
+TRINA, HOST (BABAE, 30): [reading, interested] "Gawa ka ng video na may cliffhanger. Aabangan nila 'yung next part."
+
+KP (LALAKI, 27): [playful] Magandang payo 'yan. Gagamitin ko 'yan mamaya.
 
 TRINA, HOST (BABAE, 30): [careful, softer] Tapos… ito. 'Yung "AI slop."
 
@@ -36,7 +40,7 @@ KP (LALAKI, 27): [exhales] Ayan. 'Yan 'yung masakit.
 
 KP (LALAKI, 27): [honest] Nainis ako, siyempre. Nag-type ako ng mahabang sagot.
 
-KP (LALAKI, 27): [calm, sincere] Pero binura ko rin. May punto siya, eh. Kaya nagpasalamat na lang ako.
+KP (LALAKI, 27): [calm, sincere] Pero binura ko rin. Sabi niya kasi, "nothing beats authentic content." May punto siya, eh. Kaya nagpasalamat na lang ako.
 
 TRINA, HOST (BABAE, 30): [curious, warm] Sige nga, ikuwento mo sa 'kin. Paano ka ba gumagawa ng video?
 
