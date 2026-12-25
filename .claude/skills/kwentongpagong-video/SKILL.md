@@ -81,6 +81,11 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
 - **Series "Barangay Pag-asa":** read `storyboards/barangay-pag-asa.md` first (cast, street, episodes, what not to reveal). Start from `storyboards/images_pagasa/2d/`, not from `anim_sample`.
 
 ## 2. Storyboard
+- **Story arc on every video, interviews included** (owner: "masyadong boring, make it engaging, may hook, may build up, may final ending"):
+  - **Hook (0:00-0:15):** the most painful line plus an unanswered question shown on screen (reference: the angry reply with the cursor shaking on SEND, "ISE-SEND KO BA?"), then the title. Do not answer it until past the middle.
+  - **Build-up:** light start, a surprise or scare in the first minute, then each scene harder than the last; return to the hook question at the lowest point, answer it, then the heaviest line.
+  - **Final ending:** close the story with a callback to the beginning (reference: 2 VIEWS becomes 3, "IKAW ANG PANGATLO.", WAKAS). A teaser for the next work goes before the ending, never last.
+  - Never more than about 15 s of people only sitting and talking: act out what they tell (flashback room, clock, counter, inserts). Cut pleasantries. Reference: `storyboards/images_views/2d/shots.js` (STORY CUT).
 - **Length:** 3–5 min as asked. One shot per narration line, each ~4 s.
 - **Hook:** an intense, curiosity-driving opening. Sensitive topics are handled gently, with no graphic content.
 - **Sets:** detailed sets, and props held in the hands.

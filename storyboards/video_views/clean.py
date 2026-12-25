@@ -22,6 +22,8 @@ if __name__ == '__main__':
     assert len(A) == len(ids) == 58, len(ids); A = dict(zip(ids, A)); end = dict(zip(ids, list(A.values())[1:] + [len(x) / SR])); Y = {}; T0 = {}
     for k in ids:
         i, j = int(A[k] * 100), int(end[k] * 100); on = np.where(E[i:j] > .0045)[0]; i, j = max(i, i + on[0] - 4), min(j, i + on[-1] + 10); Y[k] = x[i * h:j * h].copy(); T0[k] = i / 100
+    c0 = q(20.15, 20.5); j = int(c0 * 100); i = int(T0['2c'] * 100); on = np.where(E[i:j] > .0045)[0]; Y['2c'] = x[i * h:min(j, i + on[-1] + 8) * h].copy(); print('2c cut', c0)   # story cut: "Okay naman po! Medyo puyat, pero masaya."
+
     # ---- twenty twenty-seven ----
     i0 = int(T0['6e'] * SR); head = x[i0:int(199.07 * SR)]; a = load('../video_kumpleto/vo/raw1.mp3', 6.285, 7.01); b = load('../video_pagasa_ep1/vo/raw.mp3', 193.255, 193.82)
     ref = rms(x[int(198.4 * SR):int(199.0 * SR)]); a *= ref / rms(a) * .95; b *= ref / rms(b) * .8; n = int(.03 * SR)
@@ -32,12 +34,13 @@ if __name__ == '__main__':
     print()
     OFF = {'1a': .7, '1b': .35, '2a': .8, '2d': .35, '2e': .3, '2g': .35, '3c': .45, '3d': .4, '3e': .45, '3f': .4, '3g': .45, '3i': .5, '3j': .35, '3k': .3, '3l': .3, '4a': .4, '4b': .5, '4c': .4, '4i': .35, '4j': .45, '4m': .4, '5a': .4, '5b': .4, '5f': .35, '5k': .4, '5l': .3, '5m': .3, '6b': .5, '6c': .7, '6d': .4, '6e': .4, '6f': .4, '6i': .45, '6j': .3}
     TAIL = {'1a': .4, '1b': .7, '2a': .5, '2e': 1.0, '2g': .5, '2h': .5, '3d': .5, '3f': .7, '3h': .5, '3i': .6, '3j': .6, '3l': .9, '4d': .5, '4e': .5, '4i': .9, '4j': 1.1, '4k': .8, '4m': .6, '5b': .6, '5d': .5, '5f': .7, '5g': .6, '5i': .7, '5k': .5, '5l': .6, '5m': .9, '6b': .5, '6c': 1.1, '6d': .5, '6e': 1.1, '6g': .6, '6i': .9, '6j': 2.0}
+    TAIL = {k: v if k in ('1b', '4j', '6c', '6e', '6i', '6j') else .25 + (v - .25) * .55 for k, v in TAIL.items()}   # story cut: tighter breaths
     # words that bring in list rows (time in the take)
     SAY = {'4i': [120.7, 123.7, 126.2], '5i': [166.55, 167.6, 168.6, 170.1]}
     os.makedirs('audio', exist_ok=True); dur, meta, mouth, tips = {}, {}, {}, {}
     for k in ids:
         y = Y[k]; e = env(y); act = e > .006; lv = 20 * np.log10(rms(y) + 1e-9); y = y * 10 ** (np.clip(.8 * (-19 - lv), -6, 10) / 20); y *= min(1, .9 / np.abs(y).max()); n = int(.02 * SR); y[:n] *= np.linspace(0, 1, n); y[-n * 2:] *= np.linspace(1, 0, n * 2)
-        off = OFF.get(k, .22); L = len(y) / SR; wf.write(f'audio/{k}.wav', SR, (np.concatenate([np.zeros(int(off * SR)), y]) * 32767).astype(np.int16)); dur[k] = np.ceil((off + L + TAIL.get(k, .32)) * 30) / 30
+        off = OFF.get(k, .22); L = len(y) / SR; wf.write(f'audio/{k}.wav', SR, (np.concatenate([np.zeros(int(off * SR)), y]) * 32767).astype(np.int16)); dur[k] = np.ceil((off + L + TAIL.get(k, .24)) * 30) / 30
         c = np.cumsum(act) / act.sum(); meta[k] = {'off': off, 'len': round(L, 3), 'act': [round(float(v), 3) for v in c]}
         mouth[k] = [round(float(v), 2) for v in np.clip(np.interp(np.arange(0, dur[k], 1 / 30), off + np.arange(len(e)) / 100, e / np.percentile(e, 95), 0, 0), 0, 1)]
         if k in SAY: tips[k] = [round(off + t - T0[k], 2) for t in SAY[k]]

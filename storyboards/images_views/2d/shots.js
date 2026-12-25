@@ -41,8 +41,8 @@ const reply = (mode) => (g, sec = 2, t = .7) => { phoneBG(g, sec); const k = WID
   g.save(); g.translate(W / 2, H / 2 - (WIDE ? 40 : 120)); g.scale(k, k); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 50; rect(g, -520, -235, 1040, 470, '#fff', INK, 8, 36); g.shadowBlur = 0;
   text(g, 'Sagutin ang comment', x, -183, 34, '#65676b', { ...MS, w: 700, align: 'left' }); line(g, -480, -148, 480, -148, '#ddd', 4);
   const L = ['Alam mo ba kung ilang oras ko \'tong ginawa?', 'Pagod ako galing trabaho, nag-edit pa rin ako', 'hanggang madaling-araw. Hindi mo alam', 'ang hirap ko…'], full = L.join('\n').length, type = (rows, n) => { let y = -100; for (const r of rows) { text(g, r.slice(0, Math.max(0, n)), x, y, z, '#0b0b0d', { ...MS, align: 'left' }); n -= r.length + 1; y += 52; } };
-  const q = 'Salamat po.', p = mode ? Math.max(0, Math.min(1, (sec - 2.2) / .8)) : 0;
-  if (!mode) type(L, Math.floor(full * Math.min(1, sec / 2.3))); else if (sec < 1.1) type(L, Math.floor(full * (1 - sec / 1.1))); else type([q], Math.floor(q.length * p));
+  const q = 'Salamat po.', p = mode === 1 ? Math.max(0, Math.min(1, (sec - 2.2) / .8)) : 0;
+  if (mode === 2) type(L, full); else if (!mode) type(L, Math.floor(full * Math.min(1, sec / 2.3))); else if (sec < 1.1) type(L, Math.floor(full * (1 - sec / 1.1))); else type([q], Math.floor(q.length * p));
   line(g, -480, 125, 480, 125, '#ddd', 4); rect(g, 290, 146, 190, 62, p >= 1 ? '#3fb06a' : '#2f80ed', INK, 5, 31); text(g, p >= 1 ? 'SENT ✓' : 'SEND', 385, 179, 32, '#fff', { ...MS, w: 700 });
   g.restore(); };
 const title = (g, sec = 3, t = .7) => { g.fillStyle = lingrad(g, 0, 0, W, H, [[0, '#4a3a2c'], [1, '#8a6b4e']]); g.fillRect(0, 0, W, H); g.save(); g.translate(W / 2, H / 2); g.rotate(sec * .12); for (let i = 0; i < 16; i++) { g.rotate(Math.PI / 8); poly(g, [[0, 0], [2200, -210], [2200, 210]], 'rgba(255,255,255,.035)'); } g.restore();
@@ -57,6 +57,20 @@ const laptop = (x, y) => ({ y: y + 20, d: (g, sec = 0) => { rect(g, x - 420, y -
 // Gong under a small bed sheet, and the lights acting up
 const multo = () => ({ y: 346, d: (g, sec = 0) => { const j = Math.abs(Math.sin(sec * 4)) * 10, x = 556, y = 100; g.save(); g.translate(0, -j); g.beginPath(); g.moveTo(x - 128, y); g.quadraticCurveTo(x - 140, y - 176, x, y - 182); g.quadraticCurveTo(x + 140, y - 176, x + 128, y); for (let i = 0; i < 5; i++) g.quadraticCurveTo(x + 102 - i * 51, y - 30, x + 77 - i * 51, y); g.closePath(); g.fillStyle = '#fbfbff'; g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke(); for (const q of [-1, 1]) ell(g, x - 26 + q * 34, y - 112, 17, 23, INK); ell(g, x - 26, y - 62, 15, 20, INK); g.restore(); } });
 const flick = (g, sec = 1) => { const a = Math.max(0, Math.sin(sec * 9) * .5 + Math.sin(sec * 23) * .35); g.fillStyle = `rgba(6,6,30,${.12 + .4 * a})`; g.fillRect(0, 0, W, H); };
+// ---- story cut: the dark room, the SEND button, the view counter ----
+const ROOM = (ex, cam, camW, o = {}, pose = 'relaxed') => ({ ...CUT, vignette: .62, set: 'bedroomR', cam, camW, tint: '#7f8cc4', a: { cam: { z: cam.z * .84 } }, chars: [C('paoHome', 0, 330, 720, ex, pose, { look: 0 })], props: [laptop(0, 400)], tk: 0, ...o });
+const RC = [{ x: 0, y: -120, z: 1.75 }, { x: 0, y: -90, z: 2.15 }], RW = [{ x: 0, y: -250, z: 1.0 }, { x: 0, y: -170, z: 1.35 }];
+// the angry reply is written, the cursor creeps to SEND and shakes there; does he press it?
+const hover = (label) => (g, sec = 2) => { reply(2)(g, sec); const k = WIDE ? 1.065 : .83, p = Math.min(1, sec / 1.1), q = 1 - (1 - p) ** 3, sh = p >= 1 ? 5 : 0, bx = W / 2 + 395 * k, by = H / 2 - (WIDE ? 40 : 120) + 190 * k, x = bx + (1 - q) * W * .22 + Math.sin(sec * 31) * sh, y = by + (1 - q) * H * .3 + Math.sin(sec * 23) * sh;
+  g.save(); const v = g.createRadialGradient(bx, by, 60, bx, by, W * .75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(20,0,0,${.25 + .4 * q + .08 * Math.sin(sec * 7.5)})`); g.fillStyle = v; g.fillRect(-200, -200, W + 400, H + 400); g.translate(x, y); g.scale(1.5, 1.5); poly(g, [[0, 0], [0, 62], [15, 48], [26, 74], [38, 68], [27, 43], [47, 42]], '#fff', INK, 6); g.restore();
+  if (label && sec > 1.15) { const z = Math.min(1, (sec - 1.15) / .16); g.save(); g.translate(W / 2, H * (WIDE ? .84 : .7)); g.scale(1.5 - .5 * z, 1.5 - .5 * z); g.translate(-W / 2, 0); g.globalAlpha = z; bigTitle(g, [[label, WIDE ? 130 : 120, 0, '#fffaf0', '#ffd2a0']], W * .88); g.restore(); } };
+// view counter: rolls from a to b at t0
+const views = (a, b, t0, note, y = WIDE ? .2 : .2, k0 = 1) => (g, sec = 1) => { const k = (WIDE ? 1 : .95) * k0, p = Math.max(0, Math.min(1, (sec - t0) / .35)), e2 = p * p * (3 - 2 * p), b2 = 1 + .22 * Math.sin(Math.PI * p); g.save(); g.translate(W / 2, H * y); g.scale(k * b2, k * b2); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 34; rect(g, -260, -78, 520, 156, '#1d1a20', '#fff3d8', 7, 78); g.shadowBlur = 0; ell(g, -170, 0, 50, 31, '#fff3d8', INK, 5); circ(g, -170, 0, 19, INK); circ(g, -164, -6, 6, '#fff');
+  g.save(); g.beginPath(); g.rect(-100, -66, 110, 132); g.clip(); text(g, String(a), -45, 8 - e2 * 140, 120, '#ffd95a', { w: 400, font: 'Titan' }); text(g, String(b), -45, 148 - e2 * 140, 120, '#ffd95a', { w: 400, font: 'Titan' }); g.restore(); text(g, (p > .5 ? b : a) === 1 ? 'VIEW' : 'VIEWS', 120, 7, 62, '#fff8e4', { w: 400, font: 'Titan' }); if (note && p >= 1) tagAt(g, note, WIDE ? 390 : 0, WIDE ? 4 : 128, WIDE ? 54 : 44, -.02); g.restore(); };
+const pagod = (g, sec = 1, t = .5) => { const T0 = ['9:00 PM', '10:30 PM', '12:00 AM', '1:45 AM', '3:07 AM'], q = Math.min(4, Math.floor(sec / 1.45)), f = Math.min(1, (sec - q * 1.45) / .18); g.fillStyle = `rgba(6,8,30,${.34 * t})`; g.fillRect(0, 0, W, H); g.save(); g.translate(W / 2, H * (WIDE ? .15 : .2)); const k = (WIDE ? 1 : .95) * (1.18 - .18 * f); g.scale(k, k); g.shadowColor = '#ff5a3a'; rect(g, -270, -80, 540, 160, '#120c10', INK, 8, 24); g.shadowBlur = 26; text(g, T0[q], 0, 8, 104, '#ff7a55', { w: 400, font: 'Titan' }); g.restore(); };
+const pangatlo = (g, sec = 3) => { g.fillStyle = lingrad(g, 0, 0, 0, H, [[0, '#0d0b12'], [1, '#2a1a14']]); g.fillRect(0, 0, W, H); if (sec > 1.9) { const a = Math.min(1, (sec - 1.9) / .5); g.save(); g.globalAlpha = a; g.globalCompositeOperation = 'lighter'; const q = g.createRadialGradient(W / 2, H * .45, 0, W / 2, H * .45, 760); q.addColorStop(0, 'rgba(255,170,60,.4)'); q.addColorStop(1, 'rgba(255,140,40,0)'); g.fillStyle = q; g.fillRect(0, 0, W, H); g.restore(); }
+  views(2, 3, 1.75, '', .36, WIDE ? 1.55 : 1.5)(g, sec); if (sec > 2.35) { const p = Math.min(1, (sec - 2.35) / .3); g.save(); g.globalAlpha = p; g.translate(0, (1 - p) * 40); bigTitle(g, WIDE ? [['IKAW ANG PANGATLO.', 150, H * .67, '#fff27a', '#f0a000']] : [['IKAW ANG', 170, H * .54, '#fffaf0', '#ffe3b0'], ['PANGATLO.', 190, H * .645, '#fff27a', '#f0a000']], W * .88); g.restore(); } };
+const wakas = (g, sec = 3) => { g.fillStyle = lingrad(g, 0, 0, 0, H, [[0, '#2a1a14'], [1, '#6b4a30']]); g.fillRect(0, 0, W, H); const p = Math.min(1, sec / .4); g.save(); g.globalAlpha = p; bigTitle(g, [['SALAMAT, PANGATLO.', WIDE ? 120 : 100, H * .36, '#fffaf0', '#ffe3b0'], ['WAKAS', WIDE ? 230 : 230, H * (WIDE ? .58 : .47), '#fff27a', '#f0a000']], W * .88); g.restore(); bagal(g, W * (.2 + .11 * sec), H * (WIDE ? .93 : .7), WIDE ? 1.5 : 2, 1, sec); };
 export const SHOTS = {
   // 1 ---- HOOK (silip sa pinakamasakit na comment)
   '1a': { act: 'SILIP: pulang ilaw, ang pinakamasakit na comment sa LED', ...L('slop'), o: { led: 'slop' }, chars: [T('worried'), P('stunned')], a: { cam: { z: .7 }, camShake: 2 }, tk: 0, sp: 'TRINA', ln: '[careful, slower] "Masyadong AI slop, sobrang mediocre."' },
@@ -125,11 +139,26 @@ export const SHOTS = {
   '6j': { act: 'Palakpakan ang audience, tumayo si KP, confetti', ...S(TWO, [T('happy', 'waveBoth'), C('pao', 250, 400, 740, 'happy', 'waveBoth', { look: 1 })]), a: { cam: { z: .74 }, camShake: 3 }, fore: crowd(1), foreBlur: 5, post: sparks, tk: 0, sp: 'TRINA', ln: '[cheerful] Palakpakan natin si KP!' },
   '6k': { act: 'HULING SULYAP: buong screen, mga mata sa ulan. COMING SOON 2027. Tapos itim', set: 'none', noBars: true, overlay: (g, s = 3) => { seriesArt(g, 0, 0, W, H, s + .6, { tag: 1.6 }); }, d: 4.2 },
 };
-export const ORDER = Object.keys(SHOTS);
+// ---- STORY CUT (owner: hook, build-up, final ending): same recording, retold as one story ----
+Object.assign(SHOTS['1b'], { act: 'BALIK-TANAW: madilim na kuwarto, si KP at ang ilaw ng laptop' }, ROOM('cry', ...RC));
+SHOTS['1d'] = { act: 'Nakasulat na ang galit na reply. Nakatutok ang cursor sa SEND. ISE-SEND KO BA?', set: 'none', noBars: true, overlay: hover('ISE-SEND KO BA?'), d: 3.2 };
+Object.assign(SHOTS['1c'], { d: 2.7, cut: true });
+SHOTS['2c'].ln = '[warm, a little nervous] Okay naman po! Medyo puyat, pero masaya.';
+SHOTS['5d'].post = views(1, 2, .35, '');
+Object.assign(SHOTS['4m'], { act: 'BALIK-TANAW: umiikot ang orasan, 9 PM hanggang 3:07 AM' }, ROOM('sad', ...RW), { post: pagod, a: { cam: { z: .8 } } });
+Object.assign(SHOTS['3d'], { act: 'BALIK-TANAW: titigil na sana, tapos nabasa niya ang comment' }, ROOM('soft', ...RC, { tint: '#a9a6c8' }));
+SHOTS['3m'] = { act: 'Balik sa SEND: nanginginig ang cursor. Tibok ng puso', set: 'none', noBars: true, overlay: hover(''), d: 2.8 };
+Object.assign(SHOTS['4g'], { act: 'Mag-isa sa kuwarto, lumalayo ang camera' }, ROOM('sad', { x: 0, y: -420, z: .62 }, { x: 0, y: -270, z: .92 }, { tint: '#a9a6c8', a: { cam: { z: 1.0 } } }));
+Object.assign(SHOTS['4j'], { key: [.5, .42, .8, .62] });
+SHOTS['7a'] = { act: 'WAKAS: in-upload niya ang bago. Unang view: siya', ...ROOM('smile', ...RW, { tint: '#cfc4c8', post: views(0, 1, 1.1, 'AKO', WIDE ? .13 : .2) }), vignette: .4, d: 3.0 };
+SHOTS['7b'] = { ...SHOTS['5f'], act: 'Ikalawang view: si Mama', ln: undefined, sp: undefined, chars: [C('mamaR', 0, 340, 720, 'laughcry', 'phoneFace', { hold: 'phone' })], post: views(1, 2, .7, 'SI MAMA', WIDE ? .13 : .2), a: { cam: { z: 1.3 } }, d: 2.9 };
+SHOTS['7c'] = { act: 'Itim. 2 VIEWS… naging 3. IKAW ANG PANGATLO.', set: 'none', noBars: true, overlay: pangatlo, d: 5.4 };
+SHOTS['7d'] = { act: 'SALAMAT, PANGATLO. WAKAS. Dumaan si Gong', set: 'none', noBars: true, overlay: wakas, d: 3.6 };
+export const ORDER = '1a 1b 1d 1c 2a 2b 2c 2f 2g 5a 5j 5k 5l 5m 5c 5d 5e 5f 5g 4l 4m 3a 3b 3c 3d 3i 3j 3k 3m 3l 4f 4g 4c 4d 4h 4i 4j 4k 6a 6b 6c 6d 6e 6h 6i 6j 7a 7b 7c 7d'.split(' ');
 const words = s => s.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).length;
 for (const id of ORDER) { const s = SHOTS[id]; s.d = DUR[id] ?? s.d ?? +(words(s.ln) / 2.6 + (s.ln.split('…').length - 1) * .25 + 1.0).toFixed(2); s.dur = s.d; }
 // soft dissolve whenever the place or the screen changes (studio <-> VTR <-> LED); plain cuts between the two chairs, like real TV
-ORDER.forEach((id, i) => { const s = SHOTS[id], p = SHOTS[ORDER[i - 1]]; if (p && (s.set !== p.set || (s.o?.led || '') !== (p.o?.led || '') || s.overlay || p.overlay) && !s.a?.crash) s.mixFrom = ORDER[i - 1]; });
+ORDER.forEach((id, i) => { const s = SHOTS[id], p = SHOTS[ORDER[i - 1]]; if (p && !s.cut && (s.set !== p.set || (s.o?.led || '') !== (p.o?.led || '') || s.overlay || p.overlay) && !s.a?.crash) s.mixFrom = ORDER[i - 1]; });
 // list rows appear as they are said (o.say = the words that bring in each row; TIPS from the recording wins)
 for (const id of ORDER) { const s = SHOTS[id]; if (!s.o?.say) continue; const L = s.ln.replace(/\[[^\]]*\]\s*/, ''); s.o = { ...s.o, at: s.o.say.map((w, i) => { const k = L.indexOf(w); if (k < 0) console.error('missing word', id, w); return TIPS?.[id]?.[i] ?? .3 + (s.d - .75) * k / L.length; }) }; }
 // Thumbnail: KP hurt by the (masked) real comment, Trina shocked, house title style

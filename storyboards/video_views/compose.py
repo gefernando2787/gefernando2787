@@ -87,25 +87,27 @@ def groove(t0, t1, prog=P1, lead=LEAD, v=1.0, drums=1, brass=0):
         x += 4 * BT; i += 1
 def hit(t, ch=(60, 64, 67, 71), v=1.0): put(M, kick(.8) * v, t); put(M, snare(.3) * v, t); [put(M, horn(n + 5, .3, .1) * v, t, 1, .15) for n in ch]; put(M, hat(.2, .7) * v, t, 1, .3)
 def soft(t0, t1, v=.09, prog=None, lead=None): prog = prog or [(45, (60, 64, 69)), (41, (60, 65, 69)), (36, (60, 64, 67)), (43, (59, 62, 67))]; n = max(1, round((t1 - t0) / 2.7)); bars(t0, t1, [prog[i % len(prog)] for i in range(n)], lead or [(72, 76), (77, 72), (76, 72), (74, 71)], v, .01, 4, .2)
-# 1 hook: only bass and finger snaps under the harsh comment, then the title
-for k in np.arange(st('1a') + .15, en('1b') - .4, BT): i = int(round((k - st('1a')) / BT)); put(M, bass((36, 43, 45, 43, 41, 43, 38, 43)[i % 8], .3, .3), k); (i % 2) and put(M, snare(.1), k)
-hit(st('1c') + .05); groove(st('1c') + BT * .5, en('1c') - .1, HAPPY, LEAD, 1.15, 1.1, 1); hit(en('1c') - .28, v=.8)
-# 2 welcome
-groove(st('2a') + .1, en('2c'), P1, LEAD, .85, .9, 1); groove(st('2d') + .1, en('2e') - .1, HAPPY, LEAD, .95, 1, 1); groove(st('2f') + .1, en('2h'), P1, None, .7, .6)
-# 3 comments: light, warmer, then the bass drops out on "AI slop"
-soft(st('3a') + .1, en('3b'), .06); groove(st('3c') + .3, en('3d'), HAPPY, LEAD, .7, .7); soft(st('3e') + .2, en('3f'), .1); groove(st('3g') + .3, en('3h') - .1, P1, LEAD, .7, .7)
-hum('3i', '3i', 28, .15); put(M, boom(.7), st('3i') + .1); put(M, piano(63, 3, .2), st('3i') + .4); put(M, piano(62, 3, .2), st('3i') + 2)
-put(M, stab(51, .3), st('3j') + .1); put(M, stab(45, .3), st('3j') + .35); soft(st('3k') + .1, en('3k'), .05); soft(st('3l') + .1, en('3l'), .1)
-# 4 how he works: light groove, then piano for "ako pa rin ang may huling desisyon"
-groove(st('4a') + .1, en('4c'), P1, None, .65, .55); groove(st('4d') + .1, en('4e') - .1, HAPPY, LEAD, .75, .75); groove(st('4f') + .1, en('4h') - .1, P1, None, .6, .5)
-groove(st('4i') + .1, en('4i') - .1, HAPPY, None, .65, .6); soft(st('4j') + .05, en('4j'), .13); hit(st('4k') + .15, v=.6); groove(st('4k') + .3, en('4k'), HAPPY, None, .6, .6); soft(st('4l') + .1, en('4m'), .09)
-# 5 first videos and plans, the lights-out gag
-groove(st('5a') + .1, en('5c') - .1, P1, LEAD, .75, .7); soft(st('5e') + .1, en('5g'), .11); groove(st('5h') + .1, en('5i') - .1, HAPPY, LEAD, .8, .8); groove(st('5j') + .1, en('5j') - .1, P1, None, .6, .5)
-hum('5k', '5l', 25, .15); tension('5k', '5l', 73, .05); [put(M, bell(n, .07), st('5k') + .3 + i * .42) for i, n in enumerate((76, 82, 79, 85, 78, 84))]; put(M, braam(25, .4, 1.8), st('5l') + .2); groove(st('5m') + .15, en('5m') - .1, HAPPY, LEAD, .9, .9, 1)
-# 6 the series: dark drone, heartbeat, 2027 hit; then thanks and applause
-hum('6a', '6d', 26, .13); tension('6b', '6d', 74, .035); heart(st('6c') + .3, en('6d') - .3, .32); put(M, riser(1.6, .22), st('6e') + 1.0 - .2); put(M, braam(26, .45), en('6e') - 1.45); put(M, boom(.8), en('6e') - 1.45)
-groove(st('6f') + .1, en('6g') - .1, P1, LEAD, .75, .7); soft(st('6h') + .1, en('6i'), .13); hit(st('6j') + .1, v=.8); groove(st('6j') + .2, en('6j') - .1, HAPPY, LEAD, 1.0, 1.1, 1)
-put(M, boom(.9), st('6k') + .1); hum('6k', '6k', 26, .16); heart(st('6k') + .9, en('6k') - .8, .35); put(M, braam(26, .5), st('6k') + 1.5)
+# STORY CUT: hook (dread) > light start > the scare gag > tired and alone > the hurtful comment > SEND? > answer > climax > mystery > quiet ending
+hum('1a', '1d', 26, .16); put(M, boom(.8), st('1a') + .1); put(M, piano(63, 3, .22), st('1a') + .5); put(M, piano(62, 3, .22), st('1a') + 2.4); tension('1b', '1d', 74, .035); put(M, piano(57, 3, .22), st('1b') + .1); put(M, piano(56, 3, .2), st('1b') + 2.2)
+heart(st('1b') + .3, st('1d'), .3); heart(st('1d') + .05, en('1d') - .5, .5, 104); put(M, riser(2.6, .3), st('1d') + .3); put(M, braam(26, .3, 1.4), st('1d') + 1.15)
+hit(st('1c') + .02, v=1.1); put(M, boom(.7), st('1c')); groove(st('1c') + BT * .5, en('1c') - .1, HAPPY, LEAD, 1.15, 1.1, 1)
+groove(st('2a') + .1, en('2c'), P1, LEAD, .85, .9, 1); groove(st('2f') + .1, en('2g'), P1, None, .7, .6); groove(st('5a') + .1, en('5j') - .1, HAPPY, LEAD, .85, .85)
+hum('5k', '5l', 25, .16); tension('5k', '5l', 73, .055); [put(M, bell(n, .07), st('5k') + .3 + i * .42) for i, n in enumerate((76, 82, 79, 85, 78, 84))]; put(M, braam(25, .5, 1.8), st('5l') + .02); put(M, boom(.8), st('5l')); groove(st('5m') + .15, en('5m') - .1, HAPPY, LEAD, .95, .95, 1)
+groove(st('5c') + .1, en('5c'), P1, None, .6, .4); soft(st('5e') + .1, en('5g'), .11)
+# tired and alone
+soft(st('4l') + .1, en('4m'), .1, [(45, (60, 64, 69)), (41, (60, 65, 69)), (38, (57, 62, 65)), (40, (56, 59, 64))]); soft(st('3a') + .1, en('3b'), .06); soft(st('3c') + .2, en('3d'), .11)
+hum('3i', '3m', 26, .16); put(M, boom(.8), st('3i') + .1); put(M, piano(63, 3, .2), st('3i') + .4); put(M, piano(62, 3, .2), st('3i') + 2); put(M, stab(51, .3), st('3j') + .1); put(M, stab(45, .3), st('3j') + .35)
+tension('3k', '3m', 74, .04); heart(st('3k') + .2, en('3k'), .28, 84); heart(st('3m') + .02, en('3m') - .55, .5, 112); put(M, riser(2.2, .28), st('3m') + .05)
+soft(st('3l') + .5, en('3l'), .12)
+# the hard question, his answer, the climax
+groove(st('4f') + .1, en('4f') - .1, P1, None, .55, .4); soft(st('4g') + .1, en('4g'), .08); groove(st('4c') + .1, en('4d') - .1, HAPPY, LEAD, .7, .7); put(M, strings(45, S['4h']['dur'], .08, 1), st('4h')); groove(st('4i') + .1, en('4i') - .1, HAPPY, None, .65, .65)
+put(M, riser(1.2, .16), st('4j') - 1.1); soft(st('4j') + .05, en('4j'), .16); hit(st('4k') + .05, v=.8); groove(st('4k') + .2, en('4k'), HAPPY, LEAD, .9, .9, 1)
+# the new series
+hum('6a', '6d', 26, .13); tension('6b', '6d', 74, .035); heart(st('6c') + .3, en('6d') - .3, .32); put(M, riser(1.6, .22), st('6e') + .8); put(M, braam(26, .45), en('6e') - 1.45); put(M, boom(.8), en('6e') - 1.45)
+soft(st('6h') + .1, en('6i'), .14); hit(st('6j') + .1, v=.8); groove(st('6j') + .2, en('6j') - .3, HAPPY, LEAD, 1.0, 1.1, 1)
+# quiet ending: one piano theme, a held breath at "2 VIEWS", then it opens on "3"
+bars(st('7a') + .2, en('7b'), [(45, (60, 64, 69)), (41, (60, 65, 69))], [(72, 76), (77, 76)], .09, .02, 4, .24)
+o = st('7c') + 1.75; put(M, boom(.5), o); bars(o, en('7d') + .4, [(41, (60, 65, 69)), (43, (59, 62, 67)), (36, (60, 64, 67))], [(77, 81), (79, 83), (84, 0)], .17, .03, 6, .3); put(M, choir(60, 5.5, .05), o); put(M, choir(67, 5.5, .04), o)
 # hall reverb
 ir = R.normal(0, 1, (int(2.8 * SR), 2)) * np.exp(-tt(2.8) * 2.3)[:, None]; ir = np.stack([lp(ir[:, c], 4200, 1) for c in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0)); M = M + np.stack([ss.fftconvolve(M[:, c], ir[:, c])[:len(M)] for c in (0, 1)], 1) * .16
 # ---- sound design ----
@@ -136,29 +138,33 @@ def clap(d, v=.1, dens=60):   # an audience of single claps
 def ting(t, v=.14): put(X, bell(88, v), t); put(X, bell(95, v * .6), t + .07)
 def pop(v=.25): t = tt(.12); return np.sin(2 * np.pi * (380 * t + 2600 * t * t)) * np.exp(-t * 28) * v
 def boink(v=.3): t = tt(.5); return np.sin(2 * np.pi * np.cumsum(210 + 130 * np.sin(2 * np.pi * 13 * t) * np.exp(-t * 6)) / SR) * np.exp(-t * 7) * v
-for a, b in (('2a', '5j'), ('6f', '6j')): put(X, murmur(en(b) - st(a), .008), st(a))
+for a, b in (('2a', '5j'), ('6h', '6j')): put(X, murmur(en(b) - st(a), .008), st(a))
 def zap(d=.5, v=.1): t = tt(d); return ss.square(2 * np.pi * 120 * t) * (np.sin(2 * np.pi * 17 * t + 4 * np.sin(2 * np.pi * 5 * t)) > .3) * v * .4 + hp(R.normal(0, 1, len(t)), 3000) * (np.sin(2 * np.pi * 23 * t) > .7) * v
 def rain(d, v=.05): return fade(hp(R.normal(0, 1, int(d * SR)), 1200), .4, .5) * v
 put(X, whoosh(.25, .6), st('1c') - .25); put(X, clap(S['1c']['dur'] - .4, .05), st('1c') + .3); put(X, clap(S['2a']['dur'] * .55, .1, 90), st('2a'))
-for k in ('2d', '4b', '5f'): put(X, whoosh(.14, .5), st(k) - .1)
-for k in ('5a', '5b', '5g'):   # clips flash onto the LED wall
+for k in ('1b', '4m', '3d', '4g', '7a', '5f'): put(X, whoosh(.14, .5), st(k) - .1)
+for k in ('5a', '5g'):   # clips flash onto the LED wall
     for i in range(3): put(X, whoosh(.1, .25), st(k) + .05 + i * .28); put(X, pop(.2), st(k) + .2 + i * .28)
-put(X, pop(.25), st('2g') + .25); [put(X, clap(.7, .035, 40), st(k) + .4) for k in ('2h', '4e', '5d')]
-for k in ('3c', '3e', '3g'): ting(st(k) + .22)
+put(X, pop(.25), st('2g') + .25); [put(X, clap(.7, .035, 40), st(k) + .4) for k in ('5d',)]
+for k in ('3c',): ting(st(k) + .22)
 ting(st('3i') + .2, .08); ting(st('1a') + .15, .08); put(X, boink(), st('3j') + .15)
 for y in np.arange(st('3k') + .15, st('3k') + 2.3, .095): put(X, click(R.uniform(.1, .22)), y + R.uniform(-.02, .02))
 for y in np.arange(st('3l') + .1, st('3l') + 1.1, .06): put(X, click(.14), y)
 for y in np.arange(st('3l') + 2.2, st('3l') + 3.0, .08): put(X, click(.18), y)
 put(X, pop(.25), st('3l') + 3.05)
-for y in np.arange(st('4b') + .4, en('4b') - .4, .13): put(X, click(R.uniform(.04, .1)), y)
+for y in np.arange(st('4m') + .3, en('4m') - .3, .13): put(X, click(R.uniform(.04, .1)), y)
 for i in range(5): put(X, pop(.16), st('4c') + .4 + i * .45)
 put(X, click(.5), st('4d') + 1.6)
 import re
 V = open('../images_views/2d/voice.js').read(); TIPS = json.loads(re.search(r'TIPS = (\{.*?\});', V).group(1))
-for k in ('4i', '5i'): [put(X, pop(.2), st(k) + t) for t in TIPS[k]]
+for k in ('4i',): [put(X, pop(.2), st(k) + t) for t in TIPS[k]]
 put(X, clap(S['4k']['dur'] - .5, .08, 80), st('4k') + .3)
 put(X, zap(1.2), st('5k') + .4); put(X, zap(.5), en('5k') - .45); put(X, thunder(.4), st('5l') + .05); put(X, clap(1.6, .05), st('5m') + 1.2)
 put(X, rain(en('6e') - st('6c'), .05), st('6c')); put(X, thunder(.4), st('6c') + .15); put(X, thunder(.5), en('6e') - 1.4)
-put(X, clap(S['6j']['dur'] - .2, .14, 130), st('6j') + .2); put(X, rain(S['6k']['dur'], .06), st('6k')); put(X, thunder(.6), st('6k') + .1)
+put(X, clap(S['6j']['dur'] - .2, .14, 130), st('6j') + .2); crickets(st('4m') + .1, en('4m') - .1); crickets(st('1b') + .1, en('1b') - .1); crickets(st('3d') + .1, en('3d')); crickets(st('4g') + .1, en('4g'))
+for i in range(1, 5): put(X, click(.45), st('4m') + i * 1.45); put(X, clang(1500, .05), st('4m') + i * 1.45)
+put(X, whoosh(.2, .5), st('1d') + .9)
+for k, d in (('5d', .35), ('7a', 1.1), ('7b', .7), ('7c', 1.75)): put(X, whoosh(.12, .3), st(k) + d - .05); ting(st(k) + d + .2, .13)
+put(X, click(.5), st('7a') + .7); put(X, clap(2.6, .05, 60), st('7d') + .2)
 def out(n, B, pk): B = B[:N].copy(); f = int(.8 * SR); B[-f:] *= np.linspace(1, 0, f)[:, None]; B = np.tanh(B / np.percentile(np.abs(B), 99.95) * .9); B *= pk / np.abs(B).max(); wf.write(n, SR, (B * 32767).astype(np.int16))
 out('music.wav', M, .9); out('sfx.wav', X, .9); print('ok', T)

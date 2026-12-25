@@ -4,14 +4,14 @@
 set -e
 cd "$(dirname "$0")"
 SEG=${1:?segments dir}; AR=${2:?916 or 169}; OUT=${3:?out}; ASS=${4:-}; TMP=$(mktemp -d)
-if [ $AR = 916 ]; then WH=1080:1920; ES=../endscreen/endscreen_9x16.mp4; BR=2600k; else WH=1920:1080; ES=../endscreen/endscreen_16x9.mp4; BR=2600k; fi
+if [ $AR = 916 ]; then WH=1080:1920; ES=../endscreen/endscreen_9x16.mp4; BR=3400k; else WH=1920:1080; ES=../endscreen/endscreen_16x9.mp4; BR=3400k; fi
 TOTAL=$(python3 -c "import json;print(json.load(open('timeline.json'))['total'])")
 : > $TMP/list.txt
 for row in $(python3 -c "import json;print(' '.join(f\"{s['id']}:{s['dur']}\" for s in json.load(open('timeline.json'))['shots']))"); do
   id=${row%%:*}; d=${row##*:}; vf=""
   case $id in
     1a) vf="fade=in:st=0:d=0.5";;
-    6k) vf="fade=out:st=$(python3 -c "print($d-.4)"):d=0.4";;
+    7d) vf="fade=out:st=$(python3 -c "print($d-.4)"):d=0.4";;
   esac
   if [ -n "$vf" ]; then ffmpeg -loglevel error -y -i $SEG/$id.mp4 -vf "$vf" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p $TMP/$id.mp4; else cp $SEG/$id.mp4 $TMP/$id.mp4; fi
   echo "file '$TMP/$id.mp4'" >> $TMP/list.txt

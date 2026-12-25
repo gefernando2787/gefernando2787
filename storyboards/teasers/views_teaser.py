@@ -2,7 +2,7 @@
 import json, subprocess, sys, numpy as np, scipy.io.wavfile as wf
 sys.path.insert(0, '..'); from captions_lib import HDR, logo, cap, cta
 D = '../video_views/'; S = {s['id']: s for s in json.load(open(D + 'timeline.json'))['shots']}; st = lambda k: S[k]['start']; en = lambda k: st(k) + S[k]['dur']
-PARTS = [(st('1a') + .5, en('1b') - .3), (st('4f') + .1, en('4f'))]; CARD = round(min(3.6, 14.98 - sum(b - a for a, b in PARTS)), 2)
+PARTS = [(st('1a') + .5, en('1d') - .05)]; CARD = round(min(3.6, 14.98 - sum(b - a for a, b in PARTS)), 2)
 sec = lambda x: sum(float(v) * k for v, k in zip(x.split(':'), (3600, 60, 1))); events = [(sec(p[1]), sec(p[2]), p[9].split('}')[-1].strip()) for p in (l.split(',', 9) for l in open(D + 'captions_169.ass') if l.startswith('Dialogue: 3'))]
 SR = 48000; m = wf.read(D + 'mix.wav')[1].astype(float) / 32768; aud, caps, t = [], [], 0.0
 for a, b in PARTS:

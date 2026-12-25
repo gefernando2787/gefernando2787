@@ -280,3 +280,7 @@ Characters are shown full-body, with the set visible, in most shots. Close-ups a
 
 ## 19. End screen (required)
 Every video ends with the 8-second KwentongPagong end screen (`storyboards/endscreen/`): "SALAMAT SA PANONOOD!", SUBSCRIBE and FOLLOW buttons clicked, the cast waving.
+
+## Story arc (all videos, interviews included)
+
+Hook with an open question, a surprise in the first minute, rising difficulty, the question answered at the lowest point, the heaviest line, then a final ending that calls back to the beginning. Teasers for other work go before the ending. Act out what characters tell instead of showing them only sitting. Details: section 2 of the skill.
