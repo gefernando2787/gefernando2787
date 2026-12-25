@@ -51,6 +51,8 @@
 - **Build-up:** Masaya siya, may pumapansin na sa kanya. Birthday niya, at walang tumawag na anak. Si Lira lang ang kumatok, may dalang sopas. Nang makita ni Lira ang video, namutla ito: "Burahin n'yo po. Hahanapin niya kami." Hindi siya kabit. Tumatakas siya.
 - **Cliffhanger:** Binura ni Cora ang video, pero may nabasa siyang lumang usapan. Ibinigay na niya ang address sa "nag-aalalang asawa." Bagong mensahe: "Salamat po. Papunta na ako."
 
+- **Naidagdag sa storyboard (panatilihin sa susunod na episode):** muntik nang masabi ni Cora kay Ising ang tungkol sa sulat, pero hindi niya itinuloy. Binura niya ang litrato ng sulat; si Jepoy ang dapat magsabi (Ep 6). Dating madaldal si Popoy, tumigil siya isang gabi. Binanggit ni Lira ang "isang babaeng tumulong" (walang pangalan). Tumakbo si Cora para balaan sina Lira, kaya sa Ep 5 alam na nina Lira na may paparating. Ang phone ni Cora ay gagamitin sa tama sa Ep 9.
+
 ### 5 · Ang Pasahero (Mang Tonyo)
 - **Hook:** Isang lalaking naka-jacket ang sumakay sa tricycle. Inilabas ang litrato ni Lira: "Kilala mo ba siya?"
 - **Build-up:** "Hindi," sabi ni Tonyo, at iniligaw niya ang lalaki. Tensiyon sa bawat kanto. Nagpaalala ito sa kanya ng gabing pinalayas niya ang sariling anak. Clue: hindi niya sinisingil si Lolo Ising, at hindi siya makatingin dito.
