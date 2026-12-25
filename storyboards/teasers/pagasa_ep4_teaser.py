@@ -15,19 +15,20 @@ for a, b in PARTS:
     for e0, e1, tx in events:
         if e0 >= a - .02 and e0 < b - .1: caps.append((t + e0 - a, t + min(e1, b) - a, tx))
     t += b - a
+P1 = (PARTS[0][1] - PARTS[0][0], sum(b - a for a, b in PARTS[:2]))   # the phone shot: caption off its buttons in 9:16
 CUT = t; T = CUT + CARD; assert T <= 15.0, T
 tt = np.arange(int(CARD * SR)) / SR; tail = np.zeros((len(tt), 2)); boom = np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 3.5) * .5; tail += boom[:, None]
 lo, hi = int(st('1g') * SR), int((st('1g') + CARD) * SR); mu = wf.read(D + 'music.wav')[1].astype(np.float64) / 32768; mu = mu[lo:lo + len(tail)]; tail += mu * .5 * np.linspace(1, 0, len(tail))[:, None]   # warm music under the card
 a_ = np.concatenate(aud + [tail]); a_ = a_ / np.abs(a_).max() * .9; wf.write('pagasa_ep4_teaser.wav', SR, (a_ * 32767).astype(np.int16))
 for ar, W, H, card, vid in [v for v in [('916', 1080, 1920, '../thumbnails/barangay-pag-asa-ep4_9x16.png', D + 'barangay-pag-asa-ep4_916.mp4'),
                             ('169', 1920, 1080, '../thumbnails/barangay-pag-asa-ep4_16x9.png', D + 'barangay-pag-asa-ep4_169.mp4')] if __import__('os').path.exists(v[4])]:
-    ev = logo(CUT, ar) + [cap(a, b, tx, ar) for a, b, tx in caps] + [cta(CUT + .4, T, ar, (330, 90) if ar == '169' else None).replace('KUWENTO', 'EPISODE')]
+    ev = logo(CUT, ar) + [cap(a, b, tx, ar, (540, 1200) if ar == '916' and P1[0] <= a < P1[1] else None) for a, b, tx in caps] + [cta(CUT + .4, T, ar, (1190, 85) if ar == '169' else None).replace('KUWENTO', 'EPISODE')]
     open(f'pagasa_ep4_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n')
     N = int(round(CARD * 60)); fc = ''
-    for i, (a, b) in enumerate(PARTS): fc += f"[0:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H},setsar=1,fps=60[p{i}];"
-    fc += (f"[1:v]scale={W*2}:{H*2},zoompan=z='1+0.015*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps=60,setsar=1,fade=in:st=0:d=0.15:color=white[c];"
+    for i, (a, b) in enumerate(PARTS): fc += f"[{i}:v]setpts=PTS-STARTPTS,scale={W}:{H},setsar=1,fps=60[p{i}];"
+    fc += (f"[3:v]scale={W*2}:{H*2},zoompan=z='1+0.015*on/{N}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps=60,setsar=1,fade=in:st=0:d=0.15:color=white[c];"
            f"[p0][p1][p2][c]concat=n=4:v=1:a=0[v];[v]ass=pagasa_ep4_teaser_{ar}.ass:fontsdir=fonts[out]")
-    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', vid, '-loop', '1', '-t', str(CARD), '-i', card, '-i', 'pagasa_ep4_teaser.wav', '-filter_complex', fc,
-                    '-map', '[out]', '-map', '2:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', f'{T:.2f}',
+    subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', *sum((['-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', vid] for a, b in PARTS), []), '-i', card, '-i', 'pagasa_ep4_teaser.wav', '-filter_complex', fc,
+                    '-map', '[out]', '-map', '4:a', '-c:v', 'libx264', '-preset', 'slow', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', f'{T:.2f}',
                     '-movflags', '+faststart', f"barangay-pag-asa-ep4_teaser_{'9x16' if ar == '916' else '16x9'}.mp4"], check=True)
 print('teaser', round(T, 2), 's')
