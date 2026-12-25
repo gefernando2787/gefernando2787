@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"
 SEG=${1:?segments dir}; AR=${2:?916 or 169}; OUT=${3:?out}; ASS=${4:-}; TMP=$(mktemp -d)
-if [ $AR = 916 ]; then WH=1080:1920; ES=../endscreen/endscreen_9x16.mp4; BR=3000k; else WH=1920:1080; ES=../endscreen/endscreen_16x9.mp4; BR=3000k; fi
+if [ $AR = 916 ]; then WH=1080:1920; ES=../endscreen/endscreen_9x16.mp4; BR=2600k; else WH=1920:1080; ES=../endscreen/endscreen_16x9.mp4; BR=2600k; fi
 TOTAL=$(python3 -c "import json;print(json.load(open('timeline.json'))['total'])")
 : > $TMP/list.txt
 for row in $(python3 -c "import json;print(' '.join(f\"{s['id']}:{s['dur']}\" for s in json.load(open('timeline.json'))['shots']))"); do
