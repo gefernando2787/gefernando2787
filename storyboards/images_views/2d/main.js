@@ -88,8 +88,8 @@ window.frame = async (id, t, sec) => {
 
 async function run() {
   const q = new URLSearchParams(location.search); const id = q.get('shot');
-  if (q.get('video')) { await document.fonts.load('700 40px Cinzel'); await document.fonts.load('900 40px Cinzel'); await document.fonts.load('40px Titan'); await document.fonts.load('800 40px Inter'); await document.fonts.load('600 40px Inter'); await document.fonts.load('900 40px Inter'); window.DONE = true; return; }
-  await document.fonts.load('700 40px Cinzel'); await document.fonts.load('900 40px Cinzel'); await document.fonts.load('40px Titan'); await document.fonts.load('800 40px Inter'); await document.fonts.load('600 40px Inter'); await document.fonts.load('900 40px Inter');
+  if (q.get('video')) { await document.fonts.load('400 40px MiSans'); await document.fonts.load('700 40px MiSans'); await document.fonts.load('700 40px Cinzel'); await document.fonts.load('900 40px Cinzel'); await document.fonts.load('40px Titan'); await document.fonts.load('800 40px Inter'); await document.fonts.load('600 40px Inter'); await document.fonts.load('900 40px Inter'); window.DONE = true; return; }
+  await document.fonts.load('400 40px MiSans'); await document.fonts.load('700 40px MiSans'); await document.fonts.load('700 40px Cinzel'); await document.fonts.load('900 40px Cinzel'); await document.fonts.load('40px Titan'); await document.fonts.load('800 40px Inter'); await document.fonts.load('600 40px Inter'); await document.fonts.load('900 40px Inter');
   const g = document.getElementById('c').getContext('2d');
   const sh = SHOTS[id]; if (!sh) throw new Error('no shot ' + id);
   if (sh.split) {
