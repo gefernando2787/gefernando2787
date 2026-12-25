@@ -1,4 +1,4 @@
-// The talk-show studio "KWENTUHAN!": LED wall, neon sign, skyline windows, stage lights, host chair, guest sofa, Bagal's own stool.
+// The talk-show studio "TONIGHT WITH TRINA": LED wall, neon sign, skyline windows, stage lights, host chair, guest sofa, Bagal's own stool.
 import { W, H, INK, rng, rect, poly, ell, circ, line, curve, text, lingrad, radgrad, glow, drawChar } from './gfx.js';
 import { SETS, withCam, bagal } from './sets.js';
 const wrap = (g, s, max) => { const out = ['']; for (const w of s.split(' ')) { const t = (out.at(-1) + ' ' + w).trim(); if (g.measureText(t).width > max && out.at(-1)) out.push(w); else out[out.length - 1] = t; } return out; };
@@ -23,7 +23,7 @@ function led(g, x, y, w, h, o) {   // what the big screen shows (o.led)
   g.fillStyle = red ? lingrad(g, x, y, x + w, y + h, [[0, '#4a1c1c'], [1, '#1f1012']]) : lingrad(g, x, y, x + w, y + h, [[0, '#1f2831'], [1, '#33404c']]); g.fillRect(x, y, w, h);
   g.save(); g.translate(x + w / 2, y + h / 2); g.rotate(s * .06); for (let i = 0; i < 12; i++) { g.rotate(Math.PI / 6); poly(g, [[0, 0], [1100, -110], [1100, 110]], red ? 'rgba(255,90,70,0)' : 'rgba(255,255,255,0)'); } g.restore();
   const cx = x + w / 2;
-  if (m === 'logo') { const b = 1 + Math.sin(s * 2) * .015; g.save(); g.translate(cx, y + h / 2); g.scale(b, b); text(g, 'KWENTUHAN!', 0, -50, 168, '#ffe9a8', { w: 400, font: 'Titan' }); g.shadowBlur = 0; text(g, 'kasama si TRINA', 0, 80, 74, '#e9dcc6', { w: 400, font: 'Titan' }); g.restore(); bagal(g, x + 90 + (s * 26) % (w - 180), y + h - 26, 1.05, 1, s); }
+  if (m === 'logo') { const b = 1 + Math.sin(s * 2) * .015; g.save(); g.translate(cx, y + h / 2); g.scale(b, b); text(g, 'TONIGHT', 0, -60, 220, '#ffe9a8', { w: 400, font: 'Titan' }); g.shadowBlur = 0; text(g, 'with TRINA', 0, 105, 112, '#e9dcc6', { w: 400, font: 'Titan' }); g.restore(); bagal(g, x + 90 + (s * 26) % (w - 180), y + h - 26, 1.05, 1, s); }
   else if (FANS[m]) { const f = FANS[m], p = Math.min(1, s / .3), k = .7 + .3 * p + (p < 1 ? .1 * Math.sin(p * 3.1) : 0); g.save(); g.translate(cx, y + h / 2); g.scale(k, k); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 40; rect(g, -500, -300, 1000, 600, '#fff', INK, 8, 44); g.shadowBlur = 0;
     circ(g, -390, -185, 78, f.col, INK, 6); g.save(); g.beginPath(); g.arc(-390, -185, 75, 0, 7); g.clip(); drawChar(g, { who: f.av, x: -390, y: 40, s: 330, ex: f.ex, pose: 'relaxed' }); g.restore(); text(g, f.n, -285, -205, 62, '#1c1c28', { w: 900, align: 'left' }); text(g, 'nag-comment sa video mo', -285, -145, 36, '#888', { w: 600, align: 'left' });
     g.font = '900 76px Inter'; const L = wrap(g, f.s, 890); L.forEach((t, i) => text(g, t, -440, (L.length > 2 ? 44 : 15) + (i - (L.length - 1) / 2) * 84, 76, red ? '#c0281e' : '#22222c', { w: 900, align: 'left' })); rect(g, 210, 202, 240, 72, f.col, INK, 5, 36); text(g, f.r, 330, 240, 38, '#fff', { w: 900 }); g.restore(); }

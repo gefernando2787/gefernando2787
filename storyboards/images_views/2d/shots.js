@@ -1,4 +1,4 @@
-// "DALAWANG VIEWS": KP on the talk show KWENTUHAN! with host Trina (4 min, 16:9 + 9:16). d = seconds, sp = speaker, ln = line (ElevenLabs tags),
+// "DALAWANG VIEWS": KP on the talk show TONIGHT WITH TRINA with host Trina (4 min, 16:9 + 9:16). d = seconds, sp = speaker, ln = line (ElevenLabs tags),
 // act = storyboard note, tk = index of the character who talks, camW = 16:9 camera. The commenters are made up; no real names or photos.
 import { DUR, TIPS } from './voice.js';
 import { W, H, WIDE, INK, phoneUI, drawChar, circ, ell, rect, line, curve, text, glow, lingrad, radgrad, poly, rng } from './gfx.js';
@@ -59,7 +59,7 @@ export const SHOTS = {
   '1b': { act: 'CRASH ZOOM: natahimik si KP', ...S(PX, [T(), P('sad', 'handChest')]), o: { led: 'slop' }, a: { cam: { z: .8 }, crash: [0, .4], camShake: 3 }, tk: 1, sp: 'KP', ln: '[exhales, honest] Dahil d\'yan… muntik na akong tumigil.' },
   '1c': { act: 'TITLE CARD: DALAWANG VIEWS', set: 'none', noBars: true, overlay: title, d: 3.2 },
   // 2 ---- KUMUSTA, KP?
-  '2a': { act: 'CRANE pababa sa studio: ilaw, LED, palakpakan ng audience', ...S(WIDEC, [T('happy', 'wave'), P('smile', 'relaxed')]), a: { cam: { y: -1050, z: .6 } }, fore: F(crowd(1), camF), foreBlur: 5, post: tag3('TRINA', 'Host ng KWENTUHAN!'), tk: 0, sp: 'TRINA', ln: '[bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Gong.' },
+  '2a': { act: 'CRANE pababa sa studio: ilaw, LED, palakpakan ng audience', ...S(WIDEC, [T('happy', 'wave'), P('smile', 'relaxed')]), a: { cam: { y: -1050, z: .6 } }, fore: F(crowd(1), camF), foreBlur: 5, post: tag3('TRINA', 'Host ng Tonight with Trina'), tk: 0, sp: 'TRINA', ln: '[bright, welcoming] Magandang gabi! Welcome sa Tonight with Trina. Kasama natin ngayon si KP, at ang alaga niyang si Gong.' },
   '2b': { act: 'Kumusta si KP', ...S(TC, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[warm, friendly] Kumusta ka, KP?' },
   '2c': { act: 'Kumakaway si KP', ...S(PC, [T(), P('happy', 'wave')]), post: tag3('KP', 'Content creator', '#5f7680'), tk: 1, sp: 'KP', ln: '[warm, a little nervous] Okay naman po! Medyo puyat, pero masaya. Salamat sa pag-imbita.' },
   '2d': { act: 'Malapitan kay Gong, nakangiti sa camera', ...S(BX, [T('happy'), P('smile')]), camW: { x: 500, y: -60, z: 2.5 }, cam: { x: 425, y: -90, z: 1.5 }, post: tag3('GONG', 'Alagang pagong ni KP', '#6d8a69'), tk: 0, sp: 'TRINA', ln: '[delighted] Hello, Gong! Bakit Gong ang pangalan niya?' },
