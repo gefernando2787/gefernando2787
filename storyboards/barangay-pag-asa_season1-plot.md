@@ -101,3 +101,10 @@ May bagong impormasyon o pihit tuwing 30–40 segundo. Dagdag ang 8-segundong en
 - Huwag ipakita ang mukha ni Joy/Ligaya bago ang dulo ng Ep 9. Huwag banggitin ang "Joy" at "Ligaya" sa iisang episode bago ang Ep 10: "Joy" lang kay Tonyo (Ep 5), "Ligaya" lang kay Ising (Ep 6 pataas).
 - Hindi ipapakita ang pananakit. Katok, anino at reaksiyon lang. May hotline sa description ng Ep 1, 4, 5 at 8.
 - Edad sa 2026: Ising 78, Tonyo 60, Tess 65, Joy at Bong 35, Jepoy 19.
+
+## Dagdag mula sa storyboard ng Episode 5
+- Nagtago si Popoy (kasama si Bagal) sa ilalim ng trapal ng tricycle habang sakay ang ama niya. Hindi siya nakita.
+- Sinabi ni Tonyo na sumakay na ang mag-ina ng bus pa-CDO, kaya umalis ang lalaki. Pero napulot niya sa upuan ang drowing ni Popoy (MAMA, POPOY, BAGAL): alam niyang nagsinungaling si Tonyo. Ito ang dahilan ng pagbabalik niya sa Ep 8.
+- Nakita ni Joy ang litrato walong taon na ang nakaraan: "Bakit mo binura ang mukha niya?" Pinalayas siya ni Tonyo dahil sa takot.
+- Namamasada si Tonyo sa pag-asang si Joy ang pumara balang araw.
+- Si Popoy lang ang nakakita sa kabilang kalahati ng litrato. Si Bong ang kumatok: "May tumatanggap ba rito ng dating preso?" → simula ng Ep 6.
