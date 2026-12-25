@@ -2,7 +2,7 @@
 // act = storyboard note, tk = index of the character who talks, camW = 16:9 camera. The comments are the owner's real screenshots with names and photos masked.
 import { DUR, TIPS } from './voice.js';
 import { W, H, WIDE, INK, phoneUI, drawChar, circ, ell, rect, line, curve, text, glow, lingrad, radgrad, poly, rng } from './gfx.js';
-import { pagong, FANS, seriesArt } from './studio.js';
+import { pagong, FANS, CM, seriesArt } from './studio.js';
 import { bagal } from './sets.js';
 function fit(g, s, wt, size, max, font = 'Cinzel', sp = .04) { let z = size; do { g.font = `${wt} ${z}px ${font}`; g.letterSpacing = (z * sp) + 'px'; if (g.measureText(s).width <= max) break; z -= 2; } while (z > 12); return z; }
 const tagAt = (g, s, x, y, z, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.font = `400 ${z}px Titan`; g.textAlign = 'center'; g.textBaseline = 'middle'; const w = g.measureText(s).width + z * .8; g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 16; rect(g, -w / 2, -z * .8, w, z * 1.6, '#c0281e', '#fff3d8', z * .1, z * .25); g.shadowBlur = 0; g.fillStyle = '#fff8e4'; g.fillText(s, 0, z * .06); g.restore(); };
@@ -132,3 +132,10 @@ for (const id of ORDER) { const s = SHOTS[id]; s.d = DUR[id] ?? s.d ?? +(words(s
 ORDER.forEach((id, i) => { const s = SHOTS[id], p = SHOTS[ORDER[i - 1]]; if (p && (s.set !== p.set || (s.o?.led || '') !== (p.o?.led || '') || s.overlay || p.overlay) && !s.a?.crash) s.mixFrom = ORDER[i - 1]; });
 // list rows appear as they are said (o.say = the words that bring in each row; TIPS from the recording wins)
 for (const id of ORDER) { const s = SHOTS[id]; if (!s.o?.say) continue; const L = s.ln.replace(/\[[^\]]*\]\s*/, ''); s.o = { ...s.o, at: s.o.say.map((w, i) => { const k = L.indexOf(w); if (k < 0) console.error('missing word', id, w); return TIPS?.[id]?.[i] ?? .3 + (s.d - .75) * k / L.length; }) }; }
+// Thumbnail: KP hurt by the (masked) real comment, Trina shocked, house title style
+SHOTS.thumb = { d: 3, noBars: true, set: 'studio', o: { led: 'slop' }, vignette: .3, cam: WIDE ? { x: 40, y: -45, z: 1.95 } : { x: 60, y: 60, z: 1.32 }, a: { cam: {} },
+  chars: WIDE ? [T('shock', 'hold', { x: -330, noBlink: true }), P('cry', 'handChest', { x: 380, s: 760, noBlink: true })] : [T('shock', 'hold', { x: -230, s: 640, noBlink: true }), P('cry', 'handChest', { x: 300, s: 740, noBlink: true })],
+  props: WIDE ? [B()] : [],
+  overlay: (g) => { g.save(); g.fillStyle = lingrad(g, 0, H * .45, 0, H, [[0, 'rgba(20,8,6,0)'], [.6, 'rgba(30,12,6,.6)'], [1, 'rgba(20,8,4,.92)']]); g.fillRect(0, 0, W, H); g.globalCompositeOperation = 'lighter'; const r = rng(5); for (let i = 0; i < 20; i++) circ(g, r() * W, r() * H * .6, 14 + r() * 46, `rgba(255,${150 + r() * 70 | 0},70,${.03 + r() * .07})`); g.restore(); },
+  post: (g) => { const im = CM.slop, k = WIDE ? .72 : .8; g.save(); g.translate(WIDE ? 960 : 540, WIDE ? 118 : 330); g.scale(k, k); g.rotate(WIDE ? -.025 : -.03); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 40; rect(g, -648, -130, 1296, 256, '#fff', INK, 9, 40); g.shadowBlur = 0; if (im) g.drawImage(im, 20, 6, 1236, 220, -618, -118, 1236, 220); g.globalCompositeOperation = 'multiply'; g.fillStyle = '#ffb3a6'; g.beginPath(); g.roundRect(-434, -20, 842, 58, 12); g.fill(); g.restore();
+    bigTitle(g, WIDE ? [['“AI SLOP” DAW', 165, 810, '#fffaf0', '#ffe3b0'], ['ANG GAWA KO?!', 190, 965, '#fff27a', '#f0a000']] : [['“AI SLOP” DAW', 170, 1440, '#fffaf0', '#ffe3b0'], ['ANG GAWA KO?!', 190, 1620, '#fff27a', '#f0a000']], W * (WIDE ? .8 : .92)); tagAt(g, 'TONIGHT WITH TRINA', WIDE ? 1610 : 540, WIDE ? 705 : 1795, WIDE ? 42 : 48, WIDE ? .03 : 0); } };

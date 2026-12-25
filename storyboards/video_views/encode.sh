@@ -11,7 +11,7 @@ for row in $(python3 -c "import json;print(' '.join(f\"{s['id']}:{s['dur']}\" fo
   id=${row%%:*}; d=${row##*:}; vf=""
   case $id in
     1a) vf="fade=in:st=0:d=0.5";;
-    6h) vf="fade=out:st=$(python3 -c "print($d-.4)"):d=0.4";;
+    6k) vf="fade=out:st=$(python3 -c "print($d-.4)"):d=0.4";;
   esac
   if [ -n "$vf" ]; then ffmpeg -loglevel error -y -i $SEG/$id.mp4 -vf "$vf" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p $TMP/$id.mp4; else cp $SEG/$id.mp4 $TMP/$id.mp4; fi
   echo "file '$TMP/$id.mp4'" >> $TMP/list.txt

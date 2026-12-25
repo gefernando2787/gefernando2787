@@ -15,5 +15,5 @@ for s in tl['shots']:
 w2 = int(.25 * SR); c = np.cumsum(np.concatenate([np.ones(w2 // 2 + 1), G, np.ones(w2)])); bed *= ((c[w2:w2 + N] - c[:N]) / w2)[:, None]
 mix = bed + v[:, None]; mix *= (.95 if meta else .6) / np.abs(mix).max()   # no voice yet: a comfortable music level
 wf.write('mix.wav', SR, (mix * 32767).astype(np.int16))
-for a, b in (('1a', '1d'), ('1e', '1e'), ('2a', '2g'), ('3a', '3h'), ('4a', '4g'), ('5a', '5i'), ('6a', '6h')):
+for a, b in (('1a', '1b'), ('1c', '1c'), ('2a', '2h'), ('3a', '3l'), ('4a', '4m'), ('5a', '5j'), ('5k', '5m'), ('6a', '6e'), ('6f', '6k')):
     S = {s['id']: s for s in tl['shots']}; i, j = int(S[a]['start'] * SR), int((S[b]['start'] + S[b]['dur']) * SR); print(a, b, round(20 * np.log10(np.sqrt((mix[i:j] ** 2).mean()) + 1e-9), 1), 'dB')

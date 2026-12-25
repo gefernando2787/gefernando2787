@@ -1,5 +1,5 @@
 # Original talk-show score + sound design for "Dalawang Views" (no third-party audio). Instruments from video_pagasa/compose.py;
-# every hit is placed from timeline.json. Writes music.wav and sfx.wav.
+# rewritten for the 60-shot version; every hit is placed from timeline.json. Writes music.wav and sfx.wav.
 import json, numpy as np, scipy.io.wavfile as wf, scipy.signal as ss
 SR = 48000; tl = json.load(open('timeline.json')); T = tl['total']; N = int(T * SR); S = {s['id']: s for s in tl['shots']}
 st = lambda k: S[k]['start']; en = lambda k: S[k]['start'] + S[k]['dur']; R = np.random.default_rng(7)
@@ -87,27 +87,25 @@ def groove(t0, t1, prog=P1, lead=LEAD, v=1.0, drums=1, brass=0):
         x += 4 * BT; i += 1
 def hit(t, ch=(60, 64, 67, 71), v=1.0): put(M, kick(.8) * v, t); put(M, snare(.3) * v, t); [put(M, horn(n + 5, .3, .1) * v, t, 1, .15) for n in ch]; put(M, hat(.2, .7) * v, t, 1, .3)
 def soft(t0, t1, v=.09, prog=None, lead=None): prog = prog or [(45, (60, 64, 69)), (41, (60, 65, 69)), (36, (60, 64, 67)), (43, (59, 62, 67))]; n = max(1, round((t1 - t0) / 2.7)); bars(t0, t1, [prog[i % len(prog)] for i in range(n)], lead or [(72, 76), (77, 72), (76, 72), (74, 71)], v, .01, 4, .2)
-# 1 hook: only bass and finger snaps, then the title
-for k in np.arange(st('1a') + .15, en('1c') - .1, BT): i = int(round((k - st('1a')) / BT)); put(M, bass((36, 43, 45, 43, 41, 43, 38, 43)[i % 8], .3, .3), k); (i % 2) and put(M, snare(.1), k)
-for i, n in enumerate((72, 76, 79)): put(M, piano(n, .5, .2), st('1d') + .1 + i * .09)
-hit(st('1e') + .05); groove(st('1e') + BT * .5, en('1e') - .1, HAPPY, LEAD, 1.15, 1.1, 1); hit(en('1e') - .28, v=.8)
-# 2 welcome and the VTRs
-groove(st('2a') + .1, en('2c'), P1, LEAD, .85, .9, 1); groove(st('2d') + .1, en('2g') - .1, HAPPY, LEAD, .95, 1, 1)
-# 3 comments
-groove(st('3a') + .1, en('3b'), P1, None, .7, .6); groove(st('3c') + .3, en('3d'), HAPPY, LEAD, .7, .7); soft(st('3e') + .2, en('3f'), .1)
-hum('3g', '3g', 28, .15); put(M, boom(.7), st('3g') + .1); put(M, piano(63, 3, .2), st('3g') + .4); put(M, piano(62, 3, .2), st('3g') + 2)
-put(M, stab(51, .3), st('3h') + .15); put(M, stab(45, .3), st('3h') + .4); put(M, piano(57, 3, .18), st('3h') + 1.2)
-# 4 honest part: piano, opening up again at the tips
-soft(st('4a') + .1, en('4c'), .06); put(M, piano(76, 3, .2), st('4d') + .3); put(M, piano(72, 3, .2), st('4d') + 1.6); put(M, strings(60, S['4d']['dur'], .05, 1, .6), st('4d'))
-soft(st('4e'), en('4f'), .1); soft(st('4g') + .1, st('4g') + 2.6, .1); groove(st('4g') + 2.6, en('4g') - .1, HAPPY, LEAD, .7, .7)
-# 5 the new dish
-groove(st('5a') + .1, en('5c'), P1, None, .65, .55); groove(st('5d') + .1, en('5e'), HAPPY, LEAD, .8, .8); soft(st('5f'), en('5g'), .12)
-for k in np.arange(0, 1.75, .055): put(M, snare(.05 + .06 * k), st('5h') + .15 + k)
-hit(st('5h') + 1.95, v=1.1); groove(st('5h') + 2.0, en('5h'), HAPPY, None, .9, .9, 1); soft(st('5i'), en('5i'), .13)
-# 6 thanks, applause, and the teaser
-soft(st('6a') + .1, en('6c'), .12); hit(st('6d') + .1, v=.8); groove(st('6d') + .2, en('6e') - .1, HAPPY, LEAD, 1.0, 1.1, 1)
-hum('6f', '6g', 31, .11); tension('6f', '6g', 74, .03)
-x = st('6h'); [put(M, piano(n, .4, .18), x + .55 + i * .12) for i, n in enumerate((67, 71, 74, 79))]; groove(x + 1.1, en('6h') - .5, P1, LEAD, .8, .8); hit(en('6h') - .45)
+# 1 hook: only bass and finger snaps under the harsh comment, then the title
+for k in np.arange(st('1a') + .15, en('1b') - .4, BT): i = int(round((k - st('1a')) / BT)); put(M, bass((36, 43, 45, 43, 41, 43, 38, 43)[i % 8], .3, .3), k); (i % 2) and put(M, snare(.1), k)
+hit(st('1c') + .05); groove(st('1c') + BT * .5, en('1c') - .1, HAPPY, LEAD, 1.15, 1.1, 1); hit(en('1c') - .28, v=.8)
+# 2 welcome
+groove(st('2a') + .1, en('2c'), P1, LEAD, .85, .9, 1); groove(st('2d') + .1, en('2e') - .1, HAPPY, LEAD, .95, 1, 1); groove(st('2f') + .1, en('2h'), P1, None, .7, .6)
+# 3 comments: light, warmer, then the bass drops out on "AI slop"
+soft(st('3a') + .1, en('3b'), .06); groove(st('3c') + .3, en('3d'), HAPPY, LEAD, .7, .7); soft(st('3e') + .2, en('3f'), .1); groove(st('3g') + .3, en('3h') - .1, P1, LEAD, .7, .7)
+hum('3i', '3i', 28, .15); put(M, boom(.7), st('3i') + .1); put(M, piano(63, 3, .2), st('3i') + .4); put(M, piano(62, 3, .2), st('3i') + 2)
+put(M, stab(51, .3), st('3j') + .1); put(M, stab(45, .3), st('3j') + .35); soft(st('3k') + .1, en('3k'), .05); soft(st('3l') + .1, en('3l'), .1)
+# 4 how he works: light groove, then piano for "ako pa rin ang may huling desisyon"
+groove(st('4a') + .1, en('4c'), P1, None, .65, .55); groove(st('4d') + .1, en('4e') - .1, HAPPY, LEAD, .75, .75); groove(st('4f') + .1, en('4h') - .1, P1, None, .6, .5)
+groove(st('4i') + .1, en('4i') - .1, HAPPY, None, .65, .6); soft(st('4j') + .05, en('4j'), .13); hit(st('4k') + .15, v=.6); groove(st('4k') + .3, en('4k'), HAPPY, None, .6, .6); soft(st('4l') + .1, en('4m'), .09)
+# 5 first videos and plans, the lights-out gag
+groove(st('5a') + .1, en('5c') - .1, P1, LEAD, .75, .7); soft(st('5e') + .1, en('5g'), .11); groove(st('5h') + .1, en('5i') - .1, HAPPY, LEAD, .8, .8); groove(st('5j') + .1, en('5j') - .1, P1, None, .6, .5)
+hum('5k', '5l', 25, .15); tension('5k', '5l', 73, .05); [put(M, bell(n, .07), st('5k') + .3 + i * .42) for i, n in enumerate((76, 82, 79, 85, 78, 84))]; put(M, braam(25, .4, 1.8), st('5l') + .2); groove(st('5m') + .15, en('5m') - .1, HAPPY, LEAD, .9, .9, 1)
+# 6 the series: dark drone, heartbeat, 2027 hit; then thanks and applause
+hum('6a', '6d', 26, .13); tension('6b', '6d', 74, .035); heart(st('6c') + .3, en('6d') - .3, .32); put(M, riser(1.6, .22), st('6e') + 1.0 - .2); put(M, braam(26, .45), en('6e') - 1.45); put(M, boom(.8), en('6e') - 1.45)
+groove(st('6f') + .1, en('6g') - .1, P1, LEAD, .75, .7); soft(st('6h') + .1, en('6i'), .13); hit(st('6j') + .1, v=.8); groove(st('6j') + .2, en('6j') - .1, HAPPY, LEAD, 1.0, 1.1, 1)
+put(M, boom(.9), st('6k') + .1); hum('6k', '6k', 26, .16); heart(st('6k') + .9, en('6k') - .8, .35); put(M, braam(26, .5), st('6k') + 1.5)
 # hall reverb
 ir = R.normal(0, 1, (int(2.8 * SR), 2)) * np.exp(-tt(2.8) * 2.3)[:, None]; ir = np.stack([lp(ir[:, c], 4200, 1) for c in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0)); M = M + np.stack([ss.fftconvolve(M[:, c], ir[:, c])[:len(M)] for c in (0, 1)], 1) * .16
 # ---- sound design ----
@@ -138,20 +136,29 @@ def clap(d, v=.1, dens=60):   # an audience of single claps
 def ting(t, v=.14): put(X, bell(88, v), t); put(X, bell(95, v * .6), t + .07)
 def pop(v=.25): t = tt(.12); return np.sin(2 * np.pi * (380 * t + 2600 * t * t)) * np.exp(-t * 28) * v
 def boink(v=.3): t = tt(.5); return np.sin(2 * np.pi * np.cumsum(210 + 130 * np.sin(2 * np.pi * 13 * t) * np.exp(-t * 6)) / SR) * np.exp(-t * 7) * v
-for a, b in (('1a', '3b'), ('5a', '5c'), ('5g', '6g')): put(X, murmur(en(b) - st(a), .008), st(a))
-put(X, whoosh(.2, .45), st('1d') - .15); put(X, pop(), st('1d') + .15); put(X, whoosh(.25, .6), st('1e') - .25); put(X, clap(S['1e']['dur'] - .4, .05), st('1e') + .3)
-put(X, clap(S['2a']['dur'] * .6, .1, 90), st('2a')); put(X, clap(S['2b']['dur'] * .6, .06), st('2b'))
-for k in ('2d', '3d', '5d'): put(X, whoosh(.14, .5), st(k) - .1); put(X, click(.4), st(k) + .1)
-for k in ('2e', '2f', '2g', '4c'):   # clips flash onto the LED wall
+for a, b in (('2a', '5j'), ('6f', '6j')): put(X, murmur(en(b) - st(a), .008), st(a))
+def zap(d=.5, v=.1): t = tt(d); return ss.square(2 * np.pi * 120 * t) * (np.sin(2 * np.pi * 17 * t + 4 * np.sin(2 * np.pi * 5 * t)) > .3) * v * .4 + hp(R.normal(0, 1, len(t)), 3000) * (np.sin(2 * np.pi * 23 * t) > .7) * v
+def rain(d, v=.05): return fade(hp(R.normal(0, 1, int(d * SR)), 1200), .4, .5) * v
+put(X, whoosh(.25, .6), st('1c') - .25); put(X, clap(S['1c']['dur'] - .4, .05), st('1c') + .3); put(X, clap(S['2a']['dur'] * .55, .1, 90), st('2a'))
+for k in ('2d', '4b', '5f'): put(X, whoosh(.14, .5), st(k) - .1)
+for k in ('5a', '5b', '5g'):   # clips flash onto the LED wall
     for i in range(3): put(X, whoosh(.1, .25), st(k) + .05 + i * .28); put(X, pop(.2), st(k) + .2 + i * .28)
-for k in ('3c', '3e', '6f'): ting(st(k) + .22)
-ting(st('3g') + .2, .08); put(X, boink(), st('3h') + .2)
-for y in np.arange(st('4b') + .3, en('4b') - .5, .115): put(X, click(R.uniform(.1, .22)), y + R.uniform(-.02, .02))
-for y in np.arange(st('4f') + .1, st('4f') + 1.1, .07): put(X, click(.14), y)
-put(X, pop(.2), st('4f') + 3.0)
+put(X, pop(.25), st('2g') + .25); [put(X, clap(.7, .035, 40), st(k) + .4) for k in ('2h', '4e', '5d')]
+for k in ('3c', '3e', '3g'): ting(st(k) + .22)
+ting(st('3i') + .2, .08); ting(st('1a') + .15, .08); put(X, boink(), st('3j') + .15)
+for y in np.arange(st('3k') + .15, st('3k') + 2.3, .095): put(X, click(R.uniform(.1, .22)), y + R.uniform(-.02, .02))
+for y in np.arange(st('3l') + .1, st('3l') + 1.1, .06): put(X, click(.14), y)
+for y in np.arange(st('3l') + 2.2, st('3l') + 3.0, .08): put(X, click(.18), y)
+put(X, pop(.25), st('3l') + 3.05)
+for y in np.arange(st('4b') + .4, en('4b') - .4, .13): put(X, click(R.uniform(.04, .1)), y)
+for i in range(5): put(X, pop(.16), st('4c') + .4 + i * .45)
+put(X, click(.5), st('4d') + 1.6)
 import re
-L = re.sub(r'\[[^\]]*\]\s*', '', S['4g']['ln'])
-for w in ('Tuloy-', 'Lagyan', 'Sariling', 'At mag'): y = st('4g') + .3 + (S['4g']['dur'] - .75) * L.index(w) / len(L); put(X, whoosh(.1, .3), y - .1); put(X, pop(.22), y + .15)
-put(X, clap(S['5h']['dur'] - 2, .1, 90), st('5h') + 1.95); put(X, clap(en('6e') - st('6d') - 1, .13, 120), st('6d') + .8); put(X, whoosh(.2, .4), st('6h') + .4)
+V = open('../images_views/2d/voice.js').read(); TIPS = json.loads(re.search(r'TIPS = (\{.*?\});', V).group(1))
+for k in ('4i', '5i'): [put(X, pop(.2), st(k) + t) for t in TIPS[k]]
+put(X, clap(S['4k']['dur'] - .5, .08, 80), st('4k') + .3)
+put(X, zap(1.2), st('5k') + .4); put(X, zap(.5), en('5k') - .45); put(X, thunder(.4), st('5l') + .05); put(X, clap(1.6, .05), st('5m') + 1.2)
+put(X, rain(en('6e') - st('6c'), .05), st('6c')); put(X, thunder(.4), st('6c') + .15); put(X, thunder(.5), en('6e') - 1.4)
+put(X, clap(S['6j']['dur'] - .2, .14, 130), st('6j') + .2); put(X, rain(S['6k']['dur'], .06), st('6k')); put(X, thunder(.6), st('6k') + .1)
 def out(n, B, pk): B = B[:N].copy(); f = int(.8 * SR); B[-f:] *= np.linspace(1, 0, f)[:, None]; B = np.tanh(B / np.percentile(np.abs(B), 99.95) * .9); B *= pk / np.abs(B).max(); wf.write(n, SR, (B * 32767).astype(np.int16))
 out('music.wav', M, .9); out('sfx.wav', X, .9); print('ok', T)
