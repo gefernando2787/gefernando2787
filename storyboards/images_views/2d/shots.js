@@ -1,4 +1,4 @@
-// "DALAWANG VIEWS": KP on the talk show KWENTUHAN! with host Trina (3.5 min, 16:9 + 9:16). d = seconds, sp = speaker, ln = line (ElevenLabs tags),
+// "DALAWANG VIEWS": KP on the talk show KWENTUHAN! with host Trina (4 min, 16:9 + 9:16). d = seconds, sp = speaker, ln = line (ElevenLabs tags),
 // act = storyboard note, tk = index of the character who talks, camW = 16:9 camera. The commenters are made up; no real names or photos.
 import { DUR, TIPS } from './voice.js';
 import { W, H, WIDE, INK, phoneUI, drawChar, circ, ell, rect, line, curve, text, glow, lingrad, radgrad, poly, rng } from './gfx.js';
@@ -50,18 +50,23 @@ const L = (led, o = {}) => ({ ...ST, ...LED, a: { cam: { z: .76 } }, o: { led },
 
 const VID = (page, k) => ({ ...ST, cam: { x: 0, y: -540, z: .85 }, camW: { x: 0, y: -575, z: .92 }, a: { cam: { z: .85 * k } }, o: { led: 'vids', page }, props: [B()] });
 const laptop = (x, y) => ({ y: y + 20, d: (g, sec = 0) => { rect(g, x - 420, y - 130, 840, 44, '#8a5a34', INK, 8, 10); for (const q of [-1, 1]) rect(g, x + q * 370 - 22, y - 88, 44, 200, '#6f4526', INK, 8, 6); g.save(); g.globalCompositeOperation = 'lighter'; { const q = g.createRadialGradient(x, y - 330, 0, x, y - 330, 430); q.addColorStop(0, `rgba(150,190,255,${.34 + .03 * Math.sin(sec * 3)})`); q.addColorStop(1, 'rgba(150,190,255,0)'); g.fillStyle = q; g.fillRect(x - 430, y - 760, 860, 860); } g.restore(); poly(g, [[x - 165, y - 134], [x + 165, y - 134], [x + 150, y - 330], [x - 150, y - 330]], '#4a5264', INK, 8); circ(g, x, y - 232, 20, '#9fc4ff', INK, 4); rect(g, x + 240, y - 210, 74, 80, '#e0533c', INK, 7, 12); } });
+// Gong under a small bed sheet, and the lights acting up
+const multo = () => ({ y: 346, d: (g, sec = 0) => { const j = Math.abs(Math.sin(sec * 4)) * 10, x = 556, y = 100; g.save(); g.translate(0, -j); g.beginPath(); g.moveTo(x - 128, y); g.quadraticCurveTo(x - 140, y - 176, x, y - 182); g.quadraticCurveTo(x + 140, y - 176, x + 128, y); for (let i = 0; i < 5; i++) g.quadraticCurveTo(x + 102 - i * 51, y - 30, x + 77 - i * 51, y); g.closePath(); g.fillStyle = '#fbfbff'; g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke(); for (const q of [-1, 1]) ell(g, x - 26 + q * 34, y - 112, 17, 23, INK); ell(g, x - 26, y - 62, 15, 20, INK); g.restore(); } });
+const flick = (g, sec = 1) => { const a = Math.max(0, Math.sin(sec * 9) * .5 + Math.sin(sec * 23) * .35); g.fillStyle = `rgba(6,6,30,${.12 + .4 * a})`; g.fillRect(0, 0, W, H); };
 export const SHOTS = {
   // 1 ---- HOOK (silip sa pinakamasakit na comment)
   '1a': { act: 'SILIP: pulang ilaw, ang pinakamasakit na comment sa LED', ...L('slop'), o: { led: 'slop' }, chars: [T('worried'), P('stunned')], a: { cam: { z: .7 }, camShake: 2 }, tk: 0, sp: 'TRINA', ln: '[careful, slower] "AI slop. Mediocre. Gamitin mo ang sarili mong galing."' },
   '1b': { act: 'CRASH ZOOM: natahimik si KP', ...S(PX, [T(), P('sad', 'handChest')]), o: { led: 'slop' }, a: { cam: { z: .8 }, crash: [0, .4], camShake: 3 }, tk: 1, sp: 'KP', ln: '[exhales, honest] Dahil d\'yan… muntik na akong tumigil.' },
   '1c': { act: 'TITLE CARD: DALAWANG VIEWS', set: 'none', noBars: true, overlay: title, d: 3.2 },
   // 2 ---- KUMUSTA, KP?
-  '2a': { act: 'CRANE pababa sa studio: ilaw, LED, palakpakan ng audience', ...S(WIDEC, [T('happy', 'wave'), P('smile', 'relaxed')]), a: { cam: { y: -1050, z: .6 } }, fore: F(crowd(1), camF), foreBlur: 5, post: tag3('TRINA', 'Host ng KWENTUHAN!'), tk: 0, sp: 'TRINA', ln: '[bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Bagal.' },
+  '2a': { act: 'CRANE pababa sa studio: ilaw, LED, palakpakan ng audience', ...S(WIDEC, [T('happy', 'wave'), P('smile', 'relaxed')]), a: { cam: { y: -1050, z: .6 } }, fore: F(crowd(1), camF), foreBlur: 5, post: tag3('TRINA', 'Host ng KWENTUHAN!'), tk: 0, sp: 'TRINA', ln: '[bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Gong.' },
   '2b': { act: 'Kumusta si KP', ...S(TC, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[warm, friendly] Kumusta ka, KP?' },
   '2c': { act: 'Kumakaway si KP', ...S(PC, [T(), P('happy', 'wave')]), post: tag3('KP', 'Content creator', '#2f8f8a'), tk: 1, sp: 'KP', ln: '[warm, a little nervous] Okay naman po! Medyo puyat, pero masaya. Salamat sa pag-imbita.' },
-  '2d': { act: 'Unang tanong', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[curious] Ilang buwan ka na bang content creator?' },
-  '2e': { act: 'LED: kalendaryo ng Nobyembre, binilugan ang unang araw', ...L('nov'), o: { led: 'nov' }, chars: [T('smile'), P('smile')], tk: 1, sp: 'KP', ln: '[relaxed] Ilang buwan pa lang. Nag-start ako no\'ng November.' },
-  '2f': { act: 'Nagulat si Trina', ...S(TWO, [T('happy', 'hold'), P('smile', 'relaxed')]), fore: crowd(), foreBlur: 5, tk: 0, sp: 'TRINA', ln: '[surprised, impressed] Bago pa lang pala! Pero ang dami na agad nag-comment, ha.' },
+  '2d': { act: 'Malapitan kay Gong, nakangiti sa camera', ...S(BX, [T('happy'), P('smile')]), camW: { x: 500, y: -60, z: 2.5 }, cam: { x: 425, y: -90, z: 1.5 }, post: tag3('GONG', 'Alagang pagong ni KP', '#57a86c'), tk: 0, sp: 'TRINA', ln: '[delighted] Hello, Gong! Bakit Gong ang pangalan niya?' },
+  '2e': { act: 'Tawanan', ...S(TWO, [T('happy', 'hold'), P('happy', 'shrug')]), fore: crowd(1), foreBlur: 5, tk: 1, sp: 'KP', ln: '[laughing] Galing sa pagong. KP at Gong. O, \'di ba? KwentongPagong!' },
+  '2f': { act: 'Unang tanong', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[curious] Ilang buwan ka na bang content creator?' },
+  '2g': { act: 'LED: kalendaryo ng Nobyembre, binilugan ang unang araw', ...L('nov'), o: { led: 'nov' }, chars: [T('smile'), P('smile')], tk: 1, sp: 'KP', ln: '[relaxed] Ilang buwan pa lang. Nag-start ako no\'ng November.' },
+  '2h': { act: 'Nagulat si Trina', ...S(TWO, [T('happy', 'hold'), P('smile', 'relaxed')]), fore: crowd(), foreBlur: 5, tk: 0, sp: 'TRINA', ln: '[surprised, impressed] Bago pa lang pala! Pero ang dami na agad nag-comment, ha.' },
   // 3 ---- ANG MGA COMMENT
   '3a': { act: 'Itinaas ni Trina ang cue cards', ...S(TC, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[gentle] May dala kaming ilan. Okay lang bang basahin natin?' },
   '3b': { act: 'Kinabahan si KP', ...S(PX, [T(), P('worried', 'hug')]), a: { cam: { z: 1.8 }, shake: [1, 3] }, tk: 1, sp: 'KP', ln: '[honest, a little nervous] Sige. Pero may ilan do\'n na masakit, ha.' },
@@ -78,12 +83,15 @@ export const SHOTS = {
   '4b': { act: 'VTR: gabi sa kuwarto ni KP, nakabukas ang laptop', ...CUT, set: 'bedroomR', cam: { x: 0, y: -250, z: 1.0 }, camW: { x: 0, y: -170, z: 1.35 }, a: { cam: { z: .86 } }, chars: [C('paoHome', 0, 330, 720, 'smile', 'relaxed', { look: 0 })], props: [laptop(0, 400)], post: vtr('Pagkatapos ng trabaho'), sp: 'KP', ln: '[relaxed] Pag-uwi ko galing trabaho, magbubukas ako ng laptop. Tapos magtatanong ako sa AI.' },
   '4c': { act: 'LED: isa-isang lumalabas ang mga topic na binigay ng AI', ...L('topics'), o: { led: 'topics' }, chars: [T('smile'), P('smile')], tk: 1, sp: 'KP', ln: '[explaining, casual] Humihingi ako ng mga possible topic. Bibigyan niya ako ng listahan.' },
   '4d': { act: 'LED: gumalaw ang cursor at pinili ni KP ang isa', ...L('topics'), o: { led: 'topics', pick: 1 }, chars: [T('smile'), P('happy')], tk: 1, sp: 'KP', ln: '[a little proud] Tapos ako ang pumipili. Kung alin \'yung tumama sa \'kin, \'yon ang gagawin ko.' },
-  '4e': { act: 'Diretsong tanong', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[curious] So malaki talaga ang tulong ng AI sa \'yo?' },
-  '4f': { act: 'Diretso ang sagot ni KP', ...S(PC, [T(), P('smile', 'shrug')]), tk: 1, sp: 'KP', ln: '[straightforward] Oo, sobrang laki. Mag-isa lang kasi ako, eh.' },
-  '4g': { act: 'Nag-isip si Trina', ...S(TC, [T('soft', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[thoughtful] Eh, paano mo nasisigurong sa \'yo pa rin \'yung kuwento?' },
-  '4h': { act: 'LED: checklist ni KP. ULITIN, ULITIN, OK NA!', ...L('review'), o: { led: 'review', say: ['\'Pag hindi', '\'Pag kulang', 'Hanggang'] }, chars: [T('smile'), P('smile')], tk: 1, sp: 'KP', ln: '[careful, sincere] Nire-review ko lahat. \'Pag hindi natural \'yung usapan, pinapaulit ko. \'Pag kulang sa damdamin, binabago ko. Hanggang maramdaman kong totoo na.' },
-  '4i': { act: 'PINAKAMABIGAT NA LINYA: dahan-dahang lapit kay KP', ...S(PX, [T(), P('hopeful', 'handChest')]), a: { cam: { z: 1.55 } }, tk: 1, sp: 'KP', ln: '[sincere, firm] Tumutulong ang AI. Pero ako pa rin ang may huling desisyon kung ano ang lalabas.' },
-  '4j': { act: 'Tumango si Trina, palakpak ng audience', ...S(TWO, [T('happy', 'hold'), P('smile', 'relaxed')]), fore: crowd(1), foreBlur: 5, tk: 0, sp: 'TRINA', ln: '[impressed] Ayun. Ikaw pa rin talaga.' },
+  '4e': { act: 'Kuwento ni KP, natatawa', ...S(PC, [T(), P('happy', 'shrug')]), tk: 1, sp: 'KP', ln: '[laughing a little] Minsan, wala akong magustuhan. Kaya humihingi ulit ako.' },
+  '4f': { act: 'Diretsong tanong', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[curious] So malaki talaga ang tulong ng AI sa \'yo?' },
+  '4g': { act: 'Diretso ang sagot ni KP', ...S(PC, [T(), P('smile', 'shrug')]), tk: 1, sp: 'KP', ln: '[straightforward] Oo, sobrang laki. Mag-isa lang kasi ako, eh.' },
+  '4h': { act: 'Nag-isip si Trina', ...S(TC, [T('soft', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[thoughtful] Eh, paano mo nasisigurong sa \'yo pa rin \'yung kuwento?' },
+  '4i': { act: 'LED: checklist ni KP. ULITIN, ULITIN, OK NA!', ...L('review'), o: { led: 'review', say: ['\'Pag hindi', '\'Pag kulang', 'Hanggang'] }, chars: [T('smile'), P('smile')], tk: 1, sp: 'KP', ln: '[careful, sincere] Nire-review ko lahat. \'Pag hindi natural \'yung usapan, pinapaulit ko. \'Pag kulang sa damdamin, binabago ko. Hanggang maramdaman kong totoo na.' },
+  '4j': { act: 'PINAKAMABIGAT NA LINYA: dahan-dahang lapit kay KP', ...S(PX, [T(), P('hopeful', 'handChest')]), a: { cam: { z: 1.55 } }, tk: 1, sp: 'KP', ln: '[sincere, firm] Tumutulong ang AI. Pero ako pa rin ang may huling desisyon kung ano ang lalabas.' },
+  '4k': { act: 'Tumango si Trina, palakpak ng audience', ...S(TWO, [T('happy', 'hold'), P('smile', 'relaxed')]), fore: crowd(1), foreBlur: 5, tk: 0, sp: 'TRINA', ln: '[impressed] Ayun. Ikaw pa rin talaga.' },
+  '4l': { act: 'Bagong tanong', ...S(TC, [T('hopeful', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[curious] Ano \'yung pinakamahirap na parte?' },
+  '4m': { act: 'Napabuntong-hininga si KP, pero nakangiti', ...S(PC, [T(), P('soft', 'handChest')]), tk: 1, sp: 'KP', ln: '[honest, tired smile] \'Yung oras. Galing akong trabaho, tapos gagawa pa ng video. Minsan, madaling-araw na.' },
   // 5 ---- MGA UNANG VIDEO AT MGA PLANO
   '5a': { act: 'LED: lumalabas ang mga totoong unang video ng KwentongPagong', ...VID(0, 0.8), chars: [T('smile', 'hold'), P('stunned', 'relaxed')], tk: 0, sp: 'TRINA', ln: '[playful, warm] Balikan natin \'yung mga una mong video.' },
   '5b': { act: 'LED: tatlo pa. Nahihiya si KP', ...VID(1, 0.93), chars: [T('happy', 'hold'), P('smile', 'handChest')], tk: 1, sp: 'KP', ln: '[laughing shyly] Nakakahiya panoorin ngayon! Ang tigas pa ng galaw nila.' },
@@ -94,6 +102,10 @@ export const SHOTS = {
   '5g': { act: 'LED: tatlo pa. Proud na si KP', ...VID(2, 0.93), chars: [T('soft', 'hold'), P('hopeful', 'shrug')], tk: 1, sp: 'KP', ln: '[fond, proud] Pero pinagpuyatan ko \'yan lahat. Doon ako natuto.' },
   '5h': { act: 'Tungkol sa mga plano', ...S(TC, [T('hopeful', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[interested] Ano naman ang mga plano mong gawin?' },
   '5i': { act: 'LED: isa-isang lumalabas ang mga plano', ...L('plans'), o: { led: 'plans', say: ['pamilya', 'pag-ibig', 'sa mga OFW', 'Pati'] }, chars: [T('happy'), P('smile')], tk: 1, sp: 'KP', ln: '[energetic] Mas marami pang kuwentong Pinoy. Tungkol sa pamilya, sa pag-ibig, sa mga OFW. Pati \'yung mga ideyang galing sa comments.' },
+  '5j': { act: 'Pabirong tanong ni Trina', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[teasing] Puro drama? Wala bang iba?' },
+  '5k': { act: 'Kumukutitap ang ilaw. Pilyong ngiti ni KP', ...S(PX, [T(), P('smile', 'shrug')]), post: flick, a: { cam: { z: 1.7 } }, tk: 1, sp: 'KP', ln: '[playful, spooky voice] Malay mo… mag-horror na rin ako.' },
+  '5l': { act: 'DILIM! May maliit na multong sumilip sa tabi ni KP', ...S(TWO, [T('stunned', 'handsMouth'), P('happy', 'relaxed')]), props: [B(), multo()], tint: '#8f94d8', post: flick, a: { cam: { z: .88 }, camShake: 5 }, tk: 0, sp: 'TRINA', ln: '[startled, shrieking] Ay! May multo!' },
+  '5m': { act: 'Bumalik ang ilaw. Si Gong lang pala, nakakumot', ...S(BX, [T('happy'), P('happy')]), camW: { x: 480, y: -90, z: 2.3 }, cam: { x: 425, y: -90, z: 1.5 }, props: [B(), multo()], tk: 1, sp: 'KP', ln: '[laughing hard] Si Gong lang \'yan, nakakumot!' },
   // 6 ---- ANG BAGONG SERYE
   '6a': { act: 'Bumulong si Trina, parang may alam', ...S(TX, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[teasing, lowered voice] May narinig ako. May ginagawa ka raw na bago?' },
   '6b': { act: 'Ngumiti si KP. Dumilim ang ilaw', ...S(PX, [T(), P('smile', 'point')]), tint: '#c9c4ea', a: { cam: { z: 1.7 } }, tk: 1, sp: 'KP', ln: '[smiling, mysterious] Meron. Unang serye ko.' },
@@ -102,8 +114,10 @@ export const SHOTS = {
   '6e': { act: 'LED: COMING SOON 2027', ...L('series'), o: { led: 'series', series: { eyes: 1, tag: .9 } }, tint: '#c9c4ea', a: { cam: { z: .72 } }, chars: [T('happy'), P('happy')], tk: 1, sp: 'KP', ln: '[excited] Malapit na. Abangan n\'yo sa 2027!' },
   '6f': { act: 'Bumalik ang ilaw. Pahabol na tanong', ...S(TC, [T('smile', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[playful] Teka, sino\'ng pumili ng kuwento? Ikaw o \'yung AI?' },
   '6g': { act: 'Tawa si KP', ...S(PC, [T(), P('happy', 'handChest')]), tk: 1, sp: 'KP', ln: '[laughing, sure] Ako, siyempre!' },
-  '6h': { act: 'Palakpakan ang audience, tumayo si KP, confetti', ...S(TWO, [T('happy', 'waveBoth'), C('pao', 250, 400, 740, 'happy', 'waveBoth', { look: 1 })]), a: { cam: { z: .74 }, camShake: 3 }, fore: crowd(1), foreBlur: 5, post: sparks, tk: 0, sp: 'TRINA', ln: '[cheerful] Palakpakan natin si KP!' },
-  '6i': { act: 'HULING SULYAP: buong screen, mga mata sa ulan. COMING SOON 2027. Tapos itim', set: 'none', noBars: true, overlay: (g, s = 3) => { seriesArt(g, 0, 0, W, H, s + .6, { tag: 1.6 }); }, d: 4.2 },
+  '6h': { act: 'Tanong ni Trina para sa mga nagsisimula', ...S(TC, [T('soft', 'hold'), P()]), tk: 0, sp: 'TRINA', ln: '[warm] Ano\'ng masasabi mo sa mga gustong magsimula?' },
+  '6i': { act: 'Tumingin si KP diretso sa camera', ...S(PX, [T(), P('smile', 'handChest', { look: 0 })]), a: { cam: { z: 1.6 } }, tk: 1, sp: 'KP', ln: '[heartfelt, then smiling] Simulan n\'yo lang. Kahit dalawa lang ang views. Kahit si Mama lang ang nanonood.' },
+  '6j': { act: 'Palakpakan ang audience, tumayo si KP, confetti', ...S(TWO, [T('happy', 'waveBoth'), C('pao', 250, 400, 740, 'happy', 'waveBoth', { look: 1 })]), a: { cam: { z: .74 }, camShake: 3 }, fore: crowd(1), foreBlur: 5, post: sparks, tk: 0, sp: 'TRINA', ln: '[cheerful] Palakpakan natin si KP!' },
+  '6k': { act: 'HULING SULYAP: buong screen, mga mata sa ulan. COMING SOON 2027. Tapos itim', set: 'none', noBars: true, overlay: (g, s = 3) => { seriesArt(g, 0, 0, W, H, s + .6, { tag: 1.6 }); }, d: 4.2 },
 };
 export const ORDER = Object.keys(SHOTS);
 const words = s => s.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).length;

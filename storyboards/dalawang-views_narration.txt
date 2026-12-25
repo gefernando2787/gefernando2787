@@ -2,11 +2,15 @@
 
 [young man, friendly playful voice] [exhales, honest] Dahil d'yan… muntik na akong tumigil.
 
-[lively young woman, bright TV host voice] [bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Bagal.
+[lively young woman, bright TV host voice] [bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Gong.
 
 [warm, friendly] Kumusta ka, KP?
 
 [young man, friendly playful voice] [warm, a little nervous] Okay naman po! Medyo puyat, pero masaya. Salamat sa pag-imbita.
+
+[lively young woman, bright TV host voice] [delighted] Hello, Gong! Bakit Gong ang pangalan niya?
+
+[young man, friendly playful voice] [laughing] Galing sa pagong. KP at Gong. O, 'di ba? KwentongPagong!
 
 [lively young woman, bright TV host voice] [curious] Ilang buwan ka na bang content creator?
 
@@ -42,6 +46,8 @@
 
 [a little proud] Tapos ako ang pumipili. Kung alin 'yung tumama sa 'kin, 'yon ang gagawin ko.
 
+[laughing a little] Minsan, wala akong magustuhan. Kaya humihingi ulit ako.
+
 [lively young woman, bright TV host voice] [curious] So malaki talaga ang tulong ng AI sa 'yo?
 
 [young man, friendly playful voice] [straightforward] Oo, sobrang laki. Mag-isa lang kasi ako, eh.
@@ -54,7 +60,11 @@
 
 [lively young woman, bright TV host voice] [impressed] Ayun. Ikaw pa rin talaga.
 
-[playful, warm] Balikan natin 'yung mga una mong video.
+[curious] Ano 'yung pinakamahirap na parte?
+
+[young man, friendly playful voice] [honest, tired smile] 'Yung oras. Galing akong trabaho, tapos gagawa pa ng video. Minsan, madaling-araw na.
+
+[lively young woman, bright TV host voice] [playful, warm] Balikan natin 'yung mga una mong video.
 
 [young man, friendly playful voice] [laughing shyly] Nakakahiya panoorin ngayon! Ang tigas pa ng galaw nila.
 
@@ -72,6 +82,14 @@
 
 [young man, friendly playful voice] [energetic] Mas marami pang kuwentong Pinoy. Tungkol sa pamilya, sa pag-ibig, sa mga OFW. Pati 'yung mga ideyang galing sa comments.
 
+[lively young woman, bright TV host voice] [teasing] Puro drama? Wala bang iba?
+
+[young man, friendly playful voice] [playful, spooky voice] Malay mo… mag-horror na rin ako.
+
+[lively young woman, bright TV host voice] [startled, shrieking] Ay! May multo!
+
+[young man, friendly playful voice] [laughing hard] Si Gong lang 'yan, nakakumot!
+
 [lively young woman, bright TV host voice] [teasing, lowered voice] May narinig ako. May ginagawa ka raw na bago?
 
 [young man, friendly playful voice] [smiling, mysterious] Meron. Unang serye ko.
@@ -85,5 +103,9 @@
 [lively young woman, bright TV host voice] [playful] Teka, sino'ng pumili ng kuwento? Ikaw o 'yung AI?
 
 [young man, friendly playful voice] [laughing, sure] Ako, siyempre!
+
+[lively young woman, bright TV host voice] [warm] Ano'ng masasabi mo sa mga gustong magsimula?
+
+[young man, friendly playful voice] [heartfelt, then smiling] Simulan n'yo lang. Kahit dalawa lang ang views. Kahit si Mama lang ang nanonood.
 
 [lively young woman, bright TV host voice] [cheerful] Palakpakan natin si KP!

@@ -28,7 +28,7 @@ Hango sa mga totoong comment, pero binago ang salita at gawa-gawa ang mga pangal
 
 ## Musika at tunog
 - Talk-show na tugtog: masayang bass, brass at palakpak ng audience. TING sa bawat comment, boink sa ARAY.
-- **3i-3j:** humihina ang banda, malambot na piano. **4c-4d:** pop sa bawat topic, ding sa napili. **4h:** tatak ng ULITIN at OK NA. **6b-6e:** ulan, mababang ugong at tibok ng puso. **6h:** palakpakan at confetti. **6i:** ulan at boom.
+- **2e:** tawanan. **3i-3j:** humihina ang banda, malambot na piano. **4c-4d:** pop sa bawat topic, ding sa napili. **4i:** tatak ng ULITIN at OK NA. **5k-5m:** kutitap ng ilaw, nakakatakot na tugtog, tili, tapos tawanan. **6b-6e:** ulan, mababang ugong at tibok ng puso. **6j:** palakpakan at confetti. **6k:** ulan at boom.
 - Laging mas malinaw ang boses kaysa sa musika.
 """]
 cur = None

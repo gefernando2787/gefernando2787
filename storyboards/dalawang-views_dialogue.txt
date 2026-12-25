@@ -2,11 +2,15 @@ TRINA, HOST (BABAE, 30): [careful, slower] "AI slop. Mediocre. Gamitin mo ang sa
 
 KP (LALAKI, 27): [exhales, honest] Dahil d'yan… muntik na akong tumigil.
 
-TRINA, HOST (BABAE, 30): [bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Bagal.
+TRINA, HOST (BABAE, 30): [bright, welcoming] Magandang gabi! Kasama natin ngayon ang content creator na si KP, at ang alaga niyang si Gong.
 
 TRINA, HOST (BABAE, 30): [warm, friendly] Kumusta ka, KP?
 
 KP (LALAKI, 27): [warm, a little nervous] Okay naman po! Medyo puyat, pero masaya. Salamat sa pag-imbita.
+
+TRINA, HOST (BABAE, 30): [delighted] Hello, Gong! Bakit Gong ang pangalan niya?
+
+KP (LALAKI, 27): [laughing] Galing sa pagong. KP at Gong. O, 'di ba? KwentongPagong!
 
 TRINA, HOST (BABAE, 30): [curious] Ilang buwan ka na bang content creator?
 
@@ -42,6 +46,8 @@ KP (LALAKI, 27): [explaining, casual] Humihingi ako ng mga possible topic. Bibig
 
 KP (LALAKI, 27): [a little proud] Tapos ako ang pumipili. Kung alin 'yung tumama sa 'kin, 'yon ang gagawin ko.
 
+KP (LALAKI, 27): [laughing a little] Minsan, wala akong magustuhan. Kaya humihingi ulit ako.
+
 TRINA, HOST (BABAE, 30): [curious] So malaki talaga ang tulong ng AI sa 'yo?
 
 KP (LALAKI, 27): [straightforward] Oo, sobrang laki. Mag-isa lang kasi ako, eh.
@@ -53,6 +59,10 @@ KP (LALAKI, 27): [careful, sincere] Nire-review ko lahat. 'Pag hindi natural 'yu
 KP (LALAKI, 27): [sincere, firm] Tumutulong ang AI. Pero ako pa rin ang may huling desisyon kung ano ang lalabas.
 
 TRINA, HOST (BABAE, 30): [impressed] Ayun. Ikaw pa rin talaga.
+
+TRINA, HOST (BABAE, 30): [curious] Ano 'yung pinakamahirap na parte?
+
+KP (LALAKI, 27): [honest, tired smile] 'Yung oras. Galing akong trabaho, tapos gagawa pa ng video. Minsan, madaling-araw na.
 
 TRINA, HOST (BABAE, 30): [playful, warm] Balikan natin 'yung mga una mong video.
 
@@ -72,6 +82,14 @@ TRINA, HOST (BABAE, 30): [interested] Ano naman ang mga plano mong gawin?
 
 KP (LALAKI, 27): [energetic] Mas marami pang kuwentong Pinoy. Tungkol sa pamilya, sa pag-ibig, sa mga OFW. Pati 'yung mga ideyang galing sa comments.
 
+TRINA, HOST (BABAE, 30): [teasing] Puro drama? Wala bang iba?
+
+KP (LALAKI, 27): [playful, spooky voice] Malay mo… mag-horror na rin ako.
+
+TRINA, HOST (BABAE, 30): [startled, shrieking] Ay! May multo!
+
+KP (LALAKI, 27): [laughing hard] Si Gong lang 'yan, nakakumot!
+
 TRINA, HOST (BABAE, 30): [teasing, lowered voice] May narinig ako. May ginagawa ka raw na bago?
 
 KP (LALAKI, 27): [smiling, mysterious] Meron. Unang serye ko.
@@ -85,5 +103,9 @@ KP (LALAKI, 27): [excited] Malapit na. Abangan n'yo sa 2027!
 TRINA, HOST (BABAE, 30): [playful] Teka, sino'ng pumili ng kuwento? Ikaw o 'yung AI?
 
 KP (LALAKI, 27): [laughing, sure] Ako, siyempre!
+
+TRINA, HOST (BABAE, 30): [warm] Ano'ng masasabi mo sa mga gustong magsimula?
+
+KP (LALAKI, 27): [heartfelt, then smiling] Simulan n'yo lang. Kahit dalawa lang ang views. Kahit si Mama lang ang nanonood.
 
 TRINA, HOST (BABAE, 30): [cheerful] Palakpakan natin si KP!
