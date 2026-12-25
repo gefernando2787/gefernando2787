@@ -147,6 +147,9 @@ SHOTS['2c'].ln = '[warm, a little nervous] Okay naman po! Medyo puyat, pero masa
 SHOTS['5d'].post = views(1, 2, .35, '');
 Object.assign(SHOTS['4m'], { act: 'BALIK-TANAW: umiikot ang orasan, 9 PM hanggang 3:07 AM' }, ROOM('sad', ...RW), { post: pagod, a: { cam: { z: .8 } } });
 Object.assign(SHOTS['3d'], { act: 'BALIK-TANAW: titigil na sana, tapos nabasa niya ang comment' }, ROOM('soft', ...RC, { tint: '#a9a6c8' }));
+// he deletes the reply, looks at the comment again ("nothing beats authentic content"), then sends only "Salamat po."
+const punto = (g, sec) => { if (sec < 2.15 || sec > 6.45) return reply(1)(g, sec < 2.15 ? Math.min(sec, 1.9) : sec - 4.4); phoneBG(g, sec); const im = CM.slop, p = Math.min(1, (sec - 2.15) / .25), h = Math.max(0, Math.min(1, (sec - 3.45) / 1.6)), k = (WIDE ? 1.0 : .72) * (.92 + .08 * p) * (1 + .06 * h); g.save(); g.globalAlpha = p; g.translate(W / 2, H / 2 - (WIDE ? 60 : 120)); g.scale(k, k); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 50; rect(g, -664, -310, 1328, 620, '#fff', INK, 8, 40); g.shadowBlur = 0; if (im) g.drawImage(im, -638, -294); if (h > 0) { g.globalCompositeOperation = 'multiply'; g.fillStyle = '#ffe36e'; g.beginPath(); g.roundRect(-308, 114, 732 * h, 58, 12); g.fill(); } g.restore(); };
+Object.assign(SHOTS['3l'], { act: 'Binura ang reply. Binalikan ang comment: "nothing beats authentic content." Tapos "Salamat po."', overlay: punto, o: { led: 'slop' } });
 SHOTS['3m'] = { act: 'Balik sa SEND: nanginginig ang cursor. Tibok ng puso', set: 'none', noBars: true, overlay: hover(''), d: 2.8 };
 Object.assign(SHOTS['4g'], { act: 'Mag-isa sa kuwarto, lumalayo ang camera' }, ROOM('sad', { x: 0, y: -420, z: .62 }, { x: 0, y: -270, z: .92 }, { tint: '#a9a6c8', a: { cam: { z: 1.0 } } }));
 Object.assign(SHOTS['4j'], { key: [.5, .42, .8, .62] });
