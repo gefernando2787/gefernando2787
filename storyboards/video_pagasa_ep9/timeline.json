@@ -509,7 +509,7 @@
    "ln": "[straining, shouting] Hawak kita!",
    "act": "CLOSE-UP: dalawang kamay. Nahuli ni Mang Tonyo",
    "set": "brgy",
-   "z": 1.8,
+   "z": 1.3,
    "card": false,
    "quiet": false
   },
@@ -605,7 +605,7 @@
    "ln": "[hushed] May tumigil na tricycle. May bumaba.",
    "act": "BEEP. May tumigil na tricycle. Isang babae ang bumaba, nakatalikod",
    "set": "brgy",
-   "z": 0.95,
+   "z": 0.72,
    "card": false,
    "quiet": false
   },
