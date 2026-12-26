@@ -126,3 +126,12 @@ May bagong impormasyon o pihit tuwing 30–40 segundo. Dagdag ang 8-segundong en
 - **Ang kanta:** "Ulan, ulan, pantay kawayan." Kinanta ni Ma'am Tess kay Ligaya noong 1996; itinuro ng babaeng tumulong kina Lira kay Popoy. Gamitin ulit sa Ep 9.
 - May isa pang batang kamay sa bintana ng jeep (Bong, Season 2).
 - Natapos sa tricycle na PAG-ASA 08 at kay Mang Tonyo sa ulan: hindi tumakbo, hindi rin tumanggi. Dito magsisimula ang Ep 8.
+
+## Dagdag mula sa storyboard ng Episode 8
+- Naputol ang pag-amin ni Mang Tonyo: "Ising… ang anak mo… ako ang—" Alam na ni Ising na may alam siya, pero hindi pa kung ano.
+- Isinulot ng asawa ang drowing ni Popoy (Ep 5) sa ilalim ng pinto. Unang beses sumigaw ng tulong si Lira, at unang beses siyang tumanggi: "Nakauwi na kami."
+- Pinunit ni Kap. Dante ang petisyon ng 23. Dinala ng pulis ang asawa; tapos na ang banta niya.
+- Dinagdagan ni Popoy ang drowing ng buong barangay, kasama si MANONG (Tonyo). Hindi lumapit si Tonyo para tingnan.
+- Ang babaeng tumulong ay volunteer sa shelter. "Susunod ako," sabi niya, isang buwan na ang nakaraan. Hindi pa siya dumarating → dulo ng Ep 9.
+- Umalis si Tonyo dala ang tricycle at iniwan sa waiting shed ang kalahati ng litrato. Hindi pa niya sinasabi kung nasaan ang bata.
+- Nagtapos kay Lolo Ising sa waiting shed, tumataas na ang tubig → simula ng Ep 9.

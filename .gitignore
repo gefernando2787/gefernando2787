@@ -20,3 +20,7 @@ storyboards/images_pagasa_ep6/2d/out/
 storyboards/video_pagasa_ep6/*.wav
 storyboards/images_pagasa_ep7/2d/out/
 storyboards/video_pagasa_ep7/*.wav
+
+# Episode 8
+storyboards/images_pagasa_ep8/2d/out/
+storyboards/video_pagasa_ep8/*.wav
