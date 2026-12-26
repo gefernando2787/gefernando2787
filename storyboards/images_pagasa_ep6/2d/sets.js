@@ -1585,9 +1585,39 @@ function planks(g, x, y, w, h, col, n = 8, vert = false) { rect(g, x, y, w, h, c
   const r = rng(Math.floor(Math.abs(x) + w)); for (let i = 0; i < 26; i++) { const a = x + 10 + r() * (w - 60), b = y + 12 + r() * (h - 24); line(g, a, b, a + 14 + r() * 34, b, 'rgba(0,0,0,.10)', 3); } }
 function yeroRoof(g, x, y, w, rise, col) { poly(g, [[x - 70, y], [x + w + 70, y], [x + w - 40, y - rise], [x + 40, y - rise]], col, INK, 6); for (let i = 1; i < 18; i++) { const t = i / 18; line(g, x - 70 + t * (w + 140), y, x + 40 + t * (w - 80), y - rise, 'rgba(0,0,0,.18)', 4); }
   const r = rng(Math.floor(Math.abs(x)) + 5); for (let i = 0; i < 5; i++) ell(g, x + r() * w, y - rise * (.25 + r() * .5), 50 + r() * 40, 12, 'rgba(140,60,20,.35)'); circ(g, x + w * .7, y - rise * .55, 34, '#2a2a2e', INK, 4); circ(g, x + w * .7, y - rise * .55, 16, '#55555c'); }
+// The burning roof caves in. t = seconds since it snapped (t < 0: it sags and creaks). The two halves hinge on the side walls, break in the
+// middle, drop inside behind the front wall, bounce once, and throw sheets, dust and embers out. t = 99 is the ruin that stays afterwards.
+export const BAGSAK = .43;   // seconds from the snap to the impact
+const YB = [[0, 0], [60, 34], [150, 12], [215, 150], [300, 118], [372, 226], [470, 188], [570, 236], [660, 128], [735, 150], [820, 24], [880, 0]];
+function guho(g, x, w, h, col, roof, t, sec) {
+  const sag = Math.max(0, Math.min(1, (t + 1) / 1)), sg = sag * sag, q = Math.max(0, t), tb = Math.max(0, t - BAGSAK), hit = t >= BAGSAK;
+  const full = .98, ang = t < 0 ? .085 * sg : hit ? full - .16 * Math.exp(-tb * 5) * Math.abs(Math.sin(tb * 11)) : .085 + (full - .085) * (q / BAGSAK) ** 2, drop = t < 0 ? 0 : Math.min(1, (q / BAGSAK) ** 2) * 95, jit = t < 0 ? Math.sin(sec * 47) * 3 * sg : 0;
+  const open = Math.max(0, Math.min(1, q / .3)), top = YB.map(([a, b]) => [x + a * w / 880, -h + b * open]);
+  if (t > 0) { rect(g, x + 6, -h + 4, w - 12, 270, lingrad(g, 0, -h, 0, -h + 270, [[0, '#4a1c12'], [1, '#c4501c']])); for (let i = 0; i < 5; i++) line(g, x + 90 + i * 175, -h + 10, x + 90 + i * 175, -h + 260, '#2a100c', 16); }
+  for (const d of [-1, 1]) { g.save(); g.translate(d < 0 ? x + 10 : x + w - 10, -h + drop + jit); g.rotate(-d * ang + (t < 0 ? jit * .0012 : 0)); g.scale(-d, 1); const L = w / 2 - 10, sn = [[L, 0], [L - 26, -46], [L + 14, -88], [L - 22, -140], [L, -190]];
+    line(g, 0, 8, L - 14, 8, '#2a1610', 24); poly(g, [[-80, 0], ...sn, [30, -190]], roof, INK, 6); for (let i = 1; i < 9; i++) line(g, -80 + i * (L + 80) / 9, 0, 30 + i * (L - 30) / 9, -190, 'rgba(0,0,0,.2)', 4);
+    for (let i = 0; i < 4; i++) ell(g, L * (.3 + i * .2), -60 - (i % 2) * 60, 46, 20, 'rgba(20,10,10,.5)'); curve(g, sn, '#ff9a3a', t < 0 ? 5 * sg : 6); g.restore(); }
+  g.save(); g.beginPath(); g.moveTo(x - 6, 0); for (const [a, b] of top) g.lineTo(a, b); g.lineTo(x + w + 6, 0); g.closePath(); g.clip(); planks(g, x, -h, w, h - 90, col, 9); if (t > 0) { g.globalAlpha = open; rect(g, x, -h, w, 460, lingrad(g, 0, -h, 0, -h + 460, [[0, 'rgba(18,10,12,.92)'], [.55, 'rgba(28,16,16,.6)'], [1, 'rgba(28,16,16,0)']])); g.globalAlpha = 1; } g.restore();
+  if (t > 0) { for (let i = 1; i < top.length; i++) line(g, top[i - 1][0], top[i - 1][1], top[i][0], top[i][1], INK, 11); g.save(); g.globalAlpha = .55 + .35 * Math.sin(sec * 5); for (let i = 1; i < top.length; i++) line(g, top[i - 1][0], top[i - 1][1] + 9, top[i][0], top[i][1] + 9, '#ff8a2a', 4); g.restore(); }
+}
+export function talsik(g, x, w, h, t, roof = '#7a4a3a') {   // sheets and planks thrown out by the impact; they land, bounce once and stay
+  const k = t - BAGSAK; if (k <= 0) return; const r = rng(77);
+  for (let i = 0; i < 15; i++) { const x0 = x + w * (.1 + r() * .8), y0 = -h + 40 + r() * 160, vx = ((i % 2 ? 1 : -1) * (.12 + r() * .45)) * 1150, vy = -(240 + r() * 560), gy = 40 + r() * 330, G = 3000, T = (-vy + Math.sqrt(vy * vy + 2 * G * (gy - y0))) / G, u = Math.min(k, T), over = Math.max(0, k - T), b = Math.min(1, over / .32);
+    const px = x0 + vx * u + vx * .16 * b, py = y0 + vy * u + G * u * u / 2 - Math.sin(Math.PI * b) * 46, sheet = i % 3 === 0, sp = (r() - .5) * 13, rest = (r() - .5) * .3, a0 = sp * u, rot = over > 0 ? a0 + (Math.round((a0 - rest) / Math.PI) * Math.PI + rest - a0) * b : a0, L = sheet ? 170 + r() * 90 : 90 + r() * 90;
+    g.save(); g.translate(px, py); g.rotate(rot); if (sheet) { rect(g, -L / 2, -26, L, 52, roof, INK, 5); for (let j = 1; j < 7; j++) line(g, -L / 2 + j * L / 7, -26, -L / 2 + j * L / 7, 26, 'rgba(0,0,0,.25)', 4); } else { rect(g, -L / 2, -10, L, 20, '#3a2016', INK, 4); line(g, L / 2 - 30, 0, L / 2 - 4, 0, '#ff8a2a', 7); } g.restore(); }
+}
+export function alikabok(g, x, w, h, t, front = false) {   // the dust wave: rolls out along the ground and boils up from the hole
+  const k = t - BAGSAK; if (k <= 0 || k > 5) return; const r = rng(front ? 5 : 31), n = front ? 34 : 56; g.save();
+  for (let i = 0; i < n; i++) { const sd = i % 2 ? 1 : -1, up = !front && i % 3 === 0, z = 1 - Math.exp(-k * (1.5 + r() * .9)), del = r() * .12; if (k < del) { r(); r(); continue; }
+    const cx = x + w / 2 + (up ? (r() - .5) * w * .8 : sd * (w * .2 + z * (380 + r() * 760))), cy = up ? -h + 120 - z * (240 + r() * 460) : (front ? 300 : 60) - z * (60 + r() * 200), q = 80 + z * (210 + (i % 5) * 60), a = Math.min(1, (k - del) / .12) * Math.exp(-k * .62) * (front ? .3 : .5);
+    g.globalAlpha = a; g.fillStyle = radgrad(g, cx, cy, q, [[0, i % 2 ? 'rgba(150,112,92,1)' : 'rgba(96,72,68,1)'], [.55, i % 2 ? 'rgba(150,112,92,.6)' : 'rgba(96,72,68,.6)'], [1, 'rgba(110,84,76,0)']]); g.beginPath(); g.arc(cx, cy, q, 0, 7); g.fill(); } g.restore();
+}
+function baga(g, x, w, h, t) {   // embers shot up by the impact (additive)
+  const k = t - BAGSAK; if (k <= 0 || k > 4) return; glow(g, x + w / 2, -h + 120, 500 + 600 * Math.exp(-k * 3), '#ffb060', .6 * Math.exp(-k * 2.6)); const r = rng(12);
+  for (let i = 0; i < 120; i++) { const vx = (r() - .5) * 1300, vy = -(500 + r() * 1100), life = 1 + r() * 2.2, x0 = x + w * (.25 + r() * .5); if (k > life) { r(); continue; } const drag = (1 - Math.exp(-k * 1.4)) / 1.4, px = x0 + vx * drag + Math.sin(k * 4 + i) * 16, py = -h + 150 + vy * drag + 150 * k * k, f = 1 - k / life; circ(g, px, py, 3 + 7 * f * r(), `rgba(255,${(130 + 90 * f) | 0},${(50 + 60 * f) | 0},${f})`); } }
 function bahayan(g, x, w, h, col, roof, o = {}) { // a small house: planked wall, door, grilled window, awning, pots
   rect(g, x, -90, w, 90, '#9a958a', INK, 5); for (let i = 0; i < w / 90; i++) line(g, x + i * 90, -90, x + i * 90, 0, 'rgba(0,0,0,.18)', 3);
-  planks(g, x, -h, w, h - 90, col, 9); yeroRoof(g, x, -h, w, 190, roof);
+  if (o.fall != null) guho(g, x, w, h, col, roof, o.fall, o.sec || 0); else { planks(g, x, -h, w, h - 90, col, 9); yeroRoof(g, x, -h, w, 190, roof); }
   const dx = x + w * (o.door ?? .66), dw = 240; rect(g, dx - 16, -700, dw + 32, 712, '#e6ddc8', INK, 5); planks(g, dx, -684, dw, 684, o.doorCol || '#7a4a2a', 4, true); circ(g, dx + 34, -330, 13, '#d4ac0d', INK, 3); rect(g, dx + 60, -610, 120, 90, 'rgba(0,0,0,.18)', INK, 3); text(g, o.no || '12', dx + dw / 2, -565, 40, '#f2d36b', { w: 900 });
   const wx = x + w * (o.win ?? .16); win(g, wx, -650, 330, 300, o.lit ? '#ffd98a' : '#8fb4c8'); if (o.lit) { g.save(); g.globalAlpha = .5; rect(g, wx + 20, -650, 70, 300, '#e88a6a'); rect(g, wx + 240, -650, 70, 300, '#e88a6a'); g.restore(); }
   poly(g, [[wx - 40, -690], [wx + 370, -690], [wx + 410, -600], [wx - 80, -600]], roof, INK, 5);
@@ -1616,6 +1646,7 @@ function bulwagan(g, x, lit) { g.save(); g.translate(x, 0); planks(g, -650, -105
   rect(g, -560, -1040, 1130, 130, '#2f5f9a', INK, 6, 6); text(g, 'BARANGAY HALL · PAG-ASA', 0, -974, 62, '#fff', { w: 900, maxW: 1080 }); rect(g, -120, -720, 240, 720, '#6b4a2b', INK, 6); win(g, -470, -700, 230, 260, lit ? '#ffe39a' : '#9fc3d8'); win(g, 250, -700, 230, 260, lit ? '#ffe39a' : '#9fc3d8'); rect(g, 590, -1500, 16, 1500, '#c9ced6', INK, 4); rect(g, 606, -1490, 240, 70, '#2f5fc0', INK, 4); rect(g, 606, -1420, 240, 70, '#c0392b', INK, 4); poly(g, [[606, -1490], [606, -1350], [720, -1420]], '#fbfbf7', INK, 4); g.restore(); }
 function apoy(g, x, y, s, sec, k) { g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < 9; i++) { const fx = x + (i - 4) * 62 * s, h = (190 + 130 * Math.sin(sec * 9 + i * 2.1) + 90 * Math.sin(sec * 15 + i)) * s * k; if (h < 10) continue; for (const [m, c] of [[1, 'rgba(255,80,20,.55)'], [.66, 'rgba(255,160,40,.6)'], [.34, 'rgba(255,240,170,.7)']]) { g.beginPath(); g.moveTo(fx - 58 * s * m, y); g.quadraticCurveTo(fx - 60 * s * m, y - h * m * .6, fx + Math.sin(sec * 7 + i) * 22 * s, y - h * m); g.quadraticCurveTo(fx + 60 * s * m, y - h * m * .6, fx + 58 * s * m, y); g.closePath(); g.fillStyle = c; g.fill(); } } g.restore(); }
 function tubig(g, y0, y1, sec, a, col) { g.save(); g.globalAlpha = a; g.fillStyle = lingrad(g, 0, y0, 0, y1, col); g.beginPath(); g.moveTo(-5200, y1); for (let x = -5200; x <= 5200; x += 60) g.lineTo(x, y0 + Math.sin(x * .011 + sec * 2.4) * 9 + Math.sin(x * .027 - sec * 3.1) * 5); g.lineTo(5200, y1); g.closePath(); g.fill(); g.globalAlpha = a * .7; const r = rng(17); for (let i = 0; i < 90; i++) { const x = -4600 + r() * 9200 + Math.sin(sec + i) * 30, y = y0 + 24 + r() * (y1 - y0) * .8, w = 50 + r() * 130; curve(g, [[x - w, y], [x, y - 12], [x + w, y]], 'rgba(214,232,240,.5)', 4); } g.restore(); }
+const guhoT = (o, sec) => o.fallAt != null ? (sec - o.fallAt > -1 ? sec - o.fallAt : null) : o.ruin ? 99 : null;
 SETS.brgy = {
   bg(g, cam, o) { const T = TIME[o.time || 'day'], sec = o.sec || 0, lit = !!T.lit;
     withCam(g, cam, .03, () => { sky(g, T.sky, T.stars ? 260 : 0, 5); if (T.stars) moon(g, 420, -1500, 80); if (o.time === 'gold' || o.time === 'dawn' || o.time === 'dusk') circ(g, o.sunX ?? 300, -620, 110, '#fff3c8'); clouds(g, 6, -1750, T.cloud, o.time === 'storm' ? 16 : 7); if (o.time === 'storm') clouds(g, 15, -1350, T.cloud, 14); });
@@ -1628,16 +1659,19 @@ SETS.brgy = {
       for (let x = -5800; x < 5800; x += 520) poly(g, [[x, 640], [x + 260, 640], [x + 236, 676], [x - 30, 676]], 'rgba(255,236,170,.45)');
       for (const [tx, ts] of [[-3500, 1.4], [-2050, 1.15], [2050, 1.2], [3750, 1.4]]) tree(g, tx, 10, ts, '#3f7440');
       shedW(g, -2700, lit); bahayan(g, -1880, 860, 900, '#b8c8a0', '#6a7078', { lit: lit && !o.dark7, door: .62, no: '7' });
-      tindahan(g, 0, lit, sec); if (o.h22) bahayan(g, 1230, 880, 940, '#8fa6a4', '#5a5f6a', { lit: false, door: .12, win: .52, no: '22', doorCol: '#5a6a7a' }); else bahayan(g, 1230, 880, 940, '#c89a7a', '#7a4a3a', { lit: lit && !o.fire, door: .12, win: .52, no: '15' }); bulwagan(g, 2950, lit);
+      tindahan(g, 0, lit, sec); const gt = o.h22 ? null : guhoT(o, sec), gk = gt == null || gt < 0 ? 0 : Math.min(1, gt / BAGSAK), sur = gt > BAGSAK && gt < 90 ? 1 + .55 * Math.exp(-(gt - BAGSAK) * 1.5) * Math.min(1, (gt - BAGSAK) * 5) : 1;
+      if (o.fire) for (const [fx, fk] of [[1670, 1.5], [1560, 1.15], [1790, 1.2]]) apoy(g, fx, -960 + 200 * gk, fk - .12 * gk, sec + fx, o.fire * 1.35 * sur * (gk > 0 && gk < 1 ? 1 - .4 * gk : 1)); if (o.h22) bahayan(g, 1230, 880, 940, '#8fa6a4', '#5a5f6a', { lit: false, door: .12, win: .52, no: '22', doorCol: '#5a6a7a' }); else bahayan(g, 1230, 880, 940, o.fire ? '#a8745a' : '#c89a7a', o.fire ? '#4a2e2c' : '#7a4a3a', { lit: lit && !o.fire, door: .12, win: .52, no: '15', sec, fall: guhoT(o, sec) }); bulwagan(g, 2950, lit);
       lamp(g, 860, 70, 1180, -1); if (o.time !== 'storm') { laundry(g, -1040, -820, -640, -820, sec); bandera(g, -2160, -1290, 860, -1290, sec); bandera(g, 860, -1290, 3300, -1360, sec); }
-      if (o.fire) { apoy(g, 1660, -900, 2.1, sec, o.fire); apoy(g, 1860, -380, 1.1, sec + 3, o.fire); apoy(g, 1440, -80, .8, sec + 5, o.fire * .8); }
+            if (o.fire) { if (gk < 1) { apoy(g, 1420, -985, .5, sec + 2, o.fire * (1 - gk)); apoy(g, 1900, -1000, .6, sec + 6, o.fire * (1 - gk)); } else apoy(g, 1690, -735, .75, sec + 2, o.fire * sur); apoy(g, 1853, -350, .62, sec + 3, o.fire * Math.min(1.3, sur)); apoy(g, 1456, -30, .5, sec + 5, o.fire * .9); }
+      if (gt != null) { alikabok(g, 1230, 880, 940, gt); talsik(g, 1230, 880, 940, gt); }
       if (o.flood) tubig(g, 30, 1700, sec, 1, [[0, '#6a7466'], [1, '#3c4a4c']]);
     }); },
   props(g, o) { return o.trike === false ? [] : [{ y: (o.trikeY ?? 190) - 100, d: () => tricycle(g, o.trikeX ?? 2150, o.trikeY ?? 190, o.trikeS ?? 1.15, '#1f7a8a', 'PAG-ASA 08') }]; },
   fg(g, cam, o) { if (o.flood) tubig(g, o.flood === true ? 210 : o.flood, 1700, o.sec || 0, .84, [[0, '#7b8676'], [1, '#3a474a']]); },
   lights(g, cam, o) { const T = TIME[o.time || 'day'], sec = o.sec || 0, f = .9 + .1 * Math.sin(sec * 19) * Math.sin(sec * 7);
     withCam(g, cam, 1, () => { if (T.lit) { glow(g, 730, -1100, 420, '#ffd890', .8 * f); cone(g, 730, -1080, 60, 640, 1200, '#ffd890', .32); glow(g, -200, -620, 620, '#ffc66a', .42 * f); if (!o.dark7) glow(g, -1580, -500, 420, '#ffc66a', .4); glow(g, -2700, -780, 520, '#ffd890', .45 * f); glow(g, 2950, -560, 560, '#ffd890', .3); if (!o.fire) glow(g, 1850, -500, 380, '#ffc66a', .3); }
-      if (o.fire) { glow(g, 1660, -700, 1500, '#ff7a2a', .75 * o.fire * (.85 + .15 * Math.sin(sec * 13))); for (let i = 0; i < 46; i++) { const p = ((sec * (.35 + (i % 5) * .08) + i * .137) % 1); circ(g, 1300 + (i * 97) % 900 + Math.sin(sec * 2 + i) * 60, -300 - p * 1500, 7 * (1 - p) + 2, `rgba(255,${150 + i % 5 * 20},70,${1 - p})`); } } });
+      if (!o.h22 && guhoT(o, sec) != null) baga(g, 1230, 880, 940, guhoT(o, sec));
+      if (o.fire) { glow(g, 1660, -760, 1500, '#ff7a2a', (o.fallAt != null ? .3 : .6) * o.fire * (.85 + .15 * Math.sin(sec * 13))); for (let i = 0; i < 46; i++) { const p = ((sec * (.35 + (i % 5) * .08) + i * .137) % 1); circ(g, 1300 + (i * 97) % 900 + Math.sin(sec * 2 + i) * 60, -300 - p * 1500, 7 * (1 - p) + 2, `rgba(255,${150 + i % 5 * 20},70,${1 - p})`); } } });
     if (o.time === 'gold' || o.time === 'dawn') withCam(g, cam, .03, () => { glow(g, o.sunX ?? 300, -620, 900, '#ffd08a', .7); }); },
 };
 // ----- inside Lira's / Cora's house. o.night, o.door (shake px), o.wall, o.plates, o.shadow (a man behind the window) -----

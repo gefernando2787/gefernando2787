@@ -34,12 +34,14 @@ export function animShot(sh, id, t, sec) {
     : { x: lerp(from.x, end.x, e), y: lerp(from.y, end.y, e), z: lerp(from.z, end.z, e), r: lerp(from.r || 0, end.r || 0, e) };
   if (WIDE && sh.set !== 'none') { const q = 1 / cam.z; cam.x += (Math.sin(sec * 1.1) * 5 + Math.sin(sec * 2.7 + 1) * 2.4) * q; cam.y += (Math.sin(sec * .9 + 2) * 4 + Math.sin(sec * 2.3) * 2) * q; cam.r = (cam.r || 0) + Math.sin(sec * .8 + 1) * .0022; }   // operator breathing
   if (a.camShake) { const k = a.camShake * (a.crash ? Math.max(.35, 1 - t) : 1); cam.x += (Math.sin(sec * 9) + Math.sin(sec * 5.3) * .6) * k; cam.y += (Math.sin(sec * 7.9) + Math.sin(sec * 4.7) * .5) * k * .7; cam.r += Math.sin(sec * 5.9) * k * .0012; }
+  if (a.hit != null && sec > a.hit) { const d = sec - a.hit, k = Math.exp(-d * 2.9) * 30 / Math.max(.6, cam.z); cam.y += Math.sin(d * 31) * k; cam.x += Math.sin(d * 23 + 1) * k * .6; cam.r = (cam.r || 0) + Math.sin(d * 27) * Math.exp(-d * 3.4) * .012; }   // one heavy impact, dying out
   const o = { ...(sh.o || {}), sec, mk: 1 - ease(t) };
   for (const [k, [p, q]] of Object.entries(a.o || {})) o[k] = lerp(p, q, t);
   const chars = (sh.chars || []).map((c0, i) => {
     const c = { ...c0, _sec: sec };
     if (c.ride) c.x = o.trikeX + c.ride;
     const ph = i * 1.7 + (c.x || 0) * .003;
+    if (a.hit != null && c0.hitEx && sec > a.hit) { const d = Math.min(1, (sec - a.hit) / .3); c.ex = c0.hitEx; c.x -= 46 * ease(d); c.rot = (c.rot || 0) - .07 * Math.sin(Math.PI * Math.min(1, (sec - a.hit) / .7)); }
     const m = a.mv && a.mv[i];
     const moving = m && t < .999;
     if (m) { const k = 1 - ease(t); c.x += m[0] * k; c.y += m[1] * k; }
