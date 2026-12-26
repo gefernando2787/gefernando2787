@@ -135,3 +135,13 @@ May bagong impormasyon o pihit tuwing 30–40 segundo. Dagdag ang 8-segundong en
 - Ang babaeng tumulong ay volunteer sa shelter. "Susunod ako," sabi niya, isang buwan na ang nakaraan. Hindi pa siya dumarating → dulo ng Ep 9.
 - Umalis si Tonyo dala ang tricycle at iniwan sa waiting shed ang kalahati ng litrato. Hindi pa niya sinasabi kung nasaan ang bata.
 - Nagtapos kay Lolo Ising sa waiting shed, tumataas na ang tubig → simula ng Ep 9.
+
+## Dagdag mula sa storyboard ng Episode 9
+- Tumanggi si Lolo Ising na umalis sa waiting shed: "Unahin mo na sila, iho. Susunod ako." Umuulit ang "Susunod ako" (Tess 1996, ang babaeng tumulong, si Ising). Sa Ep 10, dapat may tumupad nito.
+- Nag-post si Tita Cora: HINAHANAP: LIGAYA. May sumagot na walang pangalan: "Papunta na po ako."
+- Nabalitaan ni Mang Tonyo sa radyo ang baha. Nakita niya ang drowing ni Popoy (SALAMAT PO, MANONG) at bumalik siya: "Hindi na ako tatakbo."
+- Si Ma'am Tess ang nakapansin na wala si Popoy: "Absent si Popoy."
+- **Unang salita ni Popoy** matapos ang walong buwan: "LOLO! DITO! DITO KAMI!" Nagsasalita na siya mula rito.
+- Nahuli ni Mang Tonyo ang kamay ni Lolo: "Limang taon kitang iniwasan! Hindi kita bibitawan ngayon!" Hindi pa niya sinasabi kung bakit.
+- Umaga: "May utang ako sa 'yo, Ising. Tatlumpung taon…" Naputol nang dumating ang babae. Nakilala siya ni Lira. "'Tay?" Dalawa ang lumingon → simula ng Ep 10.
+- Sakay ng babae ang ibang tricycle (BUKANG-LIWAYWAY). Naiwan sa baha ang PAG-ASA 08.
