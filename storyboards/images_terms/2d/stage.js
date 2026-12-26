@@ -2,7 +2,8 @@
 // a light map multiplied over the painted set, glossy floor reflections and bloom. at(x,y,z,fn) draws flat props in centimetres, y down.
 import { W, H, INK, rng, rect, poly, ell, circ, line, curve, text, lingrad, radgrad, tex } from './gfx.js';
 export const cam = { x: 0, y: 1.5, z: 0, f: 1100, hy: H * .5 };
-export const setCam = (o) => Object.assign(cam, { x: 0, y: 1.5, z: 0, f: 1100, hy: H * .5 }, o);
+export const MOVE = { x: null, y: null, f: 1, fr: 0 };   // camera move of a directed scene
+export const setCam = (o) => { Object.assign(cam, { x: 0, y: 1.5, z: 0, f: 1100, hy: H * .5 }, o); if (MOVE.x != null) cam.x = MOVE.x; if (MOVE.y != null) cam.y = MOVE.y; cam.f *= MOVE.f; };
 export const P = (x, y, z) => { const s = cam.f / Math.max(.15, z - cam.z); return [W / 2 + (x - cam.x) * s, cam.hy - (y - cam.y) * s, s]; };
 export const Q = (g, pts, fill, lw = 0, st = INK) => poly(g, pts.map(p => P(...p)), fill, lw ? st : null, lw);
 export const L = (g, a, b, col, lw = 2) => { const p = P(...a), q = P(...b); line(g, p[0], p[1], q[0], q[1], col, lw); };
@@ -37,7 +38,7 @@ export function grade(g, o = {}) { const small = tex(W / 4, H / 4, (q) => { q.fi
   const r = rng(12); g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < (o.dust ?? 50); i++) circ(g, r() * W, r() * H, 1 + r() * 2.4, `rgba(255,255,255,${.04 + r() * .13})`); g.restore();
   g.fillStyle = radgrad(g, W / 2, H * .5, W * .62, [[0, 'rgba(0,0,0,0)'], [.55, 'rgba(0,0,0,0)'], [1, `rgba(0,0,0,${o.vig ?? .6})`]]); g.fillRect(0, 0, W, H);
   const n = tex(256, 256, (q) => { const d = q.createImageData(256, 256), k = rng(5); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = 128 + (k() - .5) * 80; d.data[i + 3] = 255; } q.putImageData(d, 0, 0); });
-  g.save(); g.globalCompositeOperation = 'overlay'; g.globalAlpha = .11; g.fillStyle = g.createPattern(n, 'repeat'); g.fillRect(0, 0, W, H); g.restore(); }
+  g.save(); g.globalCompositeOperation = 'overlay'; g.globalAlpha = .11; g.fillStyle = g.createPattern(n, 'repeat'); g.translate(-(MOVE.fr * 97) % 256, -(MOVE.fr * 53) % 256); g.fillRect(0, 0, W + 256, H + 256); g.restore(); }
 // a night city seen through glass; box in cm, y down, bottom-left origin at (x, y)
 export function city(g, x, y, w, h, o = {}) { const r = rng(o.seed || 3); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.fillStyle = lingrad(g, 0, y, 0, y + h, o.sky || [[0, '#070d22'], [.6, '#1b2a55'], [1, '#6a4a78']]); g.fillRect(x, y, w, h);
   for (let k = 0; k < 3; k++) { let u = x - 20; while (u < x + w) { const bw = (22 + r() * 34) * (1 + k * .35) * (o.k || 1), bh = h * (.32 + r() * .5) * (1 - k * .2), top = y + h - bh; g.fillStyle = ['#223056', '#151f3e', '#0b1228'][k]; g.fillRect(u, top, bw - 2, bh); const c = (3.4 + k) * (o.k || 1); for (let yy = top + c; yy < y + h; yy += c * 2.1) for (let xx = u + c * .8; xx < u + bw - c * 1.6; xx += c * 1.9) if (r() < (o.lit ?? .42)) { g.fillStyle = r() < .7 ? `rgba(255,214,140,${.35 + r() * .65})` : `rgba(150,205,255,${.3 + r() * .6})`; g.fillRect(xx, yy, c, c * 1.1); }
