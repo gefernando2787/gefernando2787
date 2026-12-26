@@ -529,3 +529,21 @@ SHOTS.thumb = { d: 3, noBars: true, set: 'none', vignette: .3, tint: '#fff6ea', 
   for (let i = 0; i < 26; i++) circ(g, r() * W, r() * H * .8, 5 + r() * 16, `rgba(255,226,150,${.12 + r() * .25})`);
   g.fillStyle = lingrad(g, 0, H * .5, 0, H, [[0, 'rgba(20,8,14,0)'], [.5, 'rgba(20,8,14,.45)'], [1, 'rgba(12,4,10,.94)']]); g.fillRect(0, 0, W, H); },
   post: (g) => { bigTitle(g, WIDE ? [['ISANG ANAK.', 135, 815, '#fffaf0', '#ffe3b0'], ['DALAWANG AMA?', 195, 965, '#fff27a', '#f0a000']] : [['ISANG ANAK.', 150, 1460, '#fffaf0', '#ffe3b0'], ['DALAWANG', 200, 1640, '#fff27a', '#f0a000'], ['AMA?', 210, 1820, '#fff27a', '#f0a000']], W * (WIDE ? .86 : .92)); tagAt(g, 'EPISODE 10 · FINALE', WIDE ? 960 : 540, WIDE ? 75 : 110, WIDE ? 52 : 54, 0); } };
+
+// Finale teaser poster (?ar=45 Facebook, ?ar=11 YouTube Community): the poster itself is torn like the 1996 photo. Dawn and Lolo Ising on one side, the storm and Mang Tonyo
+// on the other, and in the light of the tear, Ligaya from behind. Her face and Bong's clue stay out of it.
+import { SETS as PSETS, withCam as pCam } from './sets.js';
+SHOTS.finale = { d: 3, noBars: true, set: 'none', vignette: .45, tint: '#fff8ee', overlay: (g) => { const Q = H < 1200, mx = W / 2, J = [0, 46, -30, 38, -46, 26, -34, 48, -24, 30, 0], jag = (q, off) => J.map((d, i) => [mx + d + q * off, H * i / 10]);
+  const side = (q, sh, cam, ch) => { g.save(); g.beginPath(); const p = jag(q, 92); g.moveTo(p[0][0], -20); p.forEach(([x, y]) => g.lineTo(x, y)); g.lineTo(p[10][0], H + 20); g.lineTo(q < 0 ? -20 : W + 20, H + 20); g.lineTo(q < 0 ? -20 : W + 20, -20); g.closePath(); g.clip();
+    const s = PSETS.brgy, o = { sec: 0, ...sh.o }; s.bg(g, cam, o); pCam(g, cam, 1, () => { for (const it of (s.props ? s.props(g, o) : []).sort((a, b) => a.y - b.y)) it.d(); drawChar(g, ch); if (s.fg) s.fg(g, cam, o); }); };
+  const mul = (c) => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalCompositeOperation = 'multiply'; g.fillStyle = lingrad(g, mx, 0, c[1][0] && c[0][1] === '#e89a5c' ? 0 : W, 0, [[0, c[0][1]], [1, c[1][1]]]); g.fillRect(0, 0, W, H); g.restore(); };
+  g.fillStyle = lingrad(g, 0, 0, 0, H, [[0, '#e8a24a'], [.42, '#ffe9ae'], [1, '#c8702e']]); g.fillRect(0, 0, W, H); const cy = Q ? -330 : -235, z = Q ? .92 : 1.02, X = 300 / z, sz = Q ? 680 : 760;
+  side(-1, UM({ sunX: -2900 }), { x: -2560, y: cy, z }, { who: 'ising', x: -2560 - X, y: Q ? 300 : 330, s: sz, ex: 'cry', pose: 'handChest', look: 1, shadow: false }); mul([[0, '#e89a5c'], [1, '#ffd9a0']]); g.restore();
+  side(1, TBR('storm'), { x: 1500, y: cy, z }, { who: 'tonyo', x: 1500 + X, y: Q ? 300 : 330, s: sz, ex: 'sob', pose: 'handChest', look: -1, shadow: false }); mul([[0, '#a9bcec'], [1, '#6f86bd']]); const r = rng(8); for (let i = 0; i < 90; i++) { const x = mx + r() * W * .6, y = r() * H * .85; line(g, x, y, x - 12, y + 62, 'rgba(215,230,255,.4)', 3); } g.restore();
+  for (const q of [-1, 1]) { const p = jag(q, 92), p2 = J.map((d, i) => [mx + d + q * (70 + (i % 3) * 8), H * i / 10]); poly(g, [...p, ...p2.reverse()], '#fffaf0', 'rgba(120,80,50,.5)', 3); }   // torn paper edge
+  glow(g, mx, H * (Q ? .42 : .43), Q ? 300 : 360, '#ffd98a', .5);
+  for (let i = 0; i < 22; i++) circ(g, mx + (r() - .5) * 620, r() * H * .75, 4 + r() * 11, `rgba(255,232,160,${.2 + r() * .3})`); joy(mx, Q ? 590 : 760, Q ? 1.0 : 1.2).d(g, 0);
+  g.fillStyle = lingrad(g, 0, 0, 0, H, [[0, 'rgba(14,8,14,.92)'], [.13, 'rgba(14,8,14,.62)'], [.25, 'rgba(14,8,14,0)'], [.58, 'rgba(14,8,14,0)'], [.76, 'rgba(14,6,10,.82)'], [1, 'rgba(10,4,8,.97)']]); g.fillRect(0, 0, W, H); },
+  post: (g) => { const Q = H < 1200, cap = (s, y, z, col) => { g.save(); g.textAlign = 'center'; g.textBaseline = 'middle'; fit(g, s, 900, z, W * .92, 'Cinzel', .03); g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 18; g.fillStyle = col; g.fillText(s, W / 2, y); g.restore(); };
+    cap('ISANG SALITA: “’TAY?”', Q ? 58 : 78, Q ? 56 : 66, '#fff4da'); cap('DALAWA ANG LUMINGON.', Q ? 126 : 160, Q ? 48 : 56, '#ffb35c'); const y = Q ? 790 : 1020;
+    bigTitle(g, [['BARANGAY', Q ? 112 : 135, y, '#fffaf0', '#ffe3b0'], ['PAG-ASA', Q ? 170 : 215, y + (Q ? 128 : 160), '#fff27a', '#f0a000']], W * .9); cap('ABANGAN · EPISODE 10: ANG FINALE', H - (Q ? 42 : 58), 40, '#ffe9bd'); } };
