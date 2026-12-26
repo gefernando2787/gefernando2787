@@ -10,7 +10,7 @@ function drops(g, c) {   // animated falling tear drops (never streams)
   if (!WETX.has(c.ex) || c._sec == null) return; const sp = typeof c.who === 'string' ? CAST[c.who] : c.who, kid = !!sp.kid, R = kid ? 96 : 100, L = kid ? 118 : 160, ry = kid ? 78 : 95, k = c.s / (L + ry * 2 + R * 1.75);
   const drop = c.legs === 'sit' ? L * .5 : c.legs === 'kneel' ? L * .78 : 0, hy = -(L + ry) + drop - ry - R * .72 + (c.headDy || 0), lk = (c.look || 0) * R * .12;
   g.save(); g.translate(c.x, c.y); g.scale(k, k); for (const [e, o] of [[-.34, 0], [.34, .45]]) { const p = (c._sec * .8 + o) % 1, x = e * R + lk + (e < 0 ? -6 : 6) * p, y = hy + R * (.34 + p * p * 1.25); g.globalAlpha = p > .8 ? (1 - p) * 5 : 1; ell(g, x, y, R * .05, R * .075, '#a8dcf6', '#1b1410', 3.4); circ(g, x - 1.6, y - 2.4, 2, '#fff'); } g.restore(); }
-function drawCharB(g, c) { drawCharC(g, c); drops(g, c); }
+function drawCharB(g, c) { if (c.from != null && c._sec != null) { const k = (c._sec - c.from) / .3; if (k <= 0) return; if (k < 1) { g.save(); g.globalAlpha = k; drawCharC(g, c); g.restore(); return; } } drawCharC(g, c); drops(g, c); }   // from: second the character steps in
 function drawCharC(g, c) {
   if (!c._breath) return drawChar(g, c);
   g.save(); g.translate(c.x, c.y); g.scale(1 - c._breath * .5, 1 + c._breath); g.translate(-c.x, -c.y); drawChar(g, c); g.restore();
