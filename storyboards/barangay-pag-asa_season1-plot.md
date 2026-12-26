@@ -82,7 +82,7 @@
 - **Hook:** Walang gumagalaw. Kanino siya lalapit?
 - **Build-up:** Ang gabing pinalayas niya si Joy, ngayon buo na. Inamin ni Tonyo ang lahat: "Natakot akong mawala siya." Galit si Ising: tatlumpung taon. Binasa ni Ligaya nang malakas ang sulat na hindi nakarating. Ising kay Tonyo: "Tatlumpung taon kong ipinagdasal na may mag-alaga sa kanya. Ikaw pala 'yon."
 - **Sagot:** Hinawakan niya ang kamay ng dalawa. Dalawa ang tatay niya. Buo na ang litrato, at umuwi si Ising sa number 7.
-- **Cliffhanger ng season:** Naalala ni Ma'am Tess ang isa pang bagay: "Dalawa ang batang isinakay ko noon." Sa listahan ng 1996, may isa pang pangalan: Bong.
+- **Cliffhanger ng season:** Naalala ni Ma'am Tess ang isa pang bagay: "Dalawa ang batang isinakay ko noon." Sa listahan ng 1996, may isa pang pangalan: Bong.  Walang card na "Season 2"; ang kanta ni Bong ang huling pahiwatig.
 
 ## Porma ng bawat episode (5:00)
 | Oras | Bahagi |
@@ -145,3 +145,11 @@ May bagong impormasyon o pihit tuwing 30–40 segundo. Dagdag ang 8-segundong en
 - Nahuli ni Mang Tonyo ang kamay ni Lolo: "Limang taon kitang iniwasan! Hindi kita bibitawan ngayon!" Hindi pa niya sinasabi kung bakit.
 - Umaga: "May utang ako sa 'yo, Ising. Tatlumpung taon…" Naputol nang dumating ang babae. Nakilala siya ni Lira. "'Tay?" Dalawa ang lumingon → simula ng Ep 10.
 - Sakay ng babae ang ibang tricycle (BUKANG-LIWAYWAY). Naiwan sa baha ang PAG-ASA 08.
+
+## Dagdag mula sa storyboard ng Episode 10 (finale, mga 10 minuto)
+- **Rosa M.** ang pangalan ng asawa ni Lolo Ising (ika-3 sa listahan ng 1996). Huling sinabi niya: "Si Ligaya. Balikan mo si Ligaya."
+- **Mang Tonyo:** ibinalik niya ang bata pagkatapos ng bagyo, pero patay na raw si Isidro sa listahan. Pinangalanan niya itong Joy dahil tumawa ito nang bigyan ng pandesal. Nilagnat ito at tinawag siyang Tatay. Noong gabing pinalayas niya ito, hinabol niya, pero sa maling kanto siya lumiko.
+- **Ligaya:** tumira at naging volunteer sa shelter. Tatlong beses sumakay ng bus papunta sa barangay at bumaba. Minsan, nakita niyang tulog si Lolo sa waiting shed at hindi niya ginising. Nahuli siya ng isang buwan dahil iniligaw niya ang asawa ni Lira.
+- Pinatawad ni Lolo si Mang Tonyo, pero galit pa siya. Dalawa ang tatay ni Ligaya.
+- Sa Number 7 na nakatira si Lolo, kasama sina Lira at Popoy. Itinama ni Kap. Dante ang listahan: BUHAY. Pasado si Jepoy sa scholarship. Umandar ulit ang PAG-ASA 08.
+- **Pahiwatig ng Season 2 (walang card, eksena lang):** dalawa ang batang isinakay noong 1996. Bumaba ang batang lalaki bago ang tulay. BONG ang nasa ikalawang pahina ng listahan, at alam ni Bong ang kanta ng jeep nang hindi alam kung bakit.
