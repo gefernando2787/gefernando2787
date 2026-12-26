@@ -1,0 +1,525 @@
+{
+ "total": 169.6,
+ "shots": [
+  {
+   "id": "a1",
+   "dur": 4.5,
+   "start": 0,
+   "sp": "ALMA",
+   "ln": "[sweet, light] I'm okay, love. Kain ka na.",
+   "at": 1.5,
+   "len": 2.3,
+   "act": "Condo, 2:14 AM. Umiiyak si Alma, pero malambing ang boses na naririnig ni Rey."
+  },
+  {
+   "id": "a2",
+   "dur": 2.6,
+   "start": 4.5,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Nag-glitch ang orange na earpiece ni Rey. Nawala ang ngiti niya."
+  },
+  {
+   "id": "a3",
+   "dur": 3.8,
+   "start": 7.1,
+   "sp": "ALMA",
+   "ln": "[quiet, tired, voice breaking] Rey… hindi ako okay. Matagal na.",
+   "at": 0.5,
+   "len": 2.6,
+   "act": "Ang totoong boses ni Alma."
+  },
+  {
+   "id": "a4",
+   "dur": 2.8,
+   "start": 10.9,
+   "sp": "REY",
+   "ln": "[stunned, almost whispering] Ano'ng… sinabi mo?",
+   "at": 0.7,
+   "len": 1.4,
+   "act": "Unang beses niya itong narinig."
+  },
+  {
+   "id": "a5",
+   "dur": 4,
+   "start": 13.7,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Itim na screen."
+  },
+  {
+   "id": "b1",
+   "dur": 3.7,
+   "start": 17.7,
+   "sp": "VERA",
+   "ln": "[bright, warm, like a TV ad] Pagod ka na bang masaktan?",
+   "at": 1,
+   "len": 2.2,
+   "act": "Maliwanag ang lobby. Naglalakad palapit si Ms. Vera."
+  },
+  {
+   "id": "b2",
+   "dur": 3.5,
+   "start": 21.4,
+   "sp": "VERA",
+   "ln": "[bright] Good news. Puwede mo nang ipasa 'yan sa amin.",
+   "at": 0.4,
+   "len": 2.8,
+   "act": "Nakatingin si Vera sa manonood."
+  },
+  {
+   "id": "b3",
+   "dur": 4,
+   "start": 24.9,
+   "sp": "VERA",
+   "ln": "[bright] Ayaw mo nang may masakit na salita sa bahay? Ipi-filter namin.",
+   "at": 0.3,
+   "len": 3.3,
+   "act": "Ad ng earpiece: masayang mag-asawa sa hapag."
+  },
+  {
+   "id": "b4",
+   "dur": 3.6,
+   "start": 28.9,
+   "sp": "VERA",
+   "ln": "[bright] Ayaw mong umiyak? May iiyak para sa 'yo.",
+   "at": 0.3,
+   "len": 2.7,
+   "act": "Transfer room: umiiyak si Lorna, umiilaw ang tangke."
+  },
+  {
+   "id": "b5",
+   "dur": 3.9,
+   "start": 32.5,
+   "sp": "VERA",
+   "ln": "[bright] Malayo ka sa mga anak mo? May papalit muna sa 'yo.",
+   "at": 0.3,
+   "len": 3,
+   "act": "Eskinita: magkahawak-kamay sina Mila at Lia."
+  },
+  {
+   "id": "b6",
+   "dur": 4,
+   "start": 36.4,
+   "sp": "VERA",
+   "ln": "[bright] May alaala kang ayaw mo nang balikan? Kukunin namin.",
+   "at": 0.3,
+   "len": 3.2,
+   "act": "Memory vault: inaabot ni Nena ang mga litrato."
+  },
+  {
+   "id": "b7",
+   "dur": 4.9,
+   "start": 40.4,
+   "sp": "VERA",
+   "ln": "[bright, then a little too sweet] At kung may taong dapat mag-sorry sa 'yo… puwede mo siyang ulit-ulitin.",
+   "at": 0.3,
+   "len": 4.1,
+   "act": "Sala ni Aling Cion: nakaluhod ang hologram."
+  },
+  {
+   "id": "b8",
+   "dur": 2.7,
+   "start": 45.3,
+   "sp": "VERA",
+   "ln": "[friendly] Basahin mo muna ang terms, ha?",
+   "at": 0.4,
+   "len": 2,
+   "act": "Inaalok ni Vera ang tablet."
+  },
+  {
+   "id": "b9",
+   "dur": 4.2,
+   "start": 48,
+   "sp": "VERA",
+   "ln": "[small laugh] Joke lang. Wala namang nagbabasa n'yan.",
+   "at": 0.7,
+   "len": 2.9,
+   "act": "Mas malapit. Hindi siya kumukurap."
+  },
+  {
+   "id": "b10",
+   "dur": 2.5,
+   "start": 52.2,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Close-up: pinindot ang I AGREE."
+  },
+  {
+   "id": "b11",
+   "dur": 3,
+   "start": 54.7,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Bumubuhos ang terms, hindi na mabasa."
+  },
+  {
+   "id": "c1",
+   "dur": 4.6,
+   "start": 57.7,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Title card."
+  },
+  {
+   "id": "c2",
+   "dur": 4.2,
+   "start": 62.3,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Itim na screen."
+  },
+  {
+   "id": "d1",
+   "dur": 3.3,
+   "start": 66.5,
+   "sp": "JIA",
+   "ln": "[confused, soft] Ma… kanino 'yang iniiyakan mo?",
+   "at": 0.6,
+   "len": 1.9,
+   "act": "Nasa tabi ni Lorna ang anak niyang si Jia."
+  },
+  {
+   "id": "d2",
+   "dur": 4.4,
+   "start": 69.8,
+   "sp": "LORNA",
+   "ln": "[wiping tears, trying to smile] Hindi ko kilala, 'nak. Pero bayad na 'yung tuition mo.",
+   "at": 0.5,
+   "len": 3.3,
+   "act": "Pilit na ngiti ni Lorna."
+  },
+  {
+   "id": "d2b",
+   "dur": 3.5,
+   "start": 74.2,
+   "sp": "JIA",
+   "ln": "[quiet, hurt] E, sino'ng iiyak para sa 'yo?",
+   "at": 0.5,
+   "len": 2.2,
+   "act": "Hindi makasagot si Lorna."
+  },
+  {
+   "id": "d3",
+   "dur": 3.9,
+   "start": 77.7,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Chapel: bumagsak ang tuhod ni Lorna habang tahimik ang mga bisita."
+  },
+  {
+   "id": "d4",
+   "dur": 2.4,
+   "start": 81.6,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Tumataas ang presyo ng lungkot."
+  },
+  {
+   "id": "d5",
+   "dur": 4,
+   "start": 84,
+   "sp": "GRACE",
+   "ln": "[holding back tears, to a screen] Sabihin mo sa kanila… miss na miss ko na sila.",
+   "at": 0.6,
+   "len": 2.8,
+   "act": "Kuwarto sa abroad: kausap ni Grace ang laptop."
+  },
+  {
+   "id": "d6",
+   "dur": 3.1,
+   "start": 88,
+   "sp": "LIA",
+   "ln": "[small child, happy] I love you, Nanay!",
+   "at": 0.7,
+   "len": 1.4,
+   "act": "Yakap ni Lia si Mila, hindi si Grace."
+  },
+  {
+   "id": "d6b",
+   "dur": 4.3,
+   "start": 91.1,
+   "sp": "MILA",
+   "ln": "[soft, guilty] Sabi ko no'ng una… trabaho lang 'to.",
+   "at": 0.5,
+   "len": 3.1,
+   "act": "Nawawala ang ngiti ni Mila."
+  },
+  {
+   "id": "d7",
+   "dur": 3,
+   "start": 95.4,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Naririnig iyon ni Grace. Tahimik."
+  },
+  {
+   "id": "d8",
+   "dur": 4.4,
+   "start": 98.4,
+   "sp": "VERA",
+   "ln": "[calm, polite] Once makuha namin ang alaala mo… hindi na 'yon maibabalik.",
+   "at": 0.4,
+   "len": 3.3,
+   "act": "Courtroom: nakaupo si Nena sa ilalim ng makina, katabi si Vera."
+  },
+  {
+   "id": "d9",
+   "dur": 5,
+   "start": 102.8,
+   "sp": "NENA",
+   "ln": "[trembling] Kung ako na lang ang nakakaalala sa kaniya… sino pa ang matitira?",
+   "at": 0.6,
+   "len": 3.7,
+   "act": "Malapit kay Nena."
+  },
+  {
+   "id": "d10",
+   "dur": 3.3,
+   "start": 107.8,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Alaala: unti-unting nabubura si Dario sa tabi ni Nena."
+  },
+  {
+   "id": "d11",
+   "dur": 3.4,
+   "start": 111.1,
+   "sp": "ARVIN",
+   "ln": "[sobbing, a recorded voice] Patawad po… patawad po…",
+   "at": 0.4,
+   "len": 2.6,
+   "act": "Umiiyak ang hologram ni Arvin."
+  },
+  {
+   "id": "d12",
+   "dur": 2.4,
+   "start": 114.5,
+   "sp": "CION",
+   "ln": "[cold, flat] Ulit.",
+   "at": 0.7,
+   "len": 0.7,
+   "act": "Walang emosyon si Aling Cion."
+  },
+  {
+   "id": "d13",
+   "dur": 2.1,
+   "start": 116.9,
+   "sp": "ARVIN",
+   "ln": "[sobbing, the same recording] Patawad po…",
+   "at": 0.2,
+   "len": 1.6,
+   "act": "Umulit ang recording."
+  },
+  {
+   "id": "d14",
+   "dur": 3,
+   "start": 119,
+   "sp": "CION",
+   "ln": "[barely audible, breaking] Ulit…",
+   "at": 1,
+   "len": 0.9,
+   "act": "May tumulong luha."
+  },
+  {
+   "id": "e1",
+   "dur": 2.6,
+   "start": 122,
+   "sp": "REY",
+   "ln": "[shouting, desperate] Ano'ng kinuha n'yo sa 'kin?!",
+   "at": 0.4,
+   "len": 1.8,
+   "act": "Lobby: hinarap ni Rey si Vera."
+  },
+  {
+   "id": "e2",
+   "dur": 4,
+   "start": 124.6,
+   "sp": "VERA",
+   "ln": "[gentle, smiling] Wala po, sir. Kayo po ang nagbigay.",
+   "at": 0.8,
+   "len": 2.4,
+   "act": "Hindi nawawala ang ngiti ni Vera."
+  },
+  {
+   "id": "e3",
+   "dur": 2.4,
+   "start": 128.6,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Walang maisagot si Rey."
+  },
+  {
+   "id": "m1",
+   "dur": 1.5,
+   "start": 131,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Mabilis na mga eksena."
+  },
+  {
+   "id": "m2",
+   "dur": 1.3,
+   "start": 132.5,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Ang makina at si Nena."
+  },
+  {
+   "id": "m3",
+   "dur": 1.3,
+   "start": 133.8,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Alma sa clinic."
+  },
+  {
+   "id": "m4",
+   "dur": 1.2,
+   "start": 135.1,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Ang bagsak ni Lorna."
+  },
+  {
+   "id": "m5",
+   "dur": 1,
+   "start": 136.3,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Sumisigaw ang hologram."
+  },
+  {
+   "id": "m6",
+   "dur": 1.2,
+   "start": 137.3,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Si Mila, tumigil ang ngiti."
+  },
+  {
+   "id": "m7",
+   "dur": 1.2,
+   "start": 138.5,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Inalis ni Rey ang earpiece."
+  },
+  {
+   "id": "m8",
+   "dur": 0.9,
+   "start": 139.7,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Pindot, pindot, pindot."
+  },
+  {
+   "id": "m9",
+   "dur": 0.8,
+   "start": 140.6,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": ""
+  },
+  {
+   "id": "m10",
+   "dur": 0.8,
+   "start": 141.4,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": ""
+  },
+  {
+   "id": "f1",
+   "dur": 6,
+   "start": 142.2,
+   "sp": "ALMA",
+   "ln": "[very quiet, alone] Rey… naririnig mo ba ako?",
+   "at": 1.6,
+   "len": 2,
+   "act": "Mag-isa si Alma sa mahabang pasilyo. Walang music."
+  },
+  {
+   "id": "f2",
+   "dur": 5.6,
+   "start": 148.2,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Lumabas ang linyang walang nakabasa."
+  },
+  {
+   "id": "f3",
+   "dur": 5.2,
+   "start": 153.8,
+   "sp": "VERA",
+   "ln": "[softly, smiling] Next, please… Ikaw na.",
+   "at": 1.9,
+   "len": 2.1,
+   "act": "Lobby. Bumaling si Vera sa manonood."
+  },
+  {
+   "id": "f4",
+   "dur": 5,
+   "start": 159,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Tanong sa manonood."
+  },
+  {
+   "id": "f5",
+   "dur": 5.6,
+   "start": 164,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0,
+   "act": "Title card. Malapit na."
+  }
+ ]
+}

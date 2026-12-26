@@ -14,6 +14,8 @@ export function box(g, x, y, z, w, h, d, col, lw = 3) {   // x,z = centre of the
   if (cam.y > y1) Q(g, [[x0, y1, z], [x1, y1, z], [x1, y1, z1], [x0, y1, z1]], mix(col, .16), lw); else if (cam.y < y) Q(g, [[x0, y, z], [x1, y, z], [x1, y, z1], [x0, y, z1]], mix(col, -.45), lw);
   if (cam.x > x1) Q(g, [[x1, y, z], [x1, y1, z], [x1, y1, z1], [x1, y, z1]], mix(col, -.28), lw); else if (cam.x < x0) Q(g, [[x0, y, z], [x0, y1, z], [x0, y1, z1], [x0, y, z1]], mix(col, -.28), lw);
   Q(g, [[x0, y, z], [x1, y, z], [x1, y1, z], [x0, y1, z]], col, lw); }
+// wide blurs are done at a third of the size: same picture, a fraction of the time
+export const soften = (src, b, k = 3) => tex(W / k, H / k, (q) => { q.imageSmoothingQuality = 'high'; q.filter = `blur(${b / k}px)`; q.drawImage(src, 0, 0, W / k, H / k); });
 let RM = null;
 export function room(g, o) { RM = o; const { x0, x1, h, z, floor, wall, side = wall, ceil } = o, n = .3 + cam.z, a = P(x0, 0, z), b = P(x1, h, z);
   g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
@@ -24,7 +26,7 @@ export function room(g, o) { RM = o; const { x0, x1, h, z, floor, wall, side = w
   L(g, [x0, 0, z], [x1, 0, z], 'rgba(0,0,0,.5)', 4); if (ceil) L(g, [x0, h, z], [x1, h, z], 'rgba(0,0,0,.45)', 3); }
 export function planks(g, x0, x1, z, step, col, lw = 2, seed = 4) { const r = rng(seed); for (let x = x0; x <= x1; x += step) { L(g, [x, 0, .4 + cam.z], [x, 0, z], col, lw); for (let q = cam.z + 1 + r() * 2; q < z; q += 1.4 + r() * 2) L(g, [x, 0, q], [x + step, 0, q], col, lw); } }
 export function tiles(g, x0, x1, z, s, col, lw = 2, y = 0) { for (let x = x0; x <= x1 + .01; x += s) L(g, [x, y, .4 + cam.z], [x, y, z], col, lw); for (let q = Math.ceil(cam.z) + .6; q <= z; q += s) L(g, [x0, y, q], [x1, y, q], col, lw); }
-export function reflect(g, z, a = .3, blur = 5) { const y = P(0, 0, z)[1], c = tex(W, H, (q) => q.drawImage(g.canvas, 0, 0)), m = tex(W, H, (q) => { q.filter = `blur(${blur}px)`; q.translate(0, 2 * y); q.scale(1, -1); q.drawImage(c, 0, 0); q.setTransform(1, 0, 0, 1, 0, 0); q.filter = 'none'; q.globalCompositeOperation = 'destination-in'; q.fillStyle = lingrad(q, 0, y, 0, H, [[0, '#000'], [1, 'rgba(0,0,0,.12)']]); q.fillRect(0, 0, W, H); });
+export function reflect(g, z, a = .3, blur = 5) { const y = P(0, 0, z)[1], c = soften(g.canvas, blur), m = tex(W, H, (q) => { q.translate(0, 2 * y); q.scale(1, -1); q.drawImage(c, 0, 0, W, H); q.setTransform(1, 0, 0, 1, 0, 0); q.globalCompositeOperation = 'destination-in'; q.fillStyle = lingrad(q, 0, y, 0, H, [[0, '#000'], [1, 'rgba(0,0,0,.12)']]); q.fillRect(0, 0, W, H); });
   g.save(); g.beginPath(); { const n = .3 + cam.z, q = RM ? [[RM.x0, 0, n], [RM.x1, 0, n], [RM.x1, 0, RM.z], [RM.x0, 0, RM.z]].map(p => P(...p)) : [[0, H], [W, H], [W, y], [0, y]]; q.forEach((p, i) => g[i ? 'lineTo' : 'moveTo'](p[0], p[1])); } g.clip(); g.globalAlpha = a; g.drawImage(m, 0, 0); g.restore(); }
 // lights: [x, y, z, radius in metres, colour, strength]; amb: ambient colour of the unlit room
 export function light(g, amb, list) { const m = tex(W, H, (q) => { q.fillStyle = amb; q.fillRect(0, 0, W, H); q.globalCompositeOperation = 'lighter'; for (const [x, y, z, r, col, a = 1, sq = 1] of list) { const [X, Y, s] = P(x, y, z); q.save(); q.globalAlpha = a; q.translate(X, Y); q.scale(1, sq); q.fillStyle = radgrad(q, 0, 0, r * s, [[0, col], [.3, col + 'b0'], [.65, col + '40'], [1, col + '00']]); q.fillRect(-r * s, -r * s, 2 * r * s, 2 * r * s); q.restore(); } });
