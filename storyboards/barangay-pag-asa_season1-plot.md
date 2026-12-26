@@ -117,3 +117,12 @@ May bagong impormasyon o pihit tuwing 30–40 segundo. Dagdag ang 8-segundong en
 - Sa loob ng sunog, sinabi ni Tess kay Bong: "Sumakay ka na, iho. Aalis na ang jeep." Clue sa isa pang batang isinakay noong 1996. Walang nakaintindi.
 - Umamin si Jepoy sa kaha at ibinalik ang sulat kay Ising. Alam na ng buong barangay na buhay si Ligaya. Umatras sa dilim si Tonyo.
 - Huling linya ni Tess: "Ako… ang nagsakay sa kanya." → simula ng Ep 7.
+
+## Dagdag mula sa storyboard ng Episode 7
+- Kay Tita Cora muna nakatira si Ma'am Tess habang sunog ang Number 15.
+- Nakakalimutan niya ang sarili niyang pangalan, pero hindi ang mga estudyante niya. Kaya nagklase sila sa barangay hall.
+- **Ang listahan:** isinulat ng ama ni Kap. Dante (kapitan noong 1996) na patay na si Isidro. Nasa ospital pala ito nang tatlong buwan. Itinago ng ama ang pagkakamali, at itinago rin ni Dante.
+- Bumalik ang driver ng jeep kasama ang bata, pero nakita niya sa listahan na "patay" na ang ama (5f, malabo ang mukha). Dapat itong ipaliwanag ni Mang Tonyo sa Ep 8 o Ep 10.
+- **Ang kanta:** "Ulan, ulan, pantay kawayan." Kinanta ni Ma'am Tess kay Ligaya noong 1996; itinuro ng babaeng tumulong kina Lira kay Popoy. Gamitin ulit sa Ep 9.
+- May isa pang batang kamay sa bintana ng jeep (Bong, Season 2).
+- Natapos sa tricycle na PAG-ASA 08 at kay Mang Tonyo sa ulan: hindi tumakbo, hindi rin tumanggi. Dito magsisimula ang Ep 8.
