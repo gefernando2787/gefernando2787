@@ -34,7 +34,7 @@ export async function renderShot(g, sh) {
   if (WIDE && sh.set === 'brgy' && ['night', 'storm', 'dusk'].includes(o.time) && !o.flood && !sh.noBars) wet(g, cam, o.sec || 0);
   if (sh.key) { const [kx, ky, kr, ka] = sh.key; g.save(); g.globalCompositeOperation = 'multiply'; const gr = g.createRadialGradient(kx * W, ky * H, kr * W * .35, kx * W, ky * H, kr * W); gr.addColorStop(0, 'rgba(255,255,255,1)'); const v = Math.round(255 * (1 - ka)); gr.addColorStop(1, `rgb(${v},${v},${Math.min(255, v + 14)})`); g.fillStyle = gr; g.fillRect(0, 0, W, H); g.restore(); }
   if (sh.fore) { const q = 1 / 7; fg2.setTransform(1, 0, 0, 1, 0, 0); fg2.clearRect(0, 0, foreC.width, foreC.height); fg2.setTransform(q, 0, 0, q, 0, 0); sh.fore(fg2, o.sec || 0, sh._t ?? .7); g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.imageSmoothingQuality = 'high'; g.drawImage(foreC, 0, 0, foreC.width * 7, foreC.height * 7); g.restore(); } // out-of-focus foreground, screen space
-  finish(g, { tint: sh.tint ?? (sh.set === 'brgy' ? BT[o.time || 'day'] : set?.tint), warm: sh.warm, vignette: -1, grain: 0 });
+  finish(g, { tint: (o.patay && (o.sec || 0) > o.patay ? '#66789c' : sh.tint) ?? (sh.set === 'brgy' ? BT[o.time || 'day'] : set?.tint), warm: sh.warm, vignette: -1, grain: 0 });
   if (set && set.lights) set.lights(g, cam, o);
   if (sh.lights) withCam(g, cam, 1, () => sh.lights(g, cam, o));
   if (sh.ui) for (const u of sh.ui) phoneUI(g, u.x, u.y, u.w, u.rot, u.screen, u);
