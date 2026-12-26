@@ -5,6 +5,13 @@
 
 **Opening:** black screen, terms scrolling too fast to read, a finger presses I AGREE. **Ending:** the terms come back with the one line the character missed.
 
+## Episode titles
+1. **Soft Mode** (was Malambing)
+2. **Cry for Me** (was Ang Tagaiyak)
+3. **Mom on Duty** (was Inay, Inc.; the company in the story and its street signs keep the name Inay, Inc.)
+4. **Delete for Everyone** (was Saksi)
+5. **Sorry on Repeat** (was Patawad, Ulit)
+
 ## Cast (all new, see `images_terms/locations/cast_1-3.jpg`)
 | Character | Episode | Who |
 |---|---|---|
@@ -18,11 +25,11 @@
 ## How the episodes connect (SPOILERS)
 | Episode | Next lead, seen in the background | What it means later |
 |---|---|---|
-| 1 Malambing | **Lorna** stands in the clinic hallway and gives Alma a tissue | She is there to be drained for a client. Later she is paid to cry for Alma |
-| 2 Ang Tagaiyak | **Rey** stands by the coffin: he is family no. 40, and the wake is Alma's. **Grace**, helper of another client family, is at the back, signing up for Inay, Inc. on a tablet | Rey paid not to feel it. Grace flies out the next day |
-| 3 Inay, Inc. | **Nena and Dario** are the happy neighbours walking home behind Mila | By the time Grace comes home, their door is closed and there is a candle outside |
-| 4 Saksi | **Aling Cion** waits in the courtroom holding a photo of her son: her case is next | On his last night Dario told Nena what he saw on the road. When her memory is taken, the only proof in Aling Cion's case goes with it |
-| 5 Patawad, Ulit | The orange **Malambing** earpiece from Episode 1 lies on Aling Cion's table | Arvin was wearing one while driving. It filtered out the scream |
+| 1 Soft Mode | **Lorna** stands in the clinic hallway and gives Alma a tissue | She is there to be drained for a client. Later she is paid to cry for Alma |
+| 2 Cry for Me | **Rey** stands by the coffin: he is family no. 40, and the wake is Alma's. **Grace**, helper of another client family, is at the back, signing up for Inay, Inc. on a tablet | Rey paid not to feel it. Grace flies out the next day |
+| 3 Mom on Duty | **Nena and Dario** are the happy neighbours walking home behind Mila | By the time Grace comes home, their door is closed and there is a candle outside |
+| 4 Delete for Everyone | **Aling Cion** waits in the courtroom holding a photo of her son: her case is next | On his last night Dario told Nena what he saw on the road. When her memory is taken, the only proof in Aling Cion's case goes with it |
+| 5 Sorry on Repeat | The orange **Soft Mode** earpiece from Episode 1 lies on Aling Cion's table | Arvin was wearing one while driving. It filtered out the scream |
 
 **Final turn:** Rey, who kept Alma's original recordings, learns that the device keeps everything it hides. He knocks on Aling Cion's door with the recording from Arvin's earpiece. The line from Episode 1 returns: *"The Device may withhold information that could cause distress."*
 
