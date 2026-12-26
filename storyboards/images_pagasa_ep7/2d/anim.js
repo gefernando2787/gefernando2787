@@ -49,7 +49,7 @@ export function animShot(sh, id, t, sec) {
     const gait = c.legs === 'walk' || c.legs === 'run';
     if (gait && moving) { const step = Math.floor(sec * 7.5 + i) % 2; c.legs = step ? c.legs : 'stand'; c.y -= step ? 0 : c.s * .012; }
     else if (gait && !m) { c.legs = Math.floor(sec * 7.5 + i) % 2 ? c.legs : 'stand'; }
-    if ((TALK[id] ?? sh.tk) === i && VOICE[id]) c.talk = at30(VOICE[id], sec);
+    if ((sh.tkAll || (TALK[id] ?? sh.tk) === i) && VOICE[id]) c.talk = at30(VOICE[id], sec);
     // blink: 3 frames every ~3.2 s
     const bt = (((sec + ph) % 3.2) + 3.2) % 3.2;
     if (bt < .24 && BLINKABLE.has(c.ex || 'neutral') && !c.ghost && !c.noBlink) c.lid = cosy(bt / .24 * Math.PI * 2);
@@ -65,7 +65,7 @@ export function animShot(sh, id, t, sec) {
     if (a.shake && a.shake[0] === i) c.x += (Math.sin(sec * 10) + Math.sin(sec * 6.3) * .5) * a.shake[1] * .7;
     if (a.dance && a.dance.includes(i)) { c.x += Math.sin(sec * 5) * 70; c.rot = Math.sin(sec * 5 + .5) * .1; c.y -= cosy(sec * 10) * c.s * .035; c.headRot -= Math.sin(sec * 5) * .12; }
     // talking body: hands and head follow the slow loudness of the line; the other person listens and nods
-    const spk = VOICE[id] ? (sh.tk === i ? level(VOICE[id], sec) : 0) : 0, lis = VOICE[id] && sh.tk != null && sh.tk !== i;
+    const spk = VOICE[id] ? (sh.tkAll || sh.tk === i ? level(VOICE[id], sec) : 0) : 0, lis = VOICE[id] && !sh.tkAll && sh.tk != null && sh.tk !== i;
     c.headDy = (c.headDy || 0) + Math.sin(sec * 4.4 + ph) * 4 * spk + (lis ? Math.max(0, Math.sin(sec * 1.7 + ph)) ** 6 * Math.sin(sec * 8) * 5 : 0); c.headRot += Math.sin(sec * 2.3 + ph) * .05 * spk;
     let P1 = typeof c.pose === 'object' ? c.pose : POSES[c.pose || 'down'];
     if (P1 && P1.l && P1.r) { const rest = POSES.relaxed, hold = HOLDS.has(c0.pose), k = hold ? 1 : ease(Math.min(1, sec / .55)), gx = Math.sin(sec * 3.1 + ph) * 16 * spk, gy = (Math.sin(sec * 2.4 + ph * 2) * 17 - 9) * spk, q = hold ? .45 : 1;
