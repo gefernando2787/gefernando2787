@@ -108,3 +108,12 @@ May bagong impormasyon o pihit tuwing 30–40 segundo. Dagdag ang 8-segundong en
 - Nakita ni Joy ang litrato walong taon na ang nakaraan: "Bakit mo binura ang mukha niya?" Pinalayas siya ni Tonyo dahil sa takot.
 - Namamasada si Tonyo sa pag-asang si Joy ang pumara balang araw.
 - Si Popoy lang ang nakakita sa kabilang kalahati ng litrato. Si Bong ang kumatok: "May tumatanggap ba rito ng dating preso?" → simula ng Ep 6.
+
+## Dagdag mula sa storyboard ng Episode 6
+- Pinatulog ni Tonyo si Bong sa tabi ng tricycle. Napansin niya ang "Nagnakaw… daw po."
+- Pinatawad na ni Aling Baby si Bong bago pa lumabas ang totoo: "Pitong taon… bayad ka na."
+- Gumawa si Bong ng parol sa kulungan para kay Jepoy. Hindi siya pinapasok ni Jepoy dahil sa hiya, hindi sa galit.
+- Nagsimula ang sunog sa basahang malapit sa kalan ni Ma'am Tess. Walang nasaktan nang malubha, pero nasunog ang No. 15 (saan siya titira sa Ep 7?).
+- Sa loob ng sunog, sinabi ni Tess kay Bong: "Sumakay ka na, iho. Aalis na ang jeep." Clue sa isa pang batang isinakay noong 1996. Walang nakaintindi.
+- Umamin si Jepoy sa kaha at ibinalik ang sulat kay Ising. Alam na ng buong barangay na buhay si Ligaya. Umatras sa dilim si Tonyo.
+- Huling linya ni Tess: "Ako… ang nagsakay sa kanya." → simula ng Ep 7.
