@@ -20,6 +20,8 @@ for i in range(6): add(2.05+i*.36,noise(.1,180,1500,50),.06,-.1); add(2.2+i*.31,
 add(4.95,noise(.4,700,3500,11),.02); add(7.25,noise(.35,80,500,14),.22); add(7.1,noise(.5,900,4000,9),.03)
 for i in range(4): add(8.1+i*.23,noise(.08,250,2200,55),.08,-.4+i*.1)
 add(8.86,noise(.3,120,900,16),.16)
+rn=sosfilt(butter(2,[900,7000],'band',fs=sr,output='sos'),rng.standard_normal(int(4.1*sr))); n=len(rn); rn*=np.minimum(1,np.minimum(np.arange(n),np.arange(n)[::-1])/(.25*sr)); add(3.98,rn,.012)   # rain, kitchen and chapel
+for i in range(14): add(6.45+1.55*(i/14)**.8,np.sin(2*np.pi*(1500+i*45)*np.arange(1400)/sr)*np.exp(-np.arange(1400)/260),.022,.45)   # the price climbing
 r=np.zeros_like(o)
 for d,g in((.031,.3),(.047,.26),(.071,.22),(.113,.17),(.173,.12),(.257,.08)): k=int(d*sr); r[k:]+=o[:-k,::-1]*g
 o+=r; o*=np.minimum(1,np.arange(N)[::-1]/(.45*sr))[:,None]; o=np.tanh(o/np.abs(o).max()*1.1)*.72; w.write(sys.argv[1],sr,(o*32767).astype(np.int16))

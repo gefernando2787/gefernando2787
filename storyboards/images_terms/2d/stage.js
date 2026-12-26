@@ -2,7 +2,7 @@
 // a light map multiplied over the painted set, glossy floor reflections and bloom. at(x,y,z,fn) draws flat props in centimetres, y down.
 import { W, H, INK, rng, rect, poly, ell, circ, line, curve, text, lingrad, radgrad, tex } from './gfx.js';
 export const cam = { x: 0, y: 1.5, z: 0, f: 1100, hy: H * .5 };
-export const MOVE = { x: null, y: null, f: 1, fr: 0 };   // camera move of a directed scene
+export const MOVE = { x: null, y: null, f: 1, fr: 0, sec: 0 };   // camera move of a directed scene
 export const setCam = (o) => { Object.assign(cam, { x: 0, y: 1.5, z: 0, f: 1100, hy: H * .5 }, o); if (MOVE.x != null) cam.x = MOVE.x; if (MOVE.y != null) cam.y = MOVE.y; cam.f *= MOVE.f; };
 export const P = (x, y, z) => { const s = cam.f / Math.max(.15, z - cam.z); return [W / 2 + (x - cam.x) * s, cam.hy - (y - cam.y) * s, s]; };
 export const Q = (g, pts, fill, lw = 0, st = INK) => poly(g, pts.map(p => P(...p)), fill, lw ? st : null, lw);
@@ -35,7 +35,7 @@ export function shadow(g, x, z, w, d, a = .45) { const [X, Y, s] = P(x, 0, z), t
 export function grade(g, o = {}) { const small = tex(W / 4, H / 4, (q) => { q.filter = `brightness(${o.th ?? .95}) contrast(3.2) blur(9px)`; q.drawImage(g.canvas, 0, 0, W / 4, H / 4); });
   g.save(); g.globalCompositeOperation = 'lighter'; g.globalAlpha = o.bloom ?? .32; g.imageSmoothingQuality = 'high'; g.drawImage(small, 0, 0, W, H); g.restore();
   if (o.haze) { g.save(); g.globalCompositeOperation = 'screen'; g.fillStyle = o.haze; g.fillRect(0, 0, W, H); g.restore(); }
-  const r = rng(12); g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < (o.dust ?? 50); i++) circ(g, r() * W, r() * H, 1 + r() * 2.4, `rgba(255,255,255,${.04 + r() * .13})`); g.restore();
+  const r = rng(12); g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < (o.dust ?? 50); i++) circ(g, (r() * W + Math.sin(MOVE.sec * .7 + i) * 26 + MOVE.sec * 9) % W, (r() * H + H * 4 - MOVE.sec * (8 + i % 5 * 7)) % H, 1 + r() * 2.4, `rgba(255,255,255,${.04 + r() * .13})`); g.restore();
   g.fillStyle = radgrad(g, W / 2, H * .5, W * .62, [[0, 'rgba(0,0,0,0)'], [.55, 'rgba(0,0,0,0)'], [1, `rgba(0,0,0,${o.vig ?? .6})`]]); g.fillRect(0, 0, W, H);
   const n = tex(256, 256, (q) => { const d = q.createImageData(256, 256), k = rng(5); for (let i = 0; i < d.data.length; i += 4) { d.data[i] = d.data[i + 1] = d.data[i + 2] = 128 + (k() - .5) * 80; d.data[i + 3] = 255; } q.putImageData(d, 0, 0); });
   g.save(); g.globalCompositeOperation = 'overlay'; g.globalAlpha = .11; g.fillStyle = g.createPattern(n, 'repeat'); g.translate(-(MOVE.fr * 97) % 256, -(MOVE.fr * 53) % 256); g.fillRect(0, 0, W + 256, H + 256); g.restore(); }
@@ -43,6 +43,6 @@ export function grade(g, o = {}) { const small = tex(W / 4, H / 4, (q) => { q.fi
 export function city(g, x, y, w, h, o = {}) { const r = rng(o.seed || 3); g.save(); g.beginPath(); g.rect(x, y, w, h); g.clip(); g.fillStyle = lingrad(g, 0, y, 0, y + h, o.sky || [[0, '#070d22'], [.6, '#1b2a55'], [1, '#6a4a78']]); g.fillRect(x, y, w, h);
   for (let k = 0; k < 3; k++) { let u = x - 20; while (u < x + w) { const bw = (22 + r() * 34) * (1 + k * .35) * (o.k || 1), bh = h * (.32 + r() * .5) * (1 - k * .2), top = y + h - bh; g.fillStyle = ['#223056', '#151f3e', '#0b1228'][k]; g.fillRect(u, top, bw - 2, bh); const c = (3.4 + k) * (o.k || 1); for (let yy = top + c; yy < y + h; yy += c * 2.1) for (let xx = u + c * .8; xx < u + bw - c * 1.6; xx += c * 1.9) if (r() < (o.lit ?? .42)) { g.fillStyle = r() < .7 ? `rgba(255,214,140,${.35 + r() * .65})` : `rgba(150,205,255,${.3 + r() * .6})`; g.fillRect(xx, yy, c, c * 1.1); }
     if (r() < .25) circ(g, u + bw / 2, top - 5, 1.8, '#ff5a4a'); if (o.neon && k === 1 && r() < .55) { g.fillStyle = ['#ff4f9a', '#38e0d0', '#ffb13b'][Math.floor(r() * 3)]; g.fillRect(u + 4, top + 12, 6, bh * .4); } u += bw + r() * 6; } }
-  if (o.rain !== false) for (let i = 0; i < w * h / 700; i++) { const a = x + r() * w, b = y + r() * h, l = 3 + r() * 12; line(g, a, b, a - .6, b + l, 'rgba(205,225,255,.32)', .8); circ(g, a - .6, b + l, 1.1, 'rgba(230,240,255,.6)'); } g.restore(); }
+  if (o.rain !== false) for (let i = 0; i < w * h / 700; i++) { const a = x + r() * w, b = y + (r() * h + MOVE.sec * h * (.55 + (i % 7) * .09)) % h, l = 3 + r() * 12; line(g, a, b, a - .6, b + l, 'rgba(205,225,255,.32)', .8); circ(g, a - .6, b + l, 1.1, 'rgba(230,240,255,.6)'); } g.restore(); }
 export const ui = (g, s, x, y, z, col, o = {}) => text(g, s, x, y, z, col, { w: 700, font: 'MiSans, Arial', ...o });
 export { W, H, INK, rng, rect, poly, ell, circ, line, curve, text, lingrad, radgrad, tex };
