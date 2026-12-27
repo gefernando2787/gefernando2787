@@ -9,6 +9,8 @@ Follow `reference/STYLE_BIBLE.md` for the look. This skill adds the rules the ow
 Reply to the owner in Tagalog/Taglish.
 
 ## 1. Engine: always start from the acting engine
+- **New stories (owner's choice since the Terms & Conditions trailer): use the characters and movement of section 1d**, engine `storyboards/images_terms/2d/`. The bullets below still say how people should act; their file and parameter names belong to the older engine.
+- Running series keep their own cast and engine so nobody changes looks mid-series: Barangay Pag-asa (`images_pagasa/2d/`), KP, Trina and Gong (`images_views/2d/`).
 - Copy `storyboards/anim_sample/2d/` (NOT an older `images_*/2d`) into `storyboards/images_<story>/2d/`. Then add the story's cast to `gfx.js`, its sets to `sets.js`, and its shots to `shots.js`.
 - That engine has the character-acting features. Use them on every emotional shot (reference: `storyboards/anim_sample/2d/sample.js` and `animation_sample.mp4`):
   - `headRot`, `headDx`, `headDy`: head tilt, nod, sob bob, looking up. They move separately from the body.
@@ -28,7 +30,7 @@ Reply to the owner in Tagalog/Taglish.
   - Use a close-up only for the hook and the single heaviest line of a scene, at most one or two per minute.
   - Check stills: heads and feet must be inside the frame. Reference: `storyboards/anim_sample/dialogue_test_wide.mp4`.
 
-- **Smooth movement (owner's request):** start every new video from the `storyboards/images_views/2d/` engine and render at **60 fps** (`FPS=60`, the default there; `video_views/encode.sh` keeps 60). It eases poses in, closes eyelids gradually, moves hands and head with the loudness of the voice, makes listeners nod, has slow sways in place of fast shakes, and dissolves softly when the place changes (`mixFrom`). No sudden pops, no jittery `shake`.
+- **Smooth movement (owner's request):** new stories use section 1d. For work in the older look, start from the `storyboards/images_views/2d/` engine and render at **60 fps** (`FPS=60`, the default there; `video_views/encode.sh` keeps 60). It eases poses in, closes eyelids gradually, moves hands and head with the loudness of the voice, makes listeners nod, has slow sways in place of fast shakes, and dissolves softly when the place changes (`mixFrom`). No sudden pops, no jittery `shake`.
 
 ## 1b. Camera tricks (use them in every video, matched to the beat)
 Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/anim_sample/2d/showcase.js` (copy the beat functions and the `post` effects).
@@ -79,6 +81,35 @@ Reference: `storyboards/anim_sample/scenery_showcase.mp4`; code in `storyboards/
 - **Check:** after rendering, look at a still of every set. If any scene looks plain or flat, add dressing and light before sending.
 
 - **Series "Barangay Pag-asa":** read `storyboards/barangay-pag-asa.md` first (cast, street, episodes, what not to reveal). Start from `storyboards/images_pagasa/2d/`, not from `anim_sample`.
+
+## 1d. Characters and movement (approved look; default for new stories)
+Look at these first: `storyboards/images_terms/locations/cast_1.jpg` to `cast_3.jpg`, `storyboards/images_terms/terms_movement-sample_16x9.mp4`, `storyboards/video_terms/terms-and-conditions-trailer_169.mp4`.
+
+**Character design** (`CAST` and `figure()` in `images_terms/2d/cast.js`)
+- KwentongPagong round head, big eyes and blush, on a grown-up body: neck, shoulders, real clothes, shoes. Dark outline.
+- Arms and legs are straight, clean tubes of even width with one joint; hands are plain circles. No fingers, no noodle limbs (the owner rejected both).
+- One person = one line in `CAST`: height `h` in cm, `skin`, `hair` + `hc`, `top` (shirt, cardigan, dress, hoodie, polo, stripe, blouse, suit) + `c1`/`c2`, `skirt`/`shorts`, `shoe`, and one or two marks people remember (`stubble`, `beard`, `glasses`, `shawl`, `ring`, `scar`, `mole`, `streak`, `bags`, `ear`).
+- Every new story gets NEW people: different height, age, skin tone, hair silhouette and main colour, recognisable as a silhouette. Do not reuse the Terms & Conditions cast (Rey, Alma, Lorna, Jia, Grace, Mila, Ino, Lia, Nena, Dario, Aling Cion, Arvin, Ms. Vera) outside that series.
+- Send a cast sheet for approval before animating a new cast. Marks and worn props stay on the same side in every shot (check the earpiece, ring, bag).
+
+**Movement** (`A()` in `trailer.js`, `key`, `walk`, `blink` in `moves.js`; 60 fps)
+- Joints: elbows and knees bend by two-bone reach (`ik`); give the hand target, the elbow follows. `el`/`er: -1` turns an elbow that sticks out like a wing.
+- Hand poses in `HP`: rest, chest, clasp, heart, ear, mouth, tablet, offer, offerL, open, lap, beg, point, fists. Write them as keys, `pose: [[-9, 'rest'], [.7, 'heart']]`; they flow into each other in about .6 s and the two hands never move at exactly the same time.
+- Never still: breathing, small weight shift, blinks. Change expression under a blink: `ex: [[-9, 'smile'], [1.1, 'cry']]`.
+- Follow-through: head, hair and skirt arrive a little after the body.
+- Weight: the standing foot stays planted, its leg straight; only the swinging leg bends. Knees give way in grief, the body rocks back when catching a child, a hug has a lean-in and a sway.
+- Walks fit the person: calm adult, skipping child, running child, tired mother.
+- Emotion: `tremble` for held-back crying, `drip` for drops rolling down the cheek (never streams), `look` and `tilt` so people react to each other. `legs: 'sit' | 'kneel'`.
+- Mouth follows the recorded voice (`trailer_voice.js`, made by `video_terms/clean.py`). Listeners keep acting.
+
+**Picture**
+- Sets are real rooms in metres (`stage.js`, `locations.js`): perspective, light and shadow, floor reflection, living details (rain, laundry, steam, dust).
+- `drawScene` keeps people sharp over a softly blurred room, with a blurred object in front, shade and a coloured rim light from the scene's lamp. Slow push-in on every shot; medium shots and close-ups carry the emotion here.
+- Both sizes are framed separately: `s: [16:9, 9:16]`, `q`, `xv`.
+
+**Checks before sending**
+- Stills of every shot in both sizes: `AR=169|916 node trailer.cjs stills <dir> id@sec …`. Look for wing elbows, seated-looking walks, hidden faces, floating props.
+- No sudden jump between frames inside a shot, except planned glitches and flashes.
 
 ## 2. Storyboard
 - **Story arc on every video, interviews included** (owner: "masyadong boring, make it engaging, may hook, may build up, may final ending"):
