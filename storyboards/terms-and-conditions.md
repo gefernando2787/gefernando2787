@@ -1,5 +1,5 @@
 # TERMS & CONDITIONS
-*"You agreed to this."* Mystery / sci-fi drama anthology, 5 episodes, 8–10 minutes each, dialogue in Taglish. One world, one company, connected stories.
+*"You agreed to this."* Mystery / sci-fi drama anthology, 5 episodes, each in two versions (YouTube 16:9 about 15 minutes, FB Reels 9:16 about 5 minutes, one voice recording), dialogue in Taglish. One world, one company, connected stories.
 
 **Rule of the series:** the lead of the next episode is already in the room. The camera never points it out.
 
@@ -36,3 +36,10 @@
 ## Locations (`images_terms/locations/`, each also as `_empty`)
 Lobby · condo kitchen · clinic hallway · grief transfer room · memorial chapel · room abroad · eskinita · courtroom · memory vault · Aling Cion's sala.
 Code: `images_terms/2d/` (`stage.js` perspective, light map, reflections; `cast.js` people; `locations.js` sets). Render: `AR=169 node render.cjs <id>`; `PEOPLE=0` for empty sets.
+
+## Episode 1 facts to keep (storyboard: `soft-mode.md`)
+- Two years of Soft Mode; 213 hidden recordings, plus 214, which Alma made in the hospital.
+- Alma found the contract and the device before the night it broke (recording 213) and put it back in Rey's ear herself. She also went to the lobby and could not press the button.
+- Lorna meets Alma in the clinic: "Ako rin, araw-araw. Trabaho ko kasi."
+- It ends with the CRY FOR ME offer on Rey's phone; whether he pressed is left open until Episode 2 shows him at the wake.
+- New sets: `kwarto` (bedroom) and `ospital`.

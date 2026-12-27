@@ -1,0 +1,123 @@
+[young woman, 32] [sweet, light, almost too cheerful] I'm okay, love. Kain ka na.
+
+[man, 34] [warm, content] Ang swerte ko talaga sa 'yo.
+
+[young woman, 32] [quiet, tired, voice breaking] Rey… hindi ako okay. Matagal na.
+
+[man, 34] [stunned, almost whispering] Ano'ng… sinabi mo?
+
+[young woman, 32] [laughing] Rey, ang liit ng kusina!
+
+[man, 34] [playful] Ayos nga. Kahit pabulong ka lang… maririnig kita.
+
+[young woman, 32] [teasing] Reklamadora ako, ha. Araw-araw ’to.
+
+[man, 34] [warm, meaning it] E di araw-araw akong makikinig. Pangako.
+
+[young woman, 32] [angry, exhausted] Tatlong buwan nang overdue 'yung kuryente, Rey! Kailan mo balak sabihin sa 'kin?
+
+[man, 34] [defensive, loud] Sasabihin ko naman! Kapag naayos ko na!
+
+[young woman, 32] [bitter] Kailan? Kapag madilim na tayo?
+
+[man, 34] [shouting, tired] Buong araw akong nagtatrabaho! Pag-uwi ko, ito pa rin ang maririnig ko?
+
+[young woman, 32] [shouting, crying] Kasi hindi ka nakikinig!
+
+[in the dark, very quiet] Minsan… iniisip ko kung tama bang ikaw ang pinakasalan ko.
+
+[man, 34] [whispering, too late] Alma… sorry.
+
+[polished woman, 35, customer service voice] [bright, warm, like a TV ad] Pagod ka na bang masaktan? Hindi mo kailangang umalis. Hindi mo kailangang magbago.
+
+[bright, welcoming] Good morning, sir. Ikaw lang ba ang mag-a-avail?
+
+[man, 34] [unsure] Kailangan ba… dalawa kami?
+
+[polished woman, 35, customer service voice] [gentle] Hindi po. Isa lang ang kailangan. 'Yung nasasaktan.
+
+[like a product demo] Ito po ang Soft Mode. Lahat ng masakit na salita, papalitan namin ng malambing. Boses pa rin niya.
+
+[man, 34] [curious, low] E, 'yung totoong sinabi niya? Saan napupunta?
+
+[polished woman, 35, customer service voice] [pleasant, a small pause before the last sentence] Naka-save po. Sakaling gusto n’yong balikan. … Wala pa pong bumalik.
+
+[man, 34] [half joking] Paano kung mag-text siya?
+
+[polished woman, 35, customer service voice] [cheerful] Text at tawag, kasama na po. Para walang butas.
+
+[curious, kind] Kailan po kayo huling tumawa… nang magkasama?
+
+[man, 34] [quiet] May… side effect ba?
+
+[polished woman, 35, customer service voice] [warm] Magiging masaya kayo.
+
+[light] Nasa terms po lahat. Gusto n’yo bang basahin?
+
+[man, 34] [tired, honest] Hindi na. Gusto ko lang umuwi… nang hindi natatakot.
+
+[young woman, 32] [sweet, cheerful] Good morning, love! Ang bango naman ng medyas mo.
+
+[man, 34] [laughing, flattered] Ha? Grabe ka, love!
+
+[delighted] O, ayan. Napatawa rin kita.
+
+[young woman, 32] [sweet, singing tone] Ang init ng pagmamahal mo, love!
+
+[man, 34] [sincere, clueless] Love you too!
+
+[young woman, 32] [sweet, bubbly] Love, panoorin natin ’yung bagong series!
+
+[man, 34] [excited] Sige! Ako na’ng bahala sa popcorn.
+
+[young woman, 32] [sweet, admiring] Ang sexy mo lalo, love.
+
+[man, 34] [flexing, proud] Nag-gym ako kahapon!
+
+[happy, proud] Happy anniversary, love. Isang taon na tayong walang away.
+
+[young woman, 32] [sweet, light] Ang saya ko, love.
+
+[man, 34] [tender] Dati, takot akong umuwi. Ngayon… nagmamadali na ’ko.
+
+[young woman, 32] [sweet, excited] Love, may nakita akong magandang kurtina!
+
+[man, 34] [happy, generous] Go, love! Bilhin mo na! Deserve mo ’yan.
+
+[casual, from the next room] Love, may check-up ka pala?
+
+[young woman, 32] [sweet, cheerful] Oo, love. Okay naman lahat!
+
+[man, 34] [relieved] Hay, buti naman. Kinabahan ako ro’n.
+
+[noticing, soft] O… ba’t ka umiiyak?
+
+[young woman, 32] [sweet, giggling] Napuwing lang ako, love.
+
+[man, 34] [sleepy, looking at the window] Love… nasaan na pala ’yung kurtina?
+
+[young woman, 32] [sweet, light, slightly distorted at the end] I'm okay, love. Kain ka na.
+
+[quiet, tired, voice breaking] Rey… hindi ako okay. Matagal na.
+
+[man, 34] [stunned, almost whispering] Ano'ng… sinabi mo?
+
+[young woman, 32] [shocked, barely breathing] Narinig mo… 'yon?
+
+[man, 34] [scared] Love, bakit… bakit gan'yan ang boses mo?
+
+[young woman, 32] [soft, steady] Ganito ang boses ko, Rey. Dalawang taon na.
+
+[man, 34] [afraid of the answer] Ano pa… ano pa ang hindi ko narinig?
+
+[young woman, 32] [quiet] Nand'yan lang. Sa ilalim ng plato mo.
+
+[man, 34] [reading, confused, voice shrinking] Marso?… Love… Enero na.
+
+[breaking] Bakit hindi mo sinabi?
+
+[young woman, 32] [no anger left, almost gentle] Sinabi ko. … Araw-araw.
+
+[man, 34] [searching his memory] No’ng anniversary…
+
+[young woman, 32] [quiet] No’ng anniversary.
