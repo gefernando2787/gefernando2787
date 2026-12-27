@@ -3,7 +3,7 @@
 import { SCENES, drawScene, key, sin, cos, cl, ss, V, blink, soft, fgRey, fgCloth, fgHeads } from './moves.js';
 import { W, H, INK, tex, rect, circ, ell, line, poly, text, lingrad, radgrad, rng, ui, P, MOVE } from './stage.js';
 import { person, CAST, figure } from './cast.js';
-import { VOICE } from './trailer_voice.js';
+import { VOICE, DUR, AT } from './trailer_voice.js';
 const BF = { lobby: [1000, .6], eskinita: [1000, .5], kusina: [1180, .47], burol: [1150, .5], transfer: [1060, .52], abroad: [960, .48], korte: [1080, .55], archive: [980, .5], patawad: [1080, .5], clinic: [980, .47] };
 const LOOK = { lobby: { bl: 2.6, rim: ['#cfe6ff', -5, -4], sh: '60,80,130' }, eskinita: { bl: 4, rim: ['#ffb45e', 6, -4], sh: '40,20,80' }, kusina: { bl: 3.6, rim: ['#8fb4ff', -5, -4], sh: '20,25,70', top: [.94, 3.52] }, burol: { bl: 3.4, rim: ['#dcebff', 0, -7], sh: '20,28,60' }, transfer: { bl: 3, rim: ['#5fd0ff', -6, -3], sh: '10,30,60' }, abroad: { bl: 2.6, rim: ['#ffc58a', 6, -3], sh: '40,30,80' }, korte: { bl: 3.4, rim: ['#a8ecff', 0, -7], sh: '40,20,20' }, archive: { bl: 3, rim: ['#ffcf8a', 6, -4], sh: '10,25,50' }, patawad: { bl: 2.4, rim: ['#7fdcff', 6, -3], sh: '25,25,55' }, clinic: { bl: 3.4, rim: ['#d8fff0', 0, -7], sh: '10,50,60' } };
 const val = (v, t) => Array.isArray(v) ? key(t, v) : v || 0, seed = (s) => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
@@ -110,7 +110,7 @@ export const EXTRA = [{ id: 'thumb', d: 1, t0: 0, ...shot('lobby', 6.7, { x: V ?
   if (V) T('ANO’NG KAPALIT?', W / 2, 1760, 106, '#fff27a', '#f0a000'); else T('ANO’NG KAPALIT?', 84, 930, 128, '#fff27a', '#f0a000'); } }];
 function HOLO(t, tk) { const j = sin(t * 23) + sin(t * 15), b = sin(t * 2.6); return { ex: 'sob', legs: 'kneel', talk: talkAt(t, tk), tilt: .1 + .03 * b + .01 * j, look: -.7, rig: { dy: 36 + .7 * j, breath: .6 + .3 * j, lean: .05 + .02 * b, hl: [-4, -66 + b + .5 * j], hr: [4, -66 + b + .5 * j], hy: 3 + b } }; }
 for (const s of SHOTS) if (s.d == null) throw s.id;
-export const BY = Object.fromEntries([...SHOTS, ...EXTRA].map(s => [s.id, s])); let acc = 0; for (const s of SHOTS) { s.t0 = acc; acc += s.d; } export const TOTAL = acc;
+export const BY = Object.fromEntries([...SHOTS, ...EXTRA].map(s => [s.id, s])); let acc = 0; for (const s of SHOTS) { if (DUR[s.id]) { s.d = DUR[s.id]; [s.at, s.len] = AT[s.id]; } s.t0 = acc; acc += s.d; } export const TOTAL = acc;
 export function frame(g, id, i, fps = 60) { const s = BY[id], t = i / fps, T = s.t0 + t; CUR = id; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none'; g.globalCompositeOperation = 'source-over';
   if (s.card) { MOVE.x = MOVE.y = null; MOVE.f = 1; s.card(g, t, s.d); } else drawScene(g, s, t, T, Math.round(T * fps)); if (s.over) s.over(g, t, s.d); if (s.post) glitch(g, T, s.post(t));
   const k = Math.max(s.fi ? 1 - ss(t, 0, s.fi) : 0, s.fo ? ss(t, s.d - s.fo, s.d) : 0); if (k > 0) { g.fillStyle = `rgba(3,5,8,${k})`; g.fillRect(0, 0, W, H); } }
