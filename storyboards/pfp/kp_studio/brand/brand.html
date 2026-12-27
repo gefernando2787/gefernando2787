@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><style>@font-face{font-family:Mont;font-weight:700;src:url(../fonts/montserrat-latin-700-normal.woff2)}@font-face{font-family:Mont;font-weight:800;src:url(../fonts/montserrat-latin-800-normal.woff2)}body{margin:0;background:transparent}svg{display:block}text{font-family:Mont;font-weight:800}</style><div id="o"></div><script>
 // KP Studio brand kit. ?v=logo|icon|fb|yt &bg=dark|light|none
-const TAG='Bawat kuwento, may tatamaan.',q=new URLSearchParams(location.search),v=q.get('v'),bg=q.get('bg')||'dark',L=bg==='light',NAVY='#0d1626',FG=L?NAVY:'#ffffff';
+const TAG='Drama. Mystery. Animation.',q=new URLSearchParams(location.search),v=q.get('v'),bg=q.get('bg')||'dark',L=bg==='light',NAVY='#0d1626',FG=L?NAVY:'#ffffff';
 const T=a=>`${a[0].toFixed(2)} ${a[1].toFixed(2)}`,hx=(R,x=0,y=0)=>[0,1,2,3,4,5].map(i=>[x+R*Math.sin(i*Math.PI/3),y-R*Math.cos(i*Math.PI/3)]);
 // polygon with true circular corners of radius r
 const rnd=(P,r)=>P.map((p,i)=>{const a=P[(i+P.length-1)%P.length],b=P[(i+1)%P.length],n=(s,t)=>{const d=Math.hypot(t[0]-s[0],t[1]-s[1]);return [(t[0]-s[0])/d,(t[1]-s[1])/d];},u=n(p,a),w=n(p,b),h=Math.acos(u[0]*w[0]+u[1]*w[1])/2,d=r/Math.tan(h);return `${i?'L':'M'}${T([p[0]+u[0]*d,p[1]+u[1]*d])}A${r} ${r} 0 0 1 ${T([p[0]+w[0]*d,p[1]+w[1]*d])}`;}).join('')+'Z';
