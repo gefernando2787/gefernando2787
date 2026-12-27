@@ -1,0 +1,2 @@
+const { chromium } = require('playwright'), path = require('path');
+(async () => { const b = await chromium.launch({ args: ['--allow-file-access-from-files'] }), p = await b.newPage({ viewport: { width: 1080, height: 1080 } }); for (const v of ['emblem', 'monogram', 'shell']) for (const bg of ['dark', 'light']) { await p.goto('file://' + path.join(__dirname, 'pro.html') + `?v=${v}&bg=${bg}`); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: path.join(__dirname, `kp-studio_${v}_${bg}.png`) }); } await b.close(); })();
