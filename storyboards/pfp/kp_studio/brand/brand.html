@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><style>@font-face{font-family:Mont;font-weight:700;src:url(../fonts/montserrat-latin-700-normal.woff2)}@font-face{font-family:Mont;font-weight:800;src:url(../fonts/montserrat-latin-800-normal.woff2)}body{margin:0;background:transparent}svg{display:block}text{font-family:Mont;font-weight:800}</style><div id="o"></div><script>
 // KP Studio brand kit. ?v=logo|icon|fb|yt &bg=dark|light|none
-const q=new URLSearchParams(location.search),v=q.get('v'),bg=q.get('bg')||'dark',L=bg==='light',NAVY='#0d1626',FG=L?NAVY:'#ffffff';
+const TAG='Bawat kuwento, may tatamaan.',q=new URLSearchParams(location.search),v=q.get('v'),bg=q.get('bg')||'dark',L=bg==='light',NAVY='#0d1626',FG=L?NAVY:'#ffffff';
 const T=a=>`${a[0].toFixed(2)} ${a[1].toFixed(2)}`,hx=(R,x=0,y=0)=>[0,1,2,3,4,5].map(i=>[x+R*Math.sin(i*Math.PI/3),y-R*Math.cos(i*Math.PI/3)]);
 // polygon with true circular corners of radius r
 const rnd=(P,r)=>P.map((p,i)=>{const a=P[(i+P.length-1)%P.length],b=P[(i+1)%P.length],n=(s,t)=>{const d=Math.hypot(t[0]-s[0],t[1]-s[1]);return [(t[0]-s[0])/d,(t[1]-s[1])/d];},u=n(p,a),w=n(p,b),h=Math.acos(u[0]*w[0]+u[1]*w[1])/2,d=r/Math.tan(h);return `${i?'L':'M'}${T([p[0]+u[0]*d,p[1]+u[1]*d])}A${r} ${r} 0 0 1 ${T([p[0]+w[0]*d,p[1]+w[1]*d])}`;}).join('')+'Z';
@@ -15,7 +15,7 @@ const paint=(w,h)=>bg==='none'?'':`<rect width="${w}" height="${h}" fill="${L?'#
 const svg=(w,h,b)=>`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><defs>${grad}</defs>${b}</svg>`;
 // honeycomb of real scenes around a clear middle. ids: scene per cell [column,row]
 const comb=(w,h,R,cells)=>{const dx=R*Math.sqrt(3),dy=R*1.5;return `<defs><clipPath id="cell"><path d="${rnd(hx(R-R*.055),R*.13)}"/></clipPath></defs>`+cells.map(([c,r,id,o=1])=>{const x=w/2+dx*(c+(Math.abs(r)%2)/2),y=h/2+dy*r;return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})" opacity="${o}">${id?`<g clip-path="url(#cell)"><image href="stills/${id}.jpg" x="${-R}" y="${-R}" width="${2*R}" height="${2*R}"/><rect x="${-R}" y="${-R}" width="${2*R}" height="${2*R}" fill="#0d1626" opacity=".1"/></g>`:`<path d="${rnd(hx(R-R*.055),R*.13)}" fill="#ffffff" opacity=".035"/>`}</g>`;}).join('');};
-const lock=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><g transform="translate(-440 8) scale(.62)">${mark('#fff')}</g><text x="-196" y="22" font-size="112" letter-spacing="7" fill="#fff"><tspan fill="#f9bf3e">KP</tspan> STUDIO</text><text x="-191" y="84" font-size="37" style="font-weight:700" letter-spacing="1.5" fill="#c5cfdf">Mga kuwentong may puso.</text></g>`;
+const lock=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><g transform="translate(-440 8) scale(.62)">${mark('#fff')}</g><text x="-196" y="22" font-size="112" letter-spacing="7" fill="#fff"><tspan fill="#f9bf3e">KP</tspan> STUDIO</text><text x="-191" y="84" font-size="37" style="font-weight:700" letter-spacing="1.5" fill="#c5cfdf">${TAG}</text></g>`;
 const empt=(cs,used)=>cs.filter(([c,r])=>!used.some(u=>u[0]===c&&u[1]===r)),grid=(C,Rr)=>{const a=[];for(let r=-Rr;r<=Rr;r++)for(let c=-C;c<=C;c++)a.push([c,r]);return a;};
 const V={
  logo:()=>svg(1080,1080,paint(1080,1080)+`<g transform="translate(540 452) scale(1.06)">${mark()}</g>${word(543,868,94)}`),
