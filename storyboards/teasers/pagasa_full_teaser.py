@@ -16,7 +16,7 @@ for e, a, b in P:
             if a - .02 <= e0 < b - .1: caps.append((t + e0 - a, t + min(e1, b) - a, q[9].split('}')[-1].strip()))
     t += b - a
 CUT = t; T = CUT + CARD; assert T <= 15; print('card', CARD, 'captions', [c[2] for c in caps])
-m = wf.read(W0 + '/title.wav')[1][int(2.2 * SR):].astype(np.float64) / 32768; n = int(CARD * SR); m = np.vstack([m, np.zeros((n, 2))])[:n]; tt = np.arange(n) / SR; m = m * .9 * np.minimum(1, (CARD - tt) / .5)[:, None] + (np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 3.5) * .4)[:, None]
+m = wf.read(W0 + '/title.wav')[1][int(.12 * SR):].astype(np.float64) / 32768; n = int(CARD * SR); m = np.vstack([m, np.zeros((n, 2))])[:n]; tt = np.arange(n) / SR; m = m * .9 * np.minimum(1, (CARD - tt) / .5)[:, None] + (np.sin(2 * np.pi * 48 * tt) * np.exp(-tt * 3.5) * .4)[:, None]
 y = np.concatenate(aud + [m]); y *= .92 / np.abs(y).max(); wf.write('pagasa_full_teaser.wav', SR, (y * 32767).astype(np.int16))
 for ar, W, H, name in (('916', 1080, 1920, '9x16'), ('169', 1920, 1080, '16x9')):
     ev = logo(CUT, ar) + [cap(a, b, tx, ar, None) for a, b, tx in caps]; open(f'pagasa_full_teaser_{ar}.ass', 'w').write(HDR[ar] + '\n'.join(ev) + '\n'); N = int(round(CARD * 60)); inp, fc = [], ''

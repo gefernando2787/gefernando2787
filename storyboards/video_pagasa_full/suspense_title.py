@@ -1,0 +1,4 @@
+import sys; sys.argv = ['x', '1', sys.argv[1]]; src_ = open('suspense.py').read(); exec(src_[:src_.index("if __name__")]); import scipy.io.wavfile as wf
+D[:] = 0; V[:] = 0; P(boom(.55), .2, 1, 0, .4); P(braam(.34), .2, 1, 0, .5); P(note(bow, 33, 6, .8, 1.0, 340, .0), .1, .16); P(note(bow, 76, 5.5, 2, .6, 2600), .6, .03, .3, .9); P(note(bow, 77, 4, 2.5, .6, 2600), 1.8, .025, -.3, .9)
+for x, m in ((1.4, 81), (2.1, 84), (2.5, 83), (3.6, 76), (4.3, 77), (4.7, 76)): P(note(box, m, 1), x, .10, .2, 1.0)
+n = int(6.5 * SR); ir = R.normal(0, 1, (int(2.6 * SR), 2)) * np.exp(-np.arange(int(2.6 * SR)) / SR * 2.3)[:, None]; ir /= np.sqrt((ir ** 2).sum(0)); y = D[:n] + .7 * np.stack([ss.fftconvolve(V[:n, c], flt(ir[:, c], 3600))[:n] for c in (0, 1)], 1); y = np.tanh(y * 1.1); y *= .6 / np.abs(y).max(); wf.write(OUT + '/title.wav', SR, (y * 32767).astype(np.int16))
