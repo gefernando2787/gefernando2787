@@ -106,7 +106,7 @@ for o,m in TH: add(mus,m0+1.7+o*.84,brass(m+12,.95),.15)
 # hits on the cuts
 for i in('t4X5','t4X6','t4X7','t4X8'): add(fx,at(i)-.1,whoosh(.35),.13)
 for o in(.3,1.0,1.7): add(fx,at('t4X5',o),whoosh(.7)*np.sin(2*np.pi*9*T(.7)[:int(.7*sr)]),.14,(-.6,.6)[int(o)%2])
-add(fx,at('t4X6',.2),crunch(),.9); add(fx,at('t4X7',.12),crunch(),.8); add(fx,at('t4X7',.12),np.sin(2*np.pi*740*T(1.4))*np.exp(-T(1.4)*4),.07); add(fx,at('t4X7',.4),roar(1.8),.13)
+[add(fx,at('t4X6',o-.2),whoosh(.3),.2) for o in(.25,1.38)]; [add(fx,at('t4X6',o),crunch(),.9) for o in(.25,1.38)]; [add(fx,at('t4X7',o),crunch(),.8) for o in(.12,.95,1.75)]; add(fx,at('t4X7',.12),np.sin(2*np.pi*740*T(1.4))*np.exp(-T(1.4)*4),.07); add(fx,at('t4X7',.4),roar(1.8),.13)
 [add(fx,at('t4X8',.1+j*.09),box(m,2.4),.10,j/5-.5) for j,m in enumerate((74,77,81,86,89,93))]; add(fx,at('t4X9'),boom(2.4,60),.7); add(fx,at('t4X9',.05),whoosh(1.2),.24); [add(fx,at('t4X9',.05+j*.06),box(m,2),.09,j/4-.7) for j,m in enumerate((86,89,93,98,101,105))]
 # silence, then two lights
 c0=int((q)*sr); mus[c0:]=0; add(mus,q,pad(26,q2-q,.3),.2); add(mus,q,pad(49,q2-q,.6),.05); [heart(q+.2+j*.8,.4+.08*j) for j in range(5)]
