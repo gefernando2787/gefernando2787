@@ -3,6 +3,8 @@ import { drawScene, key, sin, ss, V, soft } from './moves.js';
 import { W, H, rect, circ, ell, INK, MOVE, P, at, lingrad, ui, curve } from './stage.js';
 import { CAST, figure } from './cast.js';
 import { VAR, FRONT } from './locations.js';
+import { feet, shoes, cheers, emptyChair, doorLight, shakers, swipe, feast, bag, headlight } from './inserts.js';
+import { FGD } from './props.js';
 import { shot, A, glitch, LOOK, BF, HP } from './kit.js';
 Object.assign(HP, { show: [[-30, -112], [24, -70]], reach: [[-25, -68], [52, -106]], reachL: [[-52, -106], [25, -68]], hips: [[-24, -76], [24, -76]], wave: [[-25, -68], [38, -138]] });
 import { pov, cup, splash, title, clock, capsule, board, log, file, drive, vision, wrist, slippers, drawing, cape, eyes, lids } from './cards.js';
@@ -20,13 +22,13 @@ const headY = (w, sit, bed) => .835 * CAST[w].h / 100 - (sit ? .153 * CAST[w].h 
 const anim = (s, n) => { const p = s.split('>'); return p.length === 1 ? n ? +p[0] : p[0] : p.map((q, i) => { const [v, a] = q.split('@'); return [i ? +a : -9, n ? +v : v]; }); };
 const wordsIn = (s) => s.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).filter(x => /[a-zñ]/i.test(x)).length, timing = (ln, at0) => ln ? wordsIn(ln) / 2.2 + ((ln.match(/…/g) || []).length * .35) : 0;
 const blanket = (g, t) => at(g, .42, .62, 4.2, () => { g.beginPath(); g.moveTo(-88, 8); g.quadraticCurveTo(-84, -18, -30, -24); g.quadraticCurveTo(-4, -42, 34, -30); g.quadraticCurveTo(86, -26, 90, 8); g.closePath(); g.fillStyle = VAR.real ? '#9cc4b6' : '#4f6a88'; g.fill(); g.strokeStyle = INK; g.lineWidth = 2.6; g.stroke(); curve(g, [[-40, -24], [-2, -40], [44, -29]], '#f4f8f9', 6); });
-const PROPS = { paz: ['cup', '2n 4o 9g'], chayong: ['photo', '2g 2h 5g 5G2 5G4 7x'], tin: ['card', '5h'], reyes: ['folder', '4p 6P3'], elias: ['', ''] }, PROP = (id, n) => id === '6q' && n === 'reyes' ? 'key' : PROPS[n] && PROPS[n][1].split(' ').includes(id) ? PROPS[n][0] : null;
+const PROPS = { paz: ['cup', '2n 4o 9g'], chayong: ['photo', '2g 2h 5g 5G2 5G4 7x'], tin: ['card', '5h'], reyes: ['folder', '4p 6P3'], dodong: ['plate', '7e 7f'], obet: ['bread', '7e 7g'], mira: ['bag', '9m 9n 9N1'], caloy: ['torch', '6c 6e 6f'], elias: ['bag', '10a 10c 10d 10e 10g 10i 10j 10k'] }, PROP = (id, n) => id === '6q' && n === 'reyes' ? 'key' : n === 'paz' && id.startsWith('6A') ? 'torch' : PROPS[n] && PROPS[n][1].split(' ').includes(id) ? PROPS[n][0] : null;
 export const SHOTS = []; let MODE = {};
 const drops = { cry: [[1, .7], [-1, 1.6], [1, 2.7], [-1, 3.8]], sob: [[-1, .3], [1, .9], [-1, 1.7], [1, 2.5], [-1, 3.3]], laughcry: [[1, .8], [-1, 1.9], [1, 3]] };
 const F = (id, set, cam, whoS, sp, ln, act_, o = {}) => { const who = whoS.split('|').filter(Boolean).map(q => { const [n, ex, pose, look, tilt] = q.split(':'); return { n, ex: anim(ex || 'neutral'), pose: pose ? anim(pose) : null, look: look ? anim(look, 1) : null, tilt: tilt ? +tilt : 0 }; }); const z = Z[set], v = { ...MODE, ...(o.v || {}) }, pos = (n) => (o.pos && o.pos[n]) || POS[set][n] || [0, z];
   let C; if (cam === 'wide') { C = WIDE[set]; if (V && who.length > 1) { const X = who.map(w => pos(w.n)[0]), a = Math.min(...X), b = Math.max(...X); C = [(a + b) / 2, C[1], C[2], [C[3][0], Math.min(C[3][1], 930 / (b - a + 1))]]; } } else { const x2 = cam.startsWith('@@'), N = cam.replace(/@/g, '').split('+'), xs = N.map(n => pos(n)[0]), hs = N.map(n => headY(n, sits(set, n, o), set === 'silid' && n === 'elias')), a = Math.min(...xs), b = Math.max(...xs), hh = (Math.max(...hs) + Math.min(...hs)) / 2; C = N.length === 1 ? [xs[0], hh - .05, [.43, .4], x2 ? [1180, 950] : [860, 740]] : [(a + b) / 2, hh - .16, [.44, .42], [Math.min(600, 1500 / (b - a + 1.2)), Math.min(480, 960 / (b - a + .6))]]; }
   const [x, h, q, s] = C, at0 = o.at ?? .4, len = timing(ln), d = o.d ?? (ln ? +(at0 + len + (o.pad != null ? o.pad + .15 : 1)).toFixed(1) : 3.2), tk = sp && who.find(w => w.n === sp.toLowerCase()) ? [at0, at0 + len] : null, lookk = v.real || ['hardin', 'kalye'].includes(set) ? warm : cool;
-  SHOTS.push({ id, sp: sp || null, ln: ln || null, at: at0, len, act_, clue: o.clue, cam_: cam, v, over: o.over, post: o.post, fi: o.fi, fo: o.fo, st: o.st, moto: o.moto, ...shot(set, z, { x, h, q, s, push: o.push ?? 1.1 }, { d, ...lookk, ...(v.alarm ? { rim: ['#ff8a7a', -6, -4], sh: '60,10,26' } : {}), act: (t) => (g) => { for (const w of who) { const [px, pz] = pos(w.n), sit = sits(set, w.n, o), bed = set === 'silid' && w.n === 'elias' && sit; if (bed) { g.save(); g.beginPath(); g.rect(0, 0, W, P(0, .66, 4.3)[1]); g.clip(); } const lastEx = Array.isArray(w.ex) ? w.ex : [[-9, w.ex]], dr = lastEx.flatMap(([a, e]) => (drops[e] || []).map(([s1, b]) => [s1, b + Math.max(0, a)]));
+  SHOTS.push({ id, sp: sp || null, ln: ln || null, at: at0, len, act_, clue: o.clue, cam_: cam, v, over: o.over, post: o.post, fi: o.fi, fo: o.fo, st: o.st, moto: o.moto, ...(cam === 'wide' ? { fg: FGD(set, v.real, SHOTS.length) } : {}), ...shot(set, z, { x, h, q, s, push: o.push ?? 1.1 }, { d, ...lookk, ...(v.alarm ? { rim: ['#ff8a7a', -6, -4], sh: '60,10,26' } : {}), act: (t) => (g) => { for (const w of who) { const [px, pz] = pos(w.n), sit = sits(set, w.n, o), bed = set === 'silid' && w.n === 'elias' && sit; if (bed) { g.save(); g.beginPath(); g.rect(0, 0, W, P(0, .66, 4.3)[1]); g.clip(); } const lastEx = Array.isArray(w.ex) ? w.ex : [[-9, w.ex]], dr = lastEx.flatMap(([a, e]) => (drops[e] || []).map(([s1, b]) => [s1, b + Math.max(0, a)]));
         A(g, w.n, px, pz, t, { pose: w.pose || (set === 'silid' && bed ? 'lap' : 'rest'), ex: w.ex, look: w.look ?? (cam === 'wide' || !cam.includes('+') ? 0 : px < x ? .8 : -.8), tilt: w.tilt, drip: dr, talk: tk && sp.toLowerCase() === w.n ? tk : null, ...(sit ? { legs: 'sit' } : {}), ...(bed ? { fig: { y: .2 } } : {}), ...(PROP(id, w.n) ? { rig: { prop: PROP(id, w.n) } } : {}), ...(o.more?.[w.n] || {}) }); if (bed) { g.restore(); blanket(g, t); } } if (FRONT[set]) FRONT[set](g); } }) }); };
 const C = (id, card, sp, ln, act_, o = {}) => { const at0 = o.at ?? .4, len = timing(ln); SHOTS.push({ id, sp: sp || null, ln: ln || null, at: at0, len, act_, clue: o.clue, cam_: 'insert', d: o.d ?? +(at0 + len + (o.pad != null ? o.pad + .15 : 1)).toFixed(1), card, tk: (t) => t > at0 && t < at0 + len ? .5 + .5 * sin(t * 21) : null, over: o.over, post: o.post, fi: o.fi, fo: o.fo, st: o.st }); };
 export const SEQ = { 1: 'GISING NA SIYA', 2: 'ANG TEAM', 3: 'ANG ERASER', 4: 'SINO ANG MAY ALAM?', 5: 'ANG PLANO', 6: 'ANG PAGTAKAS', 7: 'ANG HULING PINTO', 8: '6:06', 9: 'GISING NA SIYA', 10: 'TUMINGIN LANG AKO' };
@@ -64,6 +66,7 @@ F('2m', 'base', 'mira+tin', 'mira:soft:mouth:.9|dodong:smile:rest:.6|chayong:gos
 F('2n', 'base', 'paz+elias', 'paz:smile:tablet:.8|elias:neutral:rest:-.8', 'PAZ', "[bright, playing along] Boss Elias! Energy capsule.", 'Dumating si Paz, ang handler nila. May tray ng maliliit na papel na baso.', { at: .3 });
 C('2o', capsule(), 'ELIAS', '[inner voice] Para hindi maubos ang powers namin. Alas-otso ng umaga. Alas-otso ng gabi.', 'Kumikinang ang capsule sa papel na baso.', { clue: 'Papel na baso, eksaktong oras' });
 F('2p', 'base', 'mira+tin', 'mira:closed:mouth|dodong:happy:mouth|chayong:closed:mouth|tin:wacky:mouth', 'DODONG', '[toasting] Cheers!', 'Sabay-sabay silang uminom, parang shot.', { at: .4, pad: .8 });
+C('2p2', cheers, null, null, 'Close-up mula sa itaas: limang papel na baso, nagbanggaan.', { d: 1.6, st: .7 });
 F('2q', 'base', '@dodong', 'dodong:happy>stunned@1.4:open:.9', 'ELIAS', "[sharp, off camera] Huwag diyan.", 'Uupo sana si Dodong sa ikaanim na upuan.', { up: ['dodong'], pos: { dodong: [2.75, 5.2] }, at: 1.1, pad: .6 });
 C('2r', cape(0), null, null, 'Sa tapat ng ikaanim na upuan: nakatuping pulang tela. May pangalang nakatahi.', { d: 2.6, clue: 'May pangalan, natatakpan ng anino' });
 F('2s', 'base', '@@elias', 'elias:firm>sad@1.6:rest:.9>0@2', 'ELIAS', "[low, not explaining] Walang uupo riyan.", 'Kahit siya, hindi niya alam kung bakit.', { up: ['elias'], at: .5, pad: 1 });
@@ -77,6 +80,7 @@ F('2A5', 'base', '@mira', 'mira:cry>soft@.8:rest:-.6', 'MIRA', "[clearing her th
 
 // ==== 3 · the Eraser
 F('3a', 'base', 'elias+dodong', 'elias:worried:chest:.9|mira:neutral:rest:-.5|dodong:neutral:rest:-.7', 'ELIAS', '[counting heads, slowly alarmed] Teka. … Nasaan si Obet?', 'Nagbilang siya. Kulang.', { up: ['elias'] });
+C('3a2', emptyChair, null, null, 'Bakanteng upuan ni Obet. Naiwan ang apron niyang may harina, at isang supot ng tinapay.', { d: 2.4, clue: 'May harina: panadero siya, hindi sundalo' });
 C('3b', board({ out: 1, now: .8 }), null, null, 'Mission Board. Dahan-dahang nagkaroon ng guhit ang pangalan ni OBET.', { d: 2.8, st: 2 });
 F('3c', 'base', 'mira+dodong', 'mira:worried:clasp:.7>-.8@1|dodong:worried:rest:-.8', 'MIRA', "[careful, choosing words] Boss… kagabi. Umalis na siya.", 'Nagtinginan muna sila bago sumagot si Mira.');
 F('3d', 'base', '@@elias', 'elias:firm>angry@1.4:fists', 'ELIAS', "[grave] Hindi siya umalis. … Kinuha siya. Ng Eraser.", 'Nagbago ang ilaw sa mukha niya.', { up: ['elias'] });
@@ -100,7 +104,9 @@ F('3A6', 'pasilyo', '@@elias', 'elias:soft>worried@1.6:clasp:-.6', 'ELIAS', "[in
 
 // ==== 4 · who knows? (mystery) 
 F('4a', 'pasilyo', '@elias', 'elias:tired:rest:.6', 'ELIAS', '[inner voice] Gabi. Hindi ako makatulog. May mga boses sa dulo ng pasilyo.', 'Naglalakad siya nang nakatsinelas. Madilim.', { v: { night: 1 }, clue: 'Tsinelas din ang suot ng lahat' });
+C('4a2', feet(1), null, null, 'Close-up: mga paa sa malamig na tiles. Mahinang yabag ng tsinelas.', { d: 1.9 });
 F('4b', 'pasilyo', 'wide', 'elias:worried:chest:.7', 'PAZ', "[muffled, behind a door] Doc, naaawa na po ako. Hanggang kailan natin 'to gagawin?", 'Sumandal siya sa pinto. May ilaw sa ilalim.', { v: { night: 1 }, push: 1.3 });
+C('4b2', doorLight, null, null, 'Close-up: ang ilaw sa ilalim ng pinto. Dalawang anino ng paa sa loob.', { d: 2 });
 F('4c', 'pasilyo', '@@elias', 'elias:worried>stunned@1.4:ear:1', 'REYES', "[muffled, low male voice] Sino na ang nakakaalam?", 'Hindi humihinga si Elias.', { v: { night: 1 }, at: .3 });
 F('4d', 'pasilyo', '@@elias', 'elias:stunned:ear:1', 'PAZ', "[muffled, sad] Lahat po, Doc. … Siya na lang ang hindi.", 'TITLE DROP. Dahan-dahang bumaba ang kamay niya.', { v: { night: 1 }, pad: 1.6, push: 1.25 });
 F('4e', 'silid', 'wide', 'elias:worried:rest:.5', 'ELIAS', "[inner voice, racing] May traydor sa team. At alam nilang lahat.", 'Kinalkal niya ang gamit sa kuwarto.', { up: 1, pos: { elias: [-1.6, 4.2] }, v: { night: 1 } });
@@ -141,6 +147,7 @@ F('5A4', 'base', '@tin', 'tin:worried:open:-.9', 'TIN', "[terrible bluff] Iniisi
 F('5A5', 'base', '@@elias', 'elias:firm>stunned@1.5:rest:.9', 'ELIAS', "[after a long stare, amazed] Grabe ka talaga.", 'Tatlong segundo. Tapos namangha siya.', { v: { night: 1 }, at: 2 });
 F('5A6', 'base', 'mira+tin', 'mira:closed:heart|chayong:laughcry:mouth|tin:tired:heart', null, null, 'Sabay-sabay silang nakahinga.', { v: { night: 1 }, d: 2.4 });
 F('5e', 'base', 'elias+mira', 'elias:firm:open:.8|mira:neutral:clasp:-.6', 'ELIAS', "[explaining with salt and pepper shakers] Ito ang guard. Ikaw, Mira, ang dadaan sa harap niya. Invisible ka naman.", 'Asin ang guard. Paminta si Mira.', { v: { night: 1 } });
+C('5e2', shakers, null, null, 'Close-up: itinulak ni Elias ang paminta papunta sa asin.', { d: 2.4, st: 1.9 });
 F('5f', 'base', '@mira', 'mira:stunned:chest:-.7', 'MIRA', "[deadpan] Sa harap niya. … Mismo.", 'Comedy beat.', { v: { night: 1 }, pad: .9 });
 F('5g', 'base', '@chayong', 'chayong:gossip:heart:.6', 'CHAYONG', "[to the photo, whispering] Ambo, ipagdasal mo kami. May lakad kami mamaya.", 'Seryoso siya. Medyo.', { v: { night: 1 } });
 F('5G1', 'base', 'elias+chayong', 'elias:firm:rest:.8|mira:neutral:rest|chayong:smile:heart:-.6', 'ELIAS', "[respectful] 'La, ano'ng sabi ni Mang Ambo? Uulan ba?", 'Seryosong intel.', { v: { night: 1 } });
@@ -154,6 +161,7 @@ F('5j', 'base', 'mira+paz', 'mira:sad:clasp:-1|paz:sad:tablet:.8', null, null, '
 // ==== 6 · the escape
 C('6a', clock(), 'ELIAS', '[whispering] Go.', 'Alas-onse ng gabi. Pero 6:06 pa rin sa orasan.', { at: 1, pad: .3 });
 F('6b', 'pasilyo', 'wide', 'elias:firm:rest:.4|mira:worried:rest:-.4|chayong:worried:clasp:-.4|tin:worried:rest:.4', null, null, 'Apat na anino sa madilim na pasilyo. Mahina ang ugong ng ilaw.', { v: { night: 1 }, d: 3.4, push: 1.25 });
+C('6b2', feet(4), null, null, 'Close-up: apat na pares ng tsinelas, sabay-sabay na tumitingkayad.', { d: 1.8, clue: 'Pare-parehong tsinelas at pantalon' });
 F('6c', 'pasilyo', '@caloy', 'caloy:tired:rest:-.6', 'ELIAS', "[whispering] May guard.", 'Si Mang Caloy, nakatayo sa dilim. Nakatingin sa direksiyon nila.', { v: { night: 1 }, at: .5 });
 F('6d', 'pasilyo', 'elias+mira', 'elias:firm:offer:.9|mira:worried:chest:-.8', 'ELIAS', "[whispering, full trust] Kaya mo 'yan. Walang makakakita sa 'yo.", 'Huminga nang malalim si Mira.', { v: { night: 1 } });
 F('6e', 'pasilyo', 'mira+caloy', 'mira:stunned:clasp:.6|caloy:neutral:rest:-.7', null, null, 'Naglakad si Mira. Isang hakbang. Dalawa. Tumingin ang guard. Diretso sa mata niya.', { v: { night: 1 }, d: 4, push: 1.3, pos: { mira: [.15, 4.9], caloy: [.95, 5.3] } });
@@ -164,6 +172,7 @@ F('6A1', 'pasilyo', 'wide', 'elias:shock:rest|mira:shock:rest|tin:shock:rest|cha
 F('6A2', 'pasilyo', '@paz', 'paz:stunned>firm@1.2:tablet:-.9', 'PAZ', "[loud, to the empty hallway] Wala namang tao rito!", 'Si Paz. Dalawang metro ang layo sa kanila.', { v: { night: 1 }, at: 1.2, clue: 'Sinabi niya nang malakas, para marinig nila' });
 F('6A3', 'pasilyo', '@@paz', 'paz:sad:clasp:-.9', 'PAZ', "[to herself, a prayer] Kaya mo 'yan, boss.", 'Pinatay niya ang flashlight.', { v: { night: 1 }, pad: 1, clue: 'Kakampi siya' });
 F('6A4', 'pasilyo', 'elias+mira', 'elias:happy:fists:.8|mira:soft:clasp:-.7', 'ELIAS', "[whispering, thrilled] Pati kami, naging invisible! Nahawa kami sa 'yo!", 'Hindi alam ni Mira kung tatawa o iiyak.', { v: { night: 1 } });
+C('6A5', swipe, null, null, 'Insert: ang keycard sa pinto. SARADO. Tapos BUKAS.', { d: 1.8, st: 1.3 });
 F('6i', 'pasilyo', 'wide', 'elias:worried:rest|mira:worried:rest|tin:worried:rest|chayong:worried:clasp', 'ELIAS', "[uneasy] Ang dali. … Bakit ang dali?", 'Bumukas ang unang pinto. Walang alarma.', { v: { night: 1 }, pad: 1 });
 F('6j', 'pasilyo', '@@elias', 'elias:shock:ear', null, null, 'Vision ulit. Mas malakas. Pumula ang buong pasilyo, sa paningin lang niya.', { v: { alarm: 1 }, d: 2.2, post: () => .8 });
 F('6k', 'pasilyo', 'elias+mira', 'elias:angry:rest:-.9|mira:worried:reach:-.9', 'ELIAS', "[pulling away] Mauna na kayo. May kukunin lang ako… sa opisina niya.", 'Humiwalay siya sa team.', { v: { night: 1 } });
@@ -186,6 +195,7 @@ F('7b', 'pasilyo', '@@elias', 'elias:worried:reach', 'ELIAS', "[inner voice] Dit
 C('7c', wrist(), null, null, 'Close-up: ang "tracker" sa pulso niya, habang binubuksan ang pinto.', { d: 2.2, clue: 'E-06' });
 F('7d', 'pasilyo', 'wide', 'elias:stunned:chest', null, null, 'Bumukas ang pinto. Puting ilaw. NAWALA ANG UGONG na kanina pa pala natin naririnig.', { v: { open: 1 }, d: 3.6, push: 1.5 });
 F('7e', 'hardin', 'wide', 'dodong:happy:mouth:.8|bea:happy:offerL:-.8|obet:smile:hips|paz:smile:clasp', null, null, 'Hardin. Araw. Mga ibon. Mga mesang may pansit. Banderitas.', { d: 4.2, push: 1.15 });
+C('7e2', feast, null, null, 'Close-up: pansit na may itlog at kalamansi, pandesal, lumpia. Totoong handaan.', { d: 2.2, st: 1 });
 F('7f', 'hardin', 'dodong+bea', 'dodong:happy>stunned@.6:mouth:-.9|bea:smile:clasp:-.6', 'DODONG', "[mouth full, overjoyed] Boss! … Boss, si Bea. Anak ko.", 'Kumakain siya ng pansit. Buo siya. Buhay.', { at: .8 });
 F('7g', 'hardin', '@obet', 'obet:happy:wave:-.7', 'OBET', "[cheerful] Boss Elias! Dala ko 'yung pandesal! May bakery na 'ko!", 'Si Obet, ang unang "nabura." May harina pa sa damit.', { at: .3 });
 F('7h', 'hardin', '@@elias', 'elias:stunned:rest:.8>-.6@1.6', 'ELIAS', "[barely a voice] Hindi sila… nabura.", 'Hindi siya makagalaw.', { at: 1, pad: 1 });
@@ -262,6 +272,7 @@ F('9n', 'base', '@elias', 'elias:laughcry:open:.9', 'ELIAS', "[proud, crying] An
 F('9N1', 'base', '@mira', 'mira:laughcry:heart:-.9', 'MIRA', "[hugging him, small voice] Salamat, ha. Sa pagtingin.", 'Dalawang salita lang ang kailangan niya.', { up: ['mira'], v: { go: 1, out: 4 }, pad: 1 });
 C('9o', board({ real: 1, out: 6, now: 1 }), null, null, 'Lumipas ang mga buwan. Huling check: ELIAS.', { d: 3.2, st: 2.6 });
 F('9p', 'base', 'wide', 'elias:soft:clasp:.9', null, null, 'Umupo si Elias sa tabi ng ikaanim na upuan. Sandali lang. Tapos kinuha niya ang pulang kapa.', { v: { go: 1, out: 6, clear: 1 }, pos: { elias: [2.1, 5.2] }, d: 4.6, push: 1.3 });
+C('9p2', bag, null, null, 'Close-up: inilagay niya sa bag ang drawing at ang pulang kapa. Uuwi na siya.', { d: 2.8, st: 1.9 });
 C('9q', pov({ real: 1, sp: 'elias', heads: [['paz', 'soft'], ['elias', 'soft'], ['reyes', 'soft']], open: [[0, 0], [.7, 0], [1.1, .4], [1.5, 0], [2.1, 1]], blur: [[0, 26], [2.6, 0]] }), 'ELIAS', "[gentle, to someone new] Gising ka na. … Hindi mo kailangang maging okay agad. Nandito lang kami.", 'POV ng BAGONG pasyente. Si Elias na ang nakayuko.', { at: 2.6, pad: 1 });
 
 // ==== 10 · the street
@@ -269,6 +280,7 @@ MODE = { real: 1 };
 F('10a', 'kalye', 'wide', 'elias:neutral:rest:.3|bata:smile:rest:.6', null, null, 'Takipsilim. Totoong kalsada. May bag si Elias. May batang nakapulang kapa sa tabi niya.', { d: 4, push: 1.12 });
 F('10b', 'kalye', '@bata', 'bata:happy:fists:.9', null, null, 'Nakita ng bata ang nanay niya sa kabila. Handa na siyang tumakbo. Pula pa ang ilaw.', { d: 2.4 });
 F('10c', 'kalye', '@@elias', 'elias:neutral>stunned@.8:rest:.4>-1@.8', null, null, 'Tumingin si Elias sa kaliwa. BUMALIK ANG UGONG.', { d: 1.9 });
+C('10c2', headlight, null, null, 'Ang nakita niya: isang motor na hindi titigil.', { d: .9, st: .5 });
 F('10d', 'kalye', 'elias+bata', 'elias:shock:reach:.9|bata:stunned:rest:.9', 'ELIAS', "[sharp, instant] Sandali!", 'Hinawakan niya ang balikat ng bata.', { at: .2, pad: .4 });
 F('10e', 'kalye', 'wide', 'elias:shock:reach:.6|bata:shock:rest:.6', null, null, 'VROOM. Dumaan ang motor. Hangin lang ang tumama sa kanila.', { d: 1.9, st: .95, moto: (t) => 8 - 7.4 * t, v: { blur: 1 } });
 F('10f', 'kalye', '@bata', 'bata:shock>stunned@1.2:heart:-.9', 'BATA', "[out of breath, amazed] Kuya… paano n'yo po nalaman?", 'Nakatingala ang bata.', { at: 1 });
@@ -276,6 +288,7 @@ F('10g', 'kalye', '@@elias', 'elias:stunned>soft@1.8:chest:.8', 'ELIAS', "[hones
 F('10h', 'kalye', '@bata', 'bata:happy:open:-.9', 'BATA', "[whispering, thrilled] May powers po kayo?", 'Kumikinang ang mata niya.', { at: .3, pad: .5 });
 F('10i', 'kalye', '@@elias', 'elias:soft>smile@1:heart:.8', 'ELIAS', "[warm, at peace] Wala. … Ordinaryo lang.", 'Unang beses niyang sinabi ito nang nakangiti.', { at: .8, pad: 1.2 });
 F('10j', 'kalye', 'wide', 'elias:smile:offer:.6|bata:happy:rest:-.4', null, null, 'Green light. Sabay silang tumawid.', { d: 3.6, v: { go: 1 }, push: 1.1 });
+C('10j2', shoes, null, null, 'Close-up: sapatos na ang suot niya, hindi na tsinelas. Unang hakbang sa tawiran.', { d: 2.2, st: 1.9 });
 F('10k', 'kalye', '@@elias', 'elias:soft>closed@2.6:rest:0', 'ELIAS', "[inner voice, last line] Hindi ko sila nailigtas. Pero may mga taong nagligtas sa akin. … At hindi nila sinabi.", 'Tumingala siya. Pumikit.', { v: { go: 1 }, pad: 1 });
 C('10l', eyes({}), null, null, 'Itim, kasabay ng pagpikit niya. Isang hinga.', { d: 1.2 });
 C('10m', eyes({ s: 'May kilala ka bang tahimik na lumalaban?', s2: 'Samahan mo. Kahit hindi mo pa alam ang sasabihin.' }), null, null, 'Text card. Susunod ang NCMH hotline 1553 at ang end screen.', { d: 5, st: 2.5 });
