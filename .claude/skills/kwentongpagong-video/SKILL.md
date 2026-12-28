@@ -175,6 +175,12 @@ When a video is finished, also deliver, in the same turn:
 4. **Facebook/Shorts caption.**
 Commit all of it, then send the videos, thumbnails and teasers with SendUserFile.
 
+**Pacing check, before every render** (the owner found 39% speech too slow and boring):
+- Speech fills about 60% of the running time or more. Measure it from the timeline: total line length / total length.
+- A cut lands about 0.15 s before the line and 0.3 s after it. Only a few chosen emotional beats may hold for 1 to 1.5 s.
+- Silent shots 1.5 to 3 s. Drop a silent shot or a repeated joke that adds nothing new.
+- A shorter tight episode beats a slow one padded to 15 minutes. Example code: PACE in `storyboards/images_terms/2d/ep1.js`.
+
 ## 4. Thumbnails, teasers, posts
 
 - **Series episodes:** the series name and episode number are on the thumbnail, the title card and the YouTube title (e.g. TERMS & CONDITIONS Episode 1: SOFT MODE).

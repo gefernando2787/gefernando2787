@@ -17,17 +17,17 @@ Pero may isang linya sa kontrata na hindi niya binasa.
 
 ⏱ MGA BAHAGI
 0:00 Filter Error
-0:38 Limang taon bago nito
-1:05 Ang huling away
-2:03 I Agree
-3:16 Araw na walang away
-5:15 2:14 AM
-6:38 Numero 0214
-7:30 Ano'ng kinuha n'yo sa 'kin?
-8:20 213 recordings
-11:18 Araw na may away
-11:57 Ang ospital
-13:12 Recording 214
+0:23 Limang taon bago nito
+0:41 Ang huling away
+1:14 I Agree
+2:05 Araw na walang away
+3:13 2:14 AM
+4:07 Numero 0214
+4:40 Ano'ng kinuha n'yo sa 'kin?
+5:12 213 recordings
+7:06 Araw na may away
+7:29 Ang ospital
+8:18 Recording 214
 
 💬 Kung ikaw si Rey, pipindutin mo ba ulit?
 
