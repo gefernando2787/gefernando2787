@@ -1,0 +1,635 @@
+{
+ "total": 171.633,
+ "shots": [
+  {
+   "id": "t1a",
+   "src": "1a",
+   "dur": 4.7,
+   "start": 0,
+   "sp": null,
+   "ln": null,
+   "at": 0.1,
+   "len": 0
+  },
+  {
+   "id": "t1b",
+   "src": "1b",
+   "dur": 2.1666666666666665,
+   "start": 4.7,
+   "sp": "MIRA",
+   "ln": "[whispering, relieved] Gising na siya.",
+   "at": 0.35,
+   "len": 1.3636363636363635
+  },
+  {
+   "id": "t1d",
+   "src": "1d",
+   "dur": 2.066666666666667,
+   "start": 6.867,
+   "sp": "ELIAS",
+   "ln": "[hoarse, just waking up] …'Yung baso.",
+   "at": 0.35,
+   "len": 1.259090909090909
+  },
+  {
+   "id": "t1f",
+   "src": "1f",
+   "dur": 1.4,
+   "start": 8.933,
+   "sp": "ELIAS",
+   "ln": "[quiet, certain] Mahuhulog.",
+   "at": 0.35,
+   "len": 0.45454545454545453
+  },
+  {
+   "id": "t1g",
+   "src": "1g",
+   "dur": 3,
+   "start": 10.333,
+   "sp": null,
+   "ln": null,
+   "at": 0.1,
+   "len": 0
+  },
+  {
+   "id": "t1h",
+   "src": "1h",
+   "dur": 1.6,
+   "start": 13.333,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t1i",
+   "src": "1i",
+   "dur": 1.8,
+   "start": 14.933,
+   "sp": null,
+   "ln": null,
+   "at": 0.1,
+   "len": 0
+  },
+  {
+   "id": "t1j",
+   "src": "1j",
+   "dur": 4.133333333333334,
+   "start": 16.733,
+   "sp": "CHAYONG",
+   "ln": "[proud, warm, a small laugh] Ayan. … Bumalik na ang powers niya.",
+   "at": 0.35,
+   "len": 3.077272727272727
+  },
+  {
+   "id": "t1k",
+   "src": "1k",
+   "dur": 6.266666666666667,
+   "start": 20.867,
+   "sp": "ELIAS",
+   "ln": "[inner voice, calm] Ako si Elias. Nakikita ko ang mangyayari… bago pa ito mangyari.",
+   "at": 0.35,
+   "len": 5.35
+  },
+  {
+   "id": "c1",
+   "src": null,
+   "dur": 2.1,
+   "start": 27.133,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  },
+  {
+   "id": "t2d",
+   "src": "2d",
+   "dur": 4.9,
+   "start": 29.233,
+   "sp": "ELIAS",
+   "ln": "[inner voice] Si Mira. Invisible. Ako lang ang nakakakita sa kaniya.",
+   "at": 0.35,
+   "len": 4.090909090909091
+  },
+  {
+   "id": "t2f",
+   "src": "2f",
+   "dur": 4.266666666666667,
+   "start": 34.133,
+   "sp": "ELIAS",
+   "ln": "[inner voice, impressed] Si Dodong. Hindi nasasaktan.",
+   "at": 0.35,
+   "len": 3.6
+  },
+  {
+   "id": "t2h",
+   "src": "2h",
+   "dur": 3.8666666666666667,
+   "start": 38.4,
+   "sp": "ELIAS",
+   "ln": "[inner voice] Si Lola Chayong. Nakakausap ang patay.",
+   "at": 0.35,
+   "len": 3.1
+  },
+  {
+   "id": "t2i",
+   "src": "2i",
+   "dur": 4.433333333333334,
+   "start": 42.267,
+   "sp": "ELIAS",
+   "ln": "[inner voice] At si Tin. Nababasa niya ang isip ko.",
+   "at": 0.35,
+   "len": 3.6363636363636362
+  },
+  {
+   "id": "t2j",
+   "src": "2j",
+   "dur": 1.2666666666666666,
+   "start": 46.7,
+   "sp": "ELIAS",
+   "ln": "[serious leader voice] Team, may—",
+   "at": 0.3,
+   "len": 0.9090909090909091
+  },
+  {
+   "id": "t2k",
+   "src": "2k",
+   "dur": 4,
+   "start": 47.967,
+   "sp": "TIN",
+   "ln": "[finishing the sentence, bored] —may mission tayo. Walang uuwi hangga't hindi tapos.",
+   "at": 0.1,
+   "len": 3.6363636363636362
+  },
+  {
+   "id": "t2p",
+   "src": "2p",
+   "dur": 1.4,
+   "start": 51.967,
+   "sp": "DODONG",
+   "ln": "[toasting] Cheers!",
+   "at": 0.35,
+   "len": 0.45454545454545453
+  },
+  {
+   "id": "t2p2",
+   "src": "2p2",
+   "dur": 1.5,
+   "start": 53.367,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t2q",
+   "src": "2q",
+   "dur": 1.8666666666666667,
+   "start": 54.867,
+   "sp": "ELIAS",
+   "ln": "[sharp, off camera] Huwag diyan.",
+   "at": 0.5,
+   "len": 0.9090909090909091
+  },
+  {
+   "id": "t2r",
+   "src": "2r",
+   "dur": 2.2,
+   "start": 56.733,
+   "sp": null,
+   "ln": null,
+   "at": 0.2,
+   "len": 0
+  },
+  {
+   "id": "t2s",
+   "src": "2s",
+   "dur": 2.1666666666666665,
+   "start": 58.933,
+   "sp": "ELIAS",
+   "ln": "[low, not explaining] Walang uupo riyan.",
+   "at": 0.35,
+   "len": 1.3636363636363635
+  },
+  {
+   "id": "c2",
+   "src": null,
+   "dur": 2,
+   "start": 61.1,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  },
+  {
+   "id": "t3a",
+   "src": "3a",
+   "dur": 2.966666666666667,
+   "start": 63.1,
+   "sp": "ELIAS",
+   "ln": "[counting heads, slowly alarmed] Teka. … Nasaan si Obet?",
+   "at": 0.35,
+   "len": 2.168181818181818
+  },
+  {
+   "id": "t3b",
+   "src": "3b",
+   "dur": 2.2,
+   "start": 66.067,
+   "sp": null,
+   "ln": null,
+   "at": 0.2,
+   "len": 0
+  },
+  {
+   "id": "t3d",
+   "src": "3d",
+   "dur": 4.333333333333333,
+   "start": 68.267,
+   "sp": "ELIAS",
+   "ln": "[grave] Hindi siya umalis. … Kinuha siya. Ng Eraser.",
+   "at": 0.35,
+   "len": 3.5318181818181817
+  },
+  {
+   "id": "t4p",
+   "src": "4p",
+   "dur": 3.1333333333333333,
+   "start": 72.6,
+   "sp": "REYES",
+   "ln": "[calm, kind; sounds ominous out of context] Dodong. … Handa ka na?",
+   "at": 0.35,
+   "len": 2.168181818181818
+  },
+  {
+   "id": "t4t",
+   "src": "4t",
+   "dur": 1.8,
+   "start": 75.733,
+   "sp": "ELIAS",
+   "ln": "[screaming] DODONG!",
+   "at": 0.35,
+   "len": 0.45454545454545453
+  },
+  {
+   "id": "t3j",
+   "src": "3j",
+   "dur": 3.4,
+   "start": 77.533,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t3k",
+   "src": "3k",
+   "dur": 3.8666666666666667,
+   "start": 80.933,
+   "sp": "ELIAS",
+   "ln": "[breathless] May batang masasaktan. … Six-oh-six.",
+   "at": 0.35,
+   "len": 3.1
+  },
+  {
+   "id": "c3",
+   "src": null,
+   "dur": 2.2,
+   "start": 84.8,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  },
+  {
+   "id": "t4a2",
+   "src": "4a2",
+   "dur": 1.6,
+   "start": 87,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t4d",
+   "src": "4d",
+   "dur": 6.4,
+   "start": 88.6,
+   "sp": "PAZ",
+   "ln": "[muffled, sad] Alam na po ng lahat. … Siya na lang ang hindi.",
+   "at": 0.35,
+   "len": 5.35
+  },
+  {
+   "id": "t4f",
+   "src": "4f",
+   "dur": 3,
+   "start": 95,
+   "sp": null,
+   "ln": null,
+   "at": 0.1,
+   "len": 0
+  },
+  {
+   "id": "t4h",
+   "src": "4h",
+   "dur": 2.1666666666666665,
+   "start": 98,
+   "sp": "ELIAS",
+   "ln": "[slamming the notebook down, hurt] Sino sa inyo?!",
+   "at": 0.35,
+   "len": 1.3636363636363635
+  },
+  {
+   "id": "t4k",
+   "src": "4k",
+   "dur": 4.6,
+   "start": 100.167,
+   "sp": "ELIAS",
+   "ln": "[bitter] Lahat kayo, may alam. Ako lang ang wala.",
+   "at": 0.35,
+   "len": 3.6363636363636362
+  },
+  {
+   "id": "t4X2",
+   "src": "4X2",
+   "dur": 2.5,
+   "start": 104.767,
+   "sp": "TIN",
+   "ln": "[scared, whispering] Kuya… ano 'yon?",
+   "at": 0.35,
+   "len": 1.7136363636363634
+  },
+  {
+   "id": "t4X3",
+   "src": "4X3",
+   "dur": 2.2,
+   "start": 107.267,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t4X4",
+   "src": "4X4",
+   "dur": 3.3333333333333335,
+   "start": 109.467,
+   "sp": "ELIAS",
+   "ln": "[awed, afraid] Wala na tayo sa base.",
+   "at": 0.35,
+   "len": 2.2727272727272725
+  },
+  {
+   "id": "t4X5",
+   "src": "4X5",
+   "dur": 2.7333333333333334,
+   "start": 112.8,
+   "sp": "ELIAS",
+   "ln": "[shouting a warning] Mga Burador! Huwag kayong magpapahawak!",
+   "at": 0.2,
+   "len": 2.2727272727272725
+  },
+  {
+   "id": "t4X6",
+   "src": "4X6",
+   "dur": 2.8333333333333335,
+   "start": 115.533,
+   "sp": "DODONG",
+   "ln": "[roaring] Sa likod ko kayong lahat!",
+   "at": 0.35,
+   "len": 2.2727272727272725
+  },
+  {
+   "id": "t4X7",
+   "src": "4X7",
+   "dur": 2.7666666666666666,
+   "start": 118.367,
+   "sp": "DODONG",
+   "ln": "[straining, teeth clenched] Okay… lang… ako!",
+   "at": 0.3,
+   "len": 2.0636363636363635
+  },
+  {
+   "id": "t4X8",
+   "src": "4X8",
+   "dur": 2.066666666666667,
+   "start": 121.133,
+   "sp": "CHAYONG",
+   "ln": "[commanding, fierce] Ambo! Ngayon na!",
+   "at": 0.3,
+   "len": 1.3636363636363635
+  },
+  {
+   "id": "t4X9",
+   "src": "4X9",
+   "dur": 1.7,
+   "start": 123.2,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t4X10",
+   "src": "4X10",
+   "dur": 4.633333333333334,
+   "start": 124.9,
+   "sp": "TIN",
+   "ln": "[hands on his ears, terrified] Iisa lang ang iniisip niya, Kuya. … Ikaw.",
+   "at": 0.7,
+   "len": 3.5318181818181817
+  },
+  {
+   "id": "t4X11",
+   "src": "4X11",
+   "dur": 3,
+   "start": 129.533,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t4X12",
+   "src": "4X12",
+   "dur": 1.5,
+   "start": 132.533,
+   "sp": "ELIAS",
+   "ln": "[screaming] Tin! Kaliwa!",
+   "at": 0.3,
+   "len": 0.9090909090909091
+  },
+  {
+   "id": "t4X13",
+   "src": "4X13",
+   "dur": 1.6,
+   "start": 134.033,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t4X14",
+   "src": "4X14",
+   "dur": 1.6,
+   "start": 135.633,
+   "sp": "ELIAS",
+   "ln": "[horrified] 'Yung bata!",
+   "at": 0.35,
+   "len": 0.9090909090909091
+  },
+  {
+   "id": "t4X16",
+   "src": "4X16",
+   "dur": 1.7,
+   "start": 137.233,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t4X17",
+   "src": "4X17",
+   "dur": 2.7666666666666666,
+   "start": 138.933,
+   "sp": "ELIAS",
+   "ln": "[frozen, barely breathing] Hindi ako… makagalaw.",
+   "at": 0.35,
+   "len": 1.7136363636363634
+  },
+  {
+   "id": "t4X18",
+   "src": "4X18",
+   "dur": 3.6666666666666665,
+   "start": 141.7,
+   "sp": "DODONG",
+   "ln": "[close to his ear] Boss! Nandito kami! Hindi ka namin bibitawan!",
+   "at": 0.2,
+   "len": 3.1818181818181817
+  },
+  {
+   "id": "t4X19",
+   "src": "4X19",
+   "dur": 2.6,
+   "start": 145.367,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "bk",
+   "src": null,
+   "dur": 1.1,
+   "start": 147.967,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  },
+  {
+   "id": "t6b2",
+   "src": "6b2",
+   "dur": 1.7,
+   "start": 149.067,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t6o",
+   "src": "6o",
+   "dur": 2.1666666666666665,
+   "start": 150.767,
+   "sp": "REYES",
+   "ln": "[from the dark, calm] Good evening, Elias.",
+   "at": 0.35,
+   "len": 1.3636363636363635
+  },
+  {
+   "id": "t7d",
+   "src": "7d",
+   "dur": 3.4,
+   "start": 152.933,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "wh",
+   "src": null,
+   "dur": 0.5,
+   "start": 156.333,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  },
+  {
+   "id": "title",
+   "src": "1l",
+   "dur": 4,
+   "start": 156.833,
+   "sp": null,
+   "ln": null,
+   "at": 0.4,
+   "len": 0
+  },
+  {
+   "id": "t6P1",
+   "src": "6P1",
+   "dur": 2.4,
+   "start": 160.833,
+   "sp": "REYES",
+   "ln": "[steady] Anong oras na, Elias?",
+   "at": 0.5,
+   "len": 1.5
+  },
+  {
+   "id": "t6P2",
+   "src": "6P2",
+   "dur": 1.5,
+   "start": 163.233,
+   "sp": "ELIAS",
+   "ln": "[automatic] Six-oh-six.",
+   "at": 0.35,
+   "len": 0.45454545454545453
+  },
+  {
+   "id": "t6P3",
+   "src": "6P3",
+   "dur": 1.9,
+   "start": 164.733,
+   "sp": "REYES",
+   "ln": "[soft] At kahapon?",
+   "at": 0.35,
+   "len": 1
+  },
+  {
+   "id": "last",
+   "src": "3n",
+   "dur": 2,
+   "start": 166.633,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  },
+  {
+   "id": "soon",
+   "src": null,
+   "dur": 3,
+   "start": 168.633,
+   "sp": null,
+   "ln": null,
+   "at": 0,
+   "len": 0
+  }
+ ]
+}

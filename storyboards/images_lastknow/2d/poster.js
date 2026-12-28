@@ -1,0 +1,10 @@
+// Trailer thumbnail / poster of THE LAST TO KNOW: the monster's two lights, the team in front of it, Elias looking straight at us.
+import { kabila, hero, beast, beams } from './action.js';
+import { V } from './moves.js';
+import { W, H, text, lingrad, radgrad, rect, ui } from './stage.js';
+export const poster = (g) => { const t = 1.9, U = V ? .74 : 1; kabila(g, t, { mr: .34, my: V ? .2 : .24, bolt: 0 }); beast(g, W / 2, H * (V ? .23 : .25), V ? 1.02 : 1.42, t, { arms: .75, roar: .7, gl: 420 }); beams(g, W / 2, H * (V ? .22 : .24), V ? .8 : 1.2, .2);
+  const y = H * (V ? .83 : 1.09), D = V ? [-.355, -.2, .2, .36] : [-.33, -.185, .185, .33]; [['chayong', { hl: [-8, -92], hr: [8, -92] }, 'angry', .4], ['mira', { hl: [-22, -78], hr: [22, -78] }, 'angry', .3], ['dodong', { hl: [-34, -92], hr: [34, -92], fl: [-15, -3], fr: [15, -3] }, 'angry', -.3], ['tin', { hl: [-26, -132], hr: [26, -132] }, 'worried', -.4]].forEach(([w, r, ex, look], i) => hero(g, w, W * (.5 + D[i]), y - (i === 1 || i === 2 ? 30 : 0), V ? 2.75 : 3.7, r, { ex, look, rim: '#fff0c0' }));
+  hero(g, 'elias', W / 2, y + (V ? 150 : 130), V ? 4.1 : 5, { hl: [-27, -68], hr: [27, -68], fl: [-11, -3], fr: [11, -3] }, { ex: 'stunned', rim: '#fff6d8' });
+  g.fillStyle = lingrad(g, 0, H * (V ? .6 : .56), 0, H, [[0, 'rgba(5,2,14,0)'], [.5, 'rgba(5,2,14,.82)'], [1, 'rgba(5,2,14,.97)']]); g.fillRect(0, 0, W, H); g.fillStyle = radgrad(g, W / 2, H * .45, Math.max(W, H) * .62, [[0, 'rgba(0,0,0,0)'], [.6, 'rgba(0,0,0,0)'], [1, 'rgba(4,0,12,.8)']]); g.fillRect(0, 0, W, H);
+  const L = V ? [['THE LAST', H * .795, 186], ['TO KNOW', H * .885, 186]] : [['THE LAST TO KNOW', H * .845, 172]]; for (const [s, Y, z] of L) { g.save(); g.shadowColor = '#7fd8ff'; g.shadowBlur = 60; text(g, s, W / 2, Y, z, '#7fd8ff', { w: 700, font: 'Cinzel' }); g.shadowBlur = 24; text(g, s, W / 2, Y, z, lingrad(g, 0, Y - z * .4, 0, Y + z * .4, [[0, '#ffffff'], [1, '#a8e2ff']]), { w: 700, font: 'Cinzel' }); g.restore(); }
+  ui(g, 'LAHAT SILA, MAY ALAM.  SIYA LANG ANG HINDI.', W / 2, H * (V ? .953 : .95), V ? 38 : 46, '#ffb35c'); };
