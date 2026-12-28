@@ -5,7 +5,7 @@ import { CAST, figure } from './cast.js';
 import { BY } from './trailer.js';
 const soft = (src, b, k = 4) => tex(W / k, H / k, (q) => { q.filter = `blur(${b / k}px)`; q.drawImage(src, 0, 0, W / k, H / k); });
 // a person by head position; key = colour of their episode's light, sd = the side it comes from
-function actor(g, who, x, hy, s, o) { const sp = CAST[who], K = sp.h / 170, c = tex(W, H, (q) => { q.translate(x, hy + 142 * K * s); q.scale(s, s); figure(q, sp, { shadow: false, ...o.fig }); });
+export function actor(g, who, x, hy, s, o) { const sp = CAST[who], K = sp.h / 170, c = tex(W, H, (q) => { q.translate(x, hy + 142 * K * s); q.scale(s, s); figure(q, sp, { shadow: false, ...o.fig }); });
   const cut = (dx, dy, b, col) => tex(W, H, (q) => { q.drawImage(c, 0, 0); q.globalCompositeOperation = 'source-in'; q.fillStyle = col; q.fillRect(0, 0, W, H); q.globalCompositeOperation = 'destination-out'; q.filter = `blur(${b}px)`; q.drawImage(c, dx, dy); });
   const m = tex(W, H, (q) => { q.drawImage(c, 0, 0); q.globalCompositeOperation = 'source-atop'; q.globalAlpha = .4; q.drawImage(cut(o.sd * s * 9, -s * 4, s * 5, '#0a1024'), 0, 0); q.globalAlpha = 1; q.globalCompositeOperation = 'source-atop'; q.fillStyle = o.wash || 'rgba(14,22,52,.05)'; q.fillRect(0, 0, W, H); q.fillStyle = lingrad(q, 0, hy + s * 26, 0, hy + s * 95, [[0, 'rgba(6,10,24,0)'], [1, 'rgba(6,10,24,.8)']]); q.fillRect(0, 0, W, H); });
   g.save(); g.shadowColor = 'rgba(2,5,16,.9)'; g.shadowBlur = s * 9; g.drawImage(m, 0, 0); g.restore(); g.save(); g.globalCompositeOperation = 'lighter'; g.globalAlpha = .95; g.drawImage(cut(-o.sd * s * 1.5, s * 1.1, s * .7, o.key), 0, 0); g.globalAlpha = .4; g.drawImage(cut(-o.sd * s * 5, s * 2, s * 4, o.key), 0, 0); g.restore(); }
