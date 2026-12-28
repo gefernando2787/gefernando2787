@@ -1,0 +1,91 @@
+[middle-aged woman, 45, gentle and tired] [wailing, heartbroken] Anak… anak ko! Paolo!
+
+[wealthy older woman, 60] [calm, a little bored] Miss… tapos na yata ’yung oras.
+
+[middle-aged woman, 45, gentle and tired] [stops crying instantly, polite] Ay, opo. … Pirma na lang po rito, ma’am.
+
+[wealthy older woman, 60] [impressed, light] Ang galing mo. Parang kilala mo talaga siya.
+
+[middle-aged woman, 45, gentle and tired] [tired, matter-of-fact] Hindi po, ma’am. Kayo po ang nanay niya.
+
+[polished woman, 35, customer service voice] [bright, customer service voice] Good morning, ma’am! Three minutes lang po ’to. Pagbangon n’yo, wala na.
+
+[wealthy older woman, 60] [crying, barely holding on] Nag-text pa siya sa ’kin. … ’Ma, pauwi na.’
+
+[middle-aged woman, 45, gentle and tired] [gentle] Ma’am… ano po’ng pangalan niya?
+
+[wealthy older woman, 60] [breaking] Paolo. Twenty-two lang siya.
+
+[polished woman, 35, customer service voice] [still smiling, a small warning] Number Seven, bawal pong magtanong. Mapupunta rin naman po sa ’yo.
+
+[wealthy older woman, 60] [exhausted] Sige na. … Kunin n’yo na.
+
+[middle-aged woman, 45, gentle and tired] [gasping, grief hits her all at once] Paolo… anak…
+
+[wealthy older woman, 60] [sudden relief, almost cheerful] Oh. … Ang gaan. … Ma-traffic na kaya pa-Makati?
+
+[middle-aged woman, 45, gentle and tired] [crying, calling after her] Ma’am! Naiwan n’yo po… ’yung picture niya.
+
+[wealthy older woman, 60] [pleasant, absent] Ah. … Sa ’yo na.
+
+[polished woman, 35, customer service voice] [proud, chirpy] Thirty-nine families na, Ate Lorna! Isa na lang, may bonus ka na.
+
+[middle-aged woman, 45, gentle and tired] [drained, half joking] Ma’am… saan po ba napupunta ’to, pag puno na ako?
+
+[polished woman, 35, customer service voice] [bright, too quick] Ay, wala pa pong napupuno! … Wala pa pong umaabot sa forty.
+
+[man, 40, funny and loud] [teasing, loud] Ate Lorna! Number one na naman sa board! Libre naman d’yan!
+
+[middle-aged woman, 45, gentle and tired] [small laugh] Pancit canton lang ang kaya ko.
+
+[man, 40, funny and loud] [complaining, comic] Buti ka pa. Ako kahapon, limang oras akong humagulgol. … Aso pala ’yung namatay.
+
+[middle-aged woman, 45, gentle and tired] [laughing, then sincere] E di mahal na mahal nila ’yung aso.
+
+[man, 40, funny and loud] [curious, softer] Ate, ’di ka ba napapagod? Ang dami na n’yan sa loob mo.
+
+[middle-aged woman, 45, gentle and tired] [warm, proud] Isang taon na lang, ga-graduate na si Jia. ’Yun lang ang iniisip ko.
+
+[man, 40, funny and loud] [offering, clumsy] O, eye drops. Pampaganda ng iyak. Sagot ko na.
+
+[middle-aged woman, 45, gentle and tired] [chuckling] Sa ’yo na. Hindi pa ako nauubusan.
+
+[young woman, 19, cheerful] [cheerful] Ma! Kain na! Nagluto ako. Huwag ka lang umasa.
+
+[middle-aged woman, 45, gentle and tired] [sniffing, amused] Amoy sunog, a.
+
+[young woman, 19, cheerful] [mock offended] Caramelized ’yan, Ma!
+
+[bursting with joy] Ma… candidate ako for cum laude!
+
+[middle-aged woman, 45, gentle and tired] [overwhelmed, laughing] Hala. … Ang talino ng anak ko! Kanino ka ba nagmana?
+
+[casually moving food] O, tinanggal ko na ’yung sibuyas mo.
+
+[young woman, 19, cheerful] [confused] Ma… mahilig ako sa sibuyas.
+
+[middle-aged woman, 45, gentle and tired] [trying to brush it off] Ha? … Ay, oo nga. Pagod lang ako, Paolo.
+
+[young woman, 19, cheerful] [quiet, uneasy] Ma… sino si Paolo?
+
+[sleepy, soft] Ma… kanino ’yang iniiyakan mo?
+
+[middle-aged woman, 45, gentle and tired] [wiping tears, trying to smile] Hindi ko kilala, ’nak. Pero bayad na ’yung tuition mo.
+
+[young woman, 19, cheerful] [looking through the photos] Bakit mo tinatago ’tong mga ’to?
+
+[middle-aged woman, 45, gentle and tired] [quiet, almost embarrassed] Walang kumukuha, e. … Kawawa naman.
+
+[young woman, 19, cheerful] [quiet, hurt] E, sino’ng iiyak para sa ’yo?
+
+[middle-aged woman, 45, gentle and tired] [making a vow] Isa na lang, ’nak. Pang-forty. Tapos titigil na ’ko.
+
+[tender, smiling] Sa graduation mo… sarili kong luha ’yung iiyak ko.
+
+[young woman, 19, cheerful] [teasing, eyes wet] Dapat ’yung pangit, ha. ’Yung may sipon.
+
+[shy, handing her something] O. Panyo. Ako nagburda n’yan, kaya huwag kang tatawa.
+
+[explaining, warm] Hindi ’yan pang-trabaho, ha. Para lang ’yan sa sarili mong luha.
+
+[middle-aged woman, 45, gentle and tired] [touched, promising] Sige. … Itatabi ko muna.
