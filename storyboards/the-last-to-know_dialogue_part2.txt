@@ -1,5 +1,41 @@
 PAZ (BABAE, 38): [light, but watching his hand] Nainom mo na, boss?
 
+ELIAS (LALAKI, 34): [inner voice, tense] Unang gabi na walang capsule. Bumagyo.
+
+TIN (BINATA, 19): [scared, whispering] Kuya… ano 'yon?
+
+ELIAS (LALAKI, 34): [awed, afraid] Wala na tayo sa base.
+
+ELIAS (LALAKI, 34): [shouting a warning] Mga Burador! Huwag kayong magpapahawak!
+
+DODONG (LALAKI, 45): [roaring] Sa likod ko kayong lahat!
+
+DODONG (LALAKI, 45): [straining, teeth clenched] Okay… lang… ako!
+
+LOLA CHAYONG (BABAE, 70): [commanding, fierce] Ambo! Ngayon na!
+
+TIN (BINATA, 19): [hands on his ears, terrified] Iisa lang ang iniisip niya, Kuya. … Ikaw.
+
+ELIAS (LALAKI, 34): [screaming] Tin! Kaliwa!
+
+ELIAS (LALAKI, 34): [horrified] 'Yung bata!
+
+MIRA (BABAE, 24): [steady, pulling up her hood] Ako na. … Hindi naman niya ako makikita.
+
+ELIAS (LALAKI, 34): [frozen, barely breathing] Hindi ako… makagalaw.
+
+DODONG (LALAKI, 45): [close to his ear] Boss! Nandito kami! Hindi ka namin bibitawan!
+
+MIRA (BABAE, 24): [yelling] Pikit!
+
+ELIAS (LALAKI, 34): [panting, dazed] Panalo… tayo?
+
+DODONG (LALAKI, 45): [out of breath, tender] Panalo tayo, boss.
+
+ELIAS (LALAKI, 34): [looking around] Nasaan 'yung bata?
+
+MIRA (BABAE, 24): [after a long silence, very gently] Ligtas na siya, boss.
+
 DODONG (LALAKI, 45): [hiding the letter, too cheerful] O, boss! Okay lang ako!
 
 ELIAS (LALAKI, 34): [gently] Hindi ko pa tinatanong.
@@ -81,35 +117,3 @@ ELIAS (LALAKI, 34): [confused by his own tears] Bakit… bakit ako umiiyak?
 DR. REYES (LALAKI, 52): [from the dark, calm] Good evening, Elias.
 
 ELIAS (LALAKI, 34): [shouting, shaking] Nasaan si Dodong?! Nasaan si Obet?!
-
-DR. REYES (LALAKI, 52): [steady] Sasagutin ko 'yan. Pero may itatanong muna ako. Anong oras na, Elias?
-
-ELIAS (LALAKI, 34): [automatic] Six-oh-six.
-
-DR. REYES (LALAKI, 52): [soft] At kahapon? Anong oras?
-
-ELIAS (LALAKI, 34): [his certainty cracking] Six… oh-six.
-
-DR. REYES (LALAKI, 52): [gentle] Gusto mo ba silang makita?
-
-ELIAS (LALAKI, 34): [scared, quieter] Buburahin mo rin ako.
-
-DR. REYES (LALAKI, 52): [sincere] Elias. Wala akong binura kahit isa.
-
-ELIAS (LALAKI, 34): [inner voice] Dito sila nawala. Dito rin ako mawawala.
-
-DODONG (LALAKI, 45): [mouth full, overjoyed] Boss! … Boss, si Bea. Anak ko.
-
-OBET (LALAKI, 40): [cheerful] Boss Elias! Dala ko 'yung pandesal! May bakery na 'ko!
-
-ELIAS (LALAKI, 34): [barely a voice] Hindi sila… nabura.
-
-ELIAS (LALAKI, 34): [small, scared] Nasaan ako?
-
-DR. REYES (LALAKI, 52): [warm, steady] Nasa recovery center ka, Elias. Ako si Doctor Reyes. … Fourteen months na kitang kinukumusta.
-
-ELIAS (LALAKI, 34): [denial] Hindi. May powers ako. Nakita ko 'yung baso bago mahulog!
-
-MIRA (BABAE, 24): [painfully gentle] Boss… plastic 'yung baso.
-
-TIN (BINATA, 19): [quiet] Araw-araw siyang nahuhulog. Nasasagi ni Kuya Dodong.

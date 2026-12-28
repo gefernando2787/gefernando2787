@@ -1,5 +1,41 @@
 [kind nurse, woman, 38] [light, but watching his hand] Nainom mo na, boss?
 
+[man, 34, warm and tired] [inner voice, tense] Unang gabi na walang capsule. Bumagyo.
+
+[teenage boy, 19] [scared, whispering] Kuya… ano 'yon?
+
+[man, 34, warm and tired] [awed, afraid] Wala na tayo sa base.
+
+[shouting a warning] Mga Burador! Huwag kayong magpapahawak!
+
+[big gentle man, 45, deep voice] [roaring] Sa likod ko kayong lahat!
+
+[straining, teeth clenched] Okay… lang… ako!
+
+[elderly woman, 70] [commanding, fierce] Ambo! Ngayon na!
+
+[teenage boy, 19] [hands on his ears, terrified] Iisa lang ang iniisip niya, Kuya. … Ikaw.
+
+[man, 34, warm and tired] [screaming] Tin! Kaliwa!
+
+[horrified] 'Yung bata!
+
+[young woman, 24, quiet and dry] [steady, pulling up her hood] Ako na. … Hindi naman niya ako makikita.
+
+[man, 34, warm and tired] [frozen, barely breathing] Hindi ako… makagalaw.
+
+[big gentle man, 45, deep voice] [close to his ear] Boss! Nandito kami! Hindi ka namin bibitawan!
+
+[young woman, 24, quiet and dry] [yelling] Pikit!
+
+[man, 34, warm and tired] [panting, dazed] Panalo… tayo?
+
+[big gentle man, 45, deep voice] [out of breath, tender] Panalo tayo, boss.
+
+[man, 34, warm and tired] [looking around] Nasaan 'yung bata?
+
+[young woman, 24, quiet and dry] [after a long silence, very gently] Ligtas na siya, boss.
+
 [big gentle man, 45, deep voice] [hiding the letter, too cheerful] O, boss! Okay lang ako!
 
 [man, 34, warm and tired] [gently] Hindi ko pa tinatanong.
@@ -83,35 +119,3 @@
 [man, 34, warm and tired] [shouting, shaking] Nasaan si Dodong?! Nasaan si Obet?!
 
 [calm older man, 52] [steady] Sasagutin ko 'yan. Pero may itatanong muna ako. Anong oras na, Elias?
-
-[man, 34, warm and tired] [automatic] Six-oh-six.
-
-[calm older man, 52] [soft] At kahapon? Anong oras?
-
-[man, 34, warm and tired] [his certainty cracking] Six… oh-six.
-
-[calm older man, 52] [gentle] Gusto mo ba silang makita?
-
-[man, 34, warm and tired] [scared, quieter] Buburahin mo rin ako.
-
-[calm older man, 52] [sincere] Elias. Wala akong binura kahit isa.
-
-[man, 34, warm and tired] [inner voice] Dito sila nawala. Dito rin ako mawawala.
-
-[big gentle man, 45, deep voice] [mouth full, overjoyed] Boss! … Boss, si Bea. Anak ko.
-
-[cheerful man, 40] [cheerful] Boss Elias! Dala ko 'yung pandesal! May bakery na 'ko!
-
-[man, 34, warm and tired] [barely a voice] Hindi sila… nabura.
-
-[small, scared] Nasaan ako?
-
-[calm older man, 52] [warm, steady] Nasa recovery center ka, Elias. Ako si Doctor Reyes. … Fourteen months na kitang kinukumusta.
-
-[man, 34, warm and tired] [denial] Hindi. May powers ako. Nakita ko 'yung baso bago mahulog!
-
-[young woman, 24, quiet and dry] [painfully gentle] Boss… plastic 'yung baso.
-
-[teenage boy, 19] [quiet] Araw-araw siyang nahuhulog. Nasasagi ni Kuya Dodong.
-
-[big gentle man, 45, deep voice] [sheepish, tearful] Ang laki ko kasi, boss. Sorry.

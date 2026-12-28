@@ -1,3 +1,35 @@
+DR. REYES (LALAKI, 52): [steady] Sasagutin ko 'yan. Pero may itatanong muna ako. Anong oras na, Elias?
+
+ELIAS (LALAKI, 34): [automatic] Six-oh-six.
+
+DR. REYES (LALAKI, 52): [soft] At kahapon? Anong oras?
+
+ELIAS (LALAKI, 34): [his certainty cracking] Six… oh-six.
+
+DR. REYES (LALAKI, 52): [gentle] Gusto mo ba silang makita?
+
+ELIAS (LALAKI, 34): [scared, quieter] Buburahin mo rin ako.
+
+DR. REYES (LALAKI, 52): [sincere] Elias. Wala akong binura kahit isa.
+
+ELIAS (LALAKI, 34): [inner voice] Dito sila nawala. Dito rin ako mawawala.
+
+DODONG (LALAKI, 45): [mouth full, overjoyed] Boss! … Boss, si Bea. Anak ko.
+
+OBET (LALAKI, 40): [cheerful] Boss Elias! Dala ko 'yung pandesal! May bakery na 'ko!
+
+ELIAS (LALAKI, 34): [barely a voice] Hindi sila… nabura.
+
+ELIAS (LALAKI, 34): [small, scared] Nasaan ako?
+
+DR. REYES (LALAKI, 52): [warm, steady] Nasa recovery center ka, Elias. Ako si Doctor Reyes. … Fourteen months na kitang kinukumusta.
+
+ELIAS (LALAKI, 34): [denial] Hindi. May powers ako. Nakita ko 'yung baso bago mahulog!
+
+MIRA (BABAE, 24): [painfully gentle] Boss… plastic 'yung baso.
+
+TIN (BINATA, 19): [quiet] Araw-araw siyang nahuhulog. Nasasagi ni Kuya Dodong.
+
 DODONG (LALAKI, 45): [sheepish, tearful] Ang laki ko kasi, boss. Sorry.
 
 ELIAS (LALAKI, 34): [begging it to be true] Tin. Nabasa mo ang isip ko.
@@ -65,33 +97,3 @@ ELIAS (LALAKI, 34): [ashamed] Fourteen months. … Pinahirapan ko kayo.
 DODONG (LALAKI, 45): [firm, gentle] Boss, gabi-gabi mo kaming binibilang. Tinatanong mo kung okay kami. … Walang ibang gumagawa no'n sa 'min.
 
 ELIAS (LALAKI, 34): [quiet] Bakit ngayon?
-
-DR. REYES (LALAKI, 52): [plain, truthful] Tatlong araw ka nang walang gamot, at natakot kami. … Pero gusto mo nang lumabas. Kaya binuksan lang namin ang pinto. Ikaw ang naglakad.
-
-DR. REYES (LALAKI, 52): [moved] Kanina, tinanong mo kung nasaan ka. … Fourteen months naming hinintay ang tanong na 'yon.
-
-MIRA (BABAE, 24): [certain] Habang nagpapanggap kaming malakas para sa 'yo… lumakas kami. Totoo na.
-
-ELIAS (LALAKI, 34): [whispering her name, finally remembering] …Luna.
-
-MIRA (BABAE, 24): [whispering, nervous] Gising na siya.
-
-ELIAS (LALAKI, 34): [hoarse, same as the opening] …'Yung baso.
-
-ELIAS (LALAKI, 34): [a tired little smile] Huwag n'yo na kasing ilagay sa gilid.
-
-PAZ (BABAE, 38): [careful] Boss… energy capsule?
-
-ELIAS (LALAKI, 34): [quiet, brave] Gamot. … Tawagin na natin sa totoong pangalan.
-
-ELIAS (LALAKI, 34): [whispering to himself] Mas madali kasi… noong hero pa ako.
-
-ELIAS (LALAKI, 34): [calling out, voice shaking] Paz? … Hindi ako okay ngayon.
-
-PAZ (BABAE, 38): [warm, already there] Nandito ako. Hindi mo kailangang mag-isa.
-
-DR. REYES (LALAKI, 52): [warm] Anong gusto mong pag-usapan ngayon?
-
-ELIAS (LALAKI, 34): [slowly, first time telling it] Si Luna. … Mahilig siya sa pusa. At ang kulit niya.
-
-DR. REYES (LALAKI, 52): [careful] At si Ana?

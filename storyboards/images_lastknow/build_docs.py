@@ -27,7 +27,7 @@ open(O + 'the-last-to-know.md', 'w').write(f"""# THE LAST TO KNOW
 **Haba:** {tc(Y['total'] + 8)} kasama ang 8 s end screen · **{len(Y['shots'])} shots** · 16:9 at 9:16 · Taglish
 Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
 Boses: `the-last-to-know_dialogue_part*.txt` (iba-ibang boses) o `the-last-to-know_narration_part*.txt` (iisang boses).
-Engine: `images_lastknow/2d/film.js` (shots), `locations.js`, `cards.js`, `cast.js`. `AR=169|916 WORKERS=3 node film.cjs <dir> [ids]`, tapos `python3 images_lastknow/build_docs.py <dir>`.
+Engine: `images_lastknow/2d/film.js` (shots), `locations.js`, `cards.js`, `action.js` (ang laban), `cast.js`. `AR=169|916 WORKERS=3 node film.cjs <dir> [ids]`, tapos `python3 images_lastknow/build_docs.py <dir>`.
 
 ## Ang ideya
 Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din ang apat niyang kasama. Nasa recovery center pala sila. Siya na lang ang hindi nakakaalam. Ang vision niya ay hindi hinaharap kundi alaala, at ang mga "powers" ng iba ay laro na sinakyan nila para kumain siya.
@@ -38,6 +38,21 @@ Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din
 3. **Kailangan din nila ang kuwento** ({N['8B2']}, {N['8B3']}). Sakit ang nakikita ng iba sa kanila; lakas ang nakita ni Elias. Nagtago rin sila roon.
 4. **May kapalit** ({N['8B4']}). Bawat gumaling at umuwi, "nabura" sa paningin niya.
 5. **Bakit ngayon** ({N['8B6']}, {N['8B7']}). Tatlong araw na siyang walang gamot at gusto na niyang lumabas. Binuksan nila ang pinto, at siya ang naglakad. Ang bilin ng doktor: hintaying siya mismo ang magtanong ({N['4c']}). *"Nasaan ako?"* ({N['7o']}) ang tanong na iyon.
+
+## Ang laban ({N['4X1']}–{N['4X25']}) at ang totoo ({N['9X1']}–{N['9X13']})
+Parehong kuha at parehong puwesto ang bawat pares sa `action.js`: `(0)` ang nakita ni Elias, `(1)` ang totoo.
+
+| Ang nakita ni Elias | Ang totoo |
+|---|---|
+| Napunit ang kisame, lumipat sila sa KABILA ({N['4X3']}) | Bagyo at brownout |
+| Mga Burador ({N['4X5']}) | Mga kumot mula sa labada, nilipad ng hangin ({N['9X3']}) |
+| Dalawang mata ng WALANG MUKHA ({N['4X10']}) | Emergency light. Umilaw nang mawala ang kuryente ({N['9X4']}) |
+| Magkakapit silang lumaban ({N['4X18']}) | Niyakap nila si Elias hanggang tumigil ang ulan ({N['9X5']}) |
+| Hinugot ni Mira ang puso ng halimaw ({N['4X20']}) | Binunot niya ang saksakan ({N['9X6']}) |
+| Ang batang nailigtas ({N['4X24']}) | Unan na nakabalot sa kapa ni Luna ({N['9X8']}) |
+| "Tin! Kaliwa!" ({N['4X12']}, {N['4X13']}) | TOTOO. Bumabagsak ang shelf at si Elias lang ang nakakita ({N['9X11']}) |
+
+Dalawang ilaw, bibig na parang makina at 6:06: ang halimaw ay ang gabing hindi niya kayang tingnan. Kaya siya natigilan sa harap nito ({N['4X17']}). Ang "Marunong ka lang tumingin" ({N['9X13']}) ang naghahanda sa huling linya ng pelikula.
 
 ## Ang cast
 | Tauhan | Ang akala ni Elias | Ang totoo |
@@ -53,6 +68,7 @@ Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din
 - **Unang kalahati:** ang nakikita ni Elias. Malamig na asul, mababang ilaw, radar at Mission Board.
 - **Pagkatapos ng huling pinto:** ang PAREHONG mga kuwarto, may araw na. `VAR.real` ang switch sa `locations.js`.
 - **Ugong:** mahina sa buong unang kalahati. Mawawala sa pagbukas ng pinto (shot {N['7d']}). Babalik lang sa masamang gabi ({N['9R1']}) at sa kalsada ({N['10c']}).
+- **Ang laban:** ang tanging bahaging lila at may musikang pang-aksyon. Putol ang lahat ng tunog sa PUTI ({N['4X21']}), tapos ambon na lang.
 - **Walang musika:** "Kumakain ka" ({N['7z']}), "Nangyari na" ({N['8h']}), at "'Yung baso" ({N['9c']}).
 - **Damit:** pare-parehong pantalon, tsinelas at wristband ang lima mula sa simula. Sariling damit na ang mga nakauwi. Nawawala ang hood ni Mira ({N['7r']}) at ang headphones ni Tin ({N['7v']}).
 

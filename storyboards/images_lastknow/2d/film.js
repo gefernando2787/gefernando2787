@@ -4,6 +4,7 @@ import { W, H, rect, circ, ell, INK, MOVE, P, at, lingrad, ui, curve } from './s
 import { CAST, figure } from './cast.js';
 import { VAR, FRONT } from './locations.js';
 import { feet, shoes, cheers, emptyChair, doorLight, shakers, swipe, feast, bag, headlight } from './inserts.js';
+import { rift, arrive, swarm, punch, shieldUp, spirits, purge, eyesOn, reveal, foresee, left, littleOne, vanish, dash, faceOff, holdOn, charge, cord, whiteOut, aftermath, emptyArms } from './action.js';
 import { FGD } from './props.js';
 import { shot, A, glitch, LOOK, BF, HP } from './kit.js';
 Object.assign(HP, { show: [[-30, -112], [24, -70]], reach: [[-25, -68], [52, -106]], reachL: [[-52, -106], [25, -68]], hips: [[-24, -76], [24, -76]], wave: [[-25, -68], [38, -138]] });
@@ -122,6 +123,32 @@ F('4l', 'base', '@tin', 'tin:sad>worried@1.2:clasp:-.9', 'TIN', "[about to confe
 F('4m', 'base', '@dodong', 'dodong:firm:rest:.8', 'DODONG', "[quiet warning] Tin.", 'Umiling si Dodong. Tumahimik si Tin.', { at: .2, pad: .8 });
 C('4n', capsule(), 'ELIAS', "[inner voice, suspicious] Mula ngayon, wala na akong iinumin na galing sa kanila.", 'Alas-otso. Itinago niya ang capsule sa manggas.', { pad: .5 });
 F('4o', 'base', 'paz+elias', 'paz:smile>worried@2:tablet:.8|elias:smile:mouth:-.8', 'PAZ', "[light, but watching his hand] Nainom mo na, boss?", 'Ngumiti si Elias. Masyadong mabilis.', { at: .5, pad: 1 });
+// ---- the storm: the battle, as Elias saw it
+F('4X1', 'base', 'wide', 'elias:worried:rest|mira:worried:clasp|dodong:neutral:rest|chayong:worried:clasp|tin:worried:rest', 'ELIAS', "[inner voice, tense] Unang gabi na walang capsule. Bumagyo.", 'Kumukulog. Sumasayaw ang ilaw. Magkakasama silang lima.', { v: { night: 1 }, pad: .5, post: (t) => t > 2.4 ? .25 : 0 });
+F('4X2', 'base', '@tin', 'tin:shock:ear:-.6', 'TIN', "[scared, whispering] Kuya… ano 'yon?", 'NAMATAY ANG ILAW. May malakas na hampas mula sa bintana.', { v: { night: 1 }, at: .5, pad: .4 });
+C('4X3', rift, null, null, 'Napunit ang kisame. Lila ang langit sa likod nito. Lumutang ang mga upuan.', { d: 2.2, st: 1.5 });
+C('4X4', arrive, 'ELIAS', "[awed, afraid] Wala na tayo sa base.", 'KABILA. Orasan ang buwan. Pataas ang ulan. Lumulutang ang sahig na kinatatayuan nila.', { pad: 1 });
+C('4X5', swarm(0), 'ELIAS', "[shouting a warning] Mga Burador! Huwag kayong magpapahawak!", 'Lumusob ang mga puting nilalang. Walang mukha, puro butas.', { at: .2, pad: .4 });
+C('4X6', punch, 'DODONG', "[roaring] Sa likod ko kayong lahat!", 'Sinuntok ni Dodong ang una. Sumabog ito sa liwanag.', { at: .5, pad: .4 });
+C('4X7', shieldUp, 'DODONG', "[straining, teeth clenched] Okay… lang… ako!", 'Apat na kuko ang bumagsak. Katawan niya ang isinangga.', { at: .3, pad: .6, clue: 'Hindi siya lumaban pabalik. Sumangga lang siya' });
+C('4X8', spirits, 'CHAYONG', "[commanding, fierce] Ambo! Ngayon na!", 'Itinaas niya ang litrato. Lumitaw ang mga kaluluwang ginto.', { at: .3, pad: .8 });
+C('4X9', purge, null, null, 'Kumalat ang ginintuang liwanag. Natunaw ang mga Burador.', { d: 1.9, st: .8 });
+C('4X10', eyesOn(0), 'TIN', "[hands on his ears, terrified] Iisa lang ang iniisip niya, Kuya. … Ikaw.", 'Dilim. Tapos dalawang ilaw. Papalapit.', { at: 1, pad: .6, clue: 'Dalawang ilaw sa ulan' });
+C('4X11', reveal, null, null, 'ANG WALANG MUKHA. Katawang bagyo, bibig na bakal. Umuungal na parang makina.', { d: 3, st: 1.9 });
+C('4X12', foresee, 'ELIAS', "[screaming] Tin! Kaliwa!", 'Nakita niya ang susunod na segundo bago ito nangyari.', { at: .3, pad: .1 });
+C('4X13', left(0), null, null, 'Tumalon si Tin pakaliwa. Bumaon ang kuko sa mismong kinatatayuan niya.', { d: 1.8, st: .95 });
+C('4X14', littleOne, 'ELIAS', "[horrified] 'Yung bata!", 'Sa paanan ng halimaw: isang batang may pulang kapa.', { at: .5, pad: .5 });
+C('4X15', vanish, 'MIRA', "[steady, pulling up her hood] Ako na. … Hindi naman niya ako makikita.", 'Unti-unti siyang naglaho.', { at: .3, pad: .6 });
+C('4X16', dash, null, null, 'Tumakbo si Mira sa pagitan ng mga sinag. Walang nakapansin sa kaniya.', { d: 2.2 });
+C('4X17', faceOff, 'ELIAS', "[frozen, barely breathing] Hindi ako… makagalaw.", 'Harap-harapan. Sa gitna ng dalawang ilaw, 6:06.', { at: .8, pad: 1 });
+C('4X18', holdOn(0), 'DODONG', "[close to his ear] Boss! Nandito kami! Hindi ka namin bibitawan!", 'Kumapit sa kaniya sina Dodong, Tin at Lola.', { at: .2, pad: .4 });
+C('4X19', charge, null, null, 'SLOW MOTION. Sumugod ang halimaw. Walang umatras.', { d: 2.6, st: 1.8 });
+C('4X20', cord(0), 'MIRA', "[yelling] Pikit!", 'Narating ni Mira ang puso ng halimaw. Hinugot niya ito.', { at: .3, d: 1.7, st: .85 });
+C('4X21', whiteOut, null, null, 'Pumutok ang dalawang ilaw. PUTI. Walang tunog.', { d: 1.3, st: .32 });
+C('4X22', aftermath, 'ELIAS', "[panting, dazed] Panalo… tayo?", 'Ang base ulit. Madilim. Nakasalampak silang lahat. Ambon na lang.', { at: 1.2, pad: .8, clue: 'Mga kumot sa sahig' });
+F('4X23', 'base', '@@dodong', 'dodong:tired>smile@1.4:chest:-.9', 'DODONG', "[out of breath, tender] Panalo tayo, boss.", 'Nakahawak siya sa balikat niya. Ayaw niyang ipakitang may pasa.', { v: { night: 1 }, at: .3, pad: .7 });
+C('4X24', emptyArms, 'ELIAS', "[looking around] Nasaan 'yung bata?", 'Pulang tela na lang ang hawak niya.', { at: .8, pad: 1.4 });
+F('4X25', 'base', '@@mira', 'mira:sad>soft@2:clasp:-.8', 'MIRA', "[after a long silence, very gently] Ligtas na siya, boss.", 'Hindi siya makatingin nang diretso.', { v: { night: 1 }, at: 1, pad: 1.4, clue: 'Ang tagal niyang sumagot' });
 // quiet scene 3: Dodong and the letter, the night before he is called
 F('4A1', 'base', '@dodong', 'dodong:sad:tablet:0', null, null, 'Hatinggabi. Mag-isa si Dodong. May binabasang sulat.', { v: { night: 1 }, d: 2.8, more: { dodong: { tab: 1 } } });
 F('4A2', 'base', 'elias+dodong', 'elias:neutral:rest:.9|dodong:stunned>smile@.5:lap:-.8', 'DODONG', "[hiding the letter, too cheerful] O, boss! Okay lang ako!", 'Itinago niya ang sulat.', { v: { night: 1 }, up: ['elias'], at: .5 });
@@ -280,6 +307,20 @@ C('9l', clock({ real: 1, go: 1.4 }), null, null, 'Pinalitan ni Elias ang baterya
 F('9B1', 'base', 'elias+tin', 'elias:smile:clasp:.8|chayong:smile:heart:.4|tin:smile:hips:-.8', 'TIN', "[teasing] Kuya. Ano'ng iniisip ko ngayon?", 'Umaga sa common room. May araw.', { v: { go: 1, out: 2 }, at: .4 });
 F('9B2', 'base', '@elias', 'elias:gossip>happy@1.4:chest:.8', 'ELIAS', "[pretending to concentrate] Adobo.", 'Nakapikit, nakahawak sa sentido.', { v: { go: 1, out: 2 }, at: .9 });
 F('9B3', 'base', 'chayong+tin', 'chayong:happy:mouth:.7|tin:happy:open:-.7', 'CHAYONG', "[laughing] Ay, naku. Nahawa na!", 'Totoong tawanan. Kasama na siya sa biro.', { v: { go: 1, out: 2 }, at: .3 });
+// ---- the same night, as it was
+F('9X1', 'base', '@elias', 'elias:soft>worried@1.4:clasp:.8', 'ELIAS', "[after the laughter, quiet] 'Yung gabing may halimaw. … Ano ba talaga'ng nangyari?", 'Nawala ang ngiti ng lahat. Pero ngayon, kaya na niyang itanong.', { v: { go: 1, out: 2 }, at: .6, pad: .8 });
+F('9X2', 'base', 'chayong+tin', 'chayong:soft:clasp:.7|tin:soft:clasp:-.7', 'TIN', "[gently] Bumagyo, Kuya. Nag-brownout.", 'Tumingin muna siya kay Lola. Tumango si Lola.', { v: { go: 1, out: 2 }, at: .7, pad: .5 });
+C('9X3', swarm(1), 'CHAYONG', "[fond, half laughing] 'Yung mga halimaw mo… kumot. Nilipad galing sa labada.", 'ANG TOTOO. Parehong kuha ng Burador. Bukas ang bintana, lumilipad ang mga kumot.', { at: .5, pad: .6 });
+C('9X4', eyesOn(1), 'TIN', "[softer] 'Yung mga mata niya… emergency light. Dalawa. Bigla silang umilaw.", 'ANG TOTOO. Parehong kuha ng dalawang mata. Dalawang ilaw sa dilim, gaya ng gabing iyon.', { at: .4, pad: .8 });
+C('9X5', holdOn(1), 'MIRA', "[telling it carefully] Si Kuya Dodong, hindi lumaban. Niyakap ka lang niya. … Hanggang tumigil ang ulan.", 'ANG TOTOO. Hindi sila nakikipaglaban. Yakap nila si Elias.', { at: .4, pad: 1 });
+C('9X6', cord(1), 'MIRA', "[small shrug] Ako 'yung bumunot ng saksakan.", 'ANG TOTOO. Ang "puso ng halimaw": isang plug sa dingding.', { at: .3, pad: .4, st: 1.7 });
+F('9X7', 'base', '@@elias', 'elias:worried>cry@2:clasp:.8', 'ELIAS', "[he already knows] 'Yung bata…", 'Hindi niya tinapos ang tanong.', { v: { go: 1, out: 2 }, at: .6, pad: 1 });
+F('9X8', 'base', '@@mira', 'mira:cry:heart:-.8', 'MIRA', "[very soft] Unan, boss. Binalot mo sa kapa ni Luna. … Hindi mo binitawan hanggang umaga.", 'Bumalik ang tingin niyang hindi diretso noong gabing iyon.', { v: { go: 1, out: 2 }, at: .4, pad: 1.6 });
+F('9X9', 'base', '@elias', 'elias:cry:rest:.8', 'ELIAS', "[a small, tired breath] So… wala talagang totoo.", 'Tumango siya sa sarili.', { v: { go: 1, out: 2 }, at: .5, pad: .9 });
+F('9X10', 'base', '@@tin', 'tin:cry>soft@1.4:heart:-.8', 'TIN', "[leaning in, certain] May isa, Kuya. … 'Yung 'kaliwa.'", 'Ito ang matagal na niyang gustong sabihin.', { v: { go: 1, out: 2 }, at: .5, pad: .7 });
+C('9X11', left(1), 'TIN', "[remembering, voice shaking] Bumabagsak 'yung shelf sa 'kin. Walang nakakita. … Ikaw lang.", 'ANG TOTOO. Parehong kuha ng kuko. Shelf ang bumabagsak, at si Elias lang ang nakaturo.', { at: .5, pad: 1.2, st: .62 });
+F('9X12', 'base', '@@elias', 'elias:stunned>laughcry@2:chest:.8', 'ELIAS', "[stunned] Walang powers 'yon?", 'Unang beses na may totoo sa kuwento niya.', { v: { go: 1, out: 2 }, at: .8, pad: .6 });
+F('9X13', 'base', '@chayong', 'chayong:soft>smile@1.4:heart:-.8', 'CHAYONG', "[smiling, sure of it] Tingin ang tawag do'n, anak. … Marunong ka lang tumingin.", 'Babalik ang linyang ito sa kalsada.', { v: { go: 1, out: 2 }, at: .4, pad: 1.4 });
 F('9m', 'base', 'elias+mira', 'elias:smile:clasp:.9|mira:laughcry:heart:-.9', 'MIRA', "[bag on her shoulder] Boss, uuwi na 'ko. … Nakita na rin ako ni Mama.", 'Si Mira ang sumunod na nagka-check.', { up: ['elias', 'mira'], v: { go: 1, out: 4 } });
 F('9n', 'base', '@elias', 'elias:laughcry:open:.9', 'ELIAS', "[proud, crying] Ang hirap mo kayang hindi makita.", 'Yakap.', { up: ['elias'], v: { go: 1, out: 4 }, pad: .8 });
 F('9N1', 'base', '@mira', 'mira:laughcry:heart:-.9', 'MIRA', "[hugging him, small voice] Salamat, ha. Sa pagtingin.", 'Dalawang salita lang ang kailangan niya.', { up: ['mira'], v: { go: 1, out: 4 }, pad: 1 });
@@ -309,7 +350,7 @@ C('10m', eyes({ s: 'May kilala ka bang tahimik na lumalaban?', s2: 'Samahan mo. 
 export const CUT = SHOTS; let acc = 0; for (const s of CUT) { s.t0 = acc; acc += s.d; } export const TOTAL = acc; export const BY = Object.fromEntries(SHOTS.map(s => [s.id, s]));
 // costumes follow the story: Dodong goes home in his own clothes, Mira's hood comes down, Tin takes the headphones off, Elias walks out without the wristband
 const IX = Object.fromEntries(SHOTS.map((s, i) => [s.id, i])), k7 = (id) => IX[id], WARD = CAST.elias.c2, SLIP = CAST.elias.shoe, PH = CAST.tin.phones;
-const FLASH = new Set(['8l4', '8L1', '8B4', '8B6'].map((k) => IX[k]));
+const FLASH = new Set(['8l4', '8L1', '8B4', '8B6', '9X3', '9X4', '9X5', '9X6', '9X11'].map((k) => IX[k]));
 const dress = (i) => { if (FLASH.has(i)) i = 0; const D = CAST.dodong, E = CAST.elias, home = i >= IX['7e'], out = i >= IX['10a']; D.band = !home; D.c2 = home ? '#3a4660' : WARD; D.shoe = home ? '#5a3a28' : SLIP; CAST.mira.hair = i >= IX['7r'] ? 'lob' : 'hood'; CAST.tin.phones = i >= IX['7v'] ? null : PH; E.band = !out && i !== IX['9q']; E.c2 = out ? '#3a4660' : WARD; E.shoe = out ? '#5a3a28' : SLIP; };
 export function frame(g, id, i, fps = 60) { const s = BY[id], t = i / fps, T = s.t0 + t; for (const k in VAR) delete VAR[k]; Object.assign(VAR, s.v || {}); dress(k7(id), id); if (s.moto) VAR.moto = s.moto(t); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none'; g.globalCompositeOperation = 'source-over';
   if (s.card) { MOVE.x = MOVE.y = null; MOVE.f = 1; MOVE.sec = T; s.card(g, t, s.d, s.tk); } else drawScene(g, s, t, T, Math.round(T * fps)); if (s.over) s.over(g, t, s.d); if (s.post) glitch(g, T, s.post(t));
