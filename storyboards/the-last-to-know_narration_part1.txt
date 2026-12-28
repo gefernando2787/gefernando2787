@@ -86,9 +86,9 @@
 
 [kind nurse, woman, 38] [muffled, behind a door] Doc, naaawa na po ako. Hanggang kailan natin 'to gagawin?
 
-[calm older man, 52] [muffled, low male voice] Sino na ang nakakaalam?
+[calm older man, 52] [muffled, low male voice] Hanggang siya na mismo ang magtanong.
 
-[kind nurse, woman, 38] [muffled, sad] Lahat po, Doc. … Siya na lang ang hindi.
+[kind nurse, woman, 38] [muffled, sad] Alam na po ng lahat, Doc. … Siya na lang ang hindi.
 
 [man, 34, warm and tired] [inner voice, racing] May traydor sa team. At alam nilang lahat.
 

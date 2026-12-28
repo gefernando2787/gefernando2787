@@ -30,6 +30,8 @@ ELIAS (LALAKI, 34): [breaking] Kung may powers ako… naligtas ko sana sila.
 
 LOLA CHAYONG (BABAE, 70): [motherly, certain] Anak. Walang taong may gano'ng powers.
 
+DR. REYES (LALAKI, 52): [gentle, careful] Hindi mo nakita ang ilaw noong gabing 'yon. Walang makakakita no'n. … Kaya gumawa ang isip mo ng matang nakakakita, bago pa mangyari.
+
 ELIAS (LALAKI, 34): [hyperventilating] Hindi ko mapatay. … Hindi ko mapatay ang ilaw.
 
 TIN (BINATA, 19): [slow, steady, his own words back] Kuya. Ganito. Ilan ang ulap? Bilangin natin. Sabay.
@@ -38,19 +40,39 @@ ELIAS (LALAKI, 34): [shaking, looking up] Isa. … Dalawa.
 
 DODONG (LALAKI, 45): [everyone joining in, softly] Tatlo. …
 
-MIRA (BABAE, 24): [confessing] Sinabi namin sa 'yo, minsan. … Tatlong araw kang hindi nagsalita. Kaya sumakay na lang kami.
+ELIAS (LALAKI, 34): [hurt, almost angry] Niloko n'yo ako. … Bakit hindi n'yo na lang sinabi?
 
-TIN (BINATA, 19): [smiling through tears] Tapos isang umaga, tinawag mo akong mind reader. … Tumawa ka. Unang beses.
+MIRA (BABAE, 24): [quiet, it still hurts] Sinabi namin, boss. … Tatlong beses.
 
-LOLA CHAYONG (BABAE, 70): [matter-of-fact, loving] Eh 'di sige, sabi ko. Magpaka-superhero tayong lahat.
+DR. REYES (LALAKI, 52): [steady, but it costs him] Kinabukasan, hinahanap mo na naman sila. … Sa bawat sabi namin, noon mo lang ulit nalalaman.
+
+DR. REYES (LALAKI, 52): [softly] Tatlong beses silang nawala sa 'yo. Sa pangatlo, siyam na araw kang hindi kumain.
+
+TIN (BINATA, 19): [smiling through tears] Tapos isang umaga, tinawag mo akong mind reader. May misyon daw tayo. … Tapos, humingi ka ng kanin.
+
+DODONG (LALAKI, 45): [a wet laugh] Unang subo mo 'yon, boss. … Sino'ng kokontra?
+
+ELIAS (LALAKI, 34): [needing to understand] Pero kayo… bakit kayo pumayag? Araw-araw?
+
+MIRA (BABAE, 24): [honest, finding the words] Kasi 'pag tiningnan kami ng iba, sakit ang nakikita nila. … Ikaw, lakas ang nakita mo.
+
+LOLA CHAYONG (BABAE, 70): [confessing gently] Hindi lang ikaw ang nagtago sa kuwento mo, anak. … Kami rin.
+
+DODONG (LALAKI, 45): [heavy] Kaya ang hirap umuwi, boss. … Alam kong pag-alis ko, iisipin mong nabura ako.
 
 ELIAS (LALAKI, 34): [ashamed] Fourteen months. … Pinahirapan ko kayo.
 
 DODONG (LALAKI, 45): [firm, gentle] Boss, gabi-gabi mo kaming binibilang. Tinatanong mo kung okay kami. … Walang ibang gumagawa no'n sa 'min.
 
+ELIAS (LALAKI, 34): [quiet] Bakit ngayon?
+
+DR. REYES (LALAKI, 52): [plain, truthful] Tatlong araw ka nang walang gamot, at natakot kami. … Pero gusto mo nang lumabas. Kaya binuksan lang namin ang pinto. Ikaw ang naglakad.
+
+DR. REYES (LALAKI, 52): [moved] Kanina, tinanong mo kung nasaan ka. … Fourteen months naming hinintay ang tanong na 'yon.
+
 MIRA (BABAE, 24): [certain] Habang nagpapanggap kaming malakas para sa 'yo… lumakas kami. Totoo na.
 
-ELIAS (LALAKI, 34): [whispering her name for the first time] …Luna.
+ELIAS (LALAKI, 34): [whispering her name, finally remembering] …Luna.
 
 MIRA (BABAE, 24): [whispering, nervous] Gising na siya.
 
@@ -73,33 +95,3 @@ DR. REYES (LALAKI, 52): [warm] Anong gusto mong pag-usapan ngayon?
 ELIAS (LALAKI, 34): [slowly, first time telling it] Si Luna. … Mahilig siya sa pusa. At ang kulit niya.
 
 DR. REYES (LALAKI, 52): [careful] At si Ana?
-
-ELIAS (LALAKI, 34): [laughing a little, tears] Sintunado. Pero kanta nang kanta… lalo na 'pag umuulan.
-
-LUNA (BATANG BABAE, 7): [proud little voice, memory] Si Papa 'to. Superhero.
-
-TIN (BINATA, 19): [teasing] Kuya. Ano'ng iniisip ko ngayon?
-
-ELIAS (LALAKI, 34): [pretending to concentrate] Adobo.
-
-LOLA CHAYONG (BABAE, 70): [laughing] Ay, naku. Nahawa na!
-
-MIRA (BABAE, 24): [bag on her shoulder] Boss, uuwi na 'ko. … Nakita na rin ako ni Mama.
-
-ELIAS (LALAKI, 34): [proud, crying] Ang hirap mo kayang hindi makita.
-
-MIRA (BABAE, 24): [hugging him, small voice] Salamat, ha. Sa pagtingin.
-
-ELIAS (LALAKI, 34): [gentle, to someone new] Gising ka na. … Hindi mo kailangang maging okay agad. Nandito lang kami.
-
-ELIAS (LALAKI, 34): [sharp, instant] Sandali!
-
-BATA (BATANG LALAKI, 8): [out of breath, amazed] Kuya… paano n'yo po nalaman?
-
-ELIAS (LALAKI, 34): [honest, surprised by his own answer] Hindi ko alam. … Tumingin lang ako.
-
-BATA (BATANG LALAKI, 8): [whispering, thrilled] May powers po kayo?
-
-ELIAS (LALAKI, 34): [warm, at peace] Wala. … Ordinaryo lang.
-
-ELIAS (LALAKI, 34): [inner voice, last line] Hindi ko sila nailigtas. Pero may mga taong nagligtas sa akin. … At hindi nila sinabi.

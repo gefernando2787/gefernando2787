@@ -1,12 +1,19 @@
 # THE LAST TO KNOW
 
-**Haba:** 16:01 kasama ang 8 s end screen · **230 shots** · 16:9 at 9:16 · Taglish
+**Haba:** 17:27 kasama ang 8 s end screen · **241 shots** · 16:9 at 9:16 · Taglish
 Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
 Boses: `the-last-to-know_dialogue_part*.txt` (iba-ibang boses) o `the-last-to-know_narration_part*.txt` (iisang boses).
 Engine: `images_lastknow/2d/film.js` (shots), `locations.js`, `cards.js`, `cast.js`. `AR=169|916 WORKERS=3 node film.cjs <dir> [ids]`, tapos `python3 images_lastknow/build_docs.py <dir>`.
 
 ## Ang ideya
 Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din ang apat niyang kasama. Nasa recovery center pala sila. Siya na lang ang hindi nakakaalam. Ang vision niya ay hindi hinaharap kundi alaala, at ang mga "powers" ng iba ay laro na sinakyan nila para kumain siya.
+
+## Bakit sila nagpanggap
+1. **Sinabi na nila, tatlong beses** (182–184). Kinabukasan, limot na niya at hinahanap na naman niya si Luna. Bawat pagsasabi, unang araw ulit ng pagkawala. Sa pangatlo, siyam na araw siyang hindi kumain.
+2. **Hindi sila ang nag-imbento ng powers** (175, 185). Isip ni Elias ang gumawa: ang power niyang makakita bago mangyari ang mismong kulang niya noong gabing iyon. Nang umagang tinawag niya silang team, humingi siya ng kanin. Kaya walang kumontra.
+3. **Kailangan din nila ang kuwento** (188, 189). Sakit ang nakikita ng iba sa kanila; lakas ang nakita ni Elias. Nagtago rin sila roon.
+4. **May kapalit** (190). Bawat gumaling at umuwi, "nabura" sa paningin niya.
+5. **Bakit ngayon** (194, 195). Tatlong araw na siyang walang gamot at gusto na niyang lumabas. Binuksan nila ang pinto, at siya ang naglakad. Ang bilin ng doktor: hintaying siya mismo ang magtanong (064). *"Nasaan ako?"* (153) ang tanong na iyon.
 
 ## Ang cast
 | Tauhan | Ang akala ni Elias | Ang totoo |
@@ -21,8 +28,8 @@ Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din
 ## Direksiyon
 - **Unang kalahati:** ang nakikita ni Elias. Malamig na asul, mababang ilaw, radar at Mission Board.
 - **Pagkatapos ng huling pinto:** ang PAREHONG mga kuwarto, may araw na. `VAR.real` ang switch sa `locations.js`.
-- **Ugong:** mahina sa buong unang kalahati. Mawawala sa pagbukas ng pinto (shot 141). Babalik lang sa masamang gabi (196) at sa kalsada (218).
-- **Walang musika:** "Kumakain ka" (164), "Nangyari na" (172), at "'Yung baso" (190).
+- **Ugong:** mahina sa buong unang kalahati. Mawawala sa pagbukas ng pinto (shot 141). Babalik lang sa masamang gabi (207) at sa kalsada (229).
+- **Walang musika:** "Kumakain ka" (164), "Nangyari na" (172), at "'Yung baso" (201).
 - **Damit:** pare-parehong pantalon, tsinelas at wristband ang lima mula sa simula. Sariling damit na ang mga nakauwi. Nawawala ang hood ni Mira (156) at ang headphones ni Tin (160).
 
 ## Mga nakatagong clue (bago ang reveal)
@@ -45,18 +52,18 @@ Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din
 - **053** (3:27): Hindi umaandar
 - **055** (3:33): Walang ibang tunog sa pasilyo
 - **060** (3:58): Tsinelas din ang suot ng lahat
-- **067** (4:28): Iba-iba ang sulat-kamay
-- **068** (4:33): Araw-araw nahuhulog ang baso
-- **082** (5:31): Ito ang gabing nagsimula siyang gumaling
-- **085** (5:41): Ito ang tanda na magaling na siya
-- **093** (6:17): Bagong tanong: hindi niya kabisado
-- **106** (7:14): Hindi nababasa ang keycard sa isip
-- **108** (7:23): Pinayagan sila ni Paz
-- **111** (7:32): Pare-parehong tsinelas at pantalon
-- **115** (7:44): Nakita niya. Pinalampas niya
-- **117** (7:52): Kilala niya sa pangalan ang guard
-- **119** (7:59): Sinabi niya nang malakas, para marinig nila
-- **120** (8:03): Kakampi siya
+- **067** (4:31): Iba-iba ang sulat-kamay. At ano ang "tatlong beses na"?
+- **068** (4:36): Araw-araw nahuhulog ang baso
+- **082** (5:33): Ito ang gabing nagsimula siyang gumaling
+- **085** (5:43): Ito ang tanda na magaling na siya
+- **093** (6:19): Bagong tanong: hindi niya kabisado
+- **106** (7:16): Hindi nababasa ang keycard sa isip
+- **108** (7:26): Pinayagan sila ni Paz
+- **111** (7:34): Pare-parehong tsinelas at pantalon
+- **115** (7:47): Nakita niya. Pinalampas niya
+- **117** (7:54): Kilala niya sa pangalan ang guard
+- **119** (8:01): Sinabi niya nang malakas, para marinig nila
+- **120** (8:05): Kakampi siya
 
 ## Pag-iingat
 Hindi nakakatakot o katawa-tawa ang mga pasyente, at hindi kontrabida ang doktor. Walang ipinapakitang aksidente: puting ilaw lang. Lumalala si Elias nang itigil niya ang gamot, at gumaling siya sa tulong ng iba.
@@ -146,200 +153,211 @@ Sa description: *"Kung mabigat ang pinagdaraanan mo, tumawag sa NCMH Crisis Hotl
 | **061** | 4:04<br>1.9 s | Close-up: mga paa sa malamig na tiles. Mahinang yabag ng tsinelas. | *(walang boses)* |
 | **062** | 4:06<br>5.9 s | Sumandal siya sa pinto. May ilaw sa ilalim. | **PAZ:** Doc, naaawa na po ako. Hanggang kailan natin 'to gagawin? |
 | **063** | 4:12<br>2.0 s | Close-up: ang ilaw sa ilalim ng pinto. Dalawang anino ng paa sa loob. | *(walang boses)* |
-| **064** | 4:14<br>3.1 s | Hindi humihinga si Elias. | **REYES:** Sino na ang nakakaalam? |
-| **065** | 4:17<br>6.1 s | TITLE DROP. Dahan-dahang bumaba ang kamay niya. | **PAZ:** Lahat po, Doc. Siya na lang ang hindi. |
-| **066** | 4:23<br>5.0 s | Kinalkal niya ang gamit sa kuwarto. | **ELIAS:** May traydor sa team. At alam nilang lahat. |
-| **067** | 4:28<br>5.0 s | Isang notebook sa ilalim ng mesa. Bawat galaw niya, nakasulat.<br>🔎 *Iba-iba ang sulat-kamay* | *(walang boses)* |
-| **068** | 4:33<br>4.6 s | Binuklat niya. Pare-pareho ang bawat pahina.<br>🔎 *Araw-araw nahuhulog ang baso* | **ELIAS:** Binabantayan nila ako. Araw-araw. |
-| **069** | 4:38<br>2.7 s | Umaga. Ibinagsak niya ang notebook sa mesa. | **ELIAS:** Sino sa inyo?! |
-| **070** | 4:41<br>2.6 s | Walang umamin. Pero walang nagulat sa notebook. | *(walang boses)* |
-| **071** | 4:43<br>5.0 s | Lumapit si Mira. | **MIRA:** Boss, hindi ganyan 'yan. Matulog ka muna. Please. |
-| **072** | 4:48<br>5.2 s | Umatras siya sa kanila. | **ELIAS:** Lahat kayo, may alam. Ako lang ang wala. |
-| **073** | 4:53<br>2.0 s | Bubuka na ang bibig ni Tin. | **TIN:** Kuya Elias, kasi— |
-| **074** | 4:55<br>1.6 s | Umiling si Dodong. Tumahimik si Tin. | **DODONG:** Tin. |
-| **075** | 4:57<br>5.6 s | Alas-otso. Itinago niya ang capsule sa manggas. | **ELIAS:** Mula ngayon, wala na akong iinumin na galing sa kanila. |
-| **076** | 5:03<br>3.5 s | Ngumiti si Elias. Masyadong mabilis. | **PAZ:** Nainom mo na, boss? |
-| **077** | 5:06<br>2.8 s | Hatinggabi. Mag-isa si Dodong. May binabasang sulat. | *(walang boses)* |
-| **078** | 5:09<br>3.8 s | Itinago niya ang sulat. | **DODONG:** O, boss! Okay lang ako! |
-| **079** | 5:13<br>3.5 s | Umupo siya sa tabi. | **ELIAS:** Hindi ko pa tinatanong. |
-| **080** | 5:16<br>8.6 s | Hindi na siya nakangiti. | **DODONG:** May anak ako, boss. Si Bea. Tatlong taon ko nang hindi sinasagot ang sulat niya. |
-| **081** | 5:25<br>6.0 s | Tumama ito nang hindi niya sinasadya. | **ELIAS:** Alam mo, kahit hindi ka nasasaktan… baka siya, oo. |
-| **082** | 5:31<br>3.4 s | Namula ang mata ni Dodong. Tumango siya nang matagal.<br>🔎 *Ito ang gabing nagsimula siyang gumaling* | *(walang boses)* |
-| **083** | 5:34<br>3.6 s | Araw ng ikatlong pagkawala. Tinawag ng Eraser ang pangalan ni Dodong. | **REYES:** Dodong. Handa ka na? |
-| **084** | 5:38<br>3.0 s | Tumakbo si Elias sa pasilyo. | **ELIAS:** Dodong, huwag! Huwag kang sasama! |
-| **085** | 5:41<br>5.7 s | Unang beses niyang sinabi ang salitang iyon.<br>🔎 *Ito ang tanda na magaling na siya* | **DODONG:** Okay lang ako, boss. Hindi. Ang totoo, masakit. |
-| **086** | 5:46<br>4.1 s | Niyakap niya si Elias nang mahigpit. | **DODONG:** Ang tagal kong hindi naramdaman 'to. |
-| **087** | 5:51<br>2.4 s | Bumukas ang dulong pinto. Puting ilaw. Wala na si Dodong. | **ELIAS:** DODONG! |
+| **064** | 4:14<br>4.0 s | Hindi humihinga si Elias. | **REYES:** Hanggang siya na mismo ang magtanong. |
+| **065** | 4:18<br>7.5 s | TITLE DROP. Dahan-dahang bumaba ang kamay niya. | **PAZ:** Alam na po ng lahat, Doc. Siya na lang ang hindi. |
+| **066** | 4:26<br>5.0 s | Kinalkal niya ang gamit sa kuwarto. | **ELIAS:** May traydor sa team. At alam nilang lahat. |
+| **067** | 4:31<br>5.0 s | Isang notebook sa ilalim ng mesa. Bawat galaw niya, nakasulat.<br>🔎 *Iba-iba ang sulat-kamay. At ano ang "tatlong beses na"?* | *(walang boses)* |
+| **068** | 4:36<br>4.6 s | Binuklat niya. Pare-pareho ang bawat pahina.<br>🔎 *Araw-araw nahuhulog ang baso* | **ELIAS:** Binabantayan nila ako. Araw-araw. |
+| **069** | 4:40<br>2.7 s | Umaga. Ibinagsak niya ang notebook sa mesa. | **ELIAS:** Sino sa inyo?! |
+| **070** | 4:43<br>2.6 s | Walang umamin. Pero walang nagulat sa notebook. | *(walang boses)* |
+| **071** | 4:45<br>5.0 s | Lumapit si Mira. | **MIRA:** Boss, hindi ganyan 'yan. Matulog ka muna. Please. |
+| **072** | 4:50<br>5.2 s | Umatras siya sa kanila. | **ELIAS:** Lahat kayo, may alam. Ako lang ang wala. |
+| **073** | 4:56<br>2.0 s | Bubuka na ang bibig ni Tin. | **TIN:** Kuya Elias, kasi— |
+| **074** | 4:58<br>1.6 s | Umiling si Dodong. Tumahimik si Tin. | **DODONG:** Tin. |
+| **075** | 4:59<br>5.6 s | Alas-otso. Itinago niya ang capsule sa manggas. | **ELIAS:** Mula ngayon, wala na akong iinumin na galing sa kanila. |
+| **076** | 5:05<br>3.5 s | Ngumiti si Elias. Masyadong mabilis. | **PAZ:** Nainom mo na, boss? |
+| **077** | 5:08<br>2.8 s | Hatinggabi. Mag-isa si Dodong. May binabasang sulat. | *(walang boses)* |
+| **078** | 5:11<br>3.8 s | Itinago niya ang sulat. | **DODONG:** O, boss! Okay lang ako! |
+| **079** | 5:15<br>3.5 s | Umupo siya sa tabi. | **ELIAS:** Hindi ko pa tinatanong. |
+| **080** | 5:18<br>8.6 s | Hindi na siya nakangiti. | **DODONG:** May anak ako, boss. Si Bea. Tatlong taon ko nang hindi sinasagot ang sulat niya. |
+| **081** | 5:27<br>6.0 s | Tumama ito nang hindi niya sinasadya. | **ELIAS:** Alam mo, kahit hindi ka nasasaktan… baka siya, oo. |
+| **082** | 5:33<br>3.4 s | Namula ang mata ni Dodong. Tumango siya nang matagal.<br>🔎 *Ito ang gabing nagsimula siyang gumaling* | *(walang boses)* |
+| **083** | 5:36<br>3.6 s | Araw ng ikatlong pagkawala. Tinawag ng Eraser ang pangalan ni Dodong. | **REYES:** Dodong. Handa ka na? |
+| **084** | 5:40<br>3.0 s | Tumakbo si Elias sa pasilyo. | **ELIAS:** Dodong, huwag! Huwag kang sasama! |
+| **085** | 5:43<br>5.7 s | Unang beses niyang sinabi ang salitang iyon.<br>🔎 *Ito ang tanda na magaling na siya* | **DODONG:** Okay lang ako, boss. Hindi. Ang totoo, masakit. |
+| **086** | 5:49<br>4.1 s | Niyakap niya si Elias nang mahigpit. | **DODONG:** Ang tagal kong hindi naramdaman 'to. |
+| **087** | 5:53<br>2.4 s | Bumukas ang dulong pinto. Puting ilaw. Wala na si Dodong. | **ELIAS:** DODONG! |
 
-### 5 · ANG PLANO (5:53)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **088** | 5:53<br>8.2 s | Nadagdagan ng guhit: DODONG. | **ELIAS:** Dalawa na ang nawala. Tatlong araw na rin akong walang capsule. Lumalakas ang mga vision. |
-| **089** | 6:01<br>3.2 s | Apat na lang sila sa mesa. Bakante ang puwesto ni Dodong. | **ELIAS:** Ngayong gabi, tatakas tayo. |
-| **090** | 6:04<br>5.4 s | Tumingin si Tin kay Mira, humihingi ng tulong. | **TIN:** Ngayon na? Baka puwedeng… bukas? Adobo bukas, eh. |
-| **091** | 6:10<br>3.2 s | Tahimik. | **ELIAS:** Bukas, wala nang tayo. |
-| **092** | 6:13<br>3.9 s | Biglang tumahimik ang mesa. | **ELIAS:** Tin. Ano'ng iniisip ko ngayon? |
-| **093** | 6:17<br>3.4 s | Wala ito sa script. Pinagpawisan si Tin.<br>🔎 *Bagong tanong: hindi niya kabisado* | *(walang boses)* |
-| **094** | 6:20<br>2.8 s | Umubo si Lola. | **CHAYONG:** Ehem! Adobo. |
-| **095** | 6:23<br>4.8 s | Nakapikit ang isang mata niya. | **TIN:** Iniisip mo… kung masarap ang… adobo? |
-| **096** | 6:28<br>4.4 s | Tatlong segundo. Tapos namangha siya. | **ELIAS:** Grabe ka talaga. |
-| **097** | 6:32<br>2.4 s | Sabay-sabay silang nakahinga. | *(walang boses)* |
-| **098** | 6:35<br>7.3 s | Asin ang guard. Paminta si Mira. | **ELIAS:** Ito ang guard. Ikaw, Mira, ang dadaan sa harap niya. Invisible ka naman. |
-| **099** | 6:42<br>2.4 s | Close-up: itinulak ni Elias ang paminta papunta sa asin. | *(walang boses)* |
-| **100** | 6:44<br>3.6 s | Comedy beat. | **MIRA:** Sa harap niya. Mismo. |
-| **101** | 6:48<br>5.0 s | Seryoso siya. Medyo. | **CHAYONG:** Ambo, ipagdasal mo kami. May lakad kami mamaya. |
-| **102** | 6:53<br>5.0 s | Seryosong intel. | **ELIAS:** 'La, ano'ng sabi ni Mang Ambo? Uulan ba? |
-| **103** | 6:58<br>8.3 s | Nakalimutan niya sandali ang laro. | **CHAYONG:** Uulan daw. Kapag umuulan, sinusundo niya ako sa sakayan. Dala niya 'yung sirang payong. |
-| **104** | 7:06<br>3.1 s | Hindi ito tanong. | **ELIAS:** Miss mo siya. |
-| **105** | 7:09<br>4.4 s | Tinapik niya ang kamay ni Elias. | **CHAYONG:** Araw-araw, anak. Hindi naman 'yon sakit. |
-| **106** | 7:14<br>5.5 s | Inilapag niya ang keycard sa mesa.<br>🔎 *Hindi nababasa ang keycard sa isip* | **TIN:** May keycard ako. Nabasa ko… sa isip ng guard. |
-| **107** | 7:19<br>4.1 s | Lumambot ang mukha niya. | **ELIAS:** Akala ko, nag-iisa na lang ako. |
-| **108** | 7:23<br>3.0 s | Sa likod ni Elias: tumingin si Mira kay Paz sa may pinto. Dahan-dahang tumango si Paz.<br>🔎 *Pinayagan sila ni Paz* | *(walang boses)* |
-
-### 6 · ANG PAGTAKAS (7:26)
+### 5 · ANG PLANO (5:55)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **109** | 7:26<br>1.9 s | Alas-onse ng gabi. Pero 6:06 pa rin sa orasan. | **ELIAS:** Go. |
-| **110** | 7:28<br>3.4 s | Apat na anino sa madilim na pasilyo. Mahina ang ugong ng ilaw. | *(walang boses)* |
-| **111** | 7:32<br>1.8 s | Close-up: apat na pares ng tsinelas, sabay-sabay na tumitingkayad.<br>🔎 *Pare-parehong tsinelas at pantalon* | *(walang boses)* |
-| **112** | 7:33<br>2.4 s | Si Mang Caloy, nakatayo sa dilim. Nakatingin sa direksiyon nila. | **ELIAS:** May guard. |
-| **113** | 7:36<br>4.6 s | Huminga nang malalim si Mira. | **ELIAS:** Kaya mo 'yan. Walang makakakita sa 'yo. |
-| **114** | 7:40<br>4.0 s | Naglakad si Mira. Isang hakbang. Dalawa. Tumingin ang guard. Diretso sa mata niya. | *(walang boses)* |
-| **115** | 7:44<br>4.4 s | Dahan-dahan siyang tumalikod.<br>🔎 *Nakita niya. Pinalampas niya* | **CALOY:** Hay. Wala akong nakikita. |
-| **116** | 7:49<br>3.3 s | Napasuntok siya sa hangin. | **ELIAS:** Sabi sa inyo! Invisible! |
-| **117** | 7:52<br>3.6 s | Siniko siya ni Tin.<br>🔎 *Kilala niya sa pangalan ang guard* | **CHAYONG:** Ang bait talaga ni Caloy. |
-| **118** | 7:56<br>2.8 s | May mga yabag. May flashlight sa likod nila. Hindi sila gumalaw. | *(walang boses)* |
-| **119** | 7:59<br>4.0 s | Si Paz. Dalawang metro ang layo sa kanila.<br>🔎 *Sinabi niya nang malakas, para marinig nila* | **PAZ:** Wala namang tao rito! |
-| **120** | 8:03<br>3.4 s | Pinatay niya ang flashlight.<br>🔎 *Kakampi siya* | **PAZ:** Kaya mo 'yan, boss. |
-| **121** | 8:06<br>5.0 s | Hindi alam ni Mira kung tatawa o iiyak. | **ELIAS:** Pati kami, naging invisible! Nahawa kami sa 'yo! |
-| **122** | 8:11<br>1.8 s | Insert: ang keycard sa pinto. SARADO. Tapos BUKAS. | *(walang boses)* |
-| **123** | 8:13<br>4.2 s | Bumukas ang unang pinto. Walang alarma. | **ELIAS:** Ang dali. Bakit ang dali? |
-| **124** | 8:17<br>2.2 s | Vision ulit. Mas malakas. Pumula ang buong pasilyo, sa paningin lang niya. | *(walang boses)* |
-| **125** | 8:19<br>6.3 s | Humiwalay siya sa team. | **ELIAS:** Mauna na kayo. May kukunin lang ako… sa opisina niya. |
-| **126** | 8:25<br>3.2 s | Opisina ng Eraser. Isang lampara. Libo-libong folder. | *(walang boses)* |
-| **127** | 8:29<br>7.8 s | Isang folder na may pangalan niya. Litrato ng isang babae at isang batang may pulang kapa. | **ELIAS:** Elias. Bakit may litrato ko rito? Hindi. Hindi ako 'to. Sino sila? |
-| **128** | 8:36<br>4.3 s | Naunang umiyak ang katawan niya kaysa sa alaala. | **ELIAS:** Bakit… bakit ako umiiyak? |
-| **129** | 8:41<br>2.8 s | Bumukas ang lampara. Kanina pa pala siya nakaupo roon. | **REYES:** Good evening, Elias. |
-| **130** | 8:44<br>3.7 s | Magkaharap na sila. | **ELIAS:** Nasaan si Dodong?! Nasaan si Obet?! |
-| **131** | 8:47<br>6.9 s | Hindi siya tumayo. | **REYES:** Sasagutin ko 'yan. Pero may itatanong muna ako. Anong oras na, Elias? |
-| **132** | 8:54<br>2.1 s | Lumabas ito nang hindi niya iniisip. | **ELIAS:** Six-oh-six. |
-| **133** | 8:56<br>3.3 s | May isinulat siya. | **REYES:** At kahapon? Anong oras? |
-| **134** | 9:00<br>3.6 s | Ngayon lang niya narinig ang sarili niya. | **ELIAS:** Six… oh-six. |
-| **135** | 9:03<br>3.6 s | Tumayo siya. May hawak na susi. | **REYES:** Gusto mo ba silang makita? |
-| **136** | 9:07<br>2.9 s | Una niyang pag-amin ng takot. | **ELIAS:** Buburahin mo rin ako. |
-| **137** | 9:10<br>4.4 s | Sa unang pagkakataon, nakita natin ang mukha niya nang buo. Pagod. Mabait. | **REYES:** Elias. Wala akong binura kahit isa. |
+| **088** | 5:55<br>8.2 s | Nadagdagan ng guhit: DODONG. | **ELIAS:** Dalawa na ang nawala. Tatlong araw na rin akong walang capsule. Lumalakas ang mga vision. |
+| **089** | 6:03<br>3.2 s | Apat na lang sila sa mesa. Bakante ang puwesto ni Dodong. | **ELIAS:** Ngayong gabi, tatakas tayo. |
+| **090** | 6:07<br>5.4 s | Tumingin si Tin kay Mira, humihingi ng tulong. | **TIN:** Ngayon na? Baka puwedeng… bukas? Adobo bukas, eh. |
+| **091** | 6:12<br>3.2 s | Tahimik. | **ELIAS:** Bukas, wala nang tayo. |
+| **092** | 6:15<br>3.9 s | Biglang tumahimik ang mesa. | **ELIAS:** Tin. Ano'ng iniisip ko ngayon? |
+| **093** | 6:19<br>3.4 s | Wala ito sa script. Pinagpawisan si Tin.<br>🔎 *Bagong tanong: hindi niya kabisado* | *(walang boses)* |
+| **094** | 6:23<br>2.8 s | Umubo si Lola. | **CHAYONG:** Ehem! Adobo. |
+| **095** | 6:25<br>4.8 s | Nakapikit ang isang mata niya. | **TIN:** Iniisip mo… kung masarap ang… adobo? |
+| **096** | 6:30<br>4.4 s | Tatlong segundo. Tapos namangha siya. | **ELIAS:** Grabe ka talaga. |
+| **097** | 6:35<br>2.4 s | Sabay-sabay silang nakahinga. | *(walang boses)* |
+| **098** | 6:37<br>7.3 s | Asin ang guard. Paminta si Mira. | **ELIAS:** Ito ang guard. Ikaw, Mira, ang dadaan sa harap niya. Invisible ka naman. |
+| **099** | 6:44<br>2.4 s | Close-up: itinulak ni Elias ang paminta papunta sa asin. | *(walang boses)* |
+| **100** | 6:47<br>3.6 s | Comedy beat. | **MIRA:** Sa harap niya. Mismo. |
+| **101** | 6:50<br>5.0 s | Seryoso siya. Medyo. | **CHAYONG:** Ambo, ipagdasal mo kami. May lakad kami mamaya. |
+| **102** | 6:55<br>5.0 s | Seryosong intel. | **ELIAS:** 'La, ano'ng sabi ni Mang Ambo? Uulan ba? |
+| **103** | 7:00<br>8.3 s | Nakalimutan niya sandali ang laro. | **CHAYONG:** Uulan daw. Kapag umuulan, sinusundo niya ako sa sakayan. Dala niya 'yung sirang payong. |
+| **104** | 7:09<br>3.1 s | Hindi ito tanong. | **ELIAS:** Miss mo siya. |
+| **105** | 7:12<br>4.4 s | Tinapik niya ang kamay ni Elias. | **CHAYONG:** Araw-araw, anak. Hindi naman 'yon sakit. |
+| **106** | 7:16<br>5.5 s | Inilapag niya ang keycard sa mesa.<br>🔎 *Hindi nababasa ang keycard sa isip* | **TIN:** May keycard ako. Nabasa ko… sa isip ng guard. |
+| **107** | 7:22<br>4.1 s | Lumambot ang mukha niya. | **ELIAS:** Akala ko, nag-iisa na lang ako. |
+| **108** | 7:26<br>3.0 s | Sa likod ni Elias: tumingin si Mira kay Paz sa may pinto. Dahan-dahang tumango si Paz.<br>🔎 *Pinayagan sila ni Paz* | *(walang boses)* |
 
-### 7 · ANG HULING PINTO (9:14)
+### 6 · ANG PAGTAKAS (7:29)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **138** | 9:14<br>3.4 s | Naglakad sila papunta sa dulong pinto. Nakasunod sina Mira, Tin, at Lola, malayo. | *(walang boses)* |
-| **139** | 9:17<br>4.2 s | Nasa hawakan na ang kamay niya. | **ELIAS:** Dito sila nawala. Dito rin ako mawawala. |
-| **140** | 9:22<br>2.2 s | Close-up: ang "tracker" sa pulso niya, habang binubuksan ang pinto.<br>🔎 *E-06* | *(walang boses)* |
-| **141** | 9:24<br>3.6 s | Bumukas ang pinto. Puting ilaw. NAWALA ANG UGONG na kanina pa pala natin naririnig. | *(walang boses)* |
-| **142** | 9:27<br>4.2 s | Hardin. Araw. Mga ibon. Mga mesang may pansit. Banderitas. | *(walang boses)* |
-| **143** | 9:32<br>2.2 s | Close-up: pansit na may itlog at kalamansi, pandesal, lumpia. Totoong handaan. | *(walang boses)* |
-| **144** | 9:34<br>4.9 s | Kumakain siya ng pansit. Buo siya. Buhay. | **DODONG:** Boss! Boss, si Bea. Anak ko. |
-| **145** | 9:39<br>5.8 s | Si Obet, ang unang "nabura." May harina pa sa damit. | **OBET:** Boss Elias! Dala ko 'yung pandesal! May bakery na 'ko! |
-| **146** | 9:45<br>3.9 s | Hindi siya makagalaw. | **ELIAS:** Hindi sila… nabura. |
-| **147** | 9:48<br>4.4 s | Lumingon siya. Ang PAREHONG pasilyo. Pero dilaw ang dingding. May halaman. May mga painting. May araw. | *(walang boses)* |
-| **148** | 9:53<br>4.4 s | Ang PAREHONG base. Telebisyon ang radar. "Sino ang uuwi?" ang Mission Board. | *(walang boses)* |
-| **149** | 9:57<br>3.0 s | Hindi pala guhit. Check. OBET: nakauwi. DODONG: nakauwi. | *(walang boses)* |
-| **150** | 10:00<br>1.8 s | Hindi tracker. Wristband. ELIAS. | *(walang boses)* |
-| **151** | 10:02<br>1.8 s | Pare-pareho ang tsinelas nilang lima. | *(walang boses)* |
-| **152** | 10:04<br>1.8 s | Hindi energy capsule. | *(walang boses)* |
-| **153** | 10:06<br>2.5 s | Bumalik tayo sa hardin. | **ELIAS:** Nasaan ako? |
-| **154** | 10:08<br>8.1 s | Hindi siya kontrabida. Kahit kailan. | **REYES:** Nasa recovery center ka, Elias. Ako si Doctor Reyes. Fourteen months na kitang kinukumusta. |
-| **155** | 10:16<br>5.5 s | Lumingon siya sa team. | **ELIAS:** Hindi. May powers ako. Nakita ko 'yung baso bago mahulog! |
-| **156** | 10:22<br>4.1 s | Ibinaba ni Mira ang hood niya. Unang beses. | **MIRA:** Boss… plastic 'yung baso. |
-| **157** | 10:26<br>4.0 s | Parehong kuha ng baso. Malinaw na ngayon ang siko. | **TIN:** Araw-araw siyang nahuhulog. Nasasagi ni Kuya Dodong. |
-| **158** | 10:30<br>4.0 s | Tawa na may luha. | **DODONG:** Ang laki ko kasi, boss. Sorry. |
-| **159** | 10:34<br>3.7 s | Kumakapit pa siya. | **ELIAS:** Tin. Nabasa mo ang isip ko. |
-| **160** | 10:38<br>7.8 s | Tinanggal niya ang headphones. | **TIN:** Kabisado ko lang, Kuya. Pareho lang po kasi ang sinasabi mo… tuwing umaga. |
-| **161** | 10:45<br>7.8 s | Ito ang dahilan kung bakit siya nanatili. | **MIRA:** Hindi rin ako invisible. Tahimik lang ako. Ikaw 'yung unang nakapansin sa 'kin. |
-| **162** | 10:53<br>6.3 s | Hinalikan niya ang litrato. | **CHAYONG:** Ako naman, kinakausap ko lang talaga si Ambo. Nami-miss ko, eh. |
-| **163** | 10:59<br>3.9 s | Ito na ang sagot sa title. | **ELIAS:** Alam n'yo? Lahat kayo? |
-| **164** | 11:03<br>6.2 s | Ang pinakamahalagang linya ng pelikula. | **DODONG:** Boss… 'pag superhero ka kasi, kumakain ka. |
+| **109** | 7:29<br>1.9 s | Alas-onse ng gabi. Pero 6:06 pa rin sa orasan. | **ELIAS:** Go. |
+| **110** | 7:31<br>3.4 s | Apat na anino sa madilim na pasilyo. Mahina ang ugong ng ilaw. | *(walang boses)* |
+| **111** | 7:34<br>1.8 s | Close-up: apat na pares ng tsinelas, sabay-sabay na tumitingkayad.<br>🔎 *Pare-parehong tsinelas at pantalon* | *(walang boses)* |
+| **112** | 7:36<br>2.4 s | Si Mang Caloy, nakatayo sa dilim. Nakatingin sa direksiyon nila. | **ELIAS:** May guard. |
+| **113** | 7:38<br>4.6 s | Huminga nang malalim si Mira. | **ELIAS:** Kaya mo 'yan. Walang makakakita sa 'yo. |
+| **114** | 7:43<br>4.0 s | Naglakad si Mira. Isang hakbang. Dalawa. Tumingin ang guard. Diretso sa mata niya. | *(walang boses)* |
+| **115** | 7:47<br>4.4 s | Dahan-dahan siyang tumalikod.<br>🔎 *Nakita niya. Pinalampas niya* | **CALOY:** Hay. Wala akong nakikita. |
+| **116** | 7:51<br>3.3 s | Napasuntok siya sa hangin. | **ELIAS:** Sabi sa inyo! Invisible! |
+| **117** | 7:54<br>3.6 s | Siniko siya ni Tin.<br>🔎 *Kilala niya sa pangalan ang guard* | **CHAYONG:** Ang bait talaga ni Caloy. |
+| **118** | 7:58<br>2.8 s | May mga yabag. May flashlight sa likod nila. Hindi sila gumalaw. | *(walang boses)* |
+| **119** | 8:01<br>4.0 s | Si Paz. Dalawang metro ang layo sa kanila.<br>🔎 *Sinabi niya nang malakas, para marinig nila* | **PAZ:** Wala namang tao rito! |
+| **120** | 8:05<br>3.4 s | Pinatay niya ang flashlight.<br>🔎 *Kakampi siya* | **PAZ:** Kaya mo 'yan, boss. |
+| **121** | 8:08<br>5.0 s | Hindi alam ni Mira kung tatawa o iiyak. | **ELIAS:** Pati kami, naging invisible! Nahawa kami sa 'yo! |
+| **122** | 8:13<br>1.8 s | Insert: ang keycard sa pinto. SARADO. Tapos BUKAS. | *(walang boses)* |
+| **123** | 8:15<br>4.2 s | Bumukas ang unang pinto. Walang alarma. | **ELIAS:** Ang dali. Bakit ang dali? |
+| **124** | 8:19<br>2.2 s | Vision ulit. Mas malakas. Pumula ang buong pasilyo, sa paningin lang niya. | *(walang boses)* |
+| **125** | 8:21<br>6.3 s | Humiwalay siya sa team. | **ELIAS:** Mauna na kayo. May kukunin lang ako… sa opisina niya. |
+| **126** | 8:28<br>3.2 s | Opisina ng Eraser. Isang lampara. Libo-libong folder. | *(walang boses)* |
+| **127** | 8:31<br>7.8 s | Isang folder na may pangalan niya. Litrato ng isang babae at isang batang may pulang kapa. | **ELIAS:** Elias. Bakit may litrato ko rito? Hindi. Hindi ako 'to. Sino sila? |
+| **128** | 8:39<br>4.3 s | Naunang umiyak ang katawan niya kaysa sa alaala. | **ELIAS:** Bakit… bakit ako umiiyak? |
+| **129** | 8:43<br>2.8 s | Bumukas ang lampara. Kanina pa pala siya nakaupo roon. | **REYES:** Good evening, Elias. |
+| **130** | 8:46<br>3.7 s | Magkaharap na sila. | **ELIAS:** Nasaan si Dodong?! Nasaan si Obet?! |
+| **131** | 8:50<br>6.9 s | Hindi siya tumayo. | **REYES:** Sasagutin ko 'yan. Pero may itatanong muna ako. Anong oras na, Elias? |
+| **132** | 8:56<br>2.1 s | Lumabas ito nang hindi niya iniisip. | **ELIAS:** Six-oh-six. |
+| **133** | 8:59<br>3.3 s | May isinulat siya. | **REYES:** At kahapon? Anong oras? |
+| **134** | 9:02<br>3.6 s | Ngayon lang niya narinig ang sarili niya. | **ELIAS:** Six… oh-six. |
+| **135** | 9:05<br>3.6 s | Tumayo siya. May hawak na susi. | **REYES:** Gusto mo ba silang makita? |
+| **136** | 9:09<br>2.9 s | Una niyang pag-amin ng takot. | **ELIAS:** Buburahin mo rin ako. |
+| **137** | 9:12<br>4.4 s | Sa unang pagkakataon, nakita natin ang mukha niya nang buo. Pagod. Mabait. | **REYES:** Elias. Wala akong binura kahit isa. |
 
-### 8 · 6:06 (11:10)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **165** | 11:10<br>5.8 s | Isa na lang ang hawak niya: ang vision. | **ELIAS:** Pero 'yung bata… may batang masasaktan! Kailangan ko siyang iligtas! |
-| **166** | 11:15<br>4.2 s | Lumuhod ang doktor para pumantay sa kaniya. | **REYES:** Elias. Kailan mo siya nakita? |
-| **167** | 11:20<br>4.6 s | ALAALA. Kotse. Ulan. Sa salamin: batang may pulang kapa. 6:06 sa dashboard. | **ANA:** Luna, seatbelt! Superhero ka man, seatbelt pa rin. |
-| **168** | 11:24<br>3.1 s | Tumatawa si Luna. | **LUNA:** Papa, bilisan mo! Lumilipad tayo! |
-| **169** | 11:27<br>4.0 s | Boses niya noon. Masaya. | **ELIAS:** Hawak ka, Captain Luna! Lilipad si Papa! |
-| **170** | 11:31<br>2.8 s | Dalawang ilaw sa ulan. Palaki nang palaki. PUTI. Walang tunog. Walang ipinapakitang iba. | *(walang boses)* |
-| **171** | 11:34<br>6.7 s | Tumingin siya sa bawat isa. Walang makatingin pabalik. | **ELIAS:** Hindi pa nangyayari. 'Di ba? Hindi pa. |
-| **172** | 11:41<br>4.3 s | Hindi hinaharap ang nakikita niya. Nakaraan. | **REYES:** Nangyari na, Elias. |
-| **173** | 11:45<br>6.1 s | Bumigay ang tuhod niya. | **ELIAS:** Kung may powers ako… naligtas ko sana sila. |
-| **174** | 11:51<br>4.3 s | Hinawakan niya ang mukha ni Elias. | **CHAYONG:** Anak. Walang taong may gano'ng powers. |
-| **175** | 11:55<br>5.0 s | Lumapit silang lahat. Yakap. Siya pala ang inililigtas nila. | *(walang boses)* |
-| **176** | 12:00<br>5.4 s | Bumabalik ang dalawang ilaw sa isip niya. | **ELIAS:** Hindi ko mapatay. Hindi ko mapatay ang ilaw. |
-| **177** | 12:06<br>5.0 s | Ibinalik ni Tin ang itinuro sa kaniya ni Elias. | **TIN:** Kuya. Ganito. Ilan ang ulap? Bilangin natin. Sabay. |
-| **178** | 12:11<br>3.3 s | Tumingala siya. | **ELIAS:** Isa. Dalawa. |
-| **179** | 12:14<br>3.4 s | Sabay-sabay silang nagbilang. | **DODONG:** Tatlo. … |
-| **180** | 12:18<br>8.6 s | Kaya pala may notebook. Kaya pala may bantay. | **MIRA:** Sinabi namin sa 'yo, minsan. Tatlong araw kang hindi nagsalita. Kaya sumakay na lang kami. |
-| **181** | 12:26<br>7.2 s | Dito nagsimula ang lahat ng "powers." | **TIN:** Tapos isang umaga, tinawag mo akong mind reader. Tumawa ka. Unang beses. |
-| **182** | 12:33<br>5.0 s | Kay Lola pala galing ang ideya. | **CHAYONG:** Eh 'di sige, sabi ko. Magpaka-superhero tayong lahat. |
-| **183** | 12:38<br>4.3 s | Hindi siya makatingin sa kanila. | **ELIAS:** Fourteen months. Pinahirapan ko kayo. |
-| **184** | 12:43<br>9.1 s | Babalik ang bilangan ng ilaw, ang tanong kay Mira, ang sulat ni Bea. | **DODONG:** Boss, gabi-gabi mo kaming binibilang. Tinatanong mo kung okay kami. Walang ibang gumagawa no'n sa 'min. |
-| **185** | 12:52<br>7.2 s | Iyon ang totoong superpower sa pelikulang ito. | **MIRA:** Habang nagpapanggap kaming malakas para sa 'yo… lumakas kami. Totoo na. |
-| **186** | 12:59<br>5.6 s | Ang parehong notebook. Hindi pala pagmamanman. Pag-aalaga. | *(walang boses)* |
-| **187** | 13:05<br>3.8 s | Ang pulang tela sa ikaanim na upuan. Nabasa na rin niya ang pangalan. | **ELIAS:** …Luna. |
-
-### 9 · GISING NA SIYA (ULIT) (13:08)
+### 7 · ANG HULING PINTO (9:16)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **188** | 13:08<br>4.2 s | Parehong POV. Parehong pagdilat. Pero bentilador na ang nasa kisame, at mainit ang ilaw. | *(walang boses)* |
-| **189** | 13:13<br>2.5 s | Kinakabahan sila. Alin sa dalawang Elias ang nagising? | **MIRA:** Gising na siya. |
-| **190** | 13:15<br>3.2 s | Napapikit si Tin. Balik na naman sa simula? | **ELIAS:** …'Yung baso. |
-| **191** | 13:18<br>2.2 s | Hindi sila humihinga. | *(walang boses)* |
-| **192** | 13:20<br>4.6 s | Inusog niya ang baso sa gitna ng mesa. | **ELIAS:** Huwag n'yo na kasing ilagay sa gilid. |
-| **193** | 13:25<br>3.0 s | Sabay-sabay silang umiyak at tumawa. | *(walang boses)* |
-| **194** | 13:28<br>3.1 s | Inabot ni Paz ang papel na baso. | **PAZ:** Boss… energy capsule? |
-| **195** | 13:31<br>5.1 s | Ininom niya. Siya mismo. | **ELIAS:** Gamot. Tawagin na natin sa totoong pangalan. |
-| **196** | 13:36<br>3.4 s | Isang gabi, bumalik ang ugong. Bumalik ang dalawang ilaw. | *(walang boses)* |
-| **197** | 13:40<br>5.3 s | Tinutukso siya ng lumang mundo. | **ELIAS:** Mas madali kasi… noong hero pa ako. |
-| **198** | 13:45<br>4.5 s | Hindi siya tumakas. Tumawag siya. | **ELIAS:** Paz? Hindi ako okay ngayon. |
-| **199** | 13:49<br>4.9 s | Bumukas ang ilaw. Bumalik ang init ng kuwarto. Nawala ang ugong. | **PAZ:** Nandito ako. Hindi mo kailangang mag-isa. |
-| **200** | 13:54<br>3.3 s | Parehong opisina. May araw na. Buwan ang lumipas. | **REYES:** Anong gusto mong pag-usapan ngayon? |
-| **201** | 13:58<br>6.3 s | Hindi na 6:06 ang ikinukuwento niya. Si Luna na. | **ELIAS:** Si Luna. Mahilig siya sa pusa. At ang kulit niya. |
-| **202** | 14:04<br>3.0 s | Naghintay siya. Hindi niya minadali. | **REYES:** At si Ana? |
-| **203** | 14:07<br>6.5 s | Unang beses siyang natawa sa alaala. | **ELIAS:** Sintunado. Pero kanta nang kanta… lalo na 'pag umuulan. |
-| **204** | 14:13<br>3.2 s | Drawing ni Luna. Nasa dingding pala ito mula sa simula.<br>🔎 *Nakita na ito sa unang eksena, sa likod nila* | **LUNA:** Si Papa 'to. Superhero. |
-| **205** | 14:17<br>3.2 s | Pinalitan ni Elias ang baterya ng orasan. 6:07. | *(walang boses)* |
-| **206** | 14:20<br>3.7 s | Umaga sa common room. May araw. | **TIN:** Kuya. Ano'ng iniisip ko ngayon? |
-| **207** | 14:24<br>2.4 s | Nakapikit, nakahawak sa sentido. | **ELIAS:** Adobo. |
-| **208** | 14:26<br>3.1 s | Totoong tawanan. Kasama na siya sa biro. | **CHAYONG:** Ay, naku. Nahawa na! |
-| **209** | 14:29<br>6.3 s | Si Mira ang sumunod na nagka-check. | **MIRA:** Boss, uuwi na 'ko. Nakita na rin ako ni Mama. |
-| **210** | 14:35<br>4.1 s | Yakap. | **ELIAS:** Ang hirap mo kayang hindi makita. |
-| **211** | 14:39<br>3.4 s | Dalawang salita lang ang kailangan niya. | **MIRA:** Salamat, ha. Sa pagtingin. |
-| **212** | 14:43<br>3.2 s | Lumipas ang mga buwan. Huling check: ELIAS. | *(walang boses)* |
-| **213** | 14:46<br>4.6 s | Umupo si Elias sa tabi ng ikaanim na upuan. Sandali lang. Tapos kinuha niya ang pulang kapa. | *(walang boses)* |
-| **214** | 14:51<br>2.8 s | Close-up: inilagay niya sa bag ang drawing at ang pulang kapa. Uuwi na siya. | *(walang boses)* |
-| **215** | 14:53<br>9.6 s | POV ng BAGONG pasyente. Si Elias na ang nakayuko. | **ELIAS:** Gising ka na. Hindi mo kailangang maging okay agad. Nandito lang kami. |
+| **138** | 9:16<br>3.4 s | Naglakad sila papunta sa dulong pinto. Nakasunod sina Mira, Tin, at Lola, malayo. | *(walang boses)* |
+| **139** | 9:20<br>4.2 s | Nasa hawakan na ang kamay niya. | **ELIAS:** Dito sila nawala. Dito rin ako mawawala. |
+| **140** | 9:24<br>2.2 s | Close-up: ang "tracker" sa pulso niya, habang binubuksan ang pinto.<br>🔎 *E-06* | *(walang boses)* |
+| **141** | 9:26<br>3.6 s | Bumukas ang pinto. Puting ilaw. NAWALA ANG UGONG na kanina pa pala natin naririnig. | *(walang boses)* |
+| **142** | 9:30<br>4.2 s | Hardin. Araw. Mga ibon. Mga mesang may pansit. Banderitas. | *(walang boses)* |
+| **143** | 9:34<br>2.2 s | Close-up: pansit na may itlog at kalamansi, pandesal, lumpia. Totoong handaan. | *(walang boses)* |
+| **144** | 9:36<br>4.9 s | Kumakain siya ng pansit. Buo siya. Buhay. | **DODONG:** Boss! Boss, si Bea. Anak ko. |
+| **145** | 9:41<br>5.8 s | Si Obet, ang unang "nabura." May harina pa sa damit. | **OBET:** Boss Elias! Dala ko 'yung pandesal! May bakery na 'ko! |
+| **146** | 9:47<br>3.9 s | Hindi siya makagalaw. | **ELIAS:** Hindi sila… nabura. |
+| **147** | 9:51<br>4.4 s | Lumingon siya. Ang PAREHONG pasilyo. Pero dilaw ang dingding. May halaman. May mga painting. May araw. | *(walang boses)* |
+| **148** | 9:55<br>4.4 s | Ang PAREHONG base. Telebisyon ang radar. "Sino ang uuwi?" ang Mission Board. | *(walang boses)* |
+| **149** | 10:00<br>3.0 s | Hindi pala guhit. Check. OBET: nakauwi. DODONG: nakauwi. | *(walang boses)* |
+| **150** | 10:03<br>1.8 s | Hindi tracker. Wristband. ELIAS. | *(walang boses)* |
+| **151** | 10:04<br>1.8 s | Pare-pareho ang tsinelas nilang lima. | *(walang boses)* |
+| **152** | 10:06<br>1.8 s | Hindi energy capsule. | *(walang boses)* |
+| **153** | 10:08<br>2.5 s | Bumalik tayo sa hardin. | **ELIAS:** Nasaan ako? |
+| **154** | 10:10<br>8.1 s | Hindi siya kontrabida. Kahit kailan. | **REYES:** Nasa recovery center ka, Elias. Ako si Doctor Reyes. Fourteen months na kitang kinukumusta. |
+| **155** | 10:19<br>5.5 s | Lumingon siya sa team. | **ELIAS:** Hindi. May powers ako. Nakita ko 'yung baso bago mahulog! |
+| **156** | 10:24<br>4.1 s | Ibinaba ni Mira ang hood niya. Unang beses. | **MIRA:** Boss… plastic 'yung baso. |
+| **157** | 10:28<br>4.0 s | Parehong kuha ng baso. Malinaw na ngayon ang siko. | **TIN:** Araw-araw siyang nahuhulog. Nasasagi ni Kuya Dodong. |
+| **158** | 10:32<br>4.0 s | Tawa na may luha. | **DODONG:** Ang laki ko kasi, boss. Sorry. |
+| **159** | 10:36<br>3.7 s | Kumakapit pa siya. | **ELIAS:** Tin. Nabasa mo ang isip ko. |
+| **160** | 10:40<br>7.8 s | Tinanggal niya ang headphones. | **TIN:** Kabisado ko lang, Kuya. Pareho lang po kasi ang sinasabi mo… tuwing umaga. |
+| **161** | 10:48<br>7.8 s | Ito ang dahilan kung bakit siya nanatili. | **MIRA:** Hindi rin ako invisible. Tahimik lang ako. Ikaw 'yung unang nakapansin sa 'kin. |
+| **162** | 10:55<br>6.3 s | Hinalikan niya ang litrato. | **CHAYONG:** Ako naman, kinakausap ko lang talaga si Ambo. Nami-miss ko, eh. |
+| **163** | 11:02<br>3.9 s | Ito na ang sagot sa title. | **ELIAS:** Alam n'yo? Lahat kayo? |
+| **164** | 11:06<br>6.2 s | Ang pinakamahalagang linya ng pelikula. | **DODONG:** Boss… 'pag superhero ka kasi, kumakain ka. |
 
-### 10 · TUMINGIN LANG AKO (15:03)
+### 8 · 6:06 (11:12)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **216** | 15:03<br>4.0 s | Takipsilim. Totoong kalsada. May bag si Elias. May batang nakapulang kapa sa tabi niya. | *(walang boses)* |
-| **217** | 15:07<br>2.4 s | Nakita ng bata ang nanay niya sa kabila. Handa na siyang tumakbo. Pula pa ang ilaw. | *(walang boses)* |
-| **218** | 15:09<br>1.9 s | Tumingin si Elias sa kaliwa. BUMALIK ANG UGONG. | *(walang boses)* |
-| **219** | 15:11<br>0.9 s | Ang nakita niya: isang motor na hindi titigil. | *(walang boses)* |
-| **220** | 15:12<br>1.2 s | Hinawakan niya ang balikat ng bata. | **ELIAS:** Sandali! |
-| **221** | 15:13<br>1.9 s | VROOM. Dumaan ang motor. Hangin lang ang tumama sa kanila. | *(walang boses)* |
-| **222** | 15:15<br>4.6 s | Nakatingala ang bata. | **BATA:** Kuya… paano n'yo po nalaman? |
-| **223** | 15:20<br>5.4 s | Wala na ang ugong. Mga ibon at jeep lang. | **ELIAS:** Hindi ko alam. Tumingin lang ako. |
-| **224** | 15:25<br>2.8 s | Kumikinang ang mata niya. | **BATA:** May powers po kayo? |
-| **225** | 15:28<br>3.9 s | Unang beses niyang sinabi ito nang nakangiti. | **ELIAS:** Wala. Ordinaryo lang. |
-| **226** | 15:32<br>3.6 s | Green light. Sabay silang tumawid. | *(walang boses)* |
-| **227** | 15:36<br>2.2 s | Close-up: sapatos na ang suot niya, hindi na tsinelas. Unang hakbang sa tawiran. | *(walang boses)* |
-| **228** | 15:38<br>8.7 s | Tumingala siya. Pumikit. | **ELIAS:** Hindi ko sila nailigtas. Pero may mga taong nagligtas sa akin. At hindi nila sinabi. |
-| **229** | 15:47<br>1.2 s | Itim, kasabay ng pagpikit niya. Isang hinga. | *(walang boses)* |
-| **230** | 15:48<br>5.0 s | Text card. Susunod ang NCMH hotline 1553 at ang end screen. | *(walang boses)* |
+| **165** | 11:12<br>5.8 s | Isa na lang ang hawak niya: ang vision. | **ELIAS:** Pero 'yung bata… may batang masasaktan! Kailangan ko siyang iligtas! |
+| **166** | 11:18<br>4.2 s | Lumuhod ang doktor para pumantay sa kaniya. | **REYES:** Elias. Kailan mo siya nakita? |
+| **167** | 11:22<br>4.6 s | ALAALA. Kotse. Ulan. Sa salamin: batang may pulang kapa. 6:06 sa dashboard. | **ANA:** Luna, seatbelt! Superhero ka man, seatbelt pa rin. |
+| **168** | 11:26<br>3.1 s | Tumatawa si Luna. | **LUNA:** Papa, bilisan mo! Lumilipad tayo! |
+| **169** | 11:30<br>4.0 s | Boses niya noon. Masaya. | **ELIAS:** Hawak ka, Captain Luna! Lilipad si Papa! |
+| **170** | 11:34<br>2.8 s | Dalawang ilaw sa ulan. Palaki nang palaki. PUTI. Walang tunog. Walang ipinapakitang iba. | *(walang boses)* |
+| **171** | 11:36<br>6.7 s | Tumingin siya sa bawat isa. Walang makatingin pabalik. | **ELIAS:** Hindi pa nangyayari. 'Di ba? Hindi pa. |
+| **172** | 11:43<br>4.3 s | Hindi hinaharap ang nakikita niya. Nakaraan. | **REYES:** Nangyari na, Elias. |
+| **173** | 11:47<br>6.1 s | Bumigay ang tuhod niya. | **ELIAS:** Kung may powers ako… naligtas ko sana sila. |
+| **174** | 11:53<br>4.3 s | Hinawakan niya ang mukha ni Elias. | **CHAYONG:** Anak. Walang taong may gano'ng powers. |
+| **175** | 11:58<br>12.1 s | Ito ang totoong pinanggalingan ng power niya: ang isang bagay na hindi niya mapatawad sa sarili. | **REYES:** Hindi mo nakita ang ilaw noong gabing 'yon. Walang makakakita no'n. Kaya gumawa ang isip mo ng matang nakakakita, bago pa mangyari. |
+| **176** | 12:10<br>5.0 s | Lumapit silang lahat. Yakap. Siya pala ang inililigtas nila. | *(walang boses)* |
+| **177** | 12:15<br>5.4 s | Bumabalik ang dalawang ilaw sa isip niya. | **ELIAS:** Hindi ko mapatay. Hindi ko mapatay ang ilaw. |
+| **178** | 12:20<br>5.0 s | Ibinalik ni Tin ang itinuro sa kaniya ni Elias. | **TIN:** Kuya. Ganito. Ilan ang ulap? Bilangin natin. Sabay. |
+| **179** | 12:25<br>3.3 s | Tumingala siya. | **ELIAS:** Isa. Dalawa. |
+| **180** | 12:29<br>3.4 s | Sabay-sabay silang nagbilang. | **DODONG:** Tatlo. … |
+| **181** | 12:32<br>5.9 s | Umatras siya sa kanila. May karapatan siyang magalit. | **ELIAS:** Niloko n'yo ako. Bakit hindi n'yo na lang sinabi? |
+| **182** | 12:38<br>4.8 s | Walang nagsalita pagkatapos nito. | **MIRA:** Sinabi namin, boss. Tatlong beses. |
+| **183** | 12:43<br>8.6 s | Mga unang pahina ng notebook. Ito ang "tatlong beses na." | **REYES:** Kinabukasan, hinahanap mo na naman sila. Sa bawat sabi namin, noon mo lang ulit nalalaman. |
+| **184** | 12:51<br>8.0 s | ALAALA. Gabi. Mag-isa si Elias sa kama, yakap ang kumot. | **REYES:** Tatlong beses silang nawala sa 'yo. Sa pangatlo, siyam na araw kang hindi kumain. |
+| **185** | 12:59<br>9.1 s | ALAALA. Ang unang umaga ng "team." Nakatitig silang lahat kay Elias. | **TIN:** Tapos isang umaga, tinawag mo akong mind reader. May misyon daw tayo. Tapos, humingi ka ng kanin. |
+| **186** | 13:08<br>4.9 s | Kaya pala sumakay sila. Hindi laro. Kaligtasan. | **DODONG:** Unang subo mo 'yon, boss. Sino'ng kokontra? |
+| **187** | 13:13<br>4.1 s | Hindi na siya galit. Gusto niyang maintindihan. | **ELIAS:** Pero kayo… bakit kayo pumayag? Araw-araw? |
+| **188** | 13:17<br>8.7 s | Ang tahimik, naging invisible. Ang nagtitiis, naging hindi nasasaktan. | **MIRA:** Kasi 'pag tiningnan kami ng iba, sakit ang nakikita nila. Ikaw, lakas ang nakita mo. |
+| **189** | 13:26<br>7.3 s | Hawak niya ang litrato ni Ambo. Ito ang pinakamahirap niyang inamin. | **CHAYONG:** Hindi lang ikaw ang nagtago sa kuwento mo, anak. Kami rin. |
+| **190** | 13:33<br>7.7 s | ALAALA. Nakatayo si Dodong sa tapat ng pinto. Hindi siya makahakbang. | **DODONG:** Kaya ang hirap umuwi, boss. Alam kong pag-alis ko, iisipin mong nabura ako. |
+| **191** | 13:41<br>4.3 s | Hindi siya makatingin sa kanila. | **ELIAS:** Fourteen months. Pinahirapan ko kayo. |
+| **192** | 13:45<br>9.1 s | Babalik ang bilangan ng ilaw, ang tanong kay Mira, ang sulat ni Bea. | **DODONG:** Boss, gabi-gabi mo kaming binibilang. Tinatanong mo kung okay kami. Walang ibang gumagawa no'n sa 'min. |
+| **193** | 13:54<br>2.1 s | Tumingin siya sa doktor. | **ELIAS:** Bakit ngayon? |
+| **194** | 13:57<br>12.1 s | ALAALA. Ang gabi ng pagtakas, mula sa kabila. Nakabantay sina Dr. Reyes, Paz at Caloy. Kaya pala ang dali. | **REYES:** Tatlong araw ka nang walang gamot, at natakot kami. Pero gusto mo nang lumabas. Kaya binuksan lang namin ang pinto. Ikaw ang naglakad. |
+| **195** | 14:09<br>8.7 s | Bumalik ang bilin niya sa pasilyo: hanggang siya na mismo ang magtanong. | **REYES:** Kanina, tinanong mo kung nasaan ka. Fourteen months naming hinintay ang tanong na 'yon. |
+| **196** | 14:17<br>7.2 s | Iyon ang totoong superpower sa pelikulang ito. | **MIRA:** Habang nagpapanggap kaming malakas para sa 'yo… lumakas kami. Totoo na. |
+| **197** | 14:25<br>5.6 s | Ang parehong notebook. Hindi pala pagmamanman. Pag-aalaga. | *(walang boses)* |
+| **198** | 14:30<br>3.8 s | Ang pulang tela sa ikaanim na upuan. Nabasa na rin niya ang pangalan. | **ELIAS:** …Luna. |
+
+### 9 · GISING NA SIYA (ULIT) (14:34)
+
+| Shot | Oras | Eksena | Linya |
+|---|---|---|---|
+| **199** | 14:34<br>4.2 s | Parehong POV. Parehong pagdilat. Pero bentilador na ang nasa kisame, at mainit ang ilaw. | *(walang boses)* |
+| **200** | 14:38<br>2.5 s | Kinakabahan sila. Alin sa dalawang Elias ang nagising? | **MIRA:** Gising na siya. |
+| **201** | 14:41<br>3.2 s | Napapikit si Tin. Balik na naman sa simula? | **ELIAS:** …'Yung baso. |
+| **202** | 14:44<br>2.2 s | Hindi sila humihinga. | *(walang boses)* |
+| **203** | 14:46<br>4.6 s | Inusog niya ang baso sa gitna ng mesa. | **ELIAS:** Huwag n'yo na kasing ilagay sa gilid. |
+| **204** | 14:51<br>3.0 s | Sabay-sabay silang umiyak at tumawa. | *(walang boses)* |
+| **205** | 14:54<br>3.1 s | Inabot ni Paz ang papel na baso. | **PAZ:** Boss… energy capsule? |
+| **206** | 14:57<br>5.1 s | Ininom niya. Siya mismo. | **ELIAS:** Gamot. Tawagin na natin sa totoong pangalan. |
+| **207** | 15:02<br>3.4 s | Isang gabi, bumalik ang ugong. Bumalik ang dalawang ilaw. | *(walang boses)* |
+| **208** | 15:05<br>5.3 s | Tinutukso siya ng lumang mundo. | **ELIAS:** Mas madali kasi… noong hero pa ako. |
+| **209** | 15:11<br>4.5 s | Hindi siya tumakas. Tumawag siya. | **ELIAS:** Paz? Hindi ako okay ngayon. |
+| **210** | 15:15<br>4.9 s | Bumukas ang ilaw. Bumalik ang init ng kuwarto. Nawala ang ugong. | **PAZ:** Nandito ako. Hindi mo kailangang mag-isa. |
+| **211** | 15:20<br>3.3 s | Parehong opisina. May araw na. Buwan ang lumipas. | **REYES:** Anong gusto mong pag-usapan ngayon? |
+| **212** | 15:23<br>6.3 s | Hindi na 6:06 ang ikinukuwento niya. Si Luna na. | **ELIAS:** Si Luna. Mahilig siya sa pusa. At ang kulit niya. |
+| **213** | 15:30<br>3.0 s | Naghintay siya. Hindi niya minadali. | **REYES:** At si Ana? |
+| **214** | 15:33<br>6.5 s | Unang beses siyang natawa sa alaala. | **ELIAS:** Sintunado. Pero kanta nang kanta… lalo na 'pag umuulan. |
+| **215** | 15:39<br>3.2 s | Drawing ni Luna. Nasa dingding pala ito mula sa simula.<br>🔎 *Nakita na ito sa unang eksena, sa likod nila* | **LUNA:** Si Papa 'to. Superhero. |
+| **216** | 15:42<br>3.2 s | Pinalitan ni Elias ang baterya ng orasan. 6:07. | *(walang boses)* |
+| **217** | 15:45<br>3.7 s | Umaga sa common room. May araw. | **TIN:** Kuya. Ano'ng iniisip ko ngayon? |
+| **218** | 15:49<br>2.4 s | Nakapikit, nakahawak sa sentido. | **ELIAS:** Adobo. |
+| **219** | 15:52<br>3.1 s | Totoong tawanan. Kasama na siya sa biro. | **CHAYONG:** Ay, naku. Nahawa na! |
+| **220** | 15:55<br>6.3 s | Si Mira ang sumunod na nagka-check. | **MIRA:** Boss, uuwi na 'ko. Nakita na rin ako ni Mama. |
+| **221** | 16:01<br>4.1 s | Yakap. | **ELIAS:** Ang hirap mo kayang hindi makita. |
+| **222** | 16:05<br>3.4 s | Dalawang salita lang ang kailangan niya. | **MIRA:** Salamat, ha. Sa pagtingin. |
+| **223** | 16:08<br>3.2 s | Lumipas ang mga buwan. Huling check: ELIAS. | *(walang boses)* |
+| **224** | 16:12<br>4.6 s | Umupo si Elias sa tabi ng ikaanim na upuan. Sandali lang. Tapos kinuha niya ang pulang kapa. | *(walang boses)* |
+| **225** | 16:16<br>2.8 s | Close-up: inilagay niya sa bag ang drawing at ang pulang kapa. Uuwi na siya. | *(walang boses)* |
+| **226** | 16:19<br>9.6 s | POV ng BAGONG pasyente. Si Elias na ang nakayuko. | **ELIAS:** Gising ka na. Hindi mo kailangang maging okay agad. Nandito lang kami. |
+
+### 10 · TUMINGIN LANG AKO (16:29)
+
+| Shot | Oras | Eksena | Linya |
+|---|---|---|---|
+| **227** | 16:29<br>4.0 s | Takipsilim. Totoong kalsada. May bag si Elias. May batang nakapulang kapa sa tabi niya. | *(walang boses)* |
+| **228** | 16:33<br>2.4 s | Nakita ng bata ang nanay niya sa kabila. Handa na siyang tumakbo. Pula pa ang ilaw. | *(walang boses)* |
+| **229** | 16:35<br>1.9 s | Tumingin si Elias sa kaliwa. BUMALIK ANG UGONG. | *(walang boses)* |
+| **230** | 16:37<br>0.9 s | Ang nakita niya: isang motor na hindi titigil. | *(walang boses)* |
+| **231** | 16:38<br>1.2 s | Hinawakan niya ang balikat ng bata. | **ELIAS:** Sandali! |
+| **232** | 16:39<br>1.9 s | VROOM. Dumaan ang motor. Hangin lang ang tumama sa kanila. | *(walang boses)* |
+| **233** | 16:41<br>4.6 s | Nakatingala ang bata. | **BATA:** Kuya… paano n'yo po nalaman? |
+| **234** | 16:46<br>5.4 s | Wala na ang ugong. Mga ibon at jeep lang. | **ELIAS:** Hindi ko alam. Tumingin lang ako. |
+| **235** | 16:51<br>2.8 s | Kumikinang ang mata niya. | **BATA:** May powers po kayo? |
+| **236** | 16:54<br>3.9 s | Unang beses niyang sinabi ito nang nakangiti. | **ELIAS:** Wala. Ordinaryo lang. |
+| **237** | 16:58<br>3.6 s | Green light. Sabay silang tumawid. | *(walang boses)* |
+| **238** | 17:01<br>2.2 s | Close-up: sapatos na ang suot niya, hindi na tsinelas. Unang hakbang sa tawiran. | *(walang boses)* |
+| **239** | 17:03<br>9.2 s | Tumingala siya. Pumikit. | **ELIAS:** Hindi ko sila nailigtas. Pero may mga taong nagligtas sa akin. Ako lang ang huling nakaalam. |
+| **240** | 17:13<br>1.2 s | Itim, kasabay ng pagpikit niya. Isang hinga. | *(walang boses)* |
+| **241** | 17:14<br>5.0 s | Text card. Susunod ang NCMH hotline 1553 at ang end screen. | *(walang boses)* |

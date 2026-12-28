@@ -32,6 +32,13 @@ Engine: `images_lastknow/2d/film.js` (shots), `locations.js`, `cards.js`, `cast.
 ## Ang ideya
 Naniniwala si Elias na nakikita niya ang mangyayari, at na may kapangyarihan din ang apat niyang kasama. Nasa recovery center pala sila. Siya na lang ang hindi nakakaalam. Ang vision niya ay hindi hinaharap kundi alaala, at ang mga "powers" ng iba ay laro na sinakyan nila para kumain siya.
 
+## Bakit sila nagpanggap
+1. **Sinabi na nila, tatlong beses** ({N['8l2']}–{N['8l4']}). Kinabukasan, limot na niya at hinahanap na naman niya si Luna. Bawat pagsasabi, unang araw ulit ng pagkawala. Sa pangatlo, siyam na araw siyang hindi kumain.
+2. **Hindi sila ang nag-imbento ng powers** ({N['8j2']}, {N['8L1']}). Isip ni Elias ang gumawa: ang power niyang makakita bago mangyari ang mismong kulang niya noong gabing iyon. Nang umagang tinawag niya silang team, humingi siya ng kanin. Kaya walang kumontra.
+3. **Kailangan din nila ang kuwento** ({N['8B2']}, {N['8B3']}). Sakit ang nakikita ng iba sa kanila; lakas ang nakita ni Elias. Nagtago rin sila roon.
+4. **May kapalit** ({N['8B4']}). Bawat gumaling at umuwi, "nabura" sa paningin niya.
+5. **Bakit ngayon** ({N['8B6']}, {N['8B7']}). Tatlong araw na siyang walang gamot at gusto na niyang lumabas. Binuksan nila ang pinto, at siya ang naglakad. Ang bilin ng doktor: hintaying siya mismo ang magtanong ({N['4c']}). *"Nasaan ako?"* ({N['7o']}) ang tanong na iyon.
+
 ## Ang cast
 | Tauhan | Ang akala ni Elias | Ang totoo |
 |---|---|---|

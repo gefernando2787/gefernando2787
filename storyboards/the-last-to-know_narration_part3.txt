@@ -28,6 +28,8 @@
 
 [elderly woman, 70] [motherly, certain] Anak. Walang taong may gano'ng powers.
 
+[calm older man, 52] [gentle, careful] Hindi mo nakita ang ilaw noong gabing 'yon. Walang makakakita no'n. … Kaya gumawa ang isip mo ng matang nakakakita, bago pa mangyari.
+
 [man, 34, warm and tired] [hyperventilating] Hindi ko mapatay. … Hindi ko mapatay ang ilaw.
 
 [teenage boy, 19] [slow, steady, his own words back] Kuya. Ganito. Ilan ang ulap? Bilangin natin. Sabay.
@@ -36,19 +38,39 @@
 
 [big gentle man, 45, deep voice] [everyone joining in, softly] Tatlo. …
 
-[young woman, 24, quiet and dry] [confessing] Sinabi namin sa 'yo, minsan. … Tatlong araw kang hindi nagsalita. Kaya sumakay na lang kami.
+[man, 34, warm and tired] [hurt, almost angry] Niloko n'yo ako. … Bakit hindi n'yo na lang sinabi?
 
-[teenage boy, 19] [smiling through tears] Tapos isang umaga, tinawag mo akong mind reader. … Tumawa ka. Unang beses.
+[young woman, 24, quiet and dry] [quiet, it still hurts] Sinabi namin, boss. … Tatlong beses.
 
-[elderly woman, 70] [matter-of-fact, loving] Eh 'di sige, sabi ko. Magpaka-superhero tayong lahat.
+[calm older man, 52] [steady, but it costs him] Kinabukasan, hinahanap mo na naman sila. … Sa bawat sabi namin, noon mo lang ulit nalalaman.
+
+[softly] Tatlong beses silang nawala sa 'yo. Sa pangatlo, siyam na araw kang hindi kumain.
+
+[teenage boy, 19] [smiling through tears] Tapos isang umaga, tinawag mo akong mind reader. May misyon daw tayo. … Tapos, humingi ka ng kanin.
+
+[big gentle man, 45, deep voice] [a wet laugh] Unang subo mo 'yon, boss. … Sino'ng kokontra?
+
+[man, 34, warm and tired] [needing to understand] Pero kayo… bakit kayo pumayag? Araw-araw?
+
+[young woman, 24, quiet and dry] [honest, finding the words] Kasi 'pag tiningnan kami ng iba, sakit ang nakikita nila. … Ikaw, lakas ang nakita mo.
+
+[elderly woman, 70] [confessing gently] Hindi lang ikaw ang nagtago sa kuwento mo, anak. … Kami rin.
+
+[big gentle man, 45, deep voice] [heavy] Kaya ang hirap umuwi, boss. … Alam kong pag-alis ko, iisipin mong nabura ako.
 
 [man, 34, warm and tired] [ashamed] Fourteen months. … Pinahirapan ko kayo.
 
 [big gentle man, 45, deep voice] [firm, gentle] Boss, gabi-gabi mo kaming binibilang. Tinatanong mo kung okay kami. … Walang ibang gumagawa no'n sa 'min.
 
+[man, 34, warm and tired] [quiet] Bakit ngayon?
+
+[calm older man, 52] [plain, truthful] Tatlong araw ka nang walang gamot, at natakot kami. … Pero gusto mo nang lumabas. Kaya binuksan lang namin ang pinto. Ikaw ang naglakad.
+
+[moved] Kanina, tinanong mo kung nasaan ka. … Fourteen months naming hinintay ang tanong na 'yon.
+
 [young woman, 24, quiet and dry] [certain] Habang nagpapanggap kaming malakas para sa 'yo… lumakas kami. Totoo na.
 
-[man, 34, warm and tired] [whispering her name for the first time] …Luna.
+[man, 34, warm and tired] [whispering her name, finally remembering] …Luna.
 
 [young woman, 24, quiet and dry] [whispering, nervous] Gising na siya.
 
@@ -71,33 +93,3 @@
 [man, 34, warm and tired] [slowly, first time telling it] Si Luna. … Mahilig siya sa pusa. At ang kulit niya.
 
 [calm older man, 52] [careful] At si Ana?
-
-[man, 34, warm and tired] [laughing a little, tears] Sintunado. Pero kanta nang kanta… lalo na 'pag umuulan.
-
-[little girl, 7] [proud little voice, memory] Si Papa 'to. Superhero.
-
-[teenage boy, 19] [teasing] Kuya. Ano'ng iniisip ko ngayon?
-
-[man, 34, warm and tired] [pretending to concentrate] Adobo.
-
-[elderly woman, 70] [laughing] Ay, naku. Nahawa na!
-
-[young woman, 24, quiet and dry] [bag on her shoulder] Boss, uuwi na 'ko. … Nakita na rin ako ni Mama.
-
-[man, 34, warm and tired] [proud, crying] Ang hirap mo kayang hindi makita.
-
-[young woman, 24, quiet and dry] [hugging him, small voice] Salamat, ha. Sa pagtingin.
-
-[man, 34, warm and tired] [gentle, to someone new] Gising ka na. … Hindi mo kailangang maging okay agad. Nandito lang kami.
-
-[sharp, instant] Sandali!
-
-[little boy, 8] [out of breath, amazed] Kuya… paano n'yo po nalaman?
-
-[man, 34, warm and tired] [honest, surprised by his own answer] Hindi ko alam. … Tumingin lang ako.
-
-[little boy, 8] [whispering, thrilled] May powers po kayo?
-
-[man, 34, warm and tired] [warm, at peace] Wala. … Ordinaryo lang.
-
-[inner voice, last line] Hindi ko sila nailigtas. Pero may mga taong nagligtas sa akin. … At hindi nila sinabi.
