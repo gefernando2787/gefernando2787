@@ -547,3 +547,30 @@ SHOTS.finale = { d: 3, noBars: true, set: 'none', vignette: .45, tint: '#fff8ee'
   post: (g) => { const Q = H < 1200, cap = (s, y, z, col) => { g.save(); g.textAlign = 'center'; g.textBaseline = 'middle'; fit(g, s, 900, z, W * .92, 'Cinzel', .03); g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 18; g.fillStyle = col; g.fillText(s, W / 2, y); g.restore(); };
     cap('ISANG SALITA: “’TAY?”', Q ? 58 : 78, Q ? 56 : 66, '#fff4da'); cap('DALAWA ANG LUMINGON.', Q ? 126 : 160, Q ? 48 : 56, '#ffb35c'); const y = Q ? 790 : 1020;
     bigTitle(g, [['BARANGAY', Q ? 112 : 135, y, '#fffaf0', '#ffe3b0'], ['PAG-ASA', Q ? 170 : 215, y + (Q ? 128 : 160), '#fff27a', '#f0a000']], W * .9); cap('ABANGAN · EPISODE 10: ANG FINALE', H - (Q ? 42 : 58), 40, '#ffe9bd'); } };
+
+// ---------- character profile cards (4:5, AR=45) for FB / YouTube Community. Spoiler-free: what the neighbours say, and one question. ----------
+const PF = {
+  lira: ['LIRA', '27 · Bagong lipat sa Number 7', 'Kabit ’yan. Sigurado.', 'Bakit laging sarado ang kurtina niya?', '#b48be0', -1330, NIGHT(), 'worried', 'hold', { hold: 'bag' }],
+  popoy: ['POPOY', '8 · Anak ni Lira', 'Hindi nagsasalita ’yan.', 'Kailan siya tumigil magsalita?', '#f2c23c', -1330, DAWN(), 'worried', 'hug', { s: 470 }],
+  ising: ['LOLO ISING', '78 · Laging nasa waiting shed', 'Sira na ang ulo niyan.', 'Sino ang tatlumpung taon na niyang hinihintay?', '#e0a860', -2560, GOLD(), 'hopeful', 'handChest', {}],
+  baby: ['ALING BABY', '58 · May-ari ng sari-sari store', 'Napakasakim niyan!', 'Bakit gising pa siya tuwing hatinggabi?', '#5cc487', -60, GOLD(), 'firm', 'hips', {}],
+  cora: ['TITA CORA', '52 · Unang nakakaalam ng lahat', 'Tsismosa ’yan.', 'Bakit ayaw pa niyang umuwi?', '#ff7ab8', 420, DAWN(), 'gossip', 'hold', { hold: 'phone' }],
+  tonyo: ['MANG TONYO', '60 · Driver ng PAG-ASA 08', 'Ang sungit niyan.', 'Sino ang hinahanap niya sa bawat pasahero?', '#5fb0e8', 1180, DUSK({ trike: true, trikeX: 1330, trikeS: 1.25, trikeY: 330 }), 'neutral', 'relaxed', { dx: -150 }],
+  jepoy: ['JEPOY', '19 · Tambay sa kanto', 'Walang mararating ’yan.', 'Ano ang ginagawa niya sa ilalim ng poste?', '#ff6a5a', 760, NIGHT(), 'worried', 'hold', { hold: 'aralin' }],
+  bong: ['BONG', '35 · Bagong laya', 'Magnanakaw ’yan!', 'Bakit hindi siya nagpapaliwanag?', '#9fb0c4', 2050, DUSK(), 'tired', 'hold', { hold: 'bag' }],
+  tess: ['MA’AM TESS', '65 · Retiradong guro', 'Mataray ’yan.', 'Ano ang hindi na niya maalala?', '#8fb0ec', 2500, DAWN(), 'neutral', 'clasp', {}],
+  dante: ['KAP. DANTE', '50 · Kapitan ng barangay', 'Puro porma lang ’yan.', 'Ano ang ginagawa niya kapag walang nakatingin?', '#e8d08a', 2950, DAY(), 'firm', 'hips', {}],
+};
+const pfText = (g, s, x, y, z, col, font, max, wt = 700) => { do { g.font = `${wt} ${z}px ${font}`; if (g.measureText(s).width <= max) break; z -= 1; } while (z > 14); g.fillStyle = col; g.fillText(s, x, y); return z; };
+Object.entries(PF).forEach(([k, [name, sub, say, ask, col, x, o, ex, pose, q]], n) => { const s = q.s || 760, z = q.s ? 2.15 : 1.5, cy = 372 - s + (H / 2 - 110) / z;
+  SHOTS['pf_' + k] = { d: 3, profile: true, noBars: true, set: 'brgy', o: { trike: false, ...o }, dof: 7, vignette: .35, ...(o.time === 'night' ? { tint: '#c3c4ea' } : {}), cam: { x: x + (q.dx || 0) / 2, y: cy, z }, chars: [C(k, x + (q.dx || 0), 372, s, ex, pose, { ...(q.hold ? { hold: q.hold } : {}), noTicks: true, noBlink: true, })], post: (g) => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
+    g.fillStyle = lingrad(g, 0, 0, 0, 190, [[0, 'rgba(8,7,12,.7)'], [1, 'rgba(8,7,12,0)']]); g.fillRect(0, 0, W, 190); g.fillStyle = lingrad(g, 0, H * .5, 0, H * .74, [[0, 'rgba(8,7,12,0)'], [1, 'rgba(8,7,12,.95)']]); g.fillRect(0, H * .5, W, H); g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 10;
+    pfText(g, name, 64, H - 330, 104, '#fff6e2', 'Titan', W - 128, 400); g.fillStyle = col; g.fillRect(66, H - 300, 96, 8); pfText(g, sub, 66, H - 242, 38, col, 'MiSans', W - 132);
+    pfText(g, 'ANG SABI NILA', 66, H - 187, 28, 'rgba(255,255,255,.72)', 'MiSans', 400); pfText(g, `“${say}”`, 66, H - 138, 42, '#ffffff', 'MiSans', W - 132); pfText(g, ask, 66, H - 66, 44, '#ffcf6a', 'MiSans', W - 132);
+    g.textAlign = 'right'; pfText(g, 'BARANGAY PAG-ASA', W - 48, 70, 30, '#ffe2a8', 'Titan', 500, 400); g.restore(); } }; });
+// the whole cast, cover card
+{ const back = ['tess', 'bong', 'tonyo', 'dante', 'jepoy'], front = ['cora', 'ising', 'lira', 'baby'], X = 120;
+  SHOTS.pf_all = { d: 3, profile: true, noBars: true, set: 'brgy', o: { time: 'gold', trike: false }, dof: 7, vignette: .4, cam: { x: X, y: WIDE ? -150 : -250, z: WIDE ? 1.6 : .82 },
+    chars: [...back.map((k, i) => C(k, X + (i - 2) * (WIDE ? 330 : 232), 230, 720, { tess: 'smile', bong: 'tired', tonyo: 'neutral', dante: 'firm', jepoy: 'smile' }[k], 'relaxed', { noTicks: true })), ...front.map((k, i) => C(k, X + [-400, -165, 165, 400][i] * (WIDE ? 1.3 : 1), 400, 690, { cora: 'gossip', ising: 'hopeful', lira: 'worried', baby: 'firm' }[k], { cora: 'relaxed', ising: 'handChest', lira: 'relaxed', baby: 'hips' }[k], { noTicks: true })), C('popoy', X, 440, 430, 'worried', 'hug', { noTicks: true })],
+    post: (g) => { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = lingrad(g, 0, H * .72, 0, H, [[0, 'rgba(8,7,12,0)'], [1, 'rgba(8,7,12,.96)']]); g.fillRect(0, H * .7, W, H); g.fillStyle = lingrad(g, 0, 0, 0, H * .3, [[0, 'rgba(8,7,12,.85)'], [1, 'rgba(8,7,12,0)']]); g.fillRect(0, 0, W, H * .3); g.textAlign = 'center'; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 14;
+      pfText(g, 'BARANGAY PAG-ASA', W / 2, WIDE ? 118 : 140, 100, '#ffcf6a', 'Titan', W - 120, 400); pfText(g, 'Kilala mo ba talaga ang kapitbahay mo?', W / 2, H - (WIDE ? 62 : 84), 52, '#fff', 'MiSans', W - 120); g.restore(); } }; }

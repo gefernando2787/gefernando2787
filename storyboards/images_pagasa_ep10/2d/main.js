@@ -21,7 +21,7 @@ export async function renderShot(g, sh) {
   g.setTransform(1, 0, 0, 1, 0, 0); g.save(); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.restore();
   const set = SETS[sh.set]; const o = sh.o || {};
   if (set) set.bg(g, cam, o);
-  if (WIDE && sh.dof) softBg(g, sh.dof);
+  if ((WIDE || sh.profile) && sh.dof) softBg(g, sh.dof);
   withCam(g, cam, 1, () => {
     if (sh.under) sh.under(g, cam);
     // characters and set props share one depth sort (larger y = nearer the camera)
