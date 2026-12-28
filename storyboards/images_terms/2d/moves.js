@@ -1,7 +1,7 @@
 // Movement sample, 10 s at 60 fps: five kinds of acting on the new rig. Keys flow through each other (no stop at every pose), every body part has its own delay,
 // feet stay planted while they carry weight, and hair, skirt and head follow late.
 import { LOC } from './locations.js';
-import { soften, MOVE, P, W, H, tex, poly, ell, circ, rect, lingrad, radgrad, line } from './stage.js';
+import { soften, cam, MOVE, P, W, H, tex, poly, ell, circ, rect, lingrad, radgrad, line } from './stage.js';
 import { person, DIR, CAST } from './cast.js';
 const V = new URLSearchParams(location.search).get('ar') !== '169', T2 = Math.PI * 2, sin = Math.sin, cos = Math.cos, cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ss = (t, a, b) => { const k = cl((t - a) / (b - a)); return k * k * k * (k * (6 * k - 15) + 10); };
 export const key = (t, k) => { if (t <= k[0][0]) return k[0][1]; const n = k.length - 1; if (t >= k[n][0]) return k[n][1]; let i = 0; while (t > k[i + 1][0]) i++; const m = (j) => j <= 0 || j >= n ? 0 : (k[j + 1][1] - k[j - 1][1]) / (k[j + 1][0] - k[j - 1][0]) * ((k[j + 1][1] - k[j][1]) * (k[j][1] - k[j - 1][1]) < 0 ? 0 : 1), d = k[i + 1][0] - k[i][0], u = (t - k[i][0]) / d, u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * k[i][1] + (u3 - 2 * u2 + u) * d * m(i) + (3 * u2 - 2 * u3) * k[i + 1][1] + (u3 - u2) * d * m(i + 1); };
@@ -53,5 +53,5 @@ export function drawScene(g, s, t, T, i) { const C = s.cam(t); C.x += .006 * sin
     const shd = edge(sd * 26 * kx, -16 * kx, 13 * kx, `rgb(${s.sh})`); s.edge = edge(-dx * kx, -dy * kx, 1.4, s.rim[0]);
     const c = tex(W, H, (q) => { q.drawImage(ly, 0, 0); q.globalCompositeOperation = 'source-atop'; q.globalAlpha = .42; q.drawImage(shd, 0, 0); q.globalAlpha = 1; q.fillStyle = lingrad(q, 0, fy - ps * .85, 0, fy, [[0, `rgba(${s.sh},0)`], [1, `rgba(${s.sh},.34)`]]); q.fillRect(0, 0, W, H); }); g.drawImage(c, 0, 0); };
   g.setTransform(1, 0, 0, 1, 0, 0); LOC[s.set](g);
-  g.save(); if (s.top) { g.beginPath(); g.rect(0, 0, W, P(0, ...s.top)[1]); g.clip(); } g.globalCompositeOperation = 'lighter'; g.globalAlpha = .5; g.drawImage(s.edge, 0, 0); g.restore(); if (s.fg) s.fg(g, t);
+  g.save(); if (s.top) { g.beginPath(); g.rect(0, 0, W, P(0, s.top[0], cam.y > s.top[0] ? 4.7 : s.top[1])[1]); g.clip(); } g.globalCompositeOperation = 'lighter'; g.globalAlpha = .5; g.drawImage(s.edge, 0, 0); g.restore(); if (s.fg) s.fg(g, t);
 }

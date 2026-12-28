@@ -33,6 +33,11 @@ Reply to the owner in Tagalog/Taglish.
 - **Smooth movement (owner's request):** new stories use section 1d. For work in the older look, start from the `storyboards/images_views/2d/` engine and render at **60 fps** (`FPS=60`, the default there; `video_views/encode.sh` keeps 60). It eases poses in, closes eyelids gradually, moves hands and head with the loudness of the voice, makes listeners nod, has slow sways in place of fast shakes, and dissolves softly when the place changes (`mixFrom`). No sudden pops, no jittery `shake`.
 
 ## 1b. Camera tricks (use them in every video, matched to the beat)
+
+- **Never film a whole scene from the front at eye level.** Every shot gets a plan (`storyboards/images_terms/2d/ep1_cine.js`, `PLAN`): where the camera stands (left/right and height), how it travels, where the subject stands in the picture, what is out of focus near the lens. The subject stays pinned while the room slides behind it.
+  - Dialogue: over-the-shoulder shots, look room on the side the person looks at. Fights: low, tilted, hand-held, sudden push. Power (villain): low angle. Small or lost: high angle, pull-back. Realisation: dolly zoom or very slow push. Private moments: from the doorway or through wet glass.
+  - Each chapter has its own colour (`PAL`). Bright scenes keep contrast; faces stay readable in night scenes. Day scenes show day buildings.
+  - No blank walls, counters or beds: shelves, books, photos, plants, curtains, wood slats, light strips.
 Reference: `storyboards/anim_sample/camera_showcase.mp4`; code in `storyboards/anim_sample/2d/showcase.js` (copy the beat functions and the `post` effects).
 | Trick | How (showcase.js) | Use it for |
 |---|---|---|
@@ -139,7 +144,7 @@ Look at these first: `storyboards/images_terms/locations/cast_1.jpg` to `cast_3.
 5. **Music:** `mix.py` uses my own original score (`compose.py`), sad → hopeful, ducked under the voices ("balance lang", voices clearly louder). No music under shouts.
    - If the owner gives a track: use it unaltered, keep it out of git, and warn about copyright. Never alter copyrighted music to dodge detection.
 6. **Sound effects:** small SFX that match the actions.
-7. **Captions:** KWENTONGPAGONG logo + word captions (`_kp.mp4`). Keep a plain version too.
+7. **Captions:** KWENTONGPAGONG logo (**always top LEFT**) + word captions (`_kp.mp4`). Story tags such as RECORDING 001 go top RIGHT in 16:9, never under the logo. **Send the owner only the `_kp` version** (a plain copy was mistaken for the finished video); make the plain one only when asked.
    - **Always use `storyboards/captions_lib.py`** (`HDR`, `logo`, `cap`, `chunk_line`, `cta`). The owner chose small Bebas Neue captions (film-subtitle look) for all new videos; never go back to Bungee or change the size unless asked:
      - 9:16: Bebas Neue 130 at (540,1500)
      - 16:9: Bebas Neue 106 at (960,950)
@@ -147,7 +152,7 @@ Look at these first: `storyboards/images_terms/locations/cast_1.jpg` to `cast_3.
    - Uppercase, 2 words per chunk (1 when the word ends a phrase), fade and blur in. Burn with ffmpeg `ass=…:fontsdir=storyboards/video_lola/fonts`.
    - Never draw captions or the logo in the canvas, and never change the size. This also applies to teasers and tests.
 8. **Encode:** `encode.sh`, two-pass, under 100 MB.
-   - **Every video is delivered in BOTH 16:9 (1920×1080) and 9:16 (1080×1920)**, each with a `_kp` (logo + captions) version and a plain version.
+   - **Every video is delivered in BOTH 16:9 (1920×1080) and 9:16 (1080×1920)**, each with logo + captions (`_kp`). Plain versions only when asked.
    - Re-render the shots for each frame size. Never just crop one into the other.
    - Keep one engine copy per aspect, e.g. `2d/` (9:16) and `2d_169/` (16:9), by setting `W`/`H` in `gfx.js`. See `storyboards/images_recitation/2d` and `2d_916` for how inserts, overlays and the per-shot zoom factor were adapted.
    - Captions and logo need their own `.ass` for each size:
@@ -171,6 +176,8 @@ When a video is finished, also deliver, in the same turn:
 Commit all of it, then send the videos, thumbnails and teasers with SendUserFile.
 
 ## 4. Thumbnails, teasers, posts
+
+- **Series episodes:** the series name and episode number are on the thumbnail, the title card and the YouTube title (e.g. TERMS & CONDITIONS Episode 1: SOFT MODE).
 - **Thumbnails:** `storyboards/thumbnails/story/` (per-story layout and set). Title in Titan One (condensed .86), cream → gold, brown extrude, dark outline, orange glow. Warm golden light and bokeh. Keep earlier wording. Make both 16:9 and 9:16.
 - **Teasers:** up to 15 s, always made, both 16:9 and 9:16. `storyboards/teasers/*_teaser.py`: hook clip + twist clip + thumbnail card with push-in, white flash, boom and "▶ PANOORIN ANG BUONG KUWENTO". Logo and captions included. To keep memory low, feed one ffmpeg input per segment.
 - **Feed posts / polls:** same warm thumbnail theme unless asked otherwise.

@@ -14,8 +14,8 @@ Style: Cta,Bebas Neue,64,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 2,0:00:00.00,0:14:37.60,Bar,,0,0,0,,{\fad(200,1200)\p1\pos(1440,30)}m 0 0 l 16 0 16 120 0 120{\p0}
-Dialogue: 1,0:00:00.05,0:14:37.60,Logo,,0,0,0,,{\fad(0,1200)\clip(1456,0,1920,300)\move(888,90,1488,90,0,450)}KWENTONGPAGONG
+Dialogue: 2,0:00:00.00,0:14:37.60,Bar,,0,0,0,,{\fad(200,1200)\p1\pos(40,30)}m 0 0 l 16 0 16 120 0 120{\p0}
+Dialogue: 1,0:00:00.05,0:14:37.60,Logo,,0,0,0,,{\fad(0,1200)\clip(56,0,1920,300)\move(-512,90,88,90,0,450)}KWENTONGPAGONG
 Dialogue: 3,0:00:04.50,0:00:05.12,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}I'M OKAY,
 Dialogue: 3,0:00:05.12,0:00:05.46,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}LOVE.
 Dialogue: 3,0:00:05.46,0:00:06.18,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}KAIN KA

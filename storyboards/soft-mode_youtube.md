@@ -1,10 +1,14 @@
 # SOFT MODE: YouTube at Reels post
 
 ## Title
-Nilagay Niya sa "Soft Mode" ang Asawa Niya. Ito ang Hindi Niya Narinig. | SOFT MODE | TERMS & CONDITIONS Ep. 1
+```
+TERMS & CONDITIONS Episode 1: SOFT MODE | Ang Asawang Hindi Pinakinggan
+```
 
 ## YouTube description
 ```
+TERMS & CONDITIONS | Episode 1: SOFT MODE
+
 Two years na niyang sinasabi. Ngayon lang niya narinig.
 
 Pagod na si Rey sa away. Kaya bumili siya ng earpiece na pinalalambing ang lahat ng sinasabi ng asawa niyang si Alma. Walang sigaw. Walang sumbat. 347 na araw na walang away.
@@ -43,6 +47,8 @@ soft mode,terms and conditions series,pinoy animation,tagalog animation,filipino
 
 ## Reels / Shorts caption
 ```
+TERMS & CONDITIONS | Episode 1: SOFT MODE
+
 Two years na niyang sinasabi. Ngayon lang niya narinig. 🎧
 
 Kung may earpiece na kayang palambingin ang lahat ng sinasabi ng asawa mo… isusuot mo ba?
