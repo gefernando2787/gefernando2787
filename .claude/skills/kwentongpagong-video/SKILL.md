@@ -130,6 +130,7 @@ Look at these first: `storyboards/images_terms/locations/cast_1.jpg` to `cast_3.
   - `<story>_narration.txt`: ElevenLabs v3 emotion tags only, no titles or speaker labels
   - `<story>_dialogue.txt`: labels for Text to Dialogue that always show gender and age: `NAME (BATANG LALAKI / BATANG BABAE / LALAKI / BABAE / MATANDANG LALAKI / MATANDANG BABAE, age):`
   - In the one-voice script, put a voice tag at every change of speaker, e.g. `[very old man, weak trembling voice]`. Pattern: `V` in `storyboards/video_pagasa/captions.py`.
+- **ElevenLabs script format:** no character names. The bracket holds only age, kind of voice and emotion: `[55-year-old man, deep voice, shouting angrily] Rey! …`. One line per speaker turn, parts under 4,800 characters, numbers in words.
 
 ## 3. Video (after the owner uploads the ElevenLabs mp3, voice "Pio – Friendly")
 1. **ASR:** Whisper word timings, then map each line to a shot.
