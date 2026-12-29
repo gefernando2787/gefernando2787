@@ -2,7 +2,7 @@
 import { direct, FG, PAL } from './ep1_cine.js';
 import { near } from './ep2_fg.js';
 Object.assign(FG, near);
-const P3 = { bed: { c: .34, sh: '#141c40', hi: '#fff2de', leak: ['#ffc070', .95, .5, .22] }, sala: { c: .28, sh: '#2a1a12', hi: '#fff4e2', leak: ['#ffd090', .9, 0, .24] }, rain: { c: .46, sh: '#0a1434', hi: '#eaf0ff', leak: ['#ffb060', .8, .3, .16] }, noah: { c: .4, sh: '#101a40', hi: '#eef2ff', leak: ['#ffe2b0', .9, .7, .16] }, lost: { c: .4, sh: '#0a1230', hi: '#dfe6f8', leak: ['#6f92e0', .1, .1, .14], sat: .24 }, alley: { c: .3, sh: '#241636', hi: '#fff0de', leak: ['#ff9a5a', .5, .2, .2] } };
+const P3 = { bed: { c: .34, sh: '#141c40', hi: '#fff2de', leak: ['#ffc070', .95, .5, .22] }, sala: { c: .28, sh: '#1c1a2c', hi: '#dfe8ff', leak: ['#ffd090', .9, 0, .12] }, rain: { c: .46, sh: '#0a1434', hi: '#eaf0ff', leak: ['#ffb060', .8, .3, .16] }, noah: { c: .4, sh: '#101a40', hi: '#eef2ff', leak: ['#ffe2b0', .9, .7, .16] }, lost: { c: .4, sh: '#0a1230', hi: '#dfe6f8', leak: ['#6f92e0', .1, .1, .14], sat: .24 }, alley: { c: .3, sh: '#241636', hi: '#fff0de', leak: ['#ff9a5a', .5, .2, .2] } };
 const pal = (id, set, v) => set === 'bintana' ? P3.rain : set === 'nursery' ? P3.noah : set === 'lobby' ? PAL.corp : set === 'abroad' ? PAL.night : set === 'eskinita' ? P3.alley : v.day ? PAL.dawn : /^[78]/.test(id) ? P3.lost : set === 'silid' ? P3.bed : P3.sala;
 const PLAN = {
   '1a': { a: [-1.1, 0], y: [2.3, 1.5], p: 1.24 }, '1c': { a: [-.4, .1], y: 1.0, p: 1.16, bl: 6 }, '1d': { a: [.5, .1], y: 1.3, p: 1.2, sx: [.42, .5], bl: 5 }, '1k': { a: [-.3, .1], y: 1.3, p: 1.3, bl: 8 },
