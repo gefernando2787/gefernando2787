@@ -519,86 +519,9 @@
    "act": "Hindi tumingin sa kawali."
   },
   {
-   "id": "4f4",
-   "dur": 2.95,
-   "start": 140.55,
-   "seq": 4,
-   "sp": "ALMA",
-   "ln": "[sweet, bubbly] Love, panoorin natin ’yung bagong series!",
-   "at": 0.14,
-   "len": 2.47,
-   "act": "Seryoso ang mukha ni Alma. May hawak siyang listahan ng gastos."
-  },
-  {
-   "id": "4f5",
-   "dur": 2.5,
-   "start": 143.5,
-   "seq": 4,
-   "sp": "REY",
-   "ln": "[excited] Sige! Ako na’ng bahala sa popcorn.",
-   "at": 0.14,
-   "len": 2.03,
-   "act": "Masaya siyang umalis."
-  },
-  {
-   "id": "4f6",
-   "dur": 2.05,
-   "start": 146,
-   "seq": 4,
-   "sp": null,
-   "ln": null,
-   "at": 0.5,
-   "len": 0,
-   "act": "Naiwan si Alma sa mesa kasama ang mga bill. Siya na ang nagbayad."
-  },
-  {
-   "id": "4w1",
-   "dur": 3.55,
-   "start": 148.05,
-   "seq": 4,
-   "sp": "BOSS",
-   "ln": "[shouting, furious] Rey! Pangatlong maling report mo na ’to ngayong linggo!",
-   "at": 0.3,
-   "len": 2.95,
-   "act": "Sa opisina. Sigaw ng boss na narinig ng lahat. Nagtago ang mga katrabaho sa likod ng monitor."
-  },
-  {
-   "id": "4w2",
-   "dur": 3.8,
-   "start": 151.6,
-   "seq": 4,
-   "sp": "BOSS",
-   "ln": "[sweet, admiring] Rey! Ang galing mo talaga. Idol kita!",
-   "at": 0.14,
-   "len": 3.34,
-   "act": "Parehong galit na mukha. Pero ito ang narinig ni Rey."
-  },
-  {
-   "id": "4w3",
-   "dur": 3.05,
-   "start": 155.4,
-   "seq": 4,
-   "sp": "REY",
-   "ln": "[touched, sincere] Salamat po, sir! Kayo po ang idol ko.",
-   "at": 0.14,
-   "len": 2.61,
-   "act": "Napahawak sa dibdib si Rey. Kinilig."
-  },
-  {
-   "id": "4w4",
-   "dur": 3.1,
-   "start": 158.45,
-   "seq": 4,
-   "sp": "MATE",
-   "ln": "[whispering, amazed] Grabe… hindi man lang siya natinag.",
-   "at": 0.14,
-   "len": 2.66,
-   "act": "Bulong ng katrabaho. Akala niya, matapang si Rey."
-  },
-  {
    "id": "4w5",
    "dur": 3.05,
-   "start": 161.55,
+   "start": 140.55,
    "seq": 4,
    "sp": "DRIVER",
    "ln": "[shouting, angry] Hoy! Tumingin ka naman sa dinadaanan mo!",
@@ -609,7 +532,7 @@
   {
    "id": "4w6",
    "dur": 2.8,
-   "start": 164.6,
+   "start": 143.6,
    "seq": 4,
    "sp": "DRIVER",
    "ln": "[sweet, cheerful] Good morning, pogi! Ingat ka, ha!",
@@ -620,13 +543,90 @@
   {
    "id": "4w7",
    "dur": 2.65,
-   "start": 167.4,
+   "start": 146.4,
    "seq": 4,
    "sp": "REY",
    "ln": "[waving, happy] Kayo rin po, manong!",
    "at": 0.14,
    "len": 1.6,
    "act": "Kumaway si Rey. Natulala ang driver."
+  },
+  {
+   "id": "4w1",
+   "dur": 3.55,
+   "start": 149.05,
+   "seq": 4,
+   "sp": "BOSS",
+   "ln": "[shouting, furious] Rey! Pangatlong maling report mo na ’to ngayong linggo!",
+   "at": 0.3,
+   "len": 2.95,
+   "act": "Sa opisina. Sigaw ng boss na narinig ng lahat. Nagtago ang mga katrabaho sa likod ng monitor."
+  },
+  {
+   "id": "4w2",
+   "dur": 3.8,
+   "start": 152.6,
+   "seq": 4,
+   "sp": "BOSS",
+   "ln": "[sweet, admiring] Rey! Ang galing mo talaga. Idol kita!",
+   "at": 0.14,
+   "len": 3.34,
+   "act": "Parehong galit na mukha. Pero ito ang narinig ni Rey."
+  },
+  {
+   "id": "4w3",
+   "dur": 3.05,
+   "start": 156.4,
+   "seq": 4,
+   "sp": "REY",
+   "ln": "[touched, sincere] Salamat po, sir! Kayo po ang idol ko.",
+   "at": 0.14,
+   "len": 2.61,
+   "act": "Napahawak sa dibdib si Rey. Kinilig."
+  },
+  {
+   "id": "4w4",
+   "dur": 3.1,
+   "start": 159.45,
+   "seq": 4,
+   "sp": "MATE",
+   "ln": "[whispering, amazed] Grabe… hindi man lang siya natinag.",
+   "at": 0.14,
+   "len": 2.66,
+   "act": "Bulong ng katrabaho. Akala niya, matapang si Rey."
+  },
+  {
+   "id": "4f4",
+   "dur": 2.95,
+   "start": 162.55,
+   "seq": 4,
+   "sp": "ALMA",
+   "ln": "[sweet, bubbly] Love, panoorin natin ’yung bagong series!",
+   "at": 0.14,
+   "len": 2.47,
+   "act": "Seryoso ang mukha ni Alma. May hawak siyang listahan ng gastos."
+  },
+  {
+   "id": "4f5",
+   "dur": 2.5,
+   "start": 165.5,
+   "seq": 4,
+   "sp": "REY",
+   "ln": "[excited] Sige! Ako na’ng bahala sa popcorn.",
+   "at": 0.14,
+   "len": 2.03,
+   "act": "Masaya siyang umalis."
+  },
+  {
+   "id": "4f6",
+   "dur": 2.05,
+   "start": 168,
+   "seq": 4,
+   "sp": null,
+   "ln": null,
+   "at": 0.5,
+   "len": 0,
+   "act": "Naiwan si Alma sa mesa kasama ang mga bill. Siya na ang nagbayad."
   },
   {
    "id": "4g",
