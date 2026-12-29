@@ -7,7 +7,7 @@
 
 **Isang recording lang ang kailangan.** Script: `mom-on-duty_dialogue_part*.txt` (edad, klase ng boses at emosyon ang nasa bracket).
 **Engine:** `images_terms/2d/ep3.js` (shots), `ep3_cards.js` (inserts), `ep3_cine.js` (camera), bagong set `tahanan`, `silid`, `bintana`, `nursery` sa `ep3_sets.js`. `AR=169|916 node ep3.cjs <dir>`, tapos `python3 images_terms/ep3/build_docs.py`.
-Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
+**Tapos na ang video: YouTube 13:36, Reels 3:53.** Tantiya bago ang recording ang mga oras sa ibaba at sa table. **May spoiler ang file na ito.**
 
 ## Ang ideya
 Si Grace, isang OFW, ay kumuha ng proxy mom para maging boses niya sa mga anak. Pag-uwi niya, may naririnig ang mga bata gabi-gabi na hindi niya sinabi. Tatlong taon na palang walang signal. Bawat "mahal kayo ni Mama" ay galing kay Mila, na ni minsan ay hindi sinabing galing sa kaniya.
