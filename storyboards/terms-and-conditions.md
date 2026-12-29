@@ -10,7 +10,7 @@
 2. **Cry for Me** (was Ang Tagaiyak)
 3. **Mom on Duty** (video done: YouTube 13:36, Reels 3:53; `mom-on-duty.md`) (was Inay, Inc.; the company in the story and its street signs keep the name Inay, Inc.)
 4. **Delete for Everyone** (video done: YouTube 14:38, Reels 4:27) (storyboard and script done: `delete-for-everyone.md`) (was Saksi)
-5. **Sorry on Repeat** (was Patawad, Ulit)
+5. **Sorry on Repeat** (storyboard and script done: `sorry-on-repeat.md`) (was Patawad, Ulit)
 
 ## Cast (all new, see `images_terms/locations/cast_1-3.jpg`)
 | Character | Episode | Who |
