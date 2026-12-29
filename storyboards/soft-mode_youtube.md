@@ -11,7 +11,7 @@ TERMS & CONDITIONS | Episode 1: SOFT MODE
 
 Two years na niyang sinasabi. Ngayon lang niya narinig.
 
-Pagod na si Rey sa away. Kaya bumili siya ng earpiece na pinalalambing ang lahat ng sinasabi ng asawa niyang si Alma. Walang sigaw. Walang sumbat. 347 na araw na walang away.
+Pagod na si Rey sa away. Kaya bumili siya ng earpiece na pinalalambing ang lahat ng sinasabi ng asawa niyang si Alma. Walang sigaw. Walang sumbat. 365 na araw na walang away.
 
 Pero may isang linya sa kontrata na hindi niya binasa.
 
