@@ -1,13 +1,13 @@
-BOSS (LALAKI, 55): [shouting, furious] Rey! Pangatlong maling report mo na 'to ngayong linggo!
+BOSS (LALAKI, 55): [shouting, furious, deep voice] Rey! Pangatlong maling report mo na 'to ngayong linggo!
 
-BOSS (LALAKI, 55): [sweet, admiring] Rey! Ang galing mo talaga. Idol kita!
+BOSS (LALAKI, 55): [very sweet, admiring, same deep voice] Rey! Ang galing mo talaga. Idol kita!
 
-REY (LALAKI, 34): [touched, sincere] Salamat po, sir! Kayo po ang idol ko.
+REY (LALAKI, 34): [touched, shy laugh] Salamat po, sir! Kayo po ang idol ko.
 
 KATRABAHO (BABAE, 28): [whispering, amazed] Grabe… hindi man lang siya natinag.
 
-DRIVER (LALAKI, 50): [shouting, angry] Hoy! Tumingin ka naman sa dinadaanan mo!
+DRIVER (LALAKI, 50): [shouting, angry, rough voice] Hoy! Tumingin ka naman sa dinadaanan mo!
 
-DRIVER (LALAKI, 50): [sweet, cheerful] Good morning, pogi! Ingat ka, ha!
+DRIVER (LALAKI, 50): [sweet, cheerful, same rough voice] Good morning, pogi! Ingat ka, ha!
 
 REY (LALAKI, 34): [laughing, happy] Kayo rin po, manong!
