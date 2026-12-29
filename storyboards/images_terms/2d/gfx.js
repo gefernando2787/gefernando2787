@@ -393,7 +393,7 @@ export function face(g, sp, ex, R, o) {
   }
   if (sp.lips && !['happy', 'laughcry', 'shock', 'shout'].includes(ex)) ell(g, mx, my + R * .01, R * .09, R * .04, '#c0302e');
   if (sp.sil) return;
-  for (const bx of [-R * .6, R * .6]) { g.save(); g.fillStyle = radgrad(g, bx, R * .36, R * .22, [[0, 'rgba(238,110,95,.6)'], [1, 'rgba(238,110,95,0)']]); g.fillRect(bx - R * .24, R * .12, R * .48, R * .48); g.restore(); }
+  if (!sp.sick) for (const bx of [-R * .6, R * .6]) { g.save(); g.fillStyle = radgrad(g, bx, R * .36, R * .22, [[0, 'rgba(238,110,95,.6)'], [1, 'rgba(238,110,95,0)']]); g.fillRect(bx - R * .24, R * .12, R * .48, R * .48); g.restore(); }
   curve(g, [[mx + R * .03, my - R * .26], [mx - R * .05, my - R * .2], [mx + R * .02, my - R * .14]], 'rgba(90,45,25,.7)', lw * .55);   // little nose
   if (sp.freckles !== false) for (const [fx2, fy2] of [[-.62, .2], [-.5, .26], [-.7, .3], [.58, .22], [.68, .3]]) circ(g, fx2 * R, fy2 * R, R * .018, 'rgba(120,60,30,.35)');
   if (sp.bags || o.bags) for (const e of [e1, e2]) curve(g, [[e - R * .13, ey + R * .2], [e, ey + R * .27], [e + R * .13, ey + R * .2]], '#9b9590', lw * .5);
