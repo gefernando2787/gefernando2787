@@ -18,7 +18,17 @@ Isang tawag lang daw. Iyon ang sabi nila.
 Isusuko mo ba ang alaala ng taong mahal mo, para malinis ang pangalan niya?
 
 ⏱ MGA BAHAGI
-@@TS@@
+0:00 Sino po siya?
+0:34 Bahay ng mga paalala
+1:55 Ang nakita niya
+2:55 Overtime
+3:42 Walang tao sa loob
+5:12 Susunod na kaso
+6:06 Objection
+7:57 Ang huling tawag
+9:46 Panalo
+11:19 Bahay ng iba
+12:26 Tsismis
 
 💬 Kung ikaw ang makakalimot, sino ang gusto mong magkuwento sa 'yo ng buhay mo? I-comment ang pangalan niya.
 
