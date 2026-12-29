@@ -2,12 +2,12 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **15:02** | 259 |
-| **FB Reels** | 9:16 | **4:32** | 86 |
+| **YouTube** | 16:9 | **14:38** | 259 |
+| **FB Reels** | 9:16 | **4:27** | 86 |
 
 **Isang recording lang ang kailangan.** Script: `delete-for-everyone_dialogue_part*.txt` (edad, klase ng boses at emosyon ang nasa bracket).
 **Engine:** `images_terms/2d/ep4.js` (shots), `ep4_cards.js` (inserts), `ep4_cine.js` (camera), bagong set `tirahan`, `pasilyo`, `hukom`, `bodega` sa `ep4_sets.js`. `AR=169|916 node ep4.cjs <dir>`, tapos `python3 images_terms/ep4/build_docs.py`.
-Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
+Tapos na ang video; ang haba sa itaas ay mula sa totoong boses. **May spoiler ang file na ito.**
 
 ## Ang ideya
 Namatay sa sunog ang asawa ni Nena, pero ayon sa kompanya, siya ang nagsunog at tumakas. Ang huling tawag nila ang tanging patunay na hindi. Isinuko ni Nena ang sariling alaala para luminis ang pangalan ni Dario. Kinuha ng Terms & Co. ang mismong alaala, pati ang lahat ng "konteksto" na hiningi ng kabila. Nanalo siya sa kaso, at nakalimutan niya kung sino ang ipinaglaban niya.
