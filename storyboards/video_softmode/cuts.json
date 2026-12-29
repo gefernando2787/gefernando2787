@@ -915,5 +915,54 @@
 32.68,
 "VERA",
 "Masakit po ba, sir? Good news. May iiyak para sa ’yo."
+],
+"4w1": [
+4,
+0,
+3.1,
+"BOSS",
+"Rey! Pangatlong maling report mo na ’to ngayong linggo!"
+],
+"4w2": [
+4,
+3.3,
+6.78,
+"BOSS",
+"Rey! Ang galing mo talaga. Idol kita!"
+],
+"4w3": [
+4,
+6.8,
+9.58,
+"REY",
+"Salamat po, sir! Kayo po ang idol ko."
+],
+"4w4": [
+4,
+9.62,
+12.45,
+"MATE",
+"Grabe… hindi man lang siya natinag."
+],
+"4w5": [
+4,
+12.52,
+14.95,
+"DRIVER",
+"Hoy! Tumingin ka naman sa dinadaanan mo!"
+],
+"4w6": [
+4,
+14.98,
+17.38,
+"DRIVER",
+"Good morning, pogi! Ingat ka, ha!"
+],
+"4w7": [
+4,
+17.4,
+19.15,
+"REY",
+"Kayo rin po, manong!"
 ]
 }

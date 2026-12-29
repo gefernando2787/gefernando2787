@@ -1,5 +1,5 @@
 {
- "total": 557.15,
+ "total": 579.15,
  "shots": [
   {
    "id": "1a",
@@ -552,9 +552,86 @@
    "act": "Naiwan si Alma sa mesa kasama ang mga bill. Siya na ang nagbayad."
   },
   {
+   "id": "4w1",
+   "dur": 3.55,
+   "start": 148.05,
+   "seq": 4,
+   "sp": "BOSS",
+   "ln": "[shouting, furious] Rey! Pangatlong maling report mo na ’to ngayong linggo!",
+   "at": 0.3,
+   "len": 2.95,
+   "act": "Sa opisina. Sigaw ng boss na narinig ng lahat. Nagtago ang mga katrabaho sa likod ng monitor."
+  },
+  {
+   "id": "4w2",
+   "dur": 3.8,
+   "start": 151.6,
+   "seq": 4,
+   "sp": "BOSS",
+   "ln": "[sweet, admiring] Rey! Ang galing mo talaga. Idol kita!",
+   "at": 0.14,
+   "len": 3.34,
+   "act": "Parehong galit na mukha. Pero ito ang narinig ni Rey."
+  },
+  {
+   "id": "4w3",
+   "dur": 3.05,
+   "start": 155.4,
+   "seq": 4,
+   "sp": "REY",
+   "ln": "[touched, sincere] Salamat po, sir! Kayo po ang idol ko.",
+   "at": 0.14,
+   "len": 2.61,
+   "act": "Napahawak sa dibdib si Rey. Kinilig."
+  },
+  {
+   "id": "4w4",
+   "dur": 3.1,
+   "start": 158.45,
+   "seq": 4,
+   "sp": "MATE",
+   "ln": "[whispering, amazed] Grabe… hindi man lang siya natinag.",
+   "at": 0.14,
+   "len": 2.66,
+   "act": "Bulong ng katrabaho. Akala niya, matapang si Rey."
+  },
+  {
+   "id": "4w5",
+   "dur": 3.05,
+   "start": 161.55,
+   "seq": 4,
+   "sp": "DRIVER",
+   "ln": "[shouting, angry] Hoy! Tumingin ka naman sa dinadaanan mo!",
+   "at": 0.45,
+   "len": 2.29,
+   "act": "Tumawid si Rey nang hindi lumilingon. Muntik na siya. Bumaba ang driver ng jeep."
+  },
+  {
+   "id": "4w6",
+   "dur": 2.8,
+   "start": 164.6,
+   "seq": 4,
+   "sp": "DRIVER",
+   "ln": "[sweet, cheerful] Good morning, pogi! Ingat ka, ha!",
+   "at": 0.14,
+   "len": 2.32,
+   "act": "Ito ang narinig ni Rey. Hindi niya alam na muntik na siyang masagasaan."
+  },
+  {
+   "id": "4w7",
+   "dur": 2.65,
+   "start": 167.4,
+   "seq": 4,
+   "sp": "REY",
+   "ln": "[waving, happy] Kayo rin po, manong!",
+   "at": 0.14,
+   "len": 1.6,
+   "act": "Kumaway si Rey. Natulala ang driver."
+  },
+  {
    "id": "4g",
    "dur": 3.05,
-   "start": 148.05,
+   "start": 170.05,
    "seq": 4,
    "sp": null,
    "ln": null,
@@ -565,7 +642,7 @@
   {
    "id": "4h",
    "dur": 3.7,
-   "start": 151.1,
+   "start": 173.1,
    "seq": 4,
    "sp": "REY",
    "ln": "[happy, proud] Happy anniversary, love. Isang taon na tayong walang away.",
@@ -576,7 +653,7 @@
   {
    "id": "4i",
    "dur": 1.95,
-   "start": 154.8,
+   "start": 176.8,
    "seq": 4,
    "sp": "ALMA",
    "ln": "[sweet, light] Ang saya ko, love.",
@@ -587,7 +664,7 @@
   {
    "id": "4j",
    "dur": 4.55,
-   "start": 156.75,
+   "start": 178.75,
    "seq": 4,
    "sp": "REY",
    "ln": "[tender] Dati, takot akong umuwi. Ngayon… nagmamadali na ’ko.",
@@ -598,7 +675,7 @@
   {
    "id": "4k",
    "dur": 2.4,
-   "start": 161.3,
+   "start": 183.3,
    "seq": 4,
    "sp": null,
    "ln": null,
@@ -609,7 +686,7 @@
   {
    "id": "4k1",
    "dur": 2.75,
-   "start": 163.7,
+   "start": 185.7,
    "seq": 4,
    "sp": null,
    "ln": null,
@@ -620,7 +697,7 @@
   {
    "id": "4l",
    "dur": 2.75,
-   "start": 166.45,
+   "start": 188.45,
    "seq": 4,
    "sp": null,
    "ln": null,
@@ -631,7 +708,7 @@
   {
    "id": "4l1",
    "dur": 2.95,
-   "start": 169.2,
+   "start": 191.2,
    "seq": 4,
    "sp": "ALMA",
    "ln": "[sweet, excited] Love, may nakita akong magandang kurtina!",
@@ -642,7 +719,7 @@
   {
    "id": "4l2",
    "dur": 3.05,
-   "start": 172.15,
+   "start": 194.15,
    "seq": 4,
    "sp": "REY",
    "ln": "[happy, generous] Go, love! Bilhin mo na! Deserve mo ’yan.",
@@ -653,7 +730,7 @@
   {
    "id": "4l3",
    "dur": 2.05,
-   "start": 175.2,
+   "start": 197.2,
    "seq": 4,
    "sp": null,
    "ln": null,
@@ -664,7 +741,7 @@
   {
    "id": "4m",
    "dur": 2.1,
-   "start": 177.25,
+   "start": 199.25,
    "seq": 4,
    "sp": "REY",
    "ln": "[casual, from the next room] Love, may check-up ka pala?",
@@ -675,7 +752,7 @@
   {
    "id": "4n",
    "dur": 2.3,
-   "start": 179.35,
+   "start": 201.35,
    "seq": 4,
    "sp": "ALMA",
    "ln": "[sweet, cheerful] Oo, love. Okay naman lahat!",
@@ -686,7 +763,7 @@
   {
    "id": "4o",
    "dur": 2.85,
-   "start": 181.65,
+   "start": 203.65,
    "seq": 4,
    "sp": "REY",
    "ln": "[relieved] Hay, buti naman. Kinabahan ako ro’n.",
@@ -697,7 +774,7 @@
   {
    "id": "4p",
    "dur": 2.05,
-   "start": 184.5,
+   "start": 206.5,
    "seq": 4,
    "sp": "REY",
    "ln": "[noticing, soft] O… ba’t ka umiiyak?",
@@ -708,7 +785,7 @@
   {
    "id": "4q",
    "dur": 2.35,
-   "start": 186.55,
+   "start": 208.55,
    "seq": 4,
    "sp": "ALMA",
    "ln": "[sweet, giggling] Napuwing lang ako, love.",
@@ -719,7 +796,7 @@
   {
    "id": "4q1",
    "dur": 2.65,
-   "start": 188.9,
+   "start": 210.9,
    "seq": 4,
    "sp": "REY",
    "ln": "[sleepy, looking at the window] Love… nasaan na pala ’yung kurtina?",
@@ -730,7 +807,7 @@
   {
    "id": "4r",
    "dur": 2.15,
-   "start": 191.55,
+   "start": 213.55,
    "seq": 4,
    "sp": null,
    "ln": null,
@@ -741,7 +818,7 @@
   {
    "id": "5a",
    "dur": 2.2,
-   "start": 193.7,
+   "start": 215.7,
    "seq": 5,
    "sp": null,
    "ln": null,
@@ -752,7 +829,7 @@
   {
    "id": "5b",
    "dur": 2.35,
-   "start": 195.9,
+   "start": 217.9,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[sweet, light, slightly distorted at the end] I'm okay, love. Kain ka na.",
@@ -763,7 +840,7 @@
   {
    "id": "5c",
    "dur": 1.7,
-   "start": 198.25,
+   "start": 220.25,
    "seq": 5,
    "sp": null,
    "ln": null,
@@ -774,7 +851,7 @@
   {
    "id": "5d",
    "dur": 3.7,
-   "start": 199.95,
+   "start": 221.95,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[quiet, tired, voice breaking] Rey… hindi ako okay. Matagal na.",
@@ -785,7 +862,7 @@
   {
    "id": "5e",
    "dur": 1.95,
-   "start": 203.65,
+   "start": 225.65,
    "seq": 5,
    "sp": "REY",
    "ln": "[stunned, almost whispering] Ano'ng… sinabi mo?",
@@ -796,7 +873,7 @@
   {
    "id": "5f",
    "dur": 2.55,
-   "start": 205.6,
+   "start": 227.6,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[shocked, barely breathing] Narinig mo… 'yon?",
@@ -807,7 +884,7 @@
   {
    "id": "5g",
    "dur": 2.95,
-   "start": 208.15,
+   "start": 230.15,
    "seq": 5,
    "sp": "REY",
    "ln": "[scared] Love, bakit… bakit gan'yan ang boses mo?",
@@ -818,7 +895,7 @@
   {
    "id": "5h",
    "dur": 3.3,
-   "start": 211.1,
+   "start": 233.1,
    "seq": 5,
    "sp": null,
    "ln": null,
@@ -829,7 +906,7 @@
   {
    "id": "5i",
    "dur": 3.7,
-   "start": 214.4,
+   "start": 236.4,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[soft, steady] Ganito ang boses ko, Rey. Dalawang taon na.",
@@ -840,7 +917,7 @@
   {
    "id": "5j",
    "dur": 2.8,
-   "start": 218.1,
+   "start": 240.1,
    "seq": 5,
    "sp": null,
    "ln": null,
@@ -851,7 +928,7 @@
   {
    "id": "5k",
    "dur": 2.65,
-   "start": 220.9,
+   "start": 242.9,
    "seq": 5,
    "sp": "REY",
    "ln": "[afraid of the answer] Ano pa… ano pa ang hindi ko narinig?",
@@ -862,7 +939,7 @@
   {
    "id": "5l",
    "dur": 2.8,
-   "start": 223.55,
+   "start": 245.55,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[quiet] Nand'yan lang. Sa ilalim ng plato mo.",
@@ -873,7 +950,7 @@
   {
    "id": "5m",
    "dur": 3.55,
-   "start": 226.35,
+   "start": 248.35,
    "seq": 5,
    "sp": "REY",
    "ln": "[reading, confused, voice shrinking] Marso?… Love… Enero na.",
@@ -884,7 +961,7 @@
   {
    "id": "5n",
    "dur": 1.8,
-   "start": 229.9,
+   "start": 251.9,
    "seq": 5,
    "sp": "REY",
    "ln": "[breaking] Bakit hindi mo sinabi?",
@@ -895,7 +972,7 @@
   {
    "id": "5o",
    "dur": 4.1,
-   "start": 231.7,
+   "start": 253.7,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[no anger left, almost gentle] Sinabi ko. … Araw-araw.",
@@ -906,7 +983,7 @@
   {
    "id": "5p",
    "dur": 1.65,
-   "start": 235.8,
+   "start": 257.8,
    "seq": 5,
    "sp": "REY",
    "ln": "[searching his memory] No’ng anniversary…",
@@ -917,7 +994,7 @@
   {
    "id": "5q",
    "dur": 1.45,
-   "start": 237.45,
+   "start": 259.45,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[quiet] No’ng anniversary.",
@@ -928,7 +1005,7 @@
   {
    "id": "5r",
    "dur": 2.7,
-   "start": 238.9,
+   "start": 260.9,
    "seq": 5,
    "sp": "REY",
    "ln": "[hoping he is wrong] ’Yung… kurtina?",
@@ -939,7 +1016,7 @@
   {
    "id": "5s",
    "dur": 3.35,
-   "start": 241.6,
+   "start": 263.6,
    "seq": 5,
    "sp": "ALMA",
    "ln": "[almost a whisper] Anong kurtina, Rey?",
@@ -950,7 +1027,7 @@
   {
    "id": "5t",
    "dur": 2.75,
-   "start": 244.95,
+   "start": 266.95,
    "seq": 5,
    "sp": null,
    "ln": null,
@@ -961,7 +1038,7 @@
   {
    "id": "6a",
    "dur": 2.3,
-   "start": 247.7,
+   "start": 269.7,
    "seq": 6,
    "sp": null,
    "ln": null,
@@ -972,7 +1049,7 @@
   {
    "id": "6b",
    "dur": 4.15,
-   "start": 250,
+   "start": 272,
    "seq": 6,
    "sp": "DOKTOR",
    "ln": "[calm, careful] Sir, matagal na po ito. Bakit ngayon lang kayo pumunta?",
@@ -983,7 +1060,7 @@
   {
    "id": "6c",
    "dur": 2.4,
-   "start": 254.15,
+   "start": 276.15,
    "seq": 6,
    "sp": "ALMA",
    "ln": "[simple, no blame] Pumunta po ako. Mag-isa.",
@@ -994,7 +1071,7 @@
   {
    "id": "6d",
    "dur": 4.65,
-   "start": 256.55,
+   "start": 278.55,
    "seq": 6,
    "sp": "DOKTOR",
    "ln": "[gentle] Gagawin po namin ang lahat. Pero… sana po, mas maaga.",
@@ -1005,7 +1082,7 @@
   {
    "id": "6e",
    "dur": 2.15,
-   "start": 261.2,
+   "start": 283.2,
    "seq": 6,
    "sp": null,
    "ln": null,
@@ -1016,7 +1093,7 @@
   {
    "id": "6f",
    "dur": 1.5,
-   "start": 263.35,
+   "start": 285.35,
    "seq": 6,
    "sp": "ALMA",
    "ln": "[curious, tired] Bakit mo ginawa?",
@@ -1027,7 +1104,7 @@
   {
    "id": "6g",
    "dur": 6.15,
-   "start": 264.85,
+   "start": 286.85,
    "seq": 6,
    "sp": "REY",
    "ln": "[ashamed] No'ng brownout… sinabi mong baka mali na ako ang pinakasalan mo. Natakot akong marinig ulit 'yon.",
@@ -1038,7 +1115,7 @@
   {
    "id": "6h",
    "dur": 7,
-   "start": 271,
+   "start": 293,
    "seq": 6,
    "sp": "ALMA",
    "ln": "[a sad small laugh] Natakot din ako. Kaya ako sumisigaw. Akala ko… mas maririnig mo.",
@@ -1049,7 +1126,7 @@
   {
    "id": "6j",
    "dur": 2.75,
-   "start": 278,
+   "start": 300,
    "seq": 6,
    "sp": null,
    "ln": null,
@@ -1060,7 +1137,7 @@
   {
    "id": "7a",
    "dur": 1.85,
-   "start": 280.75,
+   "start": 302.75,
    "seq": 7,
    "sp": "REY",
    "ln": "[shouting, desperate] Ano'ng kinuha n'yo sa 'kin?!",
@@ -1071,7 +1148,7 @@
   {
    "id": "7b",
    "dur": 2.95,
-   "start": 282.6,
+   "start": 304.6,
    "seq": 7,
    "sp": "VERA",
    "ln": "[gentle, smiling] Wala po, sir. Kayo po ang nagbigay.",
@@ -1082,7 +1159,7 @@
   {
    "id": "7c",
    "dur": 3.15,
-   "start": 285.55,
+   "start": 307.55,
    "seq": 7,
    "sp": "REY",
    "ln": "[crying, furious] Sinabi niyang may sakit siya! Pinalitan n’yo!",
@@ -1093,7 +1170,7 @@
   {
    "id": "7d",
    "dur": 5.05,
-   "start": 288.7,
+   "start": 310.7,
    "seq": 7,
    "sp": "VERA",
    "ln": "[soft, reasonable] Sir, ang hiningi n'yo po, 'yung walang masakit. … Masakit po 'yon.",
@@ -1104,7 +1181,7 @@
   {
    "id": "7d1",
    "dur": 2.2,
-   "start": 293.75,
+   "start": 315.75,
    "seq": 7,
    "sp": "REY",
    "ln": "[hoarse] Bakit hindi n’yo sinabi sa ’kin?",
@@ -1115,7 +1192,7 @@
   {
    "id": "7d2",
    "dur": 3.5,
-   "start": 295.95,
+   "start": 317.95,
    "seq": 7,
    "sp": "VERA",
    "ln": "[pleasant] Sinabi po namin. Page two hundred fourteen.",
@@ -1126,7 +1203,7 @@
   {
    "id": "7d3",
    "dur": 2.15,
-   "start": 299.45,
+   "start": 321.45,
    "seq": 7,
    "sp": "REY",
    "ln": "[begging] Ibalik n’yo ’yung dalawang taon.",
@@ -1137,7 +1214,7 @@
   {
    "id": "7d4",
    "dur": 3.05,
-   "start": 301.6,
+   "start": 323.6,
    "seq": 7,
    "sp": "VERA",
    "ln": "[genuinely apologetic, still smiling] Boses lang po ang kaya naming ibalik.",
@@ -1148,7 +1225,7 @@
   {
    "id": "7f",
    "dur": 5.3,
-   "start": 304.65,
+   "start": 326.65,
    "seq": 7,
    "sp": "VERA",
    "ln": "[kind] Naka-save po lahat. Two hundred thirteen recordings. Kayo po ang unang bumalik.",
@@ -1159,7 +1236,7 @@
   {
    "id": "7g",
    "dur": 2.15,
-   "start": 309.95,
+   "start": 331.95,
    "seq": 7,
    "sp": null,
    "ln": null,
@@ -1170,7 +1247,7 @@
   {
    "id": "8a",
    "dur": 2.15,
-   "start": 312.1,
+   "start": 334.1,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1181,7 +1258,7 @@
   {
    "id": "8b",
    "dur": 3.35,
-   "start": 314.25,
+   "start": 336.25,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[annoyed, real] Hindi ka na naman naglaba? Ang baho ng medyas mo!",
@@ -1192,7 +1269,7 @@
   {
    "id": "8c",
    "dur": 1.8,
-   "start": 317.6,
+   "start": 339.6,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1203,7 +1280,7 @@
   {
    "id": "8d",
    "dur": 3.3,
-   "start": 319.4,
+   "start": 341.4,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[yelling, panicking] Rey! 'Yung kawali, nasusunog! REY!",
@@ -1214,7 +1291,7 @@
   {
    "id": "8e",
    "dur": 5.35,
-   "start": 322.7,
+   "start": 344.7,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[gentle, hurting] Ang saya mo, Rey. Kailan mo ba ako huling tinanong… kung kumusta ako?",
@@ -1225,7 +1302,7 @@
   {
    "id": "8f",
    "dur": 3.8,
-   "start": 328.05,
+   "start": 350.05,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[frightened, whispering] Rey… may nakapa ako rito. Natatakot ako.",
@@ -1236,7 +1313,7 @@
   {
    "id": "8g",
    "dur": 3.1,
-   "start": 331.85,
+   "start": 353.85,
    "seq": 8,
    "sp": "REY",
    "ln": "[happy, in the past] Go, love! Bilhin mo na! Deserve mo 'yan.",
@@ -1247,7 +1324,7 @@
   {
    "id": "8i",
    "dur": 4.25,
-   "start": 334.95,
+   "start": 356.95,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1258,7 +1335,7 @@
   {
    "id": "8j",
    "dur": 6.75,
-   "start": 339.2,
+   "start": 361.2,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[on the phone, trying not to cry] Rey, nasa clinic ako. Ayokong pumasok nang mag-isa. Puntahan mo naman ako… please.",
@@ -1269,7 +1346,7 @@
   {
    "id": "8k",
    "dur": 2.4,
-   "start": 345.95,
+   "start": 367.95,
    "seq": 8,
    "sp": "REY",
    "ln": "[cheerful, through a phone] I love you too, love! Ingat pauwi!",
@@ -1280,7 +1357,7 @@
   {
    "id": "8k1",
    "dur": 2.65,
-   "start": 348.35,
+   "start": 370.35,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1291,7 +1368,7 @@
   {
    "id": "8l",
    "dur": 2.1,
-   "start": 351,
+   "start": 373,
    "seq": 8,
    "sp": "LORNA",
    "ln": "[kind stranger] Miss… may kasama ka ba?",
@@ -1302,7 +1379,7 @@
   {
    "id": "8m",
    "dur": 4.3,
-   "start": 353.1,
+   "start": 375.1,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[a broken smile] Meron po. … Nasa bahay. Masaya.",
@@ -1313,7 +1390,7 @@
   {
    "id": "8m1",
    "dur": 5.2,
-   "start": 357.4,
+   "start": 379.4,
    "seq": 8,
    "sp": "LORNA",
    "ln": "[gently] Sige lang, iiyak mo. … Ako rin, araw-araw. Trabaho ko kasi.",
@@ -1324,7 +1401,7 @@
   {
    "id": "8m2",
    "dur": 5,
-   "start": 362.6,
+   "start": 384.6,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[ashamed, practical] Kailangan daw ng pirma mo. At pera. Hindi ko kaya nang mag-isa, Rey.",
@@ -1335,7 +1412,7 @@
   {
    "id": "8m3",
    "dur": 2.4,
-   "start": 367.6,
+   "start": 389.6,
    "seq": 8,
    "sp": "REY",
    "ln": "[in the past, cheerful] Sige, love. Date tayo sa Sabado!",
@@ -1346,7 +1423,7 @@
   {
    "id": "8o",
    "dur": 3.8,
-   "start": 370,
+   "start": 392,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[practising alone, softly] Paano ko ba sasabihin… nang hindi ka masasaktan?",
@@ -1357,7 +1434,7 @@
   {
    "id": "8o1",
    "dur": 4,
-   "start": 373.8,
+   "start": 395.8,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[just his name, three times, smaller each time] Rey. … Rey… Rey.",
@@ -1368,7 +1445,7 @@
   {
    "id": "8p",
    "dur": 1.8,
-   "start": 377.8,
+   "start": 399.8,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1379,7 +1456,7 @@
   {
    "id": "8q",
    "dur": 2.75,
-   "start": 379.6,
+   "start": 401.6,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1390,7 +1467,7 @@
   {
    "id": "8r",
    "dur": 6.1,
-   "start": 382.35,
+   "start": 404.35,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[whispering, close to the device] Nakita ko ’yung kontrata mo. Akala ko, ayaw mo lang makinig. … Hindi mo pala ako naririnig.",
@@ -1401,7 +1478,7 @@
   {
    "id": "8s",
    "dur": 4.15,
-   "start": 388.45,
+   "start": 410.45,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[a small wet laugh] Gigisingin sana kita. Sisigawan sana kita.",
@@ -1412,7 +1489,7 @@
   {
    "id": "8s1",
    "dur": 3.3,
-   "start": 392.6,
+   "start": 414.6,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[quieter] Pumunta ako ro’n kanina. Ipapa-off ko na sana.",
@@ -1423,7 +1500,7 @@
   {
    "id": "8s2",
    "dur": 2.15,
-   "start": 395.9,
+   "start": 417.9,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1434,7 +1511,7 @@
   {
    "id": "8s3",
    "dur": 3.3,
-   "start": 398.05,
+   "start": 420.05,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[firm, shaking] Patayin n’yo ’yung sa asawa ko. Kailangan niya ’kong marinig.",
@@ -1445,7 +1522,7 @@
   {
    "id": "8s4",
    "dur": 4.4,
-   "start": 401.35,
+   "start": 423.35,
    "seq": 8,
    "sp": "VERA",
    "ln": "[helpful] Puwede po. Isang pindot lang. Maririnig na niya… lahat.",
@@ -1456,7 +1533,7 @@
   {
    "id": "8s5",
    "dur": 3.15,
-   "start": 405.75,
+   "start": 427.75,
    "seq": 8,
    "sp": "VERA",
    "ln": "[softly, almost caring] Tanong lang po, ma’am. Masaya po ba siya ngayon?",
@@ -1467,7 +1544,7 @@
   {
    "id": "8s6",
    "dur": 2.7,
-   "start": 408.9,
+   "start": 430.9,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[defeated by the truth] … Oo.",
@@ -1478,7 +1555,7 @@
   {
    "id": "8t",
    "dur": 4.65,
-   "start": 411.6,
+   "start": 433.6,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[looking at him, full of love] Pero nakangiti ka. Ang tagal na kitang hindi nakitang natulog nang gan’yan.",
@@ -1489,7 +1566,7 @@
   {
    "id": "8u",
    "dur": 4.55,
-   "start": 416.25,
+   "start": 438.25,
    "seq": 8,
    "sp": "ALMA",
    "ln": "[deciding, whispering] Kaya bukas na lang. Bukas… sasabihin ko ulit.",
@@ -1500,7 +1577,7 @@
   {
    "id": "8v",
    "dur": 2.9,
-   "start": 420.8,
+   "start": 442.8,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1511,7 +1588,7 @@
   {
    "id": "8w",
    "dur": 2.55,
-   "start": 423.7,
+   "start": 445.7,
    "seq": 8,
    "sp": "REY",
    "ln": "[barely a voice] Alam mo…",
@@ -1522,7 +1599,7 @@
   {
    "id": "9p1",
    "dur": 2.9,
-   "start": 426.25,
+   "start": 448.25,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -1533,7 +1610,7 @@
   {
    "id": "9p2",
    "dur": 3.9,
-   "start": 429.15,
+   "start": 451.15,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[real, bossy, alive] Rey, hinihiwalay ang puti! Ilang beses ko nang sinabi!",
@@ -1544,7 +1621,7 @@
   {
    "id": "9p3",
    "dur": 1.15,
-   "start": 433.05,
+   "start": 455.05,
    "seq": 9,
    "sp": "REY",
    "ln": "[grinning] Ulit nga?",
@@ -1555,7 +1632,7 @@
   {
    "id": "9p4",
    "dur": 2.6,
-   "start": 434.2,
+   "start": 456.2,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[laughing despite herself] Ay, sira. Kumain ka na nga!",
@@ -1566,7 +1643,7 @@
   {
    "id": "9p5",
    "dur": 1.4,
-   "start": 436.8,
+   "start": 458.8,
    "seq": 9,
    "sp": "REY",
    "ln": "[tasting his own cooking, honest] Ang alat.",
@@ -1577,7 +1654,7 @@
   {
    "id": "9p6",
    "dur": 2.95,
-   "start": 438.2,
+   "start": 460.2,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[teasing, then sincere] Sobra. … Pero ubusin natin.",
@@ -1588,7 +1665,7 @@
   {
    "id": "9p6b",
    "dur": 2.65,
-   "start": 441.15,
+   "start": 463.15,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -1599,7 +1676,7 @@
   {
    "id": "9p7",
    "dur": 3.45,
-   "start": 443.8,
+   "start": 465.8,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[sleepy] Rey. Gising ka pa? … Masakit.",
@@ -1610,7 +1687,7 @@
   {
    "id": "9p8",
    "dur": 2.25,
-   "start": 447.25,
+   "start": 469.25,
    "seq": 9,
    "sp": "REY",
    "ln": "[soft, not looking away] Saan? Sabihin mo sa ’kin.",
@@ -1621,7 +1698,7 @@
   {
    "id": "9a",
    "dur": 2.3,
-   "start": 449.5,
+   "start": 471.5,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -1632,7 +1709,7 @@
   {
    "id": "9b",
    "dur": 1.5,
-   "start": 451.8,
+   "start": 473.8,
    "seq": 9,
    "sp": "REY",
    "ln": "[gentle, trying to smile] Pagalitan mo ’ko.",
@@ -1643,7 +1720,7 @@
   {
    "id": "9c",
    "dur": 1.1,
-   "start": 453.3,
+   "start": 475.3,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[weak, amused] Ha?",
@@ -1654,7 +1731,7 @@
   {
    "id": "9d",
    "dur": 3.05,
-   "start": 454.4,
+   "start": 476.4,
    "seq": 9,
    "sp": "REY",
    "ln": "[serious] Kahit ano. ’Yung totoo. Makikinig ako.",
@@ -1665,7 +1742,7 @@
   {
    "id": "9e",
    "dur": 2.4,
-   "start": 457.45,
+   "start": 479.45,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[weak, teasing] Ang baho pa rin ng medyas mo.",
@@ -1676,7 +1753,7 @@
   {
    "id": "9f",
    "dur": 1.65,
-   "start": 459.85,
+   "start": 481.85,
    "seq": 9,
    "sp": "REY",
    "ln": "[laughing and crying] Ano pa?",
@@ -1687,7 +1764,7 @@
   {
    "id": "9g",
    "dur": 6.05,
-   "start": 461.5,
+   "start": 483.5,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[counting, playful, weak] Ang alat ng luto mo. Ang lakas mong humilik. Lagi mong iniiwang bukas ang ilaw.",
@@ -1698,7 +1775,7 @@
   {
    "id": "9h",
    "dur": 4.05,
-   "start": 467.55,
+   "start": 489.55,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[the smile fades, honest] At natatakot ako, Rey. Takot na takot.",
@@ -1709,7 +1786,7 @@
   {
    "id": "9i",
    "dur": 2.65,
-   "start": 471.6,
+   "start": 493.6,
    "seq": 9,
    "sp": "REY",
    "ln": "[after a long silence, not running away] Ako rin.",
@@ -1720,7 +1797,7 @@
   {
    "id": "9j",
    "dur": 3.85,
-   "start": 474.25,
+   "start": 496.25,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[closing her eyes, at peace] ’Yan. ’Yan lang ang gusto kong marinig.",
@@ -1731,7 +1808,7 @@
   {
    "id": "9j1",
    "dur": 2.7,
-   "start": 478.1,
+   "start": 500.1,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[teasing, weak] Ikaw naman. Reklamo mo.",
@@ -1742,7 +1819,7 @@
   {
    "id": "9j2",
    "dur": 2.1,
-   "start": 480.8,
+   "start": 502.8,
    "seq": 9,
    "sp": "REY",
    "ln": "[trying to joke, failing] Ang bilis.",
@@ -1753,7 +1830,7 @@
   {
    "id": "9j3",
    "dur": 1.2,
-   "start": 482.9,
+   "start": 504.9,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[soft] Ang alin?",
@@ -1764,7 +1841,7 @@
   {
    "id": "9j4",
    "dur": 2.85,
-   "start": 484.1,
+   "start": 506.1,
    "seq": 9,
    "sp": "REY",
    "ln": "[barely holding] Lahat.",
@@ -1775,7 +1852,7 @@
   {
    "id": "9j5",
    "dur": 3.5,
-   "start": 486.95,
+   "start": 508.95,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -1786,7 +1863,7 @@
   {
    "id": "9k",
    "dur": 3.2,
-   "start": 490.45,
+   "start": 512.45,
    "seq": 9,
    "sp": "ALMA",
    "ln": "[soft, a little mischievous] Akin na nga ’yang earpiece. May sasabihin ako.",
@@ -1797,7 +1874,7 @@
   {
    "id": "9l",
    "dur": 4.8,
-   "start": 493.65,
+   "start": 515.65,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -1808,7 +1885,7 @@
   {
    "id": "10z2",
    "dur": 4.1,
-   "start": 498.45,
+   "start": 520.45,
    "seq": 10,
    "sp": "REY",
    "ln": "[to an empty room, small smile] Love… hiwalay na ’yung puti.",
@@ -1819,7 +1896,7 @@
   {
    "id": "10a",
    "dur": 3.5,
-   "start": 502.55,
+   "start": 524.55,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1830,7 +1907,7 @@
   {
    "id": "10b",
    "dur": 4.1,
-   "start": 506.05,
+   "start": 528.05,
    "seq": 10,
    "sp": "ALMA",
    "ln": "[weak, warm, close to the mic] Rey. Kumain ka na? … ’Yung totoo, ha.",
@@ -1841,7 +1918,7 @@
   {
    "id": "10b1",
    "dur": 3.55,
-   "start": 510.15,
+   "start": 532.15,
    "seq": 10,
    "sp": "ALMA",
    "ln": "[weak, smiling] Tahimik na siguro r’yan, ’no? … Walang nagrereklamo.",
@@ -1852,7 +1929,7 @@
   {
    "id": "10b2",
    "dur": 4.75,
-   "start": 513.7,
+   "start": 535.7,
    "seq": 10,
    "sp": "ALMA",
    "ln": "[serious, loving] Huwag mong ipapa-filter ’to, Rey. Kung masakit… pakinggan mo.",
@@ -1863,7 +1940,7 @@
   {
    "id": "10b3",
    "dur": 3.6,
-   "start": 518.45,
+   "start": 540.45,
    "seq": 10,
    "sp": "ALMA",
    "ln": "[almost asleep] Pangako mo ’yan, ha? Araw-araw.",
@@ -1874,7 +1951,7 @@
   {
    "id": "10m1",
    "dur": 1.7,
-   "start": 522.05,
+   "start": 544.05,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1885,7 +1962,7 @@
   {
    "id": "10m2",
    "dur": 1.7,
-   "start": 523.75,
+   "start": 545.75,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1896,7 +1973,7 @@
   {
    "id": "10m3",
    "dur": 1.7,
-   "start": 525.45,
+   "start": 547.45,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1907,7 +1984,7 @@
   {
    "id": "10m4",
    "dur": 2.05,
-   "start": 527.15,
+   "start": 549.15,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1918,7 +1995,7 @@
   {
    "id": "10c",
    "dur": 5.05,
-   "start": 529.2,
+   "start": 551.2,
    "seq": 10,
    "sp": "REY",
    "ln": "[crying, finally honest] Hindi pa, love. … Hindi ako okay.",
@@ -1929,7 +2006,7 @@
   {
    "id": "10d",
    "dur": 4.8,
-   "start": 534.25,
+   "start": 556.25,
    "seq": 10,
    "sp": "VERA",
    "ln": "[bright, warm] Masakit po ba, sir? Good news. May iiyak para sa ’yo.",
@@ -1940,7 +2017,7 @@
   {
    "id": "10e",
    "dur": 2.75,
-   "start": 539.05,
+   "start": 561.05,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1951,7 +2028,7 @@
   {
    "id": "10f",
    "dur": 3.5,
-   "start": 541.8,
+   "start": 563.8,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1963,7 +2040,7 @@
   {
    "id": "10g",
    "dur": 4.75,
-   "start": 545.3,
+   "start": 567.3,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1974,7 +2051,7 @@
   {
    "id": "10h",
    "dur": 3.75,
-   "start": 550.05,
+   "start": 572.05,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -1985,7 +2062,7 @@
   {
    "id": "10i",
    "dur": 3.35,
-   "start": 553.8,
+   "start": 575.8,
    "seq": 10,
    "sp": null,
    "ln": null,

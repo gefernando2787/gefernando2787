@@ -21,13 +21,13 @@ Pero may isang linya sa kontrata na hindi niya binasa.
 0:41 Ang huling away
 1:14 I Agree
 2:05 Araw na walang away
-3:13 2:14 AM
-4:07 Numero 0214
-4:40 Ano'ng kinuha n'yo sa 'kin?
-5:12 213 recordings
-7:06 Araw na may away
-7:29 Ang ospital
-8:18 Recording 214
+3:35 2:14 AM
+4:29 Numero 0214
+5:02 Ano'ng kinuha n'yo sa 'kin?
+5:34 213 recordings
+7:28 Araw na may away
+7:51 Ang ospital
+8:40 Recording 214
 
 💬 Kung ikaw si Rey, pipindutin mo ba ulit?
 

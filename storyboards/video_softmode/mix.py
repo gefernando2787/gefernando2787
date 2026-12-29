@@ -34,7 +34,8 @@ def mood(i):
     if n[0]=='1' and not n.startswith('10'): return 'hook'
     if n.startswith('2p'): return 'warm'
     if n in('2a','2b','2c','2d','2e','2f'): return 'fight'
-    if n=='2g': return 'none'
+    if n in('4w1','4w5','2g'): return 'none'   # the real shouting: the music stops, and comes back with the sweet version
+    if n.startswith('4w'): return 'happy'
     if n=='2k' or (n[0]=='3' and n!='3n'): return 'lobby'
     if n[0]=='2': return 'sad'
     if n in('3n','8i','4g','9p1'): return {'4g':'happy','9p1':'warm','8i':'rec'}.get(n,'none')
@@ -119,6 +120,9 @@ for i in on('2g'): click(at(i,.25),.6); add(fx,at(i,.3),boom(1.4,46),.35)
 for i in on('2a','1j','5a','8p','10g'): add(fx,at(i),boom(),.45)
 for i in on('4g','9p1'):
     for k in range(18): add(fx,at(i,.2+(S[i]['dur']-.8)*(k/18)**.8),box(84+(k%3),.12),.035,.2)
+for i in on('4w1','4w2','4w3','4w4'): add(fx,at(i),bed(S[i]['dur']+.1,180,900,.1),.010); [add(fx,at(i,q),hit(.05,1800,6000,70),.02,.5) for q in rng.uniform(0,S[i]['dur'],int(S[i]['dur']*5))]   # office: hum and typing
+for i in on('4w5','4w6','4w7'): add(fx,at(i),bed(S[i]['dur']+.1,60,420,.1),.05); q=T(S[i]['dur']); add(fx,at(i),np.sign(np.sin(2*np.pi*31*q))*.4*np.minimum(1,q/.1),.012,.4)   # street: traffic and the jeepney's engine
+for i in on('4w5'): q=T(.42); add(fx,at(i)-.34,sum(np.sign(np.sin(2*np.pi*z*q)) for z in(392,494))*np.minimum(1,np.minimum(q,q[::-1])/.02),.10,.4); add(fx,at(i)-.05,bed(.5,1500,4500,.05),.10)   # horn and brakes
 for i in on('4l','8f','5m','5n'):
     for k in range(int((S[i]['dur']-.3)/1.1)): heart(at(i,.3+k*1.1),.24)
 for i in on('8a','8p','10a'): add(fx,at(i,.5),box(88,.3),.05); add(fx,at(i,.68),box(93,.3),.05)
