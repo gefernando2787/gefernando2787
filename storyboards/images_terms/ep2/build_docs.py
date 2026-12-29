@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Episode 2 documents. Usage: python3 build_docs.py <frames 16:9 dir> <frames 9:16 dir> (made by 2d/ep2.cjs). Writes the storyboard, the ElevenLabs scripts in parts, and the two page layouts."""
-import json, re, os, sys
+import json, re, os, sys, glob
 A, B = sys.argv[1:3]; Y, R = [json.load(open(d + '/timeline.json')) for d in (A, B)]; H = os.path.dirname(os.path.abspath(__file__)); O = H + '/../../'
 SEQ = {1: 'MOURNER NO. 7', 2: 'TATLONG MINUTO', 3: 'BAWAL ANG CELLPHONE', 4: 'SINO SI PAOLO?', 5: 'PANG-APATNAPU', 6: '12 MISSED CALLS', 7: 'ALIN DITO ANG AKIN', 8: 'WALA AKONG MARAMDAMAN', 9: 'PAGBABALIK', 10: 'NOT FOR SALE'}
-V = {'LORNA': ('LORNA (BABAE, 45)', 'middle-aged woman, 45, gentle and tired'), 'JIA': ('JIA (BABAE, 19)', 'young woman, 19, cheerful'), 'VERA': ('MS. VERA (BABAE, 35)', 'polished woman, 35, customer service voice'), 'REY': ('REY (LALAKI, 34)', 'man, 34'), 'LEDESMA': ('MRS. LEDESMA (BABAE, 60)', 'wealthy older woman, 60'), 'BOYET': ('BOYET (LALAKI, 40)', 'man, 40, funny and loud'), 'DOKTOR': ('DOKTOR (LALAKI, 55)', 'older man, calm doctor')}
+# ElevenLabs lines carry no names: only age, kind of voice and emotion in the bracket
+V = {'LORNA': '45-year-old woman, gentle voice', 'JIA': '19-year-old girl, bright young voice', 'VERA': '35-year-old woman, polished voice', 'REY': '34-year-old man, warm voice', 'LEDESMA': '60-year-old rich woman, elegant voice', 'BOYET': '40-year-old man, loud funny voice', 'DOKTOR': '55-year-old man, calm deep voice', 'LOLO': '75-year-old man, raspy grandfather voice'}
 tc = lambda s: f'{int(s // 60)}:{int(s % 60):02d}'; plain = lambda t: re.sub(r'\[[^\]]*\]\s*', '', t or '').replace(' … ', ' '); num = {s['id']: f'{i + 1:03d}' for i, s in enumerate(Y['shots'])}
 # one recording feeds both versions; parts stay under 4,500 characters and never cut a sequence unless it is too long
 def parts(fmt):
@@ -14,8 +15,8 @@ def parts(fmt):
         if sum(len(x) + 2 for x in cur) + len(t) > 4400: P.append(cur); cur = []; t = fmt(s, None)
         cur.append(t); prev = s['sp']
     return P + [cur]
-for kind, fmt in (('dialogue', lambda s, p: f"{V[s['sp']][0]}: {s['ln']}"), ('narration', lambda s, p: s['ln'] if s['sp'] == p else f"[{V[s['sp']][1]}] {s['ln']}")):
-    for i, p in enumerate(parts(fmt), 1): open(f'{O}cry-for-me_{kind}_part{i}.txt', 'w').write('\n\n'.join(p) + '\n'); print(kind, i, sum(len(x) + 2 for x in p), 'chars')
+for f in glob.glob(O + 'cry-for-me_dialogue_part*.txt'): os.remove(f)
+for i, p in enumerate(parts(lambda s, _: f"[{V[s['sp']]}, {s['ln'][1:]}"), 1): open(f'{O}cry-for-me_dialogue_part{i}.txt', 'w').write('\n\n'.join(p) + '\n'); print(i, sum(len(x) + 2 for x in p), 'chars', len(p), 'lines')
 def table(T, reels):
     out, cur = [], None
     for i, s in enumerate(T['shots'], 1):
@@ -30,7 +31,7 @@ open(O + 'cry-for-me.md', 'w').write(f"""# TERMS & CONDITIONS · Episode 2: CRY 
 | **YouTube** | 16:9 | **{tc(Y['total'] + 8)}** | {len(Y['shots'])} |
 | **FB Reels** | 9:16 | **{tc(R['total'] + 8)}** | {len(R['shots'])} |
 
-**Isang recording lang ang kailangan.** Lahat ng linya sa Reels ay galing sa YouTube version. Script: `cry-for-me_dialogue_part*.txt` (iba-ibang boses) o `cry-for-me_narration_part*.txt` (iisang boses).
+**Isang recording lang ang kailangan.** Lahat ng linya sa Reels ay galing sa YouTube version. Script: `cry-for-me_dialogue_part*.txt` (edad, klase ng boses at emosyon ang nasa bracket).
 **Engine:** `images_terms/2d/ep2.js` (shots), `ep2_cards.js` (inserts), bagong set `bahay` at `locker` sa `ep2_sets.js`. `AR=169|916 node ep2.cjs <dir>`, tapos `python3 images_terms/ep2/build_docs.py`.
 Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
 
@@ -55,6 +56,10 @@ Trabaho ni Lorna ang umiyak para sa mayayaman. Inililipat sa kaniya ang lungkot 
 - **"Caramelized 'yan, Ma!"** (4) → huling hapunan mag-isa (10). **Sibuyas:** inalis sa plato ni Jia (4) → nasa plato na sa dulo (10).
 - **Eye drops** ni Boyet: biro (3) → hindi na biro (7). **Ang aso:** biro (3) → isinauli rin (9).
 - **"Wala pa pong umaabot sa forty"** (2) → si Lorna ang una (5).
+- **Paano nagsimula si Lorna** (3): janitress ang inaplayan niya; nahawa siya sa iyak ng hindi niya kilala. Patakaran: *"Huwag n'yong aalamin ang pangalan... para hindi n'yo sila maiuwi."* Iyon ang nilabag niya sa bawat eksena.
+- **Lolo Ben** (3): nagkunwaring naibigay ang lungkot niya kay Coring. *"Akin 'to, e."* Bumalik ang linya sa twist (8), at siya ang nagpalakas ng loob ni Lorna (9). **Dalawang kape** (3, 9).
+- **"Magkano ba ang isang araw mo?"** (4) → sobreng ISANG ARAW NI MAMA (7) → *"Bayad na 'tong araw na 'to, 'nak."* (10).
+- **Pekeng iyak:** *"Masyadong maganda"* (4) → ang totoo, pangit at may sipon (9).
 - **"Masakit ang ulo ko"** ni Jia (4, 5): dalawang beses, laging pabiro.
 
 ## Koneksyon sa series

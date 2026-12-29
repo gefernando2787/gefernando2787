@@ -6,6 +6,8 @@ import { CAST, person } from './cast.js';
 Object.assign(CAST, {
   led: { name: 'MRS. LEDESMA', role: 'Ep 2 · ang unang umiyak', h: 160, skin: '#ecc7a4', hair: 'pixie', hc: '#b9b3b0', top: 'suit', c1: '#5b5470', in1: '#e8e0ea', c2: '#5b5470', skirt: true, shoe: '#2a2434', lashes: true, lips: true, glasses: '#c8a25a', bags: true },
   boyet: { name: 'BOYET', role: 'Ep 2 · Mourner No. 3', h: 168, skin: '#b0744a', hair: 'part', hc: '#3a3634', top: 'shirt', c1: '#2b2c34', c2: '#1f2026', shoe: '#17171b', stubble: true },
+  lolo: { name: 'LOLO BEN', role: 'Ep 2 · ang ayaw magbigay', h: 164, skin: '#bd8152', hair: 'part', hc: '#d8d4ce', top: 'polo', c1: '#c9b48a', c2: '#5a5048', shoe: '#4a3426', glasses: '#4a3a2a', bags: true },
+  cli: { name: 'KLIYENTE', role: 'Ep 2 · ang unang iniyakan', h: 161, skin: '#dba274', hair: 'lob', hc: '#2a1c1a', top: 'blouse', c1: '#8fa9b8', c2: '#3a4456', skirt: true, shoe: '#2a2434', lashes: true },
   dok: { name: 'DOKTOR', role: 'Ep 2 · ang doktor', h: 172, skin: '#cf9566', hair: 'buzz', hc: '#6a6664', top: 'suit', c1: '#f6f8f8', in1: '#7fb0b8', c2: '#4a6068', shoe: '#e8e8e4', glasses: '#2a2a30' },
 });
 const face = (g, x, y, r, sp) => { ell(g, x, y + r * 1.9, r * 1.25, r * 1.1, sp.c1, INK, r * .12); circ(g, x, y, r, sp.skin, INK, r * .12); g.beginPath(); g.arc(x, y - r * .05, r * 1.04, Math.PI * .98, Math.PI * 2.02); g.quadraticCurveTo(x + r * .3, y - r * .3, x - r * 1.02, y); g.fillStyle = sp.hc; g.fill(); curve(g, [[x - r * .32, y + r * .42], [x, y + r * .62], [x + r * .32, y + r * .42]], INK, r * .1); circ(g, x - r * .34, y + r * .12, r * .09, INK); circ(g, x + r * .34, y + r * .12, r * .09, INK); };
