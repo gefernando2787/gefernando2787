@@ -8,7 +8,7 @@
 ## Episode titles
 1. **Soft Mode** (was Malambing)
 2. **Cry for Me** (was Ang Tagaiyak)
-3. **Mom on Duty** (storyboard and script done: `mom-on-duty.md`) (was Inay, Inc.; the company in the story and its street signs keep the name Inay, Inc.)
+3. **Mom on Duty** (video done: YouTube 13:36, Reels 3:53; `mom-on-duty.md`) (was Inay, Inc.; the company in the story and its street signs keep the name Inay, Inc.)
 4. **Delete for Everyone** (storyboard and script done: `delete-for-everyone.md`) (was Saksi)
 5. **Sorry on Repeat** (was Patawad, Ulit)
 
