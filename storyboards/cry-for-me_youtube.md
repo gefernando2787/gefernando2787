@@ -35,7 +35,7 @@ Ito ang Episode 2 ng TERMS & CONDITIONS, limang kuwento sa iisang mundo.
 Episode 1: SOFT MODE
 Susunod: MOM ON DUTY
 
-Kung mabigat ang pinagdadaanan mo, may makikinig sa 'yo. NCMH Crisis Hotline: 1553 (libre, 24/7).
+Kung mabigat ang pinagdadaanan mo, may makikinig sa 'yo. NCMH Crisis Hotline (24/7): 1553 sa landline, 0919-057-1553 sa Smart/TNT, 0917-899-8727 sa Globe/TM.
 Ang kuwentong ito ay kathang-isip lamang.
 
 #CryForMe #TermsAndConditions #PinoyAnimation
@@ -56,7 +56,7 @@ Kung puwedeng ipasa ang sakit, pero kasama ang pagmamahal… papayag ka ba?
 
 ▶️ Buong episode: nasa YouTube
 
-Kung mabigat ang pinagdadaanan mo, may makikinig sa 'yo. NCMH Crisis Hotline: 1553 (libre, 24/7).
+Kung mabigat ang pinagdadaanan mo, may makikinig sa 'yo. NCMH Crisis Hotline (24/7): 1553 sa landline, 0919-057-1553 sa Smart/TNT, 0917-899-8727 sa Globe/TM.
 Ang kuwentong ito ay kathang-isip lamang.
 
 #CryForMe #TermsAndConditions #PinoyAnimation #KwentongNanay

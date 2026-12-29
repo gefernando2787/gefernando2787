@@ -2,12 +2,12 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **14:24** | 218 |
-| **FB Reels** | 9:16 | **4:42** | 69 |
+| **YouTube** | 16:9 | **12:19** | 218 |
+| **FB Reels** | 9:16 | **4:09** | 69 |
 
 **Isang recording lang ang kailangan.** Lahat ng linya sa Reels ay galing sa YouTube version. Script: `cry-for-me_dialogue_part*.txt` (edad, klase ng boses at emosyon ang nasa bracket).
 **Engine:** `images_terms/2d/ep2.js` (shots), `ep2_cards.js` (inserts), bagong set `bahay` at `locker` sa `ep2_sets.js`. `AR=169|916 node ep2.cjs <dir>`, tapos `python3 images_terms/ep2/build_docs.py`.
-Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
+Ang mga oras ay galing na sa totoong boses. **May spoiler ang file na ito.**
 
 ## Ang ideya
 Trabaho ni Lorna ang umiyak para sa mayayaman. Inililipat sa kaniya ang lungkot nila, tatlong minuto bawat isa, pang-tuition ng anak niyang si Jia. Nang si Jia na ang mawala, hindi niya mahanap ang sarili niyang luha sa ilalim ng apatnapung lungkot na hindi kaniya.
