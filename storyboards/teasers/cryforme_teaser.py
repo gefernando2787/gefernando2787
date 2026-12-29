@@ -9,7 +9,7 @@ for i, (k, s, d) in enumerate(CUT):
     if L['ln']: at = lambda p: L['at'] + bisect.bisect_left(A[k], p - 1e-6) / 100; ev += [(x + t - s, min(y + t - s, t + d), re.sub(r'^…', '', w).strip()) for x, y, w in [(at(p), at(q) + .08, w) for p, q, w in chunk_line(0, 1, re.sub(r'\[[^\]]*\]\s*', '', L['ln']))] if x + t - s < t + d]
     t += d
 n = len(CUT); a += ['-loop', '1', '-framerate', '60', '-t', f'{card:.3f}', '-i', f"../thumbnails/cry-for-me_{'16x9' if ar == '169' else '9x16'}.png", '-i', f'{V}mix_{ar}.wav']
-fc += f"[{n}:v]scale={W*2}:{H*2},zoompan=z='1+.0004*on':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps=60,setsar=1,fade=in:st=0:d=0.25:color=white[v{n}];" + ''.join(f'[v{i}]' for i in range(n + 1)) + f'concat=n={n+1}:v=1:a=0[vv];'
+fc += f"[{n}:v]scale={W*2}:{H*2},zoompan=z='1+.00015*on':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps=60,setsar=1,fade=in:st=0:d=0.25:color=white[v{n}];" + ''.join(f'[v{i}]' for i in range(n + 1)) + f'concat=n={n+1}:v=1:a=0[vv];'
 ass = f'{R}/teaser_{ar}.ass'; open(ass, 'w').write(HDR[ar] + '\n'.join(logo(t, ar) + [cap(x, y, w, ar) for x, y, w in ev] + [cta(t + .6, 15, ar, (540, 210) if ar == '916' else (1590, 90))]) + '\n')
 for i, (s, o, d) in enumerate(CUT): st = TL[s]['start'] + o; fc += f'[{n+1}:a]atrim={st}:{st+d},asetpts=PTS-STARTPTS,afade=in:d=0.02,afade=out:st={d-.02}:d=0.02[a{i}];'
 st = TL['1l']['start']; fc += f'[{n+1}:a]atrim={st}:{st+card},asetpts=PTS-STARTPTS,apad=whole_dur={card},afade=out:st={card-.6}:d=0.6[a{n}];' + ''.join(f'[a{i}]' for i in range(n + 1)) + f'concat=n={n+1}:v=0:a=1[aa];[vv]ass={ass}:fontsdir=../video_lola/fonts[v]'
