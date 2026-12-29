@@ -8,7 +8,7 @@ V = {'NENA': '33-year-old woman, cheerful bright voice', 'DARIO': '36-year-old m
 tc = lambda s: f'{int(s // 60)}:{int(s % 60):02d}'; plain = lambda t: re.sub(r'\[[^\]]*\]\s*', '', t or '').replace(' … ', ' '); num = {s['id']: f'{i + 1:03d}' for i, s in enumerate(Y['shots'])}
 # the bracket keeps only age, voice and emotion: stage directions stay in the storyboard
 ACT = re.compile(r"over the phone|from the|to herself|to himself|to the|to no one|to a stranger|chewing|scrubbing|while washing|washing|working it out|hearing it|holding|repeating|reciting|reading|by the book|handing|fussing|leaning|choosing|closing|looking|searching|standing|banging|tapping|across the|as the light|on the phone|calling out|calling|remembering|listening|wiping|chin on|only air|giving (in|it)|the (laugh|rhythm)|enjoying|against the rules|one last|from inside|thinking of it|so she|she doesn|as if|no longer|not thinking|not daring|laying it out|careful wording|bound by|before mid|then slowly|wrong and|asking like|her words|her own|late for|then stopping|her face|begging the|the boy|said too many|small nod|without thinking|to the screen|under her breath|in the light|laughing at herself")
-EMO = {'2g1': 'fussing, loving', '2e': 'laughing, embarrassed', '2i': 'excited, proud', '2j': 'muttering, dreading it', '3m': 'firm', '3o': 'crying softly, determined', '5b': 'whispering, in shock', '5d': 'trembling, firm', '5g': 'startled, then smooth', '5n': 'worried, slow', '6g': 'suddenly quiet, stunned', '6j': 'whispering, disbelieving', '6o': 'warm, determined', '6p': 'soft, hopeful', '7i': 'resigned, quiet', '7m': 'polite, cheerful', '7q': 'confident, pleasant', '7u': 'confused, soft', '7z3': 'whispering, crying, desperate', '7z6': 'shouting, stern', '8j': 'crying, gentle, lost', '8n': 'kind, calm', '8o': 'begging, crying', '8p': 'crying, gentle, giving up', '8q': 'shouting, desperate, crying', '9b': 'cheerful, polite', '9c': 'formal', '9o': 'pleading, quiet', '9q': 'soft, motherly, sad', '9r': 'calling out, formal', '9s': 'whispering, heartbroken', '10g2': 'slowly, shocked', '10m': 'soft, thoughtful', '10o': 'smiling, determined', '11h': 'careful, soft', '11k': 'tearful, smiling', '11p': 'frightened, whispering', '11r': 'reading slowly, voice breaking, crying', '11t': 'tearful, curious, childlike', '11x': 'whispering, laughing and crying', '5p': 'crying softly, quiet', '4l': 'light, hiding fear', '4j': 'soft, small cough'}
+EMO = {'2g1': 'fussing, loving', '2e': 'laughing, embarrassed', '2i': 'excited, proud', '2j': 'muttering, dreading it', '3m': 'firm', '3o': 'crying softly, determined', '5b': 'whispering, in shock', '5g': 'startled, then smooth', '5n': 'worried, slow', '6g': 'suddenly quiet, stunned', '6j': 'whispering, disbelieving', '6o': 'warm, determined', '6p': 'soft, hopeful', '7i': 'resigned, quiet', '7m': 'polite, cheerful', '7q': 'confident, pleasant', '7u': 'confused, soft', '7z3': 'whispering, crying, desperate', '7z6': 'shouting, stern', '8j': 'crying, gentle, lost', '8n': 'kind, calm', '8o': 'begging, crying', '8p': 'crying, gentle, giving up', '8q': 'shouting, desperate, crying', '9b': 'cheerful, polite', '9c': 'formal', '9o': 'pleading, quiet', '9q': 'soft, motherly, sad', '9r': 'calling out, formal', '9s': 'whispering, heartbroken', '10g2': 'slowly, shocked', '10m': 'soft, thoughtful', '10o': 'smiling, determined', '11h': 'careful, soft', '11k': 'tearful, smiling', '11p': 'frightened, whispering', '11r': 'reading slowly, voice breaking, crying', '11t': 'tearful, curious, childlike', '11x': 'whispering, laughing and crying', '4l': 'light, hiding fear', '4j': 'soft, small cough', '8b2': 'quiet, concerned', '8k1': 'low, angry', '8l': 'quiet, reluctant', '7y5': 'quiet, moved, formal', '7y6': 'fast, impatient'}
 def voice(s):
     b, t = re.match(r'\[([^\]]*)\]\s*(.*)', s['ln']).groups(); k = [x.strip() for x in b.split(',') if not ACT.search(x.strip())] or ['natural']
     if s['id'] in EMO: k = [EMO[s['id']]]
@@ -43,7 +43,7 @@ open(O + 'delete-for-everyone.md', 'w').write(f"""# TERMS & CONDITIONS · Episod
 Tantiya pa ang mga oras; susunod ito sa totoong boses. **May spoiler ang file na ito.**
 
 ## Ang ideya
-Namatay sa sunog ang asawa ni Nena, pero ayon sa kompanya, *"walang tao sa loob."* Ang huling tawag nila ang tanging patunay. Kinuha ng Terms & Co. ang mismong alaala, pati ang lahat ng "konteksto" na hiningi ng kabila. Nanalo siya sa kaso, at nakalimutan niya kung sino ang ipinaglaban niya.
+Namatay sa sunog ang asawa ni Nena, pero ayon sa kompanya, siya ang nagsunog at tumakas. Ang huling tawag nila ang tanging patunay na hindi. Isinuko ni Nena ang sariling alaala para luminis ang pangalan ni Dario. Kinuha ng Terms & Co. ang mismong alaala, pati ang lahat ng "konteksto" na hiningi ng kabila. Nanalo siya sa kaso, at nakalimutan niya kung sino ang ipinaglaban niya.
 
 **Ang ibig sabihin:** kapag nawala ang alaala mo, ang mga taong nagmahal sa inyo ang magdadala nito.
 
@@ -53,7 +53,7 @@ Namatay sa sunog ang asawa ni Nena, pero ayon sa kompanya, *"walang tao sa loob.
 3. **Turn:** *"Objection."* Bawat patunay, isang alaala ang kapalit, hanggang *"Ano po ulit ang pangalan niya?"*
 4. **Twist 1:** ang kabilang dulo ng tawag. Naka-kandado si Dario. Alam niya, at hindi niya sinabi.
 5. **Climax:** *"Unahin mo ang asawa mo, hija."* Isinigaw ni Nena ang bilin bago ito mawala.
-6. **Twist 2:** *"Sino po'ng nanalo?"* Walang asawang naghahabol, kaya walang babayaran. Ang kalaban ang **sponsor**.
+6. **Twist 2:** malinis na ang pangalan ni Dario sa lahat, pero *"Sino po ang nanalo?"* Walang asawang naghahabol, kaya walang babayaran. Ang kalaban ang **sponsor**.
 7. **Ending:** ang sipol, ang pangalawang plato, ang papel sa ilalim nito, at *"Siya kaya ang bumangga! … Bakit ko alam 'yon?"*
 
 ## Mga itinanim at binalikan
@@ -69,13 +69,27 @@ Namatay sa sunog ang asawa ni Nena, pero ayon sa kompanya, *"walang tao sa loob.
 - **"Pangako"** kay Dario (3) at kay Aling Cion (6) → *"Baka ibang tao po"* (9).
 - **Adobong maalat** (2) → bagong papel ni Nena (11).
 
+## Ano ang naitulong ng bawat alaala sa kaso
+| Alaala | Objection | Napatunayan |
+|---|---|---|
+| Unang pagkikita (taho) | Paano natin alam na asawa niya ang tumawag? | Kilala niya ang boses |
+| Kasal | Nasaan ang patunay na kasal sila? | May karapatan siyang maghabol |
+| Unang araw sa trabaho | Baka may susi siya at nakalabas | Wala siyang susi |
+| Adobo | Baka may dahilan siyang tumakas | Masaya sila |
+| Lagnat | Paano natin alam na hindi niya kayang iwan ang asawa niya? | Hindi siya mang-iiwan |
+| Gabing umuulan | Baka may iba siyang tinatakasan | Saksi siya, hindi kriminal |
+| Huling tawag | (ang mismong ebidensiya) | Nasa loob siya at naka-kandado |
+
 ## Bakit nangyari (logic)
+- **Bakit pumayag si Nena:** *"Mas gusto ko nang ako ang makalimot… kaysa maalala siya ng lahat na masamang tao."*
+- **Ano ang sanhi ng sunog:** lumang kable, dalawang beses nang binalaan ang kompanya. Kapabayaan ito, hindi pagpatay. Walang kinalaman ang aksidenteng nakita ni Dario.
+- **Bakit naka-kandado:** patakaran gabi-gabi laban sa magnanakaw. Walang nagbilang kung may tao pa.
 - **Bakit orihinal ang kinukuha:** puwedeng pekein ang kopya. Ito ang paliwanag ni Ms. Vera, at mukha itong makatwiran.
 - **Bakit nadagdagan ang kinuha:** nasa pahina 61 ang "any context the court requires." Bawat objection ay humihingi ng konteksto.
 - **Bakit hindi niya itinigil:** sa bawat pagkakataon, isa na lang ang hinihingi. Kapag umatras siya, sayang ang lahat ng naibigay na.
 - **Bakit bawal isulat o ikopya:** nasa pahina 61 din. Kaya **tsismis** ang ginamit ng mga kapitbahay: sarili nilang alaala iyon, hindi sa kompanya.
 - **Bakit walang nabayaran:** ang asawa lang ang puwedeng maghabol, at sa rekord, wala siyang asawa.
-- **Bakit hindi tumawag ng tulong si Dario sa sunog:** hindi ito sasabihin ng episode. Ang alam lang natin: ginugol niya ang huling dalawampung minuto sa boses ng asawa niya.
+- **Humingi ba siya ng saklolo:** oo, labing-apat na tawag sa guard, may-ari at bumbero. Hindi sumagot ang may susi. Saka niya tinawagan si Nena.
 
 ## Koneksyon sa series
 - **Mila, Grace, Lia at Ino** (Episode 3): sila ang mga kapitbahay. Ang aral nila noon ang nagligtas kay Nena ngayon.

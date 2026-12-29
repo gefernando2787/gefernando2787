@@ -44,17 +44,21 @@
 
 [35-year-old woman, polished voice, pleasantly] Sa inyo po, ma’am.
 
-[50-year-old man, smooth voice, quick] Objection. Patunay na doon siya nagtatrabaho.
+[50-year-old man, smooth voice, quick, pleasant] Objection. Bantay siya ro’n. Baka may susi siya at nakalabas.
 
-[36-year-old man, warm deep playful voice, thrilled, bursting] Love! Tanggap ako sa bodega! May SSS na tayo!
+[36-year-old man, warm deep playful voice, thrilled, bursting] Love! Tanggap ako sa bodega! Wala raw akong susi, pero may SSS na tayo!
 
-[50-year-old man, smooth voice, faster] Objection.
+[50-year-old man, smooth voice, quick, insinuating] Objection. Baka hindi sila masaya. Baka may dahilan siyang tumakas.
+
+[50-year-old man, smooth voice, quick, pressing] Objection. Paano natin alam na hindi niya kayang iwan ang asawa niya?
 
 [33-year-old woman, cheerful bright voice, sick, hoarse, grumpy] Ayoko ng gamot. Mapait.
 
 [36-year-old man, warm deep playful voice, tender, bossy] Huwag matigas ang ulo. Isusulat ko ’to sa dingding, sige ka.
 
-[50-year-old man, smooth voice, faster still] Objection, Your Honor.
+[60-year-old woman, stern voice, quiet, moved, formal] …Itala. Walang dahilan ang asawa para tumakas.
+
+[50-year-old man, smooth voice, fast, impatient] Objection. Objection, Your Honor.
 
 [33-year-old woman, cheerful bright voice, ashamed, whispering] Ma’am… ano po ulit ang pangalan niya?
 
@@ -72,22 +76,14 @@
 
 [35-year-old woman, polished voice, formal] Handa na po, Your Honor.
 
+[35-year-old woman, polished voice, formal, calm] Labing-apat na tawag po muna, Your Honor. Sa guard. Sa may-ari. Sa bumbero.
+
+[60-year-old woman, stern voice, quiet, concerned] May nagbukas ba ng pinto?
+
+[35-year-old woman, polished voice, soft] Hindi po sumagot ang may susi. … Ang huling tawag po, sa asawa niya.
+
 [36-year-old man, warm deep playful voice, warm, a little breathless, hiding it] Love. Overtime ako.
 
 [33-year-old woman, cheerful bright voice, confused, uneasy] Ano po ’yung usok?
 
 [36-year-old man, warm deep playful voice, tender] Huwag mo munang ibaba. Gusto ko lang marinig kang maghugas ng pinggan.
-
-[33-year-old woman, cheerful bright voice, realizing, horrified] Naka-kandado siya. … Alam niya. Alam niyang hindi na siya makakauwi. Hindi niya sinabi do’n sa babae.
-
-[36-year-old man, warm deep playful voice, very soft, smiling] Nena. Sino’ng bumangga kanino?
-
-[33-year-old woman, cheerful bright voice, lost, crying] Ano po ’yung tinatanong niya? Bakit siya nakangiti?
-
-[65-year-old woman, frail but firm voice, gently] Ikaw ang bumangga, hija. … Sagutin mo siya.
-
-[33-year-old woman, cheerful bright voice, crying, gentle, lost] …Ako raw. Ako raw ang bumangga sa ’yo.
-
-[36-year-old man, warm deep playful voice, a last tender breath] …Sige. Ako na.
-
-[50-year-old man, smooth voice, quiet] …Your Honor. Sa tawag, may binanggit na pulis. Baka nagtatago siya. Kailangan pong… ng konteksto.

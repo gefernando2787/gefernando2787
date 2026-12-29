@@ -137,13 +137,13 @@ C('4p', call('10:02 PM', 1), null, null, 'Tapos na ang tawag. 10:02 PM.', { d: 3
 
 // ==== 5 · nobody inside
 C('5a', news, null, null, 'Balita: nasunog ang bodega ng Norte Storage. Walang tao sa loob, ayon sa may-ari.', { d: 3.6 });
-F('5b', 'tirahan', 'xnena', 'NENA', '[whispering to the screen] Walang tao sa loob…? E nasaan ka?', 'Umaga na. Nakatayo pa rin siya sa tabi ng dalawang plato.', { nena: { ex: 'stunned', look: 0, stare: 1 } }, { v: { cold: 1, day: 0 }, pad: .8 });
+F('5b', 'tirahan', 'xnena', 'NENA', '[whispering to the screen] Tumakas…? Dario, nasaan ka?', 'Umaga na. Nakatayo pa rin siya sa tabi ng dalawang plato.', { nena: { ex: 'stunned', look: 0, stare: 1 } }, { v: { cold: 1, day: 0 }, pad: .8 });
 F('5b1', 'eskinita', 'mila', 'MILA', '[soft, steadying her] Nena, kumain ka na ba? Tatlong araw ka nang hindi natutulog.', 'Tatlong araw ang nakalipas.', { mila: { ex: 'worried', pose: 'offerL' } }, { pad: .2 });
-F('5b2', 'eskinita', 'nenaA', 'NENA', '[numb, fast] May kailangan akong sabihin sa pulis, Mila. May nakita si Dario. May binata.', '', { nena: { ex: 'worried', px: -.5, look: 1 } }, { pad: .2 });
-F('5b3', 'eskinita', 'xmila', 'MILA', '[gentle] Isa-isa lang. Iuwi muna natin siya.', '', { mila: { ex: 'sad' } }, { pad: .4 });
-F('5b4', 'eskinita', 'nenaA', 'NENA', '[breaking] Ayaw nilang aminin na nando’n siya. Paano ko siya iuuwi?', '', { nena: { ex: 'cry', px: -.5, look: 1, drip: one2 } }, { pad: .9 });
-F('5c', 'pasilyo', 'atty', 'ATTY', '[smooth, regretful] Misis, wala po kaming Dario Ramos sa listahan noong gabing ’yon.', 'Ang abogado ng Norte Storage.', { atty: { ex: 'smile', pose: 'clasp' } }, { pad: .2 });
-F('5d', 'pasilyo', 'nena', 'NENA', '[holding herself together] Tumawag po siya sa ’kin. Nando’n siya.', '', { nena: { ex: 'firm', legs: 0, pose: 'clasp', look: -1 } }, { pad: .2 });
+F('5b2', 'eskinita', 'nenaA', 'NENA', '[numb, disbelieving] Sabi sa balita, si Dario raw ang nagsunog. Tumakas daw siya.', '', { nena: { ex: 'worried', px: -.5, look: 1 } }, { pad: .2 });
+F('5b3', 'eskinita', 'xmila', 'MILA', '[indignant, gentle] Si Dario? Hindi nga makapatay ng ipis ’yon.', '', { mila: { ex: 'sad' } }, { pad: .4 });
+F('5b4', 'eskinita', 'nenaA', 'NENA', '[breaking, certain] Hindi tatakas ang asawa ko, Mila. … Uuwi ’yon.', '', { nena: { ex: 'cry', px: -.5, look: 1, drip: one2 } }, { pad: .9 });
+F('5c', 'pasilyo', 'atty', 'ATTY', '[smooth, regretful] Misis, wala pong tao sa loob. Tumakas po ang asawa n’yo. Siya ang hinahanap ng pulis.', 'Ang abogado ng Norte Storage. Si Dario ang sinisisi sa sunog.', { atty: { ex: 'smile', pose: 'clasp' } }, { pad: .2 });
+F('5d', 'pasilyo', 'nena', 'NENA', '[trembling, firm] Tumawag po siya sa ’kin. Nando’n siya sa loob.', '', { nena: { ex: 'firm', legs: 0, pose: 'clasp', look: -1 } }, { pad: .2 });
 F('5e', 'pasilyo', 'atty', 'ATTY', '[patient, reciting] Sarado po ang bodega nang alas-nuwebe. Naka-kandado sa labas.', '', { atty: { ex: 'neutral' } }, { pad: .3 });
 F('5f', 'pasilyo', 'xnena', 'NENA', '[slowly, hearing it] …Naka-kandado?', '', { nena: { ex: [[-9, 'worried'], [.8, 'stunned']], legs: 0, look: -1, stare: 1 } }, { pad: 1 });
 F('5g', 'pasilyo', 'xatty', 'ATTY', '[a beat, recovering] Ang ibig kong sabihin… walang tao sa loob.', 'Saglit na nawala ang ngiti niya.', { atty: { ex: [[-9, 'stunned'], [1, 'smile']] } }, { pad: .5 });
@@ -155,7 +155,7 @@ F('5l', 'lobby', 'vera', 'VERA', '[brightly] Libre po para sa mga saksi. May spo
 F('5m', 'lobby', 'two', 'VERA', '[lightly, as if it were nothing] Isa lang po. Orihinal ang isinusumite. Once makuha namin ang alaala… hindi na ’yon maibabalik.', '', { vera: { ex: 'smile', pose: 'tablet' }, nena: { ex: 'worried' } }, { pad: .4 });
 F('5n', 'lobby', 'xnena', 'NENA', '[working it out] Makakalimutan ko?', '', { nena: { ex: 'worried' } }, { pad: .2 });
 F('5o', 'lobby', 'xvera', 'VERA', '[same smile] Isang tawag lang po. Delete for everyone. Para walang makapeke.', '', { vera: { ex: 'smile' } }, { pad: .5 });
-F('5p', 'lobby', 'nena', 'NENA', '[to herself, aching] ’Yon ang huli naming usapan. … Pero kung hindi ako magsasalita, parang hindi siya namatay do’n.', '', { nena: { ex: 'cry', pose: 'heart', look: [[0, 0], [3.4, 1]], drip: one2 } }, { pad: .6 });
+F('5p', 'lobby', 'nena', 'NENA', '[crying softly, then certain] ’Yon ang huli naming usapan. … Pero mas gusto ko nang ako ang makalimot… kaysa maalala siya ng lahat na masamang tao.', 'Ito ang dahilan niya: ang malinis na pangalan ni Dario.', { nena: { ex: 'cry', pose: 'heart', look: [[0, 0], [3.4, 1]], drip: one2 } }, { pad: .6 });
 F('5q', 'lobby', 'xnena', 'NENA', '[deciding, quiet] Isang tawag lang, ha.', '', { nena: { ex: 'firm' } }, { pad: .4 });
 C('5r', button({ press: .9, hand: ['#b97c50', '#f1ece2'] }), null, null, 'Pinindot niya ang I AGREE.', { d: 1.8 });
 C('5s', clause(['The Witness submits the original memory.', 'No copies shall be made in any form.', 'The Company may also collect', 'any context the court requires.', 'Free of charge to witnesses.'], [2, 3], '61 NG 512'), null, null, 'Ang linyang hindi niya nabasa: pati ang KONTEKSTO.', { d: 3.4 });
@@ -202,13 +202,15 @@ F('7s', 'tirahan', 'memn', 'NENA', '[young, giggling] Nasa bulsa mo.', 'Kabaligt
 F('7t', 'tirahan', 'mem', null, null, 'Nabura si Dario sa kasal.', { darioY: { ex: 'smile', gone: [.2, 1.5] }, nenaY: { ex: [[-9, 'happy'], [1.6, 'neutral']] } }, { d: 2.4, v: { day: 1, bare: 1, past: 1 }, post: zap });
 F('7u', 'korte', 'xnena', 'NENA', '[looking at her own hand] Kanino po ’tong singsing?', '', { nena: { ex: 'worried', look: 0, pose: 'heart' } }, { v: N0, pad: .1 });
 F('7v', 'korte', 'xvera', 'VERA', '[pleasantly] Sa inyo po, ma’am.', '', { vera: { ex: 'smile' } }, { v: N0, at: .2, pad: .6 });
-F('7w', 'korte', 'atty', 'ATTY', '[quick] Objection. Patunay na doon siya nagtatrabaho.', '', { atty: { ex: 'smile', pose: 'offer' } }, { v: N0, at: .15, pad: 0 });
-F('7x', 'tirahan', 'mem', 'DARIO', '[thrilled, bursting] Love! Tanggap ako sa bodega! May SSS na tayo!', 'ALAALA: ang unang araw niya sa uniporme.', { darioW: { ex: 'happy', pose: 'hi' }, nena: { ex: 'happy' } }, { v: { bare: 1, past: 1 }, over: mtag('UNANG TRABAHO'), at: .15, pad: .1 });
-F('7y', 'korte', 'xatty', 'ATTY', '[faster] Objection.', '', { atty: { ex: 'neutral' } }, { v: N0, at: .1, pad: 0 });
-F('7y1', 'tirahan', 'mem', null, null, 'Nabura ang adobo, ang tawanan, ang mesa.', { dario: { ex: 'happy', gone: [0, 1] }, nena: { ex: 'laughcry' } }, { d: 1.7, post: zap });
-F('7y3', 'tirahan', 'mem', 'NENA', '[sick, hoarse, grumpy] Ayoko ng gamot. Mapait.', 'ALAALA: may lagnat si Nena. Tatlong gabing hindi natulog si Dario.', { dario: { ex: 'worried', pose: 'offer' }, nena: { ex: 'tired' } }, { v: { food: 0, past: 1 }, over: mtag('ANG LAGNAT'), at: .2, pad: 0 });
+F('7w', 'korte', 'atty', 'ATTY', '[quick, pleasant] Objection. Bantay siya ro’n. Baka may susi siya at nakalabas.', '', { atty: { ex: 'smile', pose: 'offer' } }, { v: N0, at: .15, pad: 0 });
+F('7x', 'tirahan', 'mem', 'DARIO', '[thrilled, bursting] Love! Tanggap ako sa bodega! Wala raw akong susi, pero may SSS na tayo!', 'ALAALA: ang unang araw niya sa uniporme. Patunay na wala siyang susi.', { darioW: { ex: 'happy', pose: 'hi' }, nena: { ex: 'happy' } }, { v: { bare: 1, past: 1 }, over: mtag('UNANG TRABAHO'), at: .15, pad: .1 });
+F('7y', 'korte', 'xatty', 'ATTY', '[quick, insinuating] Objection. Baka hindi sila masaya. Baka may dahilan siyang tumakas.', '', { atty: { ex: 'neutral' } }, { v: N0, at: .1, pad: 0 });
+F('7y1', 'tirahan', 'mem', null, null, 'ALAALA: ang maalat na adobo. Patunay na masaya sila. Nabura rin ito.', { dario: { ex: 'happy', gone: [1, 2.2] }, nena: { ex: 'laughcry' } }, { d: 2.8, over: mtag('ANG ADOBO'), post: zap });
+F('7y2', 'korte', 'xatty', 'ATTY', '[quick, pressing] Objection. Paano natin alam na hindi niya kayang iwan ang asawa niya?', '', { atty: { ex: 'smile' } }, { v: N0, at: .1, pad: 0 });
+F('7y3', 'tirahan', 'mem', 'NENA', '[sick, hoarse, grumpy] Ayoko ng gamot. Mapait.', 'ALAALA: may lagnat si Nena. Tatlong gabi siyang binantayan ni Dario. Patunay na hindi siya mang-iiwan.', { dario: { ex: 'worried', pose: 'offer' }, nena: { ex: 'tired' } }, { v: { food: 0, past: 1 }, over: mtag('ANG LAGNAT'), at: .2, pad: 0 });
 F('7y4', 'tirahan', 'mem', 'DARIO', '[tender, bossy] Huwag matigas ang ulo. Isusulat ko ’to sa dingding, sige ka.', 'Dito nagsimula ang mga dilaw na papel. Nabura rin ito.', { dario: { ex: 'soft', pose: 'offer', gone: [3, 4.4] }, nena: { ex: 'smile' } }, { v: { food: 0, past: 1 }, over: mtag('ANG UNANG PAPEL'), pad: .3 });
-F('7y2', 'korte', 'xatty', 'ATTY', '[faster still] Objection, Your Honor.', '', { atty: { ex: 'smile' } }, { v: N0, at: .1, pad: 0 });
+F('7y5', 'hukom', 'judge', 'HUKOM', '[quiet, moved, then formal] …Itala. Walang dahilan ang asawa para tumakas.', 'Kahit ang hukom, napahinto.', { hukom: { fig: { y: .3 }, ex: [[-9, 'soft'], [1.2, 'firm']] } }, { pad: .3 });
+F('7y6', 'korte', 'xatty', 'ATTY', '[fast, losing patience] Objection. Objection, Your Honor.', '', { atty: { ex: 'angry' } }, { v: N0, at: .1, pad: 0 });
 C('7z', count(4015, 402), null, null, 'Ang bilang ng mga alaala ni Dario: labing-isang taon, pababa nang pababa.', { d: 3.8 });
 F('7z1', 'korte', 'xnena', 'NENA', '[ashamed, whispering] Ma’am… ano po ulit ang pangalan niya?', '', { nena: { ex: 'worried', look: 1 } }, { v: N0, pad: .6 });
 F('7z2', 'korte', 'xvera', 'VERA', '[gently] Dario po.', '', { vera: { ex: 'soft' } }, { v: N0, at: .3, pad: .2 });
@@ -220,6 +222,9 @@ F('7z6', 'hukom', 'judge', 'HUKOM', '[banging the gavel] Tahimik sa korte!', '',
 // ==== 8 · the last call
 F('8a', 'hukom', 'judge', 'HUKOM', '[tired, not unkind] Nasaan na ang tawag?', '', { hukom: { fig: { y: .3 }, ex: 'neutral' } }, { pad: .1 });
 F('8b', 'korte', 'wide', 'VERA', '[formal] Handa na po, Your Honor.', 'Bumaba ang ilaw. Lumitaw ang huling tawag.', { nena: { ex: 'worried', look: 0 }, vera: { ex: 'smile' }, atty: { ex: 'neutral' }, cion: { ex: 'worried' } }, { v: T9, pad: .5 });
+F('8b1', 'korte', 'vera', 'VERA', '[formal, calm] Labing-apat na tawag po muna, Your Honor. Sa guard. Sa may-ari. Sa bumbero.', 'Humingi muna siya ng saklolo.', { vera: { ex: 'neutral' } }, { v: N0, pad: .1 });
+F('8b2', 'hukom', 'judge', 'HUKOM', '[leaning forward, quiet] May nagbukas ba ng pinto?', '', { hukom: { fig: { y: .3 }, ex: 'worried' } }, { at: .2, pad: .2 });
+F('8b3', 'korte', 'xvera', 'VERA', '[soft] Hindi po sumagot ang may susi. … Ang huling tawag po, sa asawa niya.', '', { vera: { ex: 'soft' } }, { v: N0, pad: .7 });
 F('8c', 'bodega', 'wide', 'DARIO', '[warm, a little breathless, hiding it] Love. Overtime ako.', 'Ngayon lang natin nakita ang kabilang dulo ng tawag: isang pintong naka-kandado, at usok.', { darioW: { ex: 'worried', pose: 'ear', look: 0 } }, { prop: [['cell', .32, 1.1, .1]], over: mtag('9:41 PM · KABILANG LINYA'), pad: .6 });
 F('8d', 'korte', 'xnena', 'NENA', '[confused, uneasy] Ano po ’yung usok?', '', { nena: { ex: 'worried', look: 0 } }, { v: T9, at: .3, pad: .3 });
 F('8e', 'bodega', 'dario', 'DARIO', '[tender, holding back a cough] Huwag mo munang ibaba. Gusto ko lang marinig kang maghugas ng pinggan.', 'Nakasandal siya. Nakangiti. May luha.', { darioW: { ex: 'laughcry', pose: 'ear', look: 0, drip: one2 } }, { prop: [['cell', .32, 1.1, .1]], pad: 1 });
@@ -229,7 +234,10 @@ F('8h', 'korte', 'nena', 'NENA', '[lost, crying] Ano po ’yung tinatanong niya?
 F('8i', 'korte', 'xcion', 'CION', '[from the back, gently, against the rules] Ikaw ang bumangga, hija. … Sagutin mo siya.', 'Si Aling Cion na lang ang nakakaalala.', { cion: { ex: 'cry', drip: one2 } }, { v: T9, pad: .7 });
 F('8j', 'korte', 'xnena', 'NENA', '[to the man in the light, a stranger] …Ako raw. Ako raw ang bumangga sa ’yo.', '', { nena: { ex: 'laughcry', look: 0, drip: cry } }, { v: T9, pad: .8 });
 F('8k', 'bodega', 'xdario', 'DARIO', '[a last tender breath] …Sige. Ako na.', 'Dumilim ang bodega.', { darioW: { ex: [[-9, 'soft'], [1.6, 'closed']], pose: 'ear', look: 0 } }, { prop: [['cell', .32, 1.1, .1]], pad: 1.8, fo: 1 });
-F('8l', 'korte', 'atty', 'ATTY', '[quiet, no longer enjoying it] …Your Honor. Sa tawag, may binanggit na pulis. Baka nagtatago siya. Kailangan pong… ng konteksto.', 'Kahit siya, hindi na makatingin.', { atty: { ex: 'sad', look: 0 } }, { v: N0, pad: .4 });
+F('8k1', 'hukom', 'judge', 'HUKOM', '[low, controlled anger] Attorney. Sino ang nagkandado ng pinto?', '', { hukom: { fig: { y: .3 }, ex: 'angry' } }, { pad: .3 });
+F('8k2', 'korte', 'xatty', 'ATTY', '[ashamed, quiet] Patakaran po ’yon gabi-gabi. Para walang magnakaw. … Walang nagbilang kung may tao pa.', 'Hindi sinadya. Wala lang nagbilang.', { atty: { ex: 'sad', look: 0 } }, { v: N0, pad: .5 });
+F('8k3', 'korte', 'xatty', 'ATTY', '[barely audible] Lumang kable po ang sumabog. … Dalawang beses na kaming binalaan.', '', { atty: { ex: 'closedSad', look: 0 } }, { v: N0, pad: .8 });
+F('8l', 'korte', 'atty', 'ATTY', '[quiet, forcing himself] Pero, Your Honor… may binanggit silang pulis. Baka may iba siyang tinatakasan. Kailangan pong… ng konteksto.', 'Kahit siya, hindi na makatingin.', { atty: { ex: 'sad', look: 0 } }, { v: N0, pad: .4 });
 F('8m', 'korte', 'xnena', 'NENA', '[suddenly clear, afraid] ’Yung gabing umuulan? Hindi po puwede ’yon. May pinangakuan ako.', 'Ito na lang ang natitira sa kaniya.', { nena: { ex: 'firm', pose: 'heart', look: [[0, 1], [2.4, -1]] } }, { v: N0, pad: .2 });
 F('8n', 'korte', 'vera', 'VERA', '[kindly laying it out] Kapag kulang po ang konteksto, hindi tatanggapin ang tawag. Uuwi po kayong walang kaso.', '', { vera: { ex: 'smile' } }, { v: N0, pad: .3 });
 F('8o', 'korte', 'nena', 'NENA', '[begging] Kahit ’yung isa lang po. Kahit itira n’yo lang ’yung isa.', '', { nena: { ex: 'cry', pose: 'beg', look: 1, drip: cry } }, { v: N0, pad: .7 });
@@ -241,7 +249,8 @@ C('8t', orange, null, null, 'Huling namatay ang ilaw na orange. Kasama nito, ang
 F('8u', 'korte', 'xnena', null, null, 'Katahimikan. Walang laman ang mukha ni Nena. Tumutulo pa ang luha.', { nena: { ex: 'neutral', look: 0, stare: 1, drip: one2 } }, { d: 3.2, v: N0 });
 
 // ==== 9 · she wins
-F('9a', 'hukom', 'judge', 'HUKOM', '[clear, final] Ang Norte Storage… may sala.', 'Pumukpok ang maso. Nagpalakpakan ang mga tao.', { hukom: { fig: { y: .3 }, ex: 'firm', pose: 'offer' } }, { pad: .8 });
+F('9a', 'hukom', 'judge', 'HUKOM', '[clear, final] Ang Norte Storage… may sala.', 'Pumukpok ang maso.', { hukom: { fig: { y: .3 }, ex: 'firm', pose: 'offer' } }, { pad: .8 });
+F('9a1', 'hukom', 'judge', 'HUKOM', '[warm, solemn] Hindi tumakas si Dario Ramos. Hindi siya ang nagsunog. Malinis ang pangalan niya.', 'Nakuha ni Nena ang ipinaglaban niya. Nagpalakpakan ang mga tao.', { hukom: { fig: { y: .3 }, ex: 'soft' } }, { pad: .5 });
 F('9b', 'korte', 'nena', 'NENA', '[clapping politely, cheerful] Ay, ang galing naman! … Sino po ang nanalo?', 'Pumalakpak din siya.', { nena: { ex: 'happy', pose: 'clasp', look: 1 } }, { v: N0, pad: 1.5 });
 F('9c', 'hukom', 'judge', 'HUKOM', '[reading] Danyos para sa naiwang asawa, dalawang milyong piso. … Nasaan ang asawa?', '', { hukom: { fig: { y: .3 }, ex: 'neutral', look: [[0, 0], [3.2, -1]] } }, { pad: .2 });
 F('9d', 'korte', 'vera', 'VERA', '[helpful, careful wording] Ma’am Nena, para po sa rekord. May asawa po ba kayo?', '', { vera: { ex: 'smile', lean: -.05 } }, { v: N0, pad: .3 });
@@ -328,7 +337,7 @@ F('11y4', 'patawad', 'xvera', 'VERA', '[warmly] Hanggang gusto n’yo po.', '', 
 C('11y5', eptitle(5, 'SORRY ON REPEAT', 'Huling episode'), null, null, 'Pasilip sa huling episode.', { d: 4 });
 C('11z', words([['Kung makalimutan mo ang lahat,', .2, [.4, .41], [72, 56]], ['sino ang magkukuwento sa ’yo?', .9, [.5, .48], [72, 56], '#ffd84a'], ['Buong episode: YouTube', 1.9, [.64, .57], [56, 50], '#ff9a4a']]), null, null, 'REELS LANG: tanong at paanyaya sa buong episode.', { d: 4.4 }); SHOTS[SHOTS.length - 1].Ronly = 1;
 
-const RIDS = '1a 1b 1c 1d 1e 1f 1g 1h 1l 2b 2c 2d 2e 2h 2q 2r 2s 2t 2u 2v 4b 4c 4g 4h 4l 4m 4n 4o 4p 5a 5i 5m 5o 5q 7c 7d 7f 7g 7h 7j 7k 7l 7n 7o 7q 7r 7s 7t 7u 7z 7z1 7z2 7z3 7z4 8c 8e 8f 9a 9b 9c 9d 9e 9h 9j 9k 11a 11b 11d 11e 11g 11h 11j 11k 11l 11m 11n 11o 11p 11r 11s 11u 11v 11x 11z'.split(' ');
+const RIDS = '1a 1b 1c 1d 1e 1f 1g 1h 1l 2b 2c 2d 2e 2h 2q 2r 2s 2t 2u 2v 4b 4c 4g 4h 4l 4m 4n 4o 4p 5a 5c 5m 5o 5p 5q 7c 7d 7f 7g 7h 7j 7k 7l 7n 7o 7q 7r 7s 7t 7u 7z 7z1 7z2 7z3 7z4 8c 8e 8f 9a 9a1 9b 9c 9d 9e 9h 9j 9k 11a 11b 11d 11e 11g 11h 11j 11k 11l 11m 11n 11o 11p 11r 11s 11u 11v 11x 11z'.split(' ');
 
 for (const s of SHOTS) s.R = RIDS.includes(s.id) ? 1 : 0; for (const k of RIDS) if (!SHOTS.find(s => s.id === k)) throw 'no ' + k;
 export const CUT = SHOTS.filter(s => V ? s.R : !s.Ronly); let acc = 0; for (const s of CUT) { s.t0 = acc; acc += s.d; } export const TOTAL = acc; export const BY = Object.fromEntries(SHOTS.map(s => [s.id, s]));
