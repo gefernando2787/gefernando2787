@@ -26,11 +26,12 @@ Dialogue: 3,0:00:05.12,0:00:05.54,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\
 Dialogue: 3,0:00:05.54,0:00:06.62,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KASALANAN KO
 Dialogue: 3,0:00:06.62,0:00:07.04,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO.
 Dialogue: 3,0:00:07.26,0:00:08.03,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ULIT.
-Dialogue: 3,0:00:08.26,0:00:09.12,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PATAWAD PO,
-Dialogue: 3,0:00:09.12,0:00:10.72,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NANAY NINI,
-Dialogue: 3,0:00:10.72,0:00:11.05,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK.
-Dialogue: 3,0:00:11.05,0:00:11.91,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA LABAS
-Dialogue: 3,0:00:11.91,0:00:12.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KA MUNA.
+Dialogue: 3,0:00:08.26,0:00:09.10,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PATAWAD PO,
+Dialogue: 3,0:00:09.10,0:00:09.46,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NANAY…
+Dialogue: 3,0:00:09.46,0:00:10.76,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NINI,
+Dialogue: 3,0:00:10.76,0:00:11.08,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK.
+Dialogue: 3,0:00:11.08,0:00:11.92,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA LABAS
+Dialogue: 3,0:00:11.92,0:00:12.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KA MUNA.
 Dialogue: 3,0:00:12.86,0:00:13.54,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SINO SI
 Dialogue: 3,0:00:13.54,0:00:14.10,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NINI?
 Dialogue: 3,0:00:17.16,0:00:17.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAY!
@@ -159,13 +160,13 @@ Dialogue: 3,0:02:04.13,0:02:04.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\
 Dialogue: 3,0:02:04.51,0:02:05.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KASAMA SA
 Dialogue: 3,0:02:05.39,0:02:06.14,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SUPOT NG
 Dialogue: 3,0:02:06.14,0:02:06.66,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PULIS.
-Dialogue: 3,0:02:06.86,0:02:07.47,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AYAW NO’N
-Dialogue: 3,0:02:07.47,0:02:07.88,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NG MAY
-Dialogue: 3,0:02:07.88,0:02:08.87,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKASUKSOK SA
-Dialogue: 3,0:02:08.87,0:02:09.82,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TAINGA.
-Dialogue: 3,0:02:09.82,0:02:10.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI RAW
-Dialogue: 3,0:02:10.39,0:02:11.28,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA ’KO
-Dialogue: 3,0:02:11.28,0:02:12.05,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MARIRINIG.
+Dialogue: 3,0:02:06.86,0:02:07.46,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AYAW NO’N
+Dialogue: 3,0:02:07.46,0:02:07.87,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NG MAY
+Dialogue: 3,0:02:07.87,0:02:08.85,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKASUKSOK SA
+Dialogue: 3,0:02:08.85,0:02:09.79,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TAINGA.
+Dialogue: 3,0:02:09.79,0:02:10.35,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI RAW
+Dialogue: 3,0:02:10.35,0:02:11.29,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA ’KO—
+Dialogue: 3,0:02:11.29,0:02:12.05,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MARIRINIG.
 Dialogue: 3,0:02:12.36,0:02:13.18,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA NAGMAMANEHO
 Dialogue: 3,0:02:13.18,0:02:13.56,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO.
 Dialogue: 3,0:02:13.96,0:02:14.42,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PAUWI NA

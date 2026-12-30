@@ -50,10 +50,10 @@ def cap(a, b, text, ar, pos=None):
     x, y = pos or CAP_POS[ar]; return f"Dialogue: 3,{ts(a)},{ts(b)},Cap,,0,0,0,,{{\\pos({x},{y})\\fad(120,60)\\blur8\\t(0,140,\\blur0)}}{text.upper()}"
 def chunk_line(a, b, line):
     """Split a line spoken between a and b into the house 2-word chunks, timed by character length (when no word timings exist)."""
-    words = [w for w in line.replace('…', '… ').replace('—', ' ').split() if re.sub(r"^[^\w]+|[^\w]+$", '', w)]
+    words = [w for w in line.replace('…', '… ').replace('—', '— ').split() if re.sub(r"^[^\w]+|[^\w]+$", '', w)]
     groups, k = [], 0
     while k < len(words):
-        n = 1 if re.search(r'[.!?,…]["”]?$', words[k]) else 2; groups.append(words[k:k + n]); k += n
+        n = 1 if re.search(r'[.!?,…—]["”]?$', words[k]) else 2; groups.append(words[k:k + n]); k += n
     tot = sum(len(' '.join(g)) + 2 for g in groups); t, out = a, []
     for g in groups: d = (b - a) * (len(' '.join(g)) + 2) / tot; out.append((t, t + d, ' '.join(g))); t += d
     return out
