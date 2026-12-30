@@ -2,8 +2,8 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **14:39** | 264 |
-| **FB Reels** | 9:16 | **4:21** | 83 |
+| **YouTube** | 16:9 | **14:15** | 264 |
+| **FB Reels** | 9:16 | **4:22** | 83 |
 
 **Isang recording lang ang kailangan.** Script: `sorry-on-repeat_dialogue_part*.txt` (edad, klase ng boses at emosyon ang nasa bracket).
 **Engine:** `images_terms/2d/ep5.js` (shots), `ep5_cards.js` (inserts), `ep5_cine.js` (camera), bagong set `pinto`, `gabi`, `van`, `paupahan` sa `ep5_sets.js`. `AR=169|916 node ep5.cjs <dir>`, tapos `python3 images_terms/ep5/build_docs.py`.
