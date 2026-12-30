@@ -2,7 +2,7 @@
 
 ## Title
 ```
-TERMS & CONDITIONS Episode 5: SORRY ON REPEAT | Pinaulit-ulit Niya ang Sorry ng Lalaking Nakapatay sa Anak Niya
+TERMS & CONDITIONS Episode 5: SORRY ON REPEAT | 6,412 Beses Niyang Pinaulit ang Sorry
 ```
 
 ## YouTube description
