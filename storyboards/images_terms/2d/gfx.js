@@ -366,6 +366,7 @@ export function face(g, sp, ex, R, o) {
     case 'neutral': dots(); brow(0); mouthLine(); break;
     case 'smile': dots(); brow(R * .03); smile(); break;
     case 'soft': dots(); brow(R * .08); smile(.14); break;
+    case 'smirk': dots(); brow(R * .05); if (T == null) curve(g, [[mx - R * .14, my + R * .03], [mx + R * .06, my + R * .1], [mx + R * .24, my - R * .1]], INK, lw); break;
     case 'happy': arcs(); brow(R * .05, -R * .04); openMouth(); break;
     case 'laughcry': arcs(); brow(R * .1, -R * .04); openMouth(); tear(e1); tear(e2); break;
     case 'sad': dots(); brow(R * .11); frown(); break;
