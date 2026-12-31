@@ -3,9 +3,16 @@
 import json, os
 os.chdir(os.path.dirname(os.path.abspath(__file__))); T = {s['id']: s for s in json.load(open('../timeline_169.json'))['shots']}; E = []; V = []; t = 0
 def S(k, a, b, text, z=(1, 1.05), pre=.08, post=.08, c=(.5, .42), cv=None, mark=''):
-    global t; s = T[k]; src = s['at'] + a - pre; d = round(b - a + pre + post, 3); V.append(dict(t=round(t + pre, 3), line=k, a=a, b=b, text=text)); E.append(dict(id=k, src=round(src, 3), d=d, z=z, c=c, cv=cv or c, t=round(t, 3), mark=mark)); t += d
+    global t; snap(mark); s = T[k]; src = s['at'] + a - pre; d = round(b - a + pre + post, 3); V.append(dict(t=round(t + pre, 3), line=k, a=a, b=b, text=text)); E.append(dict(id=k, src=round(src, 3), d=d, z=z, c=c, cv=cv or c, t=round(t, 3), mark=mark)); t += d
 def P(k, src, d, *v, z=(1.02, 1.10), c=(.5, .45), cv=None, fl='', mark=''):
-    global t; [V.append(dict(t=round(t + o, 3), line=l, a=a, b=b, text=x)) for o, l, a, b, x in v]; E.append(dict(id=k, src=src, d=d, z=z, c=c, cv=cv or c, t=round(t, 3), fl=fl, mark=mark)); t += d
+    global t; snap(mark); [V.append(dict(t=round(t + o, 3), line=l, a=a, b=b, text=x)) for o, l, a, b, x in v]; E.append(dict(id=k, src=src, d=d, z=z, c=c, cv=cv or c, t=round(t, 3), fl=fl, mark=mark)); t += d
+BEAT = .5      # the whole trailer runs on one pulse, 120 a minute; a marked clip starts on a beat (big cue) or on a half beat
+BIG = {'card', 'cold', 'drive', 'chase', 'lamps', 'title', 'end', 'silence'}; HALF = {'setup', 'clock', 'out', 'slam', 'lids', 'ring', 'roll', 'office', 'knock', 'hush', 'calm', 'rise', 'low', 'tick', 'hit', 'heart', 'stop', 'bukas'}
+def snap(mark):
+    global t; g = BEAT if mark in BIG else BEAT / 2 if mark in HALF else 0
+    if not g or not E: return
+    u = -(-round(t / g, 4) // 1) * g; x = round(u - t, 3); L = E[-1]
+    if x > .001: L['d'] = round(L['d'] + x, 3); t = u
 def K(d, mark=''): P('black', 0, d, z=(1, 1), mark=mark)
 # ---- 1 · hook: the paper says she is dead
 S('1h', 0, 1.62, 'Ayon po kasi sa papel…', (1, 1.05), .15, mark='hook'); S('1h', 2.12, 3.26, 'patay na po kayo.', (1.25, 1.32), post=.25, mark='hit')
@@ -36,12 +43,12 @@ S('5g', 0, 1.18, 'May pumapatay…', (1.05, 1.12)); S('5g', 1.53, 2.7, 'sa mga p
 S('6c', 0, 1.84, "Kilala ko ang kamay na 'to.", (1.1, 1.18)); S('7e', 0, 1.86, "Para sa 'yo rin 'to, Ines.", (1.05, 1.15), mark='low')
 q = [('2d', 1, .9), ('1l', 2.6, 1.6), ('3i', .8, 1.3), ('7b', 1.2, 1.4), ('3n', 2.8, 1.5), ('4k', 2, 1.7), ('7d', .9, 1.1), ('4e', 1.2, 1.2), ('2c', 1.2, 1.2), ('3e', .8, 1.2), ('6a', 3, 1.4), ('3l', 1, 1.2), ('4h', 1, 1.3), ('1m', 1.2, 1.6)]
 CV = {'1l': (0, .33), '3n': (1, .24)}
-for i, (k, a, z) in enumerate(q): P(k, a, .2 if i else .25, *([(.05, '7h', 0, .84, "Ang kamay, 'nak…"), (1.0, '7h', 2.26, 3.79, 'hindi nagsisinungaling.')] if i == 0 else []), z=(max(1, z), max(1, z) + .06), cv=CV.get(k), fl='w' if i % 4 == 0 else '', mark='flash' if i else 'roll')
+for i, (k, a, z) in enumerate(q): P(k, a, .25 if i < 8 else .125, *([(.05, '7h', 0, .84, "Ang kamay, 'nak…"), (1.0, '7h', 2.26, 3.79, 'hindi nagsisinungaling.')] if i == 0 else []), z=(max(1, z), max(1, z) + .06), cv=CV.get(k), fl='w' if i % 4 == 0 else '', mark='flash' if i else 'roll')
 P('7f', 1.4, 2.2, (.1, '7g', 0, 2.18, 'Kung patay na kayong lahat…'), z=(1, 1.15), mark='lamps'); S('7g', 2.46, 4.56, "sino'ng inilibing namin?", (1.05, 1.2), post=.05, mark='last'); K(.75, 'silence')
 P('8g', .1, 3.3, z=(1, 1), mark='title')
 # ---- 5 · Window 3 again, from the other side
 S('8b', 0, 1.61, 'Pangalan po ng namatay?', (1, 1.04), mark='office'); S('8c', 0, 1.62, 'Ines Robles.', (1, 1.05), post=.1); S('8d', 0, .6, "Ma'am…", (1.05, 1.08)); S('8d', 1.06, 2.37, 'ayon po sa papel…', (1.28, 1.34), post=.15)
 S('8e', 0, .84, 'Kailan?', (1.15, 1.22), .3, .35); P('8f', 1.4, 2.6, (1.15, '8f', 0, .97, 'Bukas.'), z=(1.1, 1.6), c=(.42, .45), cv=(0, .33), mark='heart'); K(.5, 'stop'); P('8i', 0, 3.6, z=(1, 1), mark='end')
-for e in E: assert e['id'] in ('black', 'q1', 'q2', 'q3', 'q4') or e['src'] >= 0 and e['src'] + e['d'] <= T[e['id']]['dur'] + .005, e
 V.sort(key=lambda v: v['t']); L = [(round(b['t'] - a['t'] - (a['b'] - a['a']), 2), a['text'], b['text']) for a, b in zip(V, V[1:]) if b['t'] < a['t'] + a['b'] - a['a'] - .02]
+for e in E: s_ = T.get(e['id']); assert not s_ or e['src'] + e['d'] <= s_['dur'] + .005, ('no picture left', e['id'], e['t'], round(e['src'] + e['d'] - s_['dur'], 2))
 json.dump(dict(total=round(t, 3), clips=E, voices=V), open('edit.json', 'w'), ensure_ascii=False, indent=0); print('total %.1f s, %d clips, average %.2f s, speech %.0f%%' % (t, len(E), t / len(E), 100 * sum(v['b'] - v['a'] for v in V) / t)); print('overlaps', L)

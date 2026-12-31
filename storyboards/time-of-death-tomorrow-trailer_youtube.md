@@ -21,11 +21,11 @@ Limang episode. Isang tanong: paano mo hahanapin ang pumatay sa taong matagal na
 
 ⏱ MGA BAHAGI
 0:00 Bukas
-0:12 Ang tagasuri ng papel
-0:30 Namatay kagabi
+0:13 Ang tagasuri ng papel
+0:31 Namatay kagabi
 0:46 Labindalawang patay
-1:07 May pumapatay sa mga patay
-1:33 Window 3, ulit
+1:10 May pumapatay sa mga patay
+1:37 Window 3, ulit
 
 💬 Kung bukas ang nakasulat sa papel mo, sino ang una mong tatawagan? I-comment ang sagot mo.
 
