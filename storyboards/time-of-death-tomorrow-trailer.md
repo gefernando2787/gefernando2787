@@ -3,7 +3,7 @@
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
 | **YouTube** | 16:9 | **4:57** | 77 |
-| **FB Reels** | 9:16 | **2:53** | 49 |
+| **FB Reels** | 9:16 | **4:57** | 77 |
 
 Isang recording para sa dalawa: `time-of-death-tomorrow-trailer_dialogue_part*.txt`. Tantiya pa ang mga oras; susunod ito sa totoong boses.
 **Engine:** `images_terms/2d/tod.js` (shots), `tod_sets.js` (munisipyo, apartment, tabi, sementeryo, talaan, taguan), `tod_cards.js` (inserts), `tod_cine.js` (camera). `AR=169|916 node tod.cjs <dir>`, tapos `python3 images_tod/build_docs.py <a> <b>` at `node images_tod/pages.cjs <a> <b>`.
@@ -152,93 +152,4 @@ Walang bangkay o sugat na ipapakita. Sunog na kotse, singsing at mga bakanteng k
 ---
 
 ## B. FB REELS VERSION (9:16)
-Ang numero sa loob ng ( ) ay ang katumbas na shot sa YouTube version.
-
-### 1 · ANG BABAE SA WINDOW 3 (0:00)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R01**<br>(02) | 0:00<br>3.6 s | Lumapit si Celia sa Window 3, may hawak na form. | **CELIA:** Ma'am, birth certificate po. Para sa trabaho. |
-| **R02**<br>(03) | 0:03<br>1.5 s | Hindi pa siya tinitingnan ni Ines. | **INES:** Full name? |
-| **R03**<br>(04) | 0:05<br>1.9 s | Nakangiti si Celia. | **CELIA:** Celia Manalo po. |
-| **R04**<br>(05) | 0:07<br>3.1 s | Lumang monitor. Lumabas ang pulang sagot: STATUS: DECEASED. | *(walang boses)* |
-| **R05**<br>(08) | 0:10<br>5.0 s | Hawak ni Ines ang papel. | **INES:** Ayon po kasi sa papel… patay na po kayo. |
-| **R06**<br>(09) | 0:15<br>3.3 s | Tumawa siya. Walang ibang tumatawa. | **CELIA:** Ha? E… nandito ako, o. |
-| **R07**<br>(10) | 0:18<br>3.9 s | Binabasa ni Ines ang bawat linya. | **INES:** Sunog. Time of death, nine fourteen PM. |
-| **R08**<br>(11) | 0:22<br>2.9 s | Nawawala na ang ngiti niya. | **CELIA:** Kailan daw po 'ko namatay? |
-| **R09**<br>(12) | 0:25<br>3.2 s | Lapit sa papel. Sulat-kamay sa DATE OF DEATH: "BUKAS." | *(walang boses)* |
-| **R10**<br>(13) | 0:28<br>2.1 s | Huminto ang bentilador. Huminto ang orasan. Walang tunog. | **INES:** Bukas. |
-| **R11**<br>(14) | 0:30<br>3.4 s | PAMAGAT: TIME OF DEATH: TOMORROW. Isang malakas na tik ng orasan sa bawat salita. | *(walang boses)* |
-
-### 2 · ANG KAMAY (0:33)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R12**<br>(16) | 0:33<br>5.2 s | Itinaas niya ang lente. | **INES:** Bigyan mo 'ko ng isang numero. Sasabihin ko kung sino'ng sumulat. |
-| **R13**<br>(18) | 0:39<br>4.6 s | ALAALA, mainit ang kulay: malaking kamay ng ama sa ibabaw ng maliit na kamay ng anak. Sabay silang sumusulat. | **TATAY:** 'Nak… nagsisinungaling ang tao. Ang kamay, hindi. |
-
-### 3 · 9:14 (0:43)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R14**<br>(23) | 0:43<br>4.0 s | Gabi, malakas ang ulan. Magkatapat sa mesa sina Ines at Celia. Nasa gitna ang papel. | **INES:** Dito ka muna. Hanggang lumipas ang nine fourteen. |
-| **R15**<br>(28) | 0:47<br>4.4 s | Ang orasan: 9:13… gumagalaw ang segundo… 9:14. | *(walang boses)* |
-| **R16**<br>(29) | 0:52<br>2.6 s | Namatay ang ilaw. Kandila na lang. Walang gumagalaw sa kanila. | *(walang boses)* |
-| **R17**<br>(30) | 0:54<br>2.7 s | 9:15 na. Hinawakan ni Celia ang sariling dibdib. | **CELIA:** Buhay pa 'ko. |
-| **R18**<br>(31) | 0:57<br>2.5 s | KINAUMAGAHAN: walang tao sa silya. Umuusok pa ang kape niya. | **INES:** Celia? |
-| **R19**<br>(32) | 0:59<br>3.6 s | Madaling-araw sa tabing-daan. Sunog na kotse, dilaw na tape, umiikot na ilaw ng pulis. | **PULIS:** Celia Manalo. Namatay kagabi. Nasunog ang kotse. |
-| **R20**<br>(34) | 1:03<br>1.5 s | Hindi makatingin si Ines sa kotse. | **INES:** Anong oras? |
-| **R21**<br>(35) | 1:05<br>1.9 s | Binasa ito ng pulis na parang wala lang. | **PULIS:** Nine fourteen. |
-| **R22**<br>(36) | 1:06<br>3.6 s | Umiikot ang pula at asul na ilaw sa mukha niya. | **INES:** Imposible. Nagkakape siya sa harap ko no'n. |
-| **R23**<br>(37) | 1:10<br>4.0 s | Iniabot ng pulis ang death certificate. | **PULIS:** E, Ma'am… bakit kayo ang nakapirmang testigo? |
-| **R24**<br>(38) | 1:14<br>2.9 s | Unti-unting lumitaw ang pirma sa WITNESS: "Ines Robles." | *(walang boses)* |
-| **R25**<br>(39) | 1:17<br>4.3 s | Titig siya sa sarili niyang pangalan. | **INES:** Hindi ako 'to. Pero sulat ko 'to. |
-
-### 4 · LABING-ISANG KABAONG (1:21)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R26**<br>(40) | 1:21<br>4.8 s | Pader ng ebidensya: labindalawang death certificate at pulang sinulid. | **INES (isip):** Hindi lang siya. May labing-isa pa. Iisang doktor ang pumirma. |
-| **R27**<br>(43) | 1:26<br>2.2 s | Itinaas ni Ines ang flashlight. | **INES:** Buksan n'yo po. |
-| **R28**<br>(44) | 1:28<br>3.6 s | Bumukas ang una. Napaatras si Ka Isko. | **ISKO:** Diyos ko… walang laman. |
-| **R29**<br>(45) | 1:32<br>3.8 s | Sunod-sunod na bumukas ang mga takip. Puro bakante. | **INES:** Wala. Wala rin. Lahat sila. |
-| **R30**<br>(46) | 1:36<br>4.6 s | Tumigil ang ulan. May RINGTONE, mahina, galing sa huling kabaong. | **ISKO:** Ma'am… hindi akin 'yang tumutunog. |
-| **R31**<br>(47) | 1:40<br>2.9 s | Sa loob ng kabaong: cellphone na umiilaw. Ang nakasulat sa screen: INES. | *(walang boses)* |
-| **R32**<br>(48) | 1:43<br>3.9 s | Sinagot ni Ines ang tawag. | **BOSES SA TELEPONO:** Tigilan mo ang paghahanap sa 'min. |
-| **R33**<br>(50) | 1:47<br>2.9 s | Sa likod ni Ines, sa pagitan ng mga nitso: may nakatayo. | **BOSES SA TELEPONO:** May sumusunod sa 'yo. |
-
-### 5 · DALAWANG BESES NAMATAY (1:50)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R34**<br>(53) | 1:50<br>4.0 s | Dumating ang pulis. Hindi na siya sigurado sa hawak niya. | **PULIS:** Ma'am, may natagpuan po kami. Patay. Kaninang umaga. |
-| **R35**<br>(54) | 1:54<br>5.0 s | Nagkatinginan sila ni Ines. | **PULIS:** Pero ayon sa record… two years na siyang patay. |
-| **R36**<br>(56) | 1:59<br>4.3 s | Itim. Tatlong pangungusap, isa-isang lumilitaw. | **INES (isip):** Walang maghahanap. Walang kaso. Walang krimen. |
-| **R37**<br>(57) | 2:03<br>3.5 s | Humarap si Ines sa pader. Naintindihan na niya. | **INES:** May pumapatay… sa mga patay. |
-
-### 6 · ANG 7 NA MAY GUHIT (2:07)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R38**<br>(58) | 2:07<br>4.9 s | Labindalawang papel. Isa-isang nabibilugan ng pula ang mga 7 na may guhit sa gitna. | **INES (isip):** Labindalawang papel. Iisang kamay. At bawat siyete… may guhit. |
-| **R39**<br>(60) | 2:12<br>4.2 s | Isang luha. Hindi niya sinabi kung kanino. | **INES:** Kilala ko ang kamay na 'to. |
-
-### 7 · MAY SUMUSUNOD (2:16)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R40**<br>(62) | 2:16<br>1.8 s | Namamatay ang mga bombilya, isa-isa, papalapit. May nakatayo sa dulo. | *(walang boses)* |
-| **R41**<br>(64) | 2:18<br>1.4 s | Tumatakbo sina Ines at Ka Isko sa pagitan ng mga bukas na kabaong. | *(walang boses)* |
-| **R42**<br>(66) | 2:19<br>3.2 s | Madilim na bulwagan. Isa-isang bumukas ang mga ilaw: LABING-ISANG taong nakaupo, nakatingin kay Ines. Walang mukha. | *(walang boses)* |
-
-### 8 · BUKAS (2:22)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **R43**<br>(69) | 2:22<br>2.7 s | Window 3 ulit. Pero nasa LABAS na ng bintana si Ines. Ibang klerk ang nasa loob. | **INES:** Death certificate po. |
-| **R44**<br>(71) | 2:25<br>1.8 s | Diretso ang tingin niya. | **INES:** Ines Robles. |
-| **R45**<br>(72) | 2:27<br>3.7 s | Dahan-dahang tumingala ang klerk. | **KLERK:** Ma'am… ayon po sa papel… |
-| **R46**<br>(73) | 2:30<br>1.8 s | Hindi siya nagulat. Iyon ang nakakatakot. | **INES:** Kailan? |
-| **R47**<br>(74) | 2:32<br>4.3 s | Ang death certificate ni INES ROBLES. DATE OF DEATH: BUKAS. | **KLERK:** Bukas. |
-| **R48**<br>(75) | 2:37<br>4.6 s | PAMAGAT. "Limang episode. Malapit na. 2027." | *(walang boses)* |
-| **R49**<br>(77) | 2:41<br>3.9 s | KARD: tanong para sa comments. Susunod ang end screen. | *(walang boses)* |
+Parehong shots, parehong linya, parehong oras. Iba lang ang framing: tingnan ang `reels_page*.jpg`.

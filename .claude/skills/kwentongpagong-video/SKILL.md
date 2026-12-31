@@ -155,6 +155,7 @@ Look at these first: `storyboards/images_terms/locations/cast_1.jpg` to `cast_3.
    - Never draw captions or the logo in the canvas, and never change the size. This also applies to teasers and tests.
 8. **Encode:** `encode.sh`, two-pass, under 100 MB.
    - **Every video is delivered in BOTH 16:9 (1920×1080) and 9:16 (1080×1920)**, each with logo + captions (`_kp`). Plain versions only when asked.
+   - **YouTube and Reels have the SAME length** (owner's rule): same shots, same lines, same order and timing, from one timeline. No shorter Reels cut unless asked; only the framing differs.
    - Re-render the shots for each frame size. Never just crop one into the other.
    - Keep one engine copy per aspect, e.g. `2d/` (9:16) and `2d_169/` (16:9), by setting `W`/`H` in `gfx.js`. See `storyboards/images_recitation/2d` and `2d_916` for how inserts, overlays and the per-shot zoom factor were adapted.
    - Captions and logo need their own `.ass` for each size:
