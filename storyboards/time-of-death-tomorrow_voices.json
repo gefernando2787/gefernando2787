@@ -33,5 +33,10 @@
   "voice": "Rhonn Mercene - Conversational",
   "voice_id": "BEdKH7cUaEChKVy1nHhI",
   "status": "chosen by owner"
+ },
+ "LOLA": {
+  "voice": "Grandma Sela Tanda - Old Storyteller",
+  "voice_id": "S0erf8BY5pzZPCxzCfku",
+  "status": "chosen by owner"
  }
 }
