@@ -166,7 +166,7 @@ Look at these first: `storyboards/images_terms/locations/cast_1.jpg` to `cast_3.
 
 ## 3b. Every video ships as a full package (always, without being asked)
 When a video is finished, also deliver, in the same turn:
-0. **End screen on every video:** append `storyboards/endscreen/endscreen_16x9.mp4` or `endscreen_9x16.mp4` (8 s: "SALAMAT SA PANONOOD!", SUBSCRIBE and FOLLOW click, cast waving).
+0. **End screen on every video:** append `storyboards/endscreen/endscreen_16x9.mp4` or `endscreen_9x16.mp4` (8 s: "SALAMAT SA PANONOOD!", SUBSCRIBE and FOLLOW click, cast waving). Leave about 2 s between the last shot and the end screen: let the last picture or question stay, fade, ~1 s of black while the music rings out, then fade the end screen in (0.6 s). Never cut straight to Follow/Subscribe (owner).
    - Add it to both the `_kp` and plain versions, after the story's fade.
    - Tell the user to set the YouTube end-screen elements over the last 8 s. The 16:9 version has two empty frames on the right for video elements.
 1. **Thumbnails:** 16:9 (1920×1080) and 9:16 (1080×1920), in the house thumbnail style (section 4).

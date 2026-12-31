@@ -48,7 +48,7 @@ P('7f', 1.4, 2.2, (.1, '7g', 0, 2.18, 'Kung patay na kayong lahat…'), z=(1, 1.
 P('8g', .1, 3.3, z=(1, 1), mark='title')
 # ---- 5 · Window 3 again, from the other side
 S('8b', 0, 1.61, 'Pangalan po ng namatay?', (1, 1.04), mark='office'); S('8c', 0, 1.62, 'Ines Robles.', (1, 1.05), post=.1); S('8d', 0, .6, "Ma'am…", (1.05, 1.08)); S('8d', 1.06, 2.37, 'ayon po sa papel…', (1.28, 1.34), post=.15)
-S('8e', 0, .84, 'Kailan?', (1.15, 1.22), .3, .35); P('8f', 1.4, 2.6, (1.15, '8f', 0, .97, 'Bukas.'), z=(1.1, 1.6), c=(.42, .45), cv=(0, .33), mark='heart'); K(.5, 'stop'); P('8i', 0, 3.6, z=(1, 1), mark='end')
+S('8e', 0, .84, 'Kailan?', (1.15, 1.22), .3, .35); P('8f', 1.4, 2.6, (1.15, '8f', 0, .97, 'Bukas.'), z=(1.1, 1.6), c=(.42, .45), cv=(0, .33), mark='heart'); K(.5, 'stop'); P('8i', 0, 4.6, z=(1, 1), mark='end'); K(1.0)      # the last question stays, fades by itself, one second of black, then the end screen
 V.sort(key=lambda v: v['t']); L = [(round(b['t'] - a['t'] - (a['b'] - a['a']), 2), a['text'], b['text']) for a, b in zip(V, V[1:]) if b['t'] < a['t'] + a['b'] - a['a'] - .02]
 for e in E: s_ = T.get(e['id']); assert not s_ or e['src'] + e['d'] <= s_['dur'] + .005, ('no picture left', e['id'], e['t'], round(e['src'] + e['d'] - s_['dur'], 2))
 json.dump(dict(total=round(t, 3), clips=E, voices=V), open('edit.json', 'w'), ensure_ascii=False, indent=0); print('total %.1f s, %d clips, average %.2f s, speech %.0f%%' % (t, len(E), t / len(E), 100 * sum(v['b'] - v['a'] for v in V) / t)); print('overlaps', L)

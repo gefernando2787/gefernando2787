@@ -76,7 +76,7 @@ nz = lambda y: y / (np.sqrt((y[np.abs(st2(y)).max(1) > .02 * np.abs(y).max()] **
 G = dict(strings=(hp(lp(strings, 5200), 90) * A['strings'][:, None], .34, .9), floor=(floor * A['floor'], .50, .1), pulse=(pulse * A['pulse'], 1.05, .22), ost=(hp(lp(ostin, 5000), 110) * (.45 + .55 * ten)[:, None], .74, .5), piano=(lp(piano, 5600), .50, .8), brass=(lp(brass, 3000), .62, .75), perc=(lp(perc, 3800), .85, .55), rise=(rise, .50, .5), swells=(swells, .50, .4), subs=(subs, .52, .15))
 mix = np.zeros((N, 2)); lv = {}
 for k, (y, g, wet) in G.items(): z = hall(nz(y) * g, wet); mix += z; lv[k] = z
-bukas = curve((0, 1), (bu + .05, 1), (bu + .45, .02), (tk, .02), (tk + .1, 1), (he + .3, 1), (he + .9, .02), (s3 - .1, .02), (s3 - .02, 1), (END - .8, 1), (END, .0)); mix *= bukas[:, None]
+bukas = curve((0, 1), (bu + .05, 1), (bu + .45, .02), (tk, .02), (tk + .1, 1), (he + .3, 1), (he + .9, .02), (s3 - .1, .02), (s3 - .02, 1), (END - 1.8, 1), (END, .0)); mix *= bukas[:, None]
 # slow glue instead of a pumping leveller, then a look-ahead limiter
 from scipy.ndimage import maximum_filter1d, uniform_filter1d
 e = np.sqrt(np.maximum(0, uniform_filter1d((mix ** 2).mean(1), int(1.5 * sr)))) + 1e-5; ref = np.percentile(e, 85); mix *= np.minimum(2.2, (ref / e) ** .14)[:, None]; mix /= np.percentile(np.abs(mix), 99.7) / .55; pk = maximum_filter1d(np.abs(mix).max(1), int(.012 * sr)); g = np.minimum(1, .8 / (pk + 1e-9)); mix *= uniform_filter1d(maximum_filter1d(-g, int(.01 * sr)) * -1, int(.01 * sr))[:, None]
