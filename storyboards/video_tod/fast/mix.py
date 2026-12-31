@@ -44,18 +44,21 @@ def room(o, wt):
     r = np.zeros_like(o)
     for d, g in ((.031, .3), (.047, .27), (.071, .23), (.113, .18), (.173, .14), (.257, .10), (.371, .06)): k = int(d * sr); r[k:] += o[:-k, ::-1] * g
     return o + wt * r
-mus = room(mus, .8) * gate[:, None]; fx = room(fx, .4); mus /= np.abs(mus).max(); fx /= np.abs(fx).max()
+og = w.read('fast/score.wav')[1].astype(np.float32) / 32768; og = np.pad(og, ((0, max(0, N - len(og))), (0, 0)))[:N]; og /= np.abs(og).max(); syn = room(mus, .8); syn /= np.abs(syn).max()
+def level0(z, ref, pw, mx):
+    k = int(3 * sr); c = np.cumsum(np.r_[0, (z.astype(float) ** 2).mean(1)]); a = np.maximum(0, i - k // 2); b = np.minimum(N, i + k // 2); r = np.sqrt(np.maximum(0, c[b] - c[a]) / (b - a)) + 1e-4; return z * np.minimum(mx, (ref / r) ** pw).astype(np.float32)[:, None]
+mus = (level0(og, .16, .55, 5) + .16 * syn) * gate[:, None]; fx = room(fx, .4); mus /= np.abs(mus).max()      # the orchestra leads; the old synth pulse is only a floor under it; fx /= np.abs(fx).max()
 def level(z, ref, pw, mx):
     k = int(2 * sr); c = np.cumsum(np.r_[0, (z.astype(float) ** 2).mean(1)]); a = np.maximum(0, i - k // 2); b = np.minimum(N, i + k // 2); r = np.sqrt(np.maximum(0, c[b] - c[a]) / (b - a)) + 1e-4; return z * np.minimum(mx, (ref / r) ** pw).astype(np.float32)[:, None]
-mus = level(mus, .15, .6, 4)
+mid = sosfilt(butter(1, [900, 3800], 'band', fs=sr, output='sos'), mus, axis=0).astype(np.float32)      # the band speech lives in, taken down only while someone talks
 REC = {'4i': (320, 3200), '4k': (320, 3200), '7c': (120, 2600)}; SOFT = {'1m', '3o', '4i', '4k', '6c', '7h', '8e', '8f'}; vo = np.zeros(N, np.float32); duck = np.ones(N, np.float32)
 for v in J['voices']:
     y = w.read(f"vo/lines/{v['line']}.wav")[1].astype(np.float32) / 32768; e = np.sqrt(np.convolve(y ** 2, np.ones(2400) / 2400, 'same')); y = sosfilt(butter(2, REC[v['line']], 'band', fs=sr, output='sos'), y).astype(np.float32) if v['line'] in REC else y
     y = y * min(6, (.115 if v['line'] in SOFT else .145) / np.sqrt((y[e > .25 * e.max()] ** 2).mean())); y = y[int(v['a'] * sr):int(v['b'] * sr)].copy(); n = int(.012 * sr); y[:n] *= np.linspace(0, 1, n); y[-n:] *= np.linspace(1, 0, n); y = np.tanh(y * 1.05) / 1.05; q = int(v['t'] * sr); vo[q:q + len(y)] += y[:N - q]; duck[max(0, q - int(.08 * sr)):q + len(y) + int(.04 * sr)] = .26
 k = int(.12 * sr); c = np.cumsum(np.r_[0, duck.astype(float)]); duck = ((c[np.minimum(N, i + k // 2)] - c[np.maximum(0, i - k // 2)]) / k).astype(np.float32)
-db = lambda x: 20 * np.log10(np.sqrt(np.mean(x.astype(float) ** 2)) + 1e-9); bg = mus * .62 * duck[:, None] + fx * .6 * (.05 + .95 * duck)[:, None]; ex = np.ones(N, np.float32)
-for v in J['voices']:      # no line may sit less than 12 dB above what is under it
-    p, r = int(v['t'] * sr), int((v['t'] + v['b'] - v['a']) * sr); ex[max(0, p - int(.05 * sr)):r] = min(1, 10 ** ((db(vo[p:r]) - db(bg[p:r]) - 12) / 20))
+db = lambda x: 20 * np.log10(np.sqrt(np.mean(x.astype(float) ** 2)) + 1e-9); dk = (duck - .26) / .74; bg = (mus - .6 * mid * (1 - dk)[:, None]) * 1.05 * (.46 + .54 * dk)[:, None] + fx * .42 * (.05 + .95 * duck)[:, None]; ex = np.ones(N, np.float32)
+for v in J['voices']:      # no line may sit less than 9 dB above what is under it
+    p, r = int(v['t'] * sr), int((v['t'] + v['b'] - v['a']) * sr); ex[max(0, p - int(.05 * sr)):r] = min(1, 10 ** ((db(vo[p:r]) - db(bg[p:r]) - (13 if v['line'] in ('3f', '4e', '8d', '7h', '4i') else 9)) / 20))
 k = int(.08 * sr); c = np.cumsum(np.r_[0, ex.astype(float)]); bg = bg * ((c[np.minimum(N, i + k // 2)] - c[np.maximum(0, i - k // 2)]) / k).astype(np.float32)[:, None]; o = np.tanh((bg + vo[:, None]) * 1.55) * .88; fo = int(.5 * sr); o[-fo:] *= np.linspace(1, 0, fo)[:, None]; w.write('fast/mix.wav', sr, (o * 32767).astype(np.int16))
 db = lambda x: 20 * np.log10(np.sqrt(np.mean(x.astype(float) ** 2)) + 1e-9); G = sorted((round(db(vo[int(v['t'] * sr):int((v['t'] + v['b'] - v['a']) * sr)]) - db(bg[int(v['t'] * sr):int((v['t'] + v['b'] - v['a']) * sr)]), 1), v['line'], v['text'][:18]) for v in J['voices']); print('voice above background dB, lowest:', G[:7], 'median', G[len(G) // 2][0], 'peak', np.abs(o).max().round(2))
 print('loudness per 5 s', [round(db(o[int(t * sr):int((t + 5) * sr)])) for t in range(0, int(END), 5)])
