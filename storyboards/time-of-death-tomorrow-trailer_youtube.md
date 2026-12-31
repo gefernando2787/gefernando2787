@@ -20,14 +20,12 @@ Si Ines Robles, records examiner, ang tanging nakakakita na may mali sa papel. I
 Limang episode. Isang tanong: paano mo hahanapin ang pumatay sa taong matagal nang patay?
 
 ⏱ MGA BAHAGI
-0:00 Window 3
-0:50 Ang tagasuri ng papel
-1:28 Hanggang 9:14
-2:30 Labing-isang kabaong
-3:13 Walang bangkay, walang kaso
-3:49 Iisang kamay
-4:02 Huwag mong buksan ang pinto
-4:29 Window 3, ulit
+0:00 Bukas
+0:12 Ang tagasuri ng papel
+0:30 Namatay kagabi
+0:46 Labindalawang patay
+1:07 May pumapatay sa mga patay
+1:33 Window 3, ulit
 
 💬 Kung bukas ang nakasulat sa papel mo, sino ang una mong tatawagan? I-comment ang sagot mo.
 

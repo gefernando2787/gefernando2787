@@ -184,6 +184,8 @@ Commit all of it, then send the videos, thumbnails and teasers with SendUserFile
 - Silent shots 1.5 to 3 s. Drop a silent shot or a repeated joke that adds nothing new.
 - A shorter tight episode beats a slow one padded to 15 minutes. Example code: PACE in `storyboards/images_terms/2d/ep1.js`.
 
+- **Trailers must be cut like trailers** (owner, Time of Death: Tomorrow): about 1:30 to 2:00, not a short episode. Hook in the first 10 s, 60 to 90 cuts averaging ~1.3 s, no full scenes; jump pauses with punch-ins, run a line over other pictures, 3 or 4 short question/statement cards (2 to 6 words), one breath of silence, a rapid flash montage before the last line, the title, then a last sting that turns the hook around. Every cut should raise a question and none is answered. Drums, slams and hard stops on the cuts; no line under 12 dB above the sound. Reuse rendered shots and lines (`storyboards/video_tod/fast/` is the pattern: edit.py, cut.py, mix.py, captions.py, encode.sh).
+
 ## 4. Thumbnails, teasers, posts
 
 - **Series episodes:** the series name and episode number are on the thumbnail, the title card and the YouTube title (e.g. TERMS & CONDITIONS Episode 1: SOFT MODE).
