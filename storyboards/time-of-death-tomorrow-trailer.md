@@ -1,6 +1,6 @@
 # TIME OF DEATH: TOMORROW · series trailer
 
-**OPISYAL NA TRAILER: ang mabilis na edit** (`video_tod/fast/`, 2:00 kasama ang end screen, 81 hiwa, mga 1.3 s bawat isa). Hiniling ng may-ari dahil mabagal ang unang 5:10 na bersyon. Gawa sa parehong mga shot at boses: `edit.py` (listahan ng hiwa), `cut.py`, `music.py`, `mix.py`, `captions.py`, `encode.sh`. Ang nasa ibaba ay ang mahabang bersyon.
+**OPISYAL NA TRAILER: ang mabilis na edit** (`video_tod/fast/`, 2:02 kasama ang end screen, 81 hiwa, mga 1.3 s bawat isa). Hiniling ng may-ari dahil mabagal ang unang 5:10 na bersyon. Gawa sa parehong mga shot at boses: `edit.py` (listahan ng hiwa), `cut.py`, `music.py`, `mix.py`, `captions.py`, `encode.sh`. Ang nasa ibaba ay ang mahabang bersyon.
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
