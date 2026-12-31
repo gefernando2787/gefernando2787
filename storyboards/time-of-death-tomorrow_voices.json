@@ -1,0 +1,37 @@
+{
+ "INES": {
+  "voice": "Carmela - Serious and Natural",
+  "voice_id": "uB4mdw2feSGsIhOhlVRR",
+  "status": "chosen by owner"
+ },
+ "CELIA": {
+  "voice": "Liza - Soft and Sincere",
+  "voice_id": "N7i46dewZVCb3btZskAp",
+  "status": "chosen by owner"
+ },
+ "DIZON": {
+  "voice": "Tito Juan - Mature, Trustworthy & Natural",
+  "voice_id": "LEW662w1WBkoV4zn5iJJ",
+  "status": "suggested, not yet confirmed"
+ },
+ "KA ISKO": {
+  "voice": "Ka Banong - The Fiercest ",
+  "voice_id": "WZd8e87fsUNYiVqxcNJV",
+  "status": "suggested, not yet confirmed"
+ },
+ "PULIS": {
+  "voice": "Kalbong Pinoy - Calm",
+  "voice_id": "Y4fj21seM9UBKpHrz28R",
+  "status": "suggested, not yet confirmed"
+ },
+ "KLERK": {
+  "voice": "Luigi - Conversational & Expressive",
+  "voice_id": "XfrpynvzEP8gcG1UgOVl",
+  "status": "suggested, not yet confirmed"
+ },
+ "TATAY": {
+  "voice": "Rhonn Mercene - Conversational",
+  "voice_id": "BEdKH7cUaEChKVy1nHhI",
+  "status": "suggested, not yet confirmed"
+ }
+}
