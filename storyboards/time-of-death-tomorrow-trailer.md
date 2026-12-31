@@ -2,10 +2,10 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **4:57** | 77 |
-| **FB Reels** | 9:16 | **4:57** | 77 |
+| **YouTube** | 16:9 | **5:10** | 77 |
+| **FB Reels** | 9:16 | **5:10** | 77 |
 
-Isang recording para sa dalawa: `time-of-death-tomorrow-trailer_dialogue_part*.txt`. Tantiya pa ang mga oras; susunod ito sa totoong boses.
+Isang recording para sa dalawa: `time-of-death-tomorrow-trailer_dialogue_part*.txt`. Ayon ito sa totoong boses (ElevenLabs API, isang boses bawat karakter: `time-of-death-tomorrow_voices.json`).
 **Engine:** `images_terms/2d/tod.js` (shots), `tod_sets.js` (munisipyo, apartment, tabi, sementeryo, talaan, taguan), `tod_cards.js` (inserts), `tod_cine.js` (camera). `AR=169|916 node tod.cjs <dir>`, tapos `python3 images_tod/build_docs.py <a> <b>` at `node images_tod/pages.cjs <a> <b>`.
 Plot ng buong season (may spoiler): `time-of-death-tomorrow.md`.
 
@@ -94,7 +94,7 @@ Walang bangkay o sugat na ipapakita. Sunog na kotse, singsing at mga bakanteng k
 | **41** | 2:27<br>4.4 s | Gabi sa sementeryo. Si Ka Isko, ang sepulturero, may hawak na pala. | **ISKO:** 'Yung doktor? Ako pa'ng naglibing do'n. Matagal na. |
 | **42** | 2:31<br>5.2 s | Labing-isang kabaong sa hamog. Dalawang gasera. | **ISKO:** Sigurado ka? 'Pag binuksan 'yan… hindi mo na maisasara. |
 | **43** | 2:36<br>2.6 s | Itinaas ni Ines ang flashlight. | **INES:** Buksan n'yo po. |
-| **44** | 2:39<br>3.9 s | Bumukas ang una. Napaatras si Ka Isko. | **ISKO:** Diyos ko… walang laman. |
+| **44** | 2:39<br>3.9 s | Bumukas ang una. Napaatras si Ka Isko. | **ISKO:** Jusko… walang laman. |
 | **45** | 2:43<br>4.3 s | Sunod-sunod na bumukas ang mga takip. Puro bakante. | **INES:** Wala. Wala rin. Lahat sila. |
 | **46** | 2:47<br>4.9 s | Tumigil ang ulan. May RINGTONE, mahina, galing sa huling kabaong. | **ISKO:** Ma'am… hindi akin 'yang tumutunog. |
 | **47** | 2:52<br>3.4 s | Sa loob ng kabaong: cellphone na umiilaw. Ang nakasulat sa screen: INES. | *(walang boses)* |

@@ -43,3 +43,5 @@ storyboards/video_sorry/*.wav
 storyboards/video_sorry/vo/lines/
 # Local secrets written by `elevenlabs onboard`
 /.env
+storyboards/video_tod/*.wav
+storyboards/video_tod/vo/lines/
