@@ -2,8 +2,8 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **14:32** | 228 |
-| **FB Reels** | 9:16 | **14:32** | 228 |
+| **YouTube** | 16:9 | **14:39** | 232 |
+| **FB Reels** | 9:16 | **14:39** | 232 |
 
 **May SPOILER ang file na ito.** Isang recording para sa dalawang bersyon: `time-of-death-tomorrow-ep1_dialogue_part*.txt`. Tantiya pa ang mga oras; susunod ito sa totoong boses.
 **Engine:** `images_terms/2d/tep1.js` (shots), `tod_sets.js` at `tep1_sets.js` (mga set; bago ang kalye), `tod_cards.js` at `tep1_cards.js` (inserts), `tep1_cine.js` (camera). `AR=169|916 node tep1.cjs <dir>`, tapos `python3 images_tod_ep1/build_docs.py <a> <b>` at `node images_tod_ep1/pages.cjs <a> <b>`.
@@ -28,6 +28,8 @@ Plot ng buong season: `time-of-death-tomorrow.md`.
 | 5 | Birthday card: may guhit ang 7 | Ang palatandaan ng Episode 4. |
 | 5 | *"Nasunog daw"* ang mga baby picture | Hindi siya ang totoong Ines Robles (Ep 5). |
 | 5 at 8 | Dalawang susi, tapos isa | Kinuha ni Celia ang EXTRA at ini-lock ang pinto mula sa labas. |
+| 5 | Aninong dumaan sa labas ng bintana, sa hagdang pang-sunog | Kasamahan ni Teo, tinitingnan kung ligtas silang dalawa. |
+| 5 at 8 | Isang ring sa telepono ni Celia, 8:49. Kinaumagahan, wala na ang telepono sa mesa. | Senyas ng grupo na malapit na sila. Dinala niya ang telepono. |
 | 6 | Tatlong katok; sa orasan tumingin si Celia | Senyas ng grupo na handa na ang lahat. |
 | 7 | Pagbalik ng ilaw, wala na ang singsing sa daliri | Hinubad niya ito sa dilim at itinago. Iniabot niya sa grupo nang hatinggabi. |
 | 7 | *"Tama po kayo. Mabait siya."* | Kausap niya si Teo sa isip, sa harap ng litrato. |
@@ -185,154 +187,158 @@ Walang bangkay o sugat na ipapakita. Kathang-isip ang opisina, mga tao at mga pa
 | **108** | 6:42<br>3.8 s | Itinuro ito ni Ines gamit ang tingin. | **INES:** 'Yang singsing mo. Kanina mo pa pinaiikot. |
 | **109** | 6:46<br>4.5 s | Hinawakan niya ang singsing. | **CELIA:** Sa nanay ko. Hinding-hindi ko 'to hinuhubad. |
 | **110** | 6:50<br>3.1 s | Tanong ng taong sanay magbasa. | **INES:** Celia. May tinatakasan ka ba? |
-| **111** | 6:53<br>7.0 s | Hinila niya ang manggas niya pababa. | **CELIA:** May taong nagsabi sa 'kin… kapag umalis ako, hahanapin niya ako kahit saan. |
+| **111** | 6:53<br>7.0 s | Hinila niya ang manggas niya pababa. Sa likod niya, may aninong dumaan sa labas ng bintana. Walang nakakita sa kanila. | **CELIA:** May taong nagsabi sa 'kin… kapag umalis ako, hahanapin niya ako kahit saan. |
 | **112** | 7:00<br>1.2 s | Humigpit ang mukha ni Ines. | **INES:** Sino? |
 | **113** | 7:02<br>4.1 s | Iniligaw niya ang usapan. | **CELIA:** Kapag sinabi ko, dalawa na tayong hahanapin. |
 | **114** | 7:06<br>5.3 s | Hindi natawa si Ines. | **CELIA:** Kapag may nangyari sa 'kin, sa singsing mo 'ko makikilala. |
 | **115** | 7:11<br>4.1 s | Itinaob ni Ines ang papel sa mesa. | **INES:** Walang mangyayari sa 'yo. Papel lang 'yan. |
-| **116** | 7:15<br>5.3 s | Kakaibang tanong. Kakaibang tono. | **CELIA:** Ines. Paano kung mas ligtas ang patay… kaysa buhay? |
-| **117** | 7:20<br>2.5 s | Napatigil si Ines. | **INES:** Anong ibig mong sabihin? |
-| **118** | 7:23<br>3.2 s | May gusto siyang sabihin. Hindi niya sinabi. | **CELIA:** Wala. Natatakot lang ako. |
-| **119** | 7:26<br>3.8 s | Itinulak ni Ines ang tasa papalapit sa kaniya. | **INES:** Uminom ka muna. Lumalamig na 'yung kape. |
-| **120** | 7:30<br>3.5 s | Dalawang babae. Dalawang tasa. Isang ilaw. | **CELIA:** Matagal na 'kong walang kasabay magkape. |
-| **121** | 7:33<br>2.3 s | Sa unang pagkakataon, hindi mukhang bahay ng mag-isa ang bahay. | **INES:** Ako rin. |
-| **122** | 7:36<br>6.5 s | Pinapanood ni Celia ang ulan sa bintana. | **CELIA:** Kung puwede kang magsimula ulit… ibang pangalan, ibang buhay… gagawin mo? |
-| **123** | 7:42<br>7.0 s | Sagot na walang alinlangan. | **INES:** Hindi. Hindi ko alam kung sino ako, kapag hindi ako si Ines Robles. |
-| **124** | 7:49<br>2.4 s | Tumingin si Celia sa litrato ni Tatay. Matagal. | *(walang boses)* |
+| **116** | 7:15<br>1.5 s | Sumulyap si Celia sa orasan: 8:21. Limampu't tatlong minuto pa. | *(walang boses)* |
+| **117** | 7:17<br>5.3 s | Kakaibang tanong. Kakaibang tono. | **CELIA:** Ines. Paano kung mas ligtas ang patay… kaysa buhay? |
+| **118** | 7:22<br>2.5 s | Napatigil si Ines. | **INES:** Anong ibig mong sabihin? |
+| **119** | 7:24<br>3.2 s | May gusto siyang sabihin. Hindi niya sinabi. | **CELIA:** Wala. Natatakot lang ako. |
+| **120** | 7:28<br>3.8 s | Itinulak ni Ines ang tasa papalapit sa kaniya. | **INES:** Uminom ka muna. Lumalamig na 'yung kape. |
+| **121** | 7:31<br>3.5 s | Dalawang babae. Dalawang tasa. Isang ilaw. | **CELIA:** Matagal na 'kong walang kasabay magkape. |
+| **122** | 7:35<br>2.3 s | Sa unang pagkakataon, hindi mukhang bahay ng mag-isa ang bahay. | **INES:** Ako rin. |
+| **123** | 7:37<br>2.5 s | Tumunog ang telepono ni Celia. Isang ring lang. Tapos wala. | *(walang boses)* |
+| **124** | 7:40<br>2.0 s | Nagkatinginan sila. Itinaob ni Celia ang telepono. Hindi siya nagpaliwanag. | *(walang boses)* |
+| **125** | 7:42<br>6.5 s | Pinapanood ni Celia ang ulan sa bintana. | **CELIA:** Kung puwede kang magsimula ulit… ibang pangalan, ibang buhay… gagawin mo? |
+| **126** | 7:48<br>7.0 s | Sagot na walang alinlangan. | **INES:** Hindi. Hindi ko alam kung sino ako, kapag hindi ako si Ines Robles. |
+| **127** | 7:55<br>1.4 s | Ang orasan: 8:51. Mas malakas na ang tik. | *(walang boses)* |
+| **128** | 7:57<br>2.4 s | Tumingin si Celia sa litrato ni Tatay. Matagal. | *(walang boses)* |
 
-### 6 · TATLONG KATOK (7:52)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **125** | 7:52<br>2.6 s | TOK. TOK. TOK. Tatlong katok sa pinto. Hindi gumalaw ang dalawa. | *(walang boses)* |
-| **126** | 7:54<br>2.5 s | Dahan-dahang tumayo si Ines. | **INES:** May hinihintay ka ba? |
-| **127** | 7:57<br>3.1 s | Nakatingin si Celia sa orasan, hindi sa pinto. | **CELIA:** Wala. Huwag mong buksan. |
-| **128** | 8:00<br>2.4 s | Naglakad si Ines papunta sa pinto. Lumalangitngit ang sahig. | *(walang boses)* |
-| **129** | 8:02<br>3.0 s | Sumilip siya sa butas ng pinto. Walang makita kundi itim. | **INES (isip):** Itim. May nakatakip. |
-| **130** | 8:05<br>2.5 s | Walang sumagot. Ulan lang. | **INES:** Sino 'yan? |
-| **131** | 8:08<br>4.0 s | Sumilip ulit. Bakanteng pasilyo. Mga basang bakas, papalapit sa pinto. Walang bakas paalis. | **INES (isip):** Walang tao. Basa ang sahig. |
-| **132** | 8:12<br>4.0 s | Umatras si Ines mula sa pinto. | **INES (isip):** May bakas papalapit. Walang bakas paalis. |
-| **133** | 8:16<br>3.0 s | Isinandal ni Ines ang silya sa pinto. | **INES:** Celia. Lumayo ka sa bintana. |
-| **134** | 8:19<br>2.7 s | Patay ang linya. Bagyo. | **INES:** Hello? Pulis? Hello? |
-| **135** | 8:21<br>1.7 s | Tayong dalawa lang. | **INES:** Walang signal. |
-| **136** | 8:23<br>2.8 s | Binibilang ni Celia sa daliri. | **CELIA:** Tatlo. Tatlong katok. |
-| **137** | 8:26<br>4.3 s | Umupo ulit si Ines sa harap niya. | **INES:** Labintatlong minuto na lang. Tingnan mo lang ako. |
-
-### 7 · 9:14 (8:30)
+### 6 · TATLONG KATOK (7:59)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **138** | 8:30<br>2.4 s | Balik tayo sa umpisa. Ang parehong orasan. | **INES (isip):** Nine thirteen. |
-| **139** | 8:33<br>4.3 s | Unang luha ni Celia. | **CELIA:** Kung… kung mawala ako, may maghahanap ba? |
-| **140** | 8:37<br>2.4 s | Pangako ito, kahit hindi niya alam kung bakit. | **INES:** Ako. Hahanapin kita. |
-| **141** | 8:39<br>4.2 s | Hinawakan niya ang gilid ng mesa. | **CELIA:** Kahit sabihin ng lahat na patay na ako? |
-| **142** | 8:44<br>2.7 s | Diretso ang tingin ni Ines. | **INES:** Lalo na kapag gano'n. |
-| **143** | 8:46<br>2.7 s | Hindi naintindihan ni Ines kung para saan. | **CELIA:** Pasensiya ka na, Ines. |
-| **144** | 8:49<br>4.0 s | 9:13… 9:14. | *(walang boses)* |
-| **145** | 8:53<br>1.6 s | Namatay ang ilaw. Kulog. | *(walang boses)* |
-| **146** | 8:55<br>3.4 s | Itim. Walang sagot. | **INES:** Celia? Celia! |
-| **147** | 8:58<br>3.0 s | Isang posporo. Isang kandila. Nandoon pa rin si Celia. Hindi siya kumukurap. | *(walang boses)* |
-| **148** | 9:01<br>3.1 s | 9:15 na. Hinawakan ni Celia ang sariling dibdib. | **CELIA:** Buhay pa 'ko. |
-| **149** | 9:04<br>3.6 s | Natawa silang dalawa na parang mga bata. | **INES:** Sabi ko sa 'yo. Papel lang. |
-| **150** | 9:08<br>3.5 s | Kinuha ni Ines ang cellphone. | **INES:** Picture tayo. Ebidensya na buhay ka. |
-| **151** | 9:11<br>2.6 s | KLIK. Ang litrato: silang dalawa, 9:17 PM. | *(walang boses)* |
-| **152** | 9:14<br>2.4 s | Nawala ang ngiti ni Ines. Nakatingin siya sa papel sa mesa. | *(walang boses)* |
-| **153** | 9:16<br>4.8 s | Ang papel sa liwanag ng kandila. DATE OF DEATH: BUKAS. | **INES (isip):** Bukas pa rin… ang nakasulat. |
-| **154** | 9:21<br>3.5 s | Hinipan ni Celia ang kandila. | **CELIA:** Matulog ka na. Ako'ng magbabantay. |
-| **155** | 9:24<br>5.2 s | Hatinggabi. Tulog si Ines sa mesa. Nakatayo si Celia sa harap ng litrato ni Tatay. | **CELIA:** Tama po kayo. Mabait siya. |
+| **129** | 7:59<br>2.6 s | TOK. TOK. TOK. Tatlong katok sa pinto. Hindi gumalaw ang dalawa. | *(walang boses)* |
+| **130** | 8:02<br>2.5 s | Dahan-dahang tumayo si Ines. | **INES:** May hinihintay ka ba? |
+| **131** | 8:04<br>3.1 s | Nakatingin si Celia sa orasan, hindi sa pinto. | **CELIA:** Wala. Huwag mong buksan. |
+| **132** | 8:07<br>2.4 s | Naglakad si Ines papunta sa pinto. Lumalangitngit ang sahig. | *(walang boses)* |
+| **133** | 8:10<br>3.0 s | Sumilip siya sa butas ng pinto. Walang makita kundi itim. | **INES (isip):** Itim. May nakatakip. |
+| **134** | 8:13<br>2.5 s | Walang sumagot. Ulan lang. | **INES:** Sino 'yan? |
+| **135** | 8:15<br>4.0 s | Sumilip ulit. Bakanteng pasilyo. Mga basang bakas, papalapit sa pinto. Walang bakas paalis. | **INES (isip):** Walang tao. Basa ang sahig. |
+| **136** | 8:19<br>4.0 s | Umatras si Ines mula sa pinto. | **INES (isip):** May bakas papalapit. Walang bakas paalis. |
+| **137** | 8:23<br>3.0 s | Isinandal ni Ines ang silya sa pinto. | **INES:** Celia. Lumayo ka sa bintana. |
+| **138** | 8:26<br>2.7 s | Patay ang linya. Bagyo. | **INES:** Hello? Pulis? Hello? |
+| **139** | 8:29<br>1.7 s | Tayong dalawa lang. | **INES:** Walang signal. |
+| **140** | 8:31<br>2.8 s | Binibilang ni Celia sa daliri. | **CELIA:** Tatlo. Tatlong katok. |
+| **141** | 8:33<br>4.3 s | Umupo ulit si Ines sa harap niya. | **INES:** Labintatlong minuto na lang. Tingnan mo lang ako. |
 
-### 8 · MAINIT PA ANG KAPE (9:30)
+### 7 · 9:14 (8:38)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **156** | 9:30<br>2.8 s | UMAGA. Nagising si Ines sa mesa. | *(walang boses)* |
-| **157** | 9:32<br>2.4 s | Walang tao sa silya. Umuusok pa ang kape. | **INES:** Celia? |
-| **158** | 9:35<br>2.6 s | Hinawakan ni Ines ang tasa ni Tatay. | **INES (isip):** Mainit pa 'yung kape. |
-| **159** | 9:37<br>3.0 s | Pinihit niya ang seradura. Hindi ito gumalaw. | **INES (isip):** Naka-lock ang pinto. Walang sira. |
-| **160** | 9:40<br>2.6 s | Banyo, kusina, bintana. Wala. | **INES:** Celia! Hindi nakakatawa 'to! |
-| **161** | 9:43<br>4.7 s | Tumingin siya sa sabitan. | **INES (isip):** Naka-lock sa labas… pero walang ibang may susi. |
-| **162** | 9:48<br>2.2 s | Ang sabitan sa tabi ng pinto. Isang susi. | *(walang boses)* |
-| **163** | 9:50<br>2.2 s | Wala na ang death certificate sa mesa. | **INES:** Nasaan 'yung papel? |
-| **164** | 9:52<br>2.4 s | Tumunog ang cellphone. HINDI KILALANG NUMERO. 5:41 AM. | *(walang boses)* |
-| **165** | 9:55<br>6.3 s | Sinagot niya ang tawag. | **PULIS (telepono):** Ma'am Ines Robles? Pulis po. Nakita po namin ang number n'yo sa bag. |
-| **166** | 10:01<br>2.5 s | Hindi siya humihinga. | **INES:** Kaninong bag? |
-| **167** | 10:03<br>4.2 s | Ang bakanteng silya. Unti-unting nauubos ang usok ng kape. | **PULIS (telepono):** Celia Manalo po, Ma'am. |
+| **142** | 8:38<br>2.4 s | Balik tayo sa umpisa. Ang parehong orasan. | **INES (isip):** Nine thirteen. |
+| **143** | 8:40<br>4.3 s | Unang luha ni Celia. | **CELIA:** Kung… kung mawala ako, may maghahanap ba? |
+| **144** | 8:44<br>2.4 s | Pangako ito, kahit hindi niya alam kung bakit. | **INES:** Ako. Hahanapin kita. |
+| **145** | 8:47<br>4.2 s | Hinawakan niya ang gilid ng mesa. | **CELIA:** Kahit sabihin ng lahat na patay na ako? |
+| **146** | 8:51<br>2.7 s | Diretso ang tingin ni Ines. | **INES:** Lalo na kapag gano'n. |
+| **147** | 8:54<br>2.7 s | Hindi naintindihan ni Ines kung para saan. | **CELIA:** Pasensiya ka na, Ines. |
+| **148** | 8:56<br>4.0 s | 9:13… 9:14. | *(walang boses)* |
+| **149** | 9:00<br>1.6 s | Namatay ang ilaw. Kulog. | *(walang boses)* |
+| **150** | 9:02<br>3.4 s | Itim. Walang sagot. | **INES:** Celia? Celia! |
+| **151** | 9:05<br>3.0 s | Isang posporo. Isang kandila. Nandoon pa rin si Celia. Hindi siya kumukurap. | *(walang boses)* |
+| **152** | 9:08<br>3.1 s | 9:15 na. Hinawakan ni Celia ang sariling dibdib. | **CELIA:** Buhay pa 'ko. |
+| **153** | 9:11<br>3.6 s | Natawa silang dalawa na parang mga bata. | **INES:** Sabi ko sa 'yo. Papel lang. |
+| **154** | 9:15<br>3.5 s | Kinuha ni Ines ang cellphone. | **INES:** Picture tayo. Ebidensya na buhay ka. |
+| **155** | 9:19<br>2.6 s | KLIK. Ang litrato: silang dalawa, 9:17 PM. | *(walang boses)* |
+| **156** | 9:21<br>2.4 s | Nawala ang ngiti ni Ines. Nakatingin siya sa papel sa mesa. | *(walang boses)* |
+| **157** | 9:24<br>4.8 s | Ang papel sa liwanag ng kandila. DATE OF DEATH: BUKAS. | **INES (isip):** Bukas pa rin… ang nakasulat. |
+| **158** | 9:28<br>3.5 s | Hinipan ni Celia ang kandila. | **CELIA:** Matulog ka na. Ako'ng magbabantay. |
+| **159** | 9:32<br>5.2 s | Hatinggabi. Tulog si Ines sa mesa. Nakatayo si Celia sa harap ng litrato ni Tatay. | **CELIA:** Tama po kayo. Mabait siya. |
 
-### 9 · NAMATAY KAGABI (10:08)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **168** | 10:08<br>4.9 s | Tabing-daan, madaling-araw. Sunog na kotse, dilaw na tape, umiikot na ilaw ng pulis. | **PULIS:** Celia Manalo. Namatay kagabi. Nasunog ang kotse. |
-| **169** | 10:12<br>3.4 s | Ayaw lumapit ni Ines. | **INES:** Hindi siya 'yan. Wala siyang kotse. |
-| **170** | 10:16<br>5.2 s | May iniabot siyang supot. | **PULIS:** Hindi na po makilala, Ma'am. Ito lang po ang naiwan. |
-| **171** | 10:21<br>2.8 s | Supot ng ebidensya: ang singsing ni Celia, itim sa usok. | *(walang boses)* |
-| **172** | 10:24<br>3.0 s | Naalala niya ang boses ni Celia. | **INES (isip):** "Hinding-hindi ko 'to hinuhubad." |
-| **173** | 10:27<br>1.8 s | Hindi makatingin si Ines sa kotse. | **INES:** Anong oras? |
-| **174** | 10:29<br>2.4 s | Binasa ito ng pulis na parang wala lang. | **PULIS:** Nine fourteen. |
-| **175** | 10:31<br>3.9 s | Umiikot ang pula at asul na ilaw sa mukha niya. | **INES:** Imposible. Nagkakape siya sa harap ko no'n. |
-| **176** | 10:35<br>4.7 s | Itinuro niya ang sunog na dashboard. | **PULIS:** Huminto po ang relo ng kotse, Ma'am. Nine fourteen. |
-| **177** | 10:40<br>5.9 s | Binibilang niya ang gabi. | **INES (isip):** Nine fourteen, nagdilim. Nine fifteen, nasa harap ko siya. Isang minuto. |
-| **178** | 10:46<br>3.5 s | Maliit si Ines sa gitna ng tape at usok. | **INES (isip):** Sino'ng kasama ko sa dilim? |
-| **179** | 10:49<br>4.6 s | Nagbago ang tingin ng pulis. | **PULIS:** Kasama n'yo po siya kagabi? May makakapagpatunay po ba? |
-| **180** | 10:54<br>3.8 s | Naririnig niya kung gaano ito kakaiba. | **INES:** No'ng isang araw ko lang siya nakilala. |
-| **181** | 10:57<br>5.7 s | Isinulat niya ito. | **PULIS:** Pinatulog n'yo po sa bahay n'yo… ang hindi n'yo kilala? |
-| **182** | 11:03<br>3.8 s | Nanginginig na inilabas ni Ines ang cellphone. | **INES:** May litrato. May litrato kami, nine seventeen. |
-| **183** | 11:07<br>2.8 s | Ang gallery niya. Walang litrato kagabi. | *(walang boses)* |
-| **184** | 11:10<br>3.2 s | Paulit-ulit niyang binubuksan ang gallery. | **INES:** Nandito 'yon. Nandito 'yon. |
-| **185** | 11:13<br>5.1 s | Naguguluhan din ang pulis. | **PULIS:** Ma'am… may death certificate na po siya. Rehistrado na. |
-| **186** | 11:18<br>4.2 s | Trabaho niya ito. Alam niya kung gaano katagal ang papel. | **INES:** Ilang oras pa lang siyang patay. Paano nagkaroon? |
-| **187** | 11:22<br>1.7 s | Alam na niya ang sagot. | **INES:** Kailan nairehistro? |
-| **188** | 11:24<br>5.0 s | Umuusok pa ang kotse sa likod nila. | **PULIS:** No'ng isang araw po. Bago siya namatay. |
-
-### 10 · WALANG NAKAKITA (11:29)
+### 8 · MAINIT PA ANG KAPE (9:37)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **189** | 11:29<br>5.6 s | Bagong umaga sa munisipyo. Nasa labas ng bintana si Ines, hawak ang counter. | **INES:** 'Yung babaeng naka-dilaw. Dito mismo. Nakita mo siya, 'di ba? |
-| **190** | 11:35<br>3.8 s | Hindi pa siya nakikitang ganito. | **KLERK:** Ma'am, basa po kayo. Ano po'ng nangyari? |
-| **191** | 11:38<br>5.5 s | Hawak niya ang gilid ng bintana. | **INES:** 'Yung babae! Biniro mo pa siya. "Multo na po pala kayo." |
-| **192** | 11:44<br>6.8 s | Umiwas ng tingin ang klerk. | **KLERK:** May kausap po kayo, Ma'am. Pero… hindi ko na po matandaan ang mukha. |
-| **193** | 11:51<br>4.2 s | Nandoon ulit ang matanda, unang-una sa pila. | **INES:** 'Nay! Kayo ang nauna sa kaniya sa pila. |
-| **194** | 11:55<br>5.0 s | Napakalinaw ng tingin niya. Hindi iyon tingin ng nakakalimot. | **LOLA:** Sino, hija? Ikaw lang ang nakita ko. |
-| **195** | 12:00<br>4.8 s | Napaatras si Ines. | **INES (isip):** Hindi ko alam kung bakit… ako ang natakot. |
-| **196** | 12:05<br>3.8 s | Tumakbo si Ines pababa sa silong. | **INES (isip):** 'Yung form niya. May sulat-kamay siya roon. |
-| **197** | 12:08<br>2.3 s | Binuksan niya ang folder. Walang laman. | **INES:** Wala. |
-| **198** | 12:11<br>6.1 s | Nasa likod na naman niya si Dizon. | **DIZON:** Hinahanap mo ba siya… o hinahanap mo ang Tatay mo? |
-| **199** | 12:17<br>5.9 s | Pinunasan niya ang mata. | **INES:** Hindi 'to tungkol kay Tatay. May camera sa lobby. Tingnan natin. |
-| **200** | 12:23<br>3.8 s | Sa pinto ng opisina, si Dizon. | **DIZON:** Sira ang camera tres, hija. Marso pa. |
-| **201** | 12:27<br>2.4 s | Apat na screen. Gumagana ang tatlo. CAM 3: WALANG SIGNAL. | *(walang boses)* |
-| **202** | 12:29<br>4.3 s | Napalingon ang buong pila. | **INES:** Sir, nasa bahay ko siya kagabi! Buhay siya! |
-| **203** | 12:33<br>3.4 s | Mahinahon ang boses niya. Mas masakit iyon kaysa sigaw. | **DIZON:** Kailan ka huling nakatulog, Ines? |
-| **204** | 12:37<br>5.6 s | Lumapit siya nang kaunti. | **DIZON:** Kung buhay siya, hija… sabihin mo sa 'kin kung nasaan. |
-| **205** | 12:42<br>2.4 s | Totoo ito. Iyon ang masakit. | **INES:** Hindi ko alam. |
-| **206** | 12:45<br>5.7 s | Nakalahad ang kamay niya. | **DIZON:** Magpahinga ka muna. Iwan mo sa 'kin ang ID mo. |
-| **207** | 12:50<br>2.6 s | Dahan-dahan niyang hinubad ang ID. | **INES:** Labing-isang taon, Sir. |
-| **208** | 12:53<br>5.4 s | Nakatingin si Ines sa sarili niyang mga kamay. | **INES (isip):** Kung wala siyang litrato… walang nakakita… walang papel… |
-| **209** | 12:58<br>3.7 s | Mas malayo ang camera. Mag-isa siya sa harap ng Window 3. | **INES (isip):** …may Celia ba talaga? |
+| **160** | 9:37<br>2.8 s | UMAGA. Nagising si Ines sa mesa. | *(walang boses)* |
+| **161** | 9:40<br>2.4 s | Walang tao sa silya. Umuusok pa ang kape. | **INES:** Celia? |
+| **162** | 9:42<br>2.6 s | Hinawakan ni Ines ang tasa ni Tatay. | **INES (isip):** Mainit pa 'yung kape. |
+| **163** | 9:45<br>3.0 s | Pinihit niya ang seradura. Hindi ito gumalaw. | **INES (isip):** Naka-lock ang pinto. Walang sira. |
+| **164** | 9:48<br>2.6 s | Banyo, kusina, bintana. Wala. | **INES:** Celia! Hindi nakakatawa 'to! |
+| **165** | 9:50<br>4.7 s | Tumingin siya sa sabitan. | **INES (isip):** Naka-lock sa labas… pero walang ibang may susi. |
+| **166** | 9:55<br>2.2 s | Ang sabitan sa tabi ng pinto. Isang susi. | *(walang boses)* |
+| **167** | 9:57<br>2.2 s | Wala na ang death certificate sa mesa. | **INES:** Nasaan 'yung papel? |
+| **168** | 10:00<br>2.4 s | Tumunog ang cellphone. HINDI KILALANG NUMERO. 5:41 AM. | *(walang boses)* |
+| **169** | 10:02<br>6.3 s | Sinagot niya ang tawag. | **PULIS (telepono):** Ma'am Ines Robles? Pulis po. Nakita po namin ang number n'yo sa bag. |
+| **170** | 10:08<br>2.5 s | Hindi siya humihinga. | **INES:** Kaninong bag? |
+| **171** | 10:11<br>4.2 s | Ang bakanteng silya. Unti-unting nauubos ang usok ng kape. | **PULIS (telepono):** Celia Manalo po, Ma'am. |
 
-### 11 · TESTIGO (13:02)
+### 9 · NAMATAY KAGABI (10:15)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **210** | 13:02<br>4.3 s | Pumasok ang pulis, may hawak na papel. Tumahimik ang pila. | **PULIS:** Ma'am Robles. May itatanong lang po kami. |
-| **211** | 13:06<br>4.4 s | Iniabot ng pulis ang death certificate. | **PULIS:** E, Ma'am… bakit kayo ang nakapirmang testigo? |
-| **212** | 13:11<br>3.4 s | Unti-unting lumitaw ang pirma sa WITNESS: "Ines Robles." | *(walang boses)* |
-| **213** | 13:14<br>4.0 s | Nanginginig ang papel sa kamay niya. | **INES:** Hindi. Wala 'to no'ng isang araw. |
-| **214** | 13:18<br>3.5 s | Tumahimik ang buong munisipyo. | **PULIS:** Kayo po ba ang pumirma, Ma'am? |
-| **215** | 13:22<br>3.3 s | Unang beses na hindi nakangiti si Dizon. | **DIZON:** Ines… ano'ng ginawa mo? |
-| **216** | 13:25<br>5.3 s | Hindi na sumagot si Dizon. | **INES:** Sir, kilala n'yo ako. Hindi ako pumipirma ng hindi totoo. |
-| **217** | 13:30<br>3.9 s | Kinuha niya ang ballpen sa counter. | **INES (isip):** Isa lang ang alam kong hindi nagsisinungaling. |
-| **218** | 13:34<br>5.0 s | Pumirma si Ines sa ilalim ng pirma sa papel. Magkaparehong-magkapareho. | **TATAY:** Ang kamay, 'nak… hindi nagsisinungaling. |
-| **219** | 13:39<br>5.0 s | Titig siya sa sarili niyang pangalan. | **INES:** Hindi ako 'to. Pero sulat ko 'to. |
-| **220** | 13:44<br>2.8 s | Sa pila, nakatingin ang matanda. Tumango siya nang bahagya, tapos tumalikod. | *(walang boses)* |
-| **221** | 13:47<br>3.9 s | Isinara niya ang notebook. | **PULIS:** Huwag po muna kayong aalis ng bayan. |
-| **222** | 13:51<br>6.6 s | Bumalik ang tapang sa mukha niya. | **INES (isip):** "Kahit sabihin ng lahat na patay na ako?" Lalo na kapag gano'n. |
-| **223** | 13:57<br>2.9 s | Kahit walang ID, utos pa rin iyon ng tagasuri. | **INES:** Hanapin mo 'yung doktor. Villareal. |
-| **224** | 14:00<br>5.6 s | Namumutla ang klerk sa harap ng monitor. | **KLERK:** Ma'am… hinanap ko po 'yung doktor. Hindi lang po siya. |
-| **225** | 14:06<br>5.8 s | Listahan sa monitor. Labindalawang pangalan, lahat DECEASED. Isa-isang lumitaw ang testigo: INES ROBLES. | **KLERK:** Labindalawa po sila. At iisa ang testigo. |
-| **226** | 14:12<br>3.0 s | Lumingon ang lahat kay Ines. Sa likod ng salamin, mag-isang umiikot ang silya ng Window 3. | *(walang boses)* |
-| **227** | 14:15<br>4.8 s | KARD: Labindalawang patay. Isang testigo. Susunod: Episode 2, LABING-ISANG KABAONG. | *(walang boses)* |
-| **228** | 14:20<br>4.4 s | KARD: tanong para sa comments. Kukupas, isang segundong itim, tapos ang end screen. | *(walang boses)* |
+| **172** | 10:15<br>4.9 s | Tabing-daan, madaling-araw. Sunog na kotse, dilaw na tape, umiikot na ilaw ng pulis. | **PULIS:** Celia Manalo. Namatay kagabi. Nasunog ang kotse. |
+| **173** | 10:20<br>3.4 s | Ayaw lumapit ni Ines. | **INES:** Hindi siya 'yan. Wala siyang kotse. |
+| **174** | 10:23<br>5.2 s | May iniabot siyang supot. | **PULIS:** Hindi na po makilala, Ma'am. Ito lang po ang naiwan. |
+| **175** | 10:28<br>2.8 s | Supot ng ebidensya: ang singsing ni Celia, itim sa usok. | *(walang boses)* |
+| **176** | 10:31<br>3.0 s | Naalala niya ang boses ni Celia. | **INES (isip):** "Hinding-hindi ko 'to hinuhubad." |
+| **177** | 10:34<br>1.8 s | Hindi makatingin si Ines sa kotse. | **INES:** Anong oras? |
+| **178** | 10:36<br>2.4 s | Binasa ito ng pulis na parang wala lang. | **PULIS:** Nine fourteen. |
+| **179** | 10:38<br>3.9 s | Umiikot ang pula at asul na ilaw sa mukha niya. | **INES:** Imposible. Nagkakape siya sa harap ko no'n. |
+| **180** | 10:42<br>4.7 s | Itinuro niya ang sunog na dashboard. | **PULIS:** Huminto po ang relo ng kotse, Ma'am. Nine fourteen. |
+| **181** | 10:47<br>5.9 s | Binibilang niya ang gabi. | **INES (isip):** Nine fourteen, nagdilim. Nine fifteen, nasa harap ko siya. Isang minuto. |
+| **182** | 10:53<br>3.5 s | Maliit si Ines sa gitna ng tape at usok. | **INES (isip):** Sino'ng kasama ko sa dilim? |
+| **183** | 10:56<br>4.6 s | Nagbago ang tingin ng pulis. | **PULIS:** Kasama n'yo po siya kagabi? May makakapagpatunay po ba? |
+| **184** | 11:01<br>3.8 s | Naririnig niya kung gaano ito kakaiba. | **INES:** No'ng isang araw ko lang siya nakilala. |
+| **185** | 11:05<br>5.7 s | Isinulat niya ito. | **PULIS:** Pinatulog n'yo po sa bahay n'yo… ang hindi n'yo kilala? |
+| **186** | 11:11<br>3.8 s | Nanginginig na inilabas ni Ines ang cellphone. | **INES:** May litrato. May litrato kami, nine seventeen. |
+| **187** | 11:14<br>2.8 s | Ang gallery niya. Walang litrato kagabi. | *(walang boses)* |
+| **188** | 11:17<br>3.2 s | Paulit-ulit niyang binubuksan ang gallery. | **INES:** Nandito 'yon. Nandito 'yon. |
+| **189** | 11:20<br>5.1 s | Naguguluhan din ang pulis. | **PULIS:** Ma'am… may death certificate na po siya. Rehistrado na. |
+| **190** | 11:25<br>4.2 s | Trabaho niya ito. Alam niya kung gaano katagal ang papel. | **INES:** Ilang oras pa lang siyang patay. Paano nagkaroon? |
+| **191** | 11:30<br>1.7 s | Alam na niya ang sagot. | **INES:** Kailan nairehistro? |
+| **192** | 11:31<br>5.0 s | Umuusok pa ang kotse sa likod nila. | **PULIS:** No'ng isang araw po. Bago siya namatay. |
+
+### 10 · WALANG NAKAKITA (11:36)
+
+| Shot | Oras | Eksena | Linya |
+|---|---|---|---|
+| **193** | 11:36<br>5.6 s | Bagong umaga sa munisipyo. Nasa labas ng bintana si Ines, hawak ang counter. | **INES:** 'Yung babaeng naka-dilaw. Dito mismo. Nakita mo siya, 'di ba? |
+| **194** | 11:42<br>3.8 s | Hindi pa siya nakikitang ganito. | **KLERK:** Ma'am, basa po kayo. Ano po'ng nangyari? |
+| **195** | 11:46<br>5.5 s | Hawak niya ang gilid ng bintana. | **INES:** 'Yung babae! Biniro mo pa siya. "Multo na po pala kayo." |
+| **196** | 11:51<br>6.8 s | Umiwas ng tingin ang klerk. | **KLERK:** May kausap po kayo, Ma'am. Pero… hindi ko na po matandaan ang mukha. |
+| **197** | 11:58<br>4.2 s | Nandoon ulit ang matanda, unang-una sa pila. | **INES:** 'Nay! Kayo ang nauna sa kaniya sa pila. |
+| **198** | 12:02<br>5.0 s | Napakalinaw ng tingin niya. Hindi iyon tingin ng nakakalimot. | **LOLA:** Sino, hija? Ikaw lang ang nakita ko. |
+| **199** | 12:07<br>4.8 s | Napaatras si Ines. | **INES (isip):** Hindi ko alam kung bakit… ako ang natakot. |
+| **200** | 12:12<br>3.8 s | Tumakbo si Ines pababa sa silong. | **INES (isip):** 'Yung form niya. May sulat-kamay siya roon. |
+| **201** | 12:16<br>2.3 s | Binuksan niya ang folder. Walang laman. | **INES:** Wala. |
+| **202** | 12:18<br>6.1 s | Nasa likod na naman niya si Dizon. | **DIZON:** Hinahanap mo ba siya… o hinahanap mo ang Tatay mo? |
+| **203** | 12:24<br>5.9 s | Pinunasan niya ang mata. | **INES:** Hindi 'to tungkol kay Tatay. May camera sa lobby. Tingnan natin. |
+| **204** | 12:30<br>3.8 s | Sa pinto ng opisina, si Dizon. | **DIZON:** Sira ang camera tres, hija. Marso pa. |
+| **205** | 12:34<br>2.4 s | Apat na screen. Gumagana ang tatlo. CAM 3: WALANG SIGNAL. | *(walang boses)* |
+| **206** | 12:36<br>4.3 s | Napalingon ang buong pila. | **INES:** Sir, nasa bahay ko siya kagabi! Buhay siya! |
+| **207** | 12:41<br>3.4 s | Mahinahon ang boses niya. Mas masakit iyon kaysa sigaw. | **DIZON:** Kailan ka huling nakatulog, Ines? |
+| **208** | 12:44<br>5.6 s | Lumapit siya nang kaunti. | **DIZON:** Kung buhay siya, hija… sabihin mo sa 'kin kung nasaan. |
+| **209** | 12:50<br>2.4 s | Totoo ito. Iyon ang masakit. | **INES:** Hindi ko alam. |
+| **210** | 12:52<br>5.7 s | Nakalahad ang kamay niya. | **DIZON:** Magpahinga ka muna. Iwan mo sa 'kin ang ID mo. |
+| **211** | 12:58<br>2.6 s | Dahan-dahan niyang hinubad ang ID. | **INES:** Labing-isang taon, Sir. |
+| **212** | 13:00<br>5.4 s | Nakatingin si Ines sa sarili niyang mga kamay. | **INES (isip):** Kung wala siyang litrato… walang nakakita… walang papel… |
+| **213** | 13:06<br>3.7 s | Mas malayo ang camera. Mag-isa siya sa harap ng Window 3. | **INES (isip):** …may Celia ba talaga? |
+
+### 11 · TESTIGO (13:09)
+
+| Shot | Oras | Eksena | Linya |
+|---|---|---|---|
+| **214** | 13:09<br>4.3 s | Pumasok ang pulis, may hawak na papel. Tumahimik ang pila. | **PULIS:** Ma'am Robles. May itatanong lang po kami. |
+| **215** | 13:14<br>4.4 s | Iniabot ng pulis ang death certificate. | **PULIS:** E, Ma'am… bakit kayo ang nakapirmang testigo? |
+| **216** | 13:18<br>3.4 s | Unti-unting lumitaw ang pirma sa WITNESS: "Ines Robles." | *(walang boses)* |
+| **217** | 13:22<br>4.0 s | Nanginginig ang papel sa kamay niya. | **INES:** Hindi. Wala 'to no'ng isang araw. |
+| **218** | 13:26<br>3.5 s | Tumahimik ang buong munisipyo. | **PULIS:** Kayo po ba ang pumirma, Ma'am? |
+| **219** | 13:29<br>3.3 s | Unang beses na hindi nakangiti si Dizon. | **DIZON:** Ines… ano'ng ginawa mo? |
+| **220** | 13:32<br>5.3 s | Hindi na sumagot si Dizon. | **INES:** Sir, kilala n'yo ako. Hindi ako pumipirma ng hindi totoo. |
+| **221** | 13:38<br>3.9 s | Kinuha niya ang ballpen sa counter. | **INES (isip):** Isa lang ang alam kong hindi nagsisinungaling. |
+| **222** | 13:42<br>5.0 s | Pumirma si Ines sa ilalim ng pirma sa papel. Magkaparehong-magkapareho. | **TATAY:** Ang kamay, 'nak… hindi nagsisinungaling. |
+| **223** | 13:47<br>5.0 s | Titig siya sa sarili niyang pangalan. | **INES:** Hindi ako 'to. Pero sulat ko 'to. |
+| **224** | 13:52<br>2.8 s | Sa pila, nakatingin ang matanda. Tumango siya nang bahagya, tapos tumalikod. | *(walang boses)* |
+| **225** | 13:54<br>3.9 s | Isinara niya ang notebook. | **PULIS:** Huwag po muna kayong aalis ng bayan. |
+| **226** | 13:58<br>6.6 s | Bumalik ang tapang sa mukha niya. | **INES (isip):** "Kahit sabihin ng lahat na patay na ako?" Lalo na kapag gano'n. |
+| **227** | 14:05<br>2.9 s | Kahit walang ID, utos pa rin iyon ng tagasuri. | **INES:** Hanapin mo 'yung doktor. Villareal. |
+| **228** | 14:08<br>5.6 s | Namumutla ang klerk sa harap ng monitor. | **KLERK:** Ma'am… hinanap ko po 'yung doktor. Hindi lang po siya. |
+| **229** | 14:13<br>5.8 s | Listahan sa monitor. Labindalawang pangalan, lahat DECEASED. Isa-isang lumitaw ang testigo: INES ROBLES. | **KLERK:** Labindalawa po sila. At iisa ang testigo. |
+| **230** | 14:19<br>3.0 s | Lumingon ang lahat kay Ines. Sa likod ng salamin, mag-isang umiikot ang silya ng Window 3. | *(walang boses)* |
+| **231** | 14:22<br>4.8 s | KARD: Labindalawang patay. Isang testigo. Susunod: Episode 2, LABING-ISANG KABAONG. | *(walang boses)* |
+| **232** | 14:27<br>4.4 s | KARD: tanong para sa comments. Kukupas, isang segundong itim, tapos ang end screen. | *(walang boses)* |
 
 ---
 

@@ -7,7 +7,7 @@ import { MID, papel, sino } from './tod_sets.js';
 import { VO } from './tep1_voice.js';
 import { CAST } from './cast.js';
 import './tep1_sets.js';
-import { araw, tatak, porma, kard7, susi, silip, litrato, tawag, cctv, dalawa, labindalawa } from './tep1_cards.js';
+import { araw, tatak, porma, kard7, susi, silip, litrato, isangring, tawag, cctv, dalawa, labindalawa } from './tep1_cards.js';
 import { camera } from './tep1_cine.js';
 import { grade2, tilt } from './ep1_cine.js';
 import { sistema, sertipiko, lente, kamay, relo, singsing, telepono, siyete, pamagat, mukha } from './tod_cards.js';
@@ -164,19 +164,23 @@ F('5l', 'apartment', 'xcelia', 'CELIA', '[quiet, almost sorry] Sunog din pala.',
 F('5m', 'apartment', 'ines', 'INES', '[curious, light] \'Yang singsing mo. Kanina mo pa pinaiikot.', 'Itinuro ito ni Ines gamit ang tingin.', { ines: { ex: 'soft', look: -.8, pose: 'clasp' }, _: 1 }, { v: E(20, 8), pad: .2 });
 F('5n', 'apartment', 'celia', 'CELIA', '[tender] Sa nanay ko. … Hinding-hindi ko \'to hinuhubad.', 'Hinawakan niya ang singsing.', { celia: { ex: 'soft', pose: 'heart', look: .3 }, _: 1 }, { v: E(20, 8), pad: .5 });
 F('5n1', 'apartment', 'ines', 'INES', '[gentle, probing] Celia. May tinatakasan ka ba?', 'Tanong ng taong sanay magbasa.', { ines: { ex: 'worried', look: -.8, pose: 'clasp' }, _: 1 }, { v: E(24, 8), pad: .4 });
-F('5n2', 'apartment', 'xcelia', 'CELIA', '[slow, choosing words] May taong nagsabi sa \'kin… kapag umalis ako, hahanapin niya ako kahit saan.', 'Hinila niya ang manggas niya pababa.', { celia: { ex: 'sad', pose: 'clasp', look: -.2 }, _: 1 }, { v: E(24, 8), pad: .5 });
+F('5n2', 'apartment', [-.62, 1.32, [.36, .6], [760, 700]], 'CELIA', '[slow, choosing words] May taong nagsabi sa \'kin… kapag umalis ako, hahanapin niya ako kahit saan.', 'Hinila niya ang manggas niya pababa. Sa likod niya, may aninong dumaan sa labas ng bintana. Walang nakakita sa kanila.', { celia: { ex: 'sad', pose: 'clasp', look: -.2 }, _: 1 }, { v: { ...E(24, 8), anino: 2.6 }, pad: .5, st: 3.4 });
 F('5n3', 'apartment', 'xines', 'INES', '[low, angry for her] Sino?', 'Humigpit ang mukha ni Ines.', { ines: { ex: 'firm', look: -.8, pose: 'fists' }, _: 1 }, { v: E(25, 8), pad: .2 });
 F('5n4', 'apartment', 'celia', 'CELIA', '[shaking her head, small smile] Kapag sinabi ko, dalawa na tayong hahanapin.', 'Iniligaw niya ang usapan.', { celia: { ex: 'soft', pose: 'lap', look: .4 }, _: 1 }, { v: E(25, 8), pad: .5 });
 F('5o', 'apartment', 'two', 'CELIA', '[half joking, half not] Kapag may nangyari sa \'kin, sa singsing mo \'ko makikilala.', 'Hindi natawa si Ines.', { celia: { ex: [[-9, 'smile'], [2.6, 'sad']], pose: 'heart' }, ines: { ex: 'worried', look: -.8 }, _: 1 }, { v: E(21, 8), pad: .4 });
 F('5p', 'apartment', 'xines', 'INES', '[firm] Walang mangyayari sa \'yo. Papel lang \'yan.', 'Itinaob ni Ines ang papel sa mesa.', { ines: { ex: 'firm', look: -.8, pose: 'fists' }, _: 1 }, { v: E(21, 8), pad: .5 });
+F('5p1', 'apartment', [.88, 1.95, [.5, .48], [1900, 1700]], null, null, 'Sumulyap si Celia sa orasan: 8:21. Limampu\'t tatlong minuto pa.', { _: 1 }, { d: 1.5, v: E(21, 8), st: .8 });
 F('5q', 'apartment', 'xcelia', 'CELIA', '[low, serious] Ines. Paano kung mas ligtas ang patay… kaysa buhay?', 'Kakaibang tanong. Kakaibang tono.', { celia: { ex: 'firm', pose: 'clasp', look: .8 }, _: 1 }, { v: E(39, 8), pad: .5 });
 F('5r', 'apartment', 'xines', 'INES', '[confused, uneasy] Anong ibig mong sabihin?', 'Napatigil si Ines.', { ines: { ex: 'worried', look: -.8, pose: 'clasp' }, _: 1 }, { v: E(39, 8), pad: .2 });
 F('5s', 'apartment', 'celia', 'CELIA', '[looking down, letting it go] Wala. … Natatakot lang ako.', 'May gusto siyang sabihin. Hindi niya sinabi.', { celia: { ex: [[-9, 'firm'], [1.4, 'sad']], pose: 'clasp', look: -.2 }, _: 1 }, { v: E(40, 8), pad: .5 });
 F('5t', 'apartment', 'ines', 'INES', '[warm] Uminom ka muna. Lumalamig na \'yung kape.', 'Itinulak ni Ines ang tasa papalapit sa kaniya.', { ines: { ex: 'soft', look: -.8, pose: 'offerL' }, _: 1 }, { v: E(41, 8), pad: .2 });
 F('5u', 'apartment', 'two', 'CELIA', '[surprised, moved] Matagal na \'kong walang kasabay magkape.', 'Dalawang babae. Dalawang tasa. Isang ilaw.', { celia: { ex: 'laughcry', pose: 'heart' }, ines: { ex: 'soft', look: -.8, pose: 'heart' }, _: 1 }, { v: E(42, 8), pad: .3 });
 F('5v', 'apartment', 'xines', 'INES', '[very quiet] Ako rin.', 'Sa unang pagkakataon, hindi mukhang bahay ng mag-isa ang bahay.', { ines: { ex: 'soft', look: -.8, pose: 'clasp' }, _: 1 }, { v: E(42, 8), pad: .8 });
+C('5v1', isangring, null, null, 'Tumunog ang telepono ni Celia. Isang ring lang. Tapos wala.', { d: 2.5, st: .7 });
+F('5v2', 'apartment', 'two', null, null, 'Nagkatinginan sila. Itinaob ni Celia ang telepono. Hindi siya nagpaliwanag.', { celia: { ex: [[-9, 'stunned'], [1, 'worried']], look: [[-9, .8], [1, -.3]], pose: 'clasp' }, ines: { ex: 'worried', look: -.8, pose: 'clasp' }, _: 1 }, { d: 2, v: E(49, 8), st: 1.4 });
 F('5w', 'apartment', 'celia', 'CELIA', '[dreamy, careful] Kung puwede kang magsimula ulit… ibang pangalan, ibang buhay… gagawin mo?', 'Pinapanood ni Celia ang ulan sa bintana.', { celia: { ex: 'soft', pose: 'clasp', look: -.4 }, _: 1 }, { v: E(50, 8), pad: .4 });
 F('5x', 'apartment', 'xines', 'INES', '[thinking, honest] Hindi. … Hindi ko alam kung sino ako, kapag hindi ako si Ines Robles.', 'Sagot na walang alinlangan.', { ines: { ex: 'soft', look: [[-9, -.8], [1.4, 0]], pose: 'heart' }, _: 1 }, { v: E(50, 8), pad: .5 });
+F('5x1', 'apartment', [.88, 1.95, [.5, .48], [1900, 1700]], null, null, 'Ang orasan: 8:51. Mas malakas na ang tik.', { _: 1 }, { d: 1.4, v: E(51, 8), st: .8 });
 F('5y', 'apartment', 'xcelia', null, null, 'Tumingin si Celia sa litrato ni Tatay. Matagal.', { celia: { ex: 'sad', pose: 'clasp', look: [[-9, .3], [.6, .3], [1.1, .9]] }, _: 1 }, { d: 2.4, v: E(51, 8) });
 
 // ---- 6 · TATLONG KATOK
@@ -295,7 +299,7 @@ F('11k', 'munisipyo', [.2, 1.44, [.42, .41], [1300, 980]], null, null, 'Lumingon
 C('11l', words([['Labindalawang patay.', .1, [.38, .42], [92, 72]], ['Isang testigo.', 1.1, [.5, .49], [92, 72], '#ff6a54'], ['Episode 2 · LABING-ISANG KABAONG', 2.3, [.66, .57], [46, 38], '#9fb0aa']]), null, null, 'KARD: Labindalawang patay. Isang testigo. Susunod: Episode 2, LABING-ISANG KABAONG.', { d: 4.8, st: 3.4 });
 C('11m', words([['Naniniwala ka ba kay Ines?', .1, [.44, .45], [76, 62]], ['I-comment ang sagot mo.', 1, [.55, .51], [50, 42], '#ff6a54']]), null, null, 'KARD: tanong para sa comments. Kukupas, isang segundong itim, tapos ang end screen.', { d: 4.4, st: 2.4 });
 export const CUT = SHOTS.slice(); let acc = 0; for (const s of CUT) { s.t0 = acc; acc += s.d; } export const TOTAL = acc; export const BY = Object.fromEntries(SHOTS.map(s => [s.id, s]));
-export function frame(g, id, i, fps = 60) { const s = BY[id], t = i / fps, T = (s.t0 || 0) + t; if (s.ln && VO[id]) { if (s.mouthAt !== s.at) { s.mouthAt = s.at; s.vo = [...Array(Math.round(s.at * 50)).fill(0), ...VO[id][1]]; } speak(id, s.vo); } else speak(null); for (const k in VAR) delete VAR[k]; MOVE.tt = t; Object.assign(VAR, s.v || {}); CAST.celia.ring = !VAR.hubad; CAST.ines.id = !(+s.id.match(/^\d+/)[0] > 10 || s.id === '10j' || s.id === '10k'); MOVE.sec = T;
+export function frame(g, id, i, fps = 60) { const s = BY[id], t = i / fps, T = (s.t0 || 0) + t; if (s.ln && VO[id]) { if (s.mouthAt !== s.at) { s.mouthAt = s.at; s.vo = [...Array(Math.round(s.at * 50)).fill(0), ...VO[id][1]]; } speak(id, s.vo); } else speak(null); for (const k in VAR) delete VAR[k]; MOVE.tt = t; Object.assign(VAR, s.v || {}); CAST.celia.ring = !VAR.hubad; VAR.tel = [1, 5, 6, 7].includes(parseInt(s.id)); CAST.ines.id = !(+s.id.match(/^\d+/)[0] > 10 || s.id === '10j' || s.id === '10k'); MOVE.sec = T;
   g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none'; g.globalCompositeOperation = 'source-over';
   if (s.card) { MOVE.x = MOVE.y = MOVE.hy = MOVE.cx = MOVE.z = null; MOVE.f = 1; s.card(g, t, s.d); } else { drawScene(g, s, t, T, Math.round(T * fps)); tilt(g, s.roll); grade2(g, s.pal); } if (s.over) s.over(g, t, s.d);
   const k = Math.max(s.fi ? 1 - ss(t, 0, s.fi) : 0, s.fo ? ss(t, s.d - s.fo, s.d) : 0); if (k > 0) { g.fillStyle = `rgba(3,5,8,${k})`; g.fillRect(0, 0, W, H); } }

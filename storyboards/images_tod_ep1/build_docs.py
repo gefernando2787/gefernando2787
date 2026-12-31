@@ -55,6 +55,8 @@ Plot ng buong season: `time-of-death-tomorrow.md`.
 | 5 | Birthday card: may guhit ang 7 | Ang palatandaan ng Episode 4. |
 | 5 | *"Nasunog daw"* ang mga baby picture | Hindi siya ang totoong Ines Robles (Ep 5). |
 | 5 at 8 | Dalawang susi, tapos isa | Kinuha ni Celia ang EXTRA at ini-lock ang pinto mula sa labas. |
+| 5 | Aninong dumaan sa labas ng bintana, sa hagdang pang-sunog | Kasamahan ni Teo, tinitingnan kung ligtas silang dalawa. |
+| 5 at 8 | Isang ring sa telepono ni Celia, 8:49. Kinaumagahan, wala na ang telepono sa mesa. | Senyas ng grupo na malapit na sila. Dinala niya ang telepono. |
 | 6 | Tatlong katok; sa orasan tumingin si Celia | Senyas ng grupo na handa na ang lahat. |
 | 7 | Pagbalik ng ilaw, wala na ang singsing sa daliri | Hinubad niya ito sa dilim at itinago. Iniabot niya sa grupo nang hatinggabi. |
 | 7 | *"Tama po kayo. Mabait siya."* | Kausap niya si Teo sa isip, sa harap ng litrato. |
