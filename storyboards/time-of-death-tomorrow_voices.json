@@ -22,12 +22,12 @@
  "PULIS": {
   "voice": "Kalbong Pinoy - Calm",
   "voice_id": "Y4fj21seM9UBKpHrz28R",
-  "status": "suggested, owner asked for no change"
+  "status": "chosen by owner"
  },
  "KLERK": {
-  "voice": "Luigi - Conversational & Expressive",
-  "voice_id": "XfrpynvzEP8gcG1UgOVl",
-  "status": "suggested, owner asked for no change"
+  "voice": "Papacoy - Friendly",
+  "voice_id": "4RDo9HA0CfaEBwutX76M",
+  "status": "chosen by owner"
  },
  "TATAY": {
   "voice": "Rhonn Mercene - Conversational",
