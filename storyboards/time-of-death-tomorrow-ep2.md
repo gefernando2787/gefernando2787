@@ -309,7 +309,7 @@ Walang bangkay, sugat o pananakit na ipapakita. Kathang-isip ang opisina, mga ta
 | **206** | 14:11<br>1.6 s | Hindi siya lumilingon. | **INES:** Wala. |
 | **207** | 14:13<br>2.6 s | Namatay ang unang gasera. Ang ikalawa. Mas malapit na siya. Itim. | *(walang boses)* |
 | **208** | 14:15<br>4.8 s | KARD: Walang laman ang mga kabaong. Pero may nakabantay. Susunod: Episode 3, NAGTATAGO ANG MGA PATAY. | *(walang boses)* |
-| **209** | 14:20<br>4.4 s | KARD: tanong para sa comments. Kukupas, isang segundong itim, tapos ang end screen. | *(walang boses)* |
+| **209** | 14:20<br>2 s | Itim. Dalawang segundong hinga bago ang end screen. | *(walang boses)* |
 
 ---
 

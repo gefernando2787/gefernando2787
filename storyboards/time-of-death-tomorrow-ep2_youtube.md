@@ -27,7 +27,7 @@ Magaan ang mga kabaong. At bukas, buburahin na ang lahat ng ebidensiya.
 10:57 Labing-isa
 13:02 Ang tawag
 
-💬 Pagkakatiwalaan mo ba si Dizon? I-comment ang sagot mo.
+💬 Pagkakatiwalaan mo ba si Dizon?
 
 🔔 Mag-subscribe para sa Episode 3: NAGTATAGO ANG MGA PATAY.
 

@@ -1,5 +1,5 @@
 {
- "total": 869,
+ "total": 866.6,
  "shots": [
   {
    "id": "1a",
@@ -2333,15 +2333,15 @@
   },
   {
    "id": "9s",
-   "dur": 4.4,
+   "dur": 2,
    "start": 864.6,
    "seq": 9,
    "sp": null,
    "ln": null,
-   "st": 2.4,
+   "st": 1,
    "at": 0.3,
    "len": 0,
-   "act": "KARD: tanong para sa comments. Kukupas, isang segundong itim, tapos ang end screen."
+   "act": "Itim. Dalawang segundong hinga bago ang end screen."
   }
  ]
 }
