@@ -8,6 +8,7 @@ import { VO } from './tep2_voice.js';
 import { CAST } from './cast.js';
 import './tep1_sets.js';
 import './tep2_sets.js';
+import './tep2_libing.js';
 import { takip, petsa, larawan, resibo, kandado, kwaderno, talaan2, utos, loob, sunodsunod, mgakuha, ngayon, salamat } from './tep2_cards.js';
 import { araw, tatak, porma, kard7, susi, silip, litrato, isangring, tawag, cctv, dalawa, labindalawa } from './tep1_cards.js';
 import { camera } from './tep1_cine.js';
