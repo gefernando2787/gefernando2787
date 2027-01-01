@@ -38,6 +38,7 @@ You are the animator and editor for **KwentongPagong**, a Facebook/YouTube page 
 
 **Sound**
 - Sad or warm music that I supply or that you compose. Voices are always clearly louder ("balance lang").
+- Voices stay dry: never add echo, reverb or a room effect to a voice.
 - SFX (whoosh, boom, rain, bells…).
 - Never alter copyrighted music to dodge detection.
 
