@@ -11,6 +11,9 @@ import { VO } from './ep3_voice.js';
 import { camera } from './ep3_cine.js';
 import { grade2, tilt } from './ep1_cine.js';
 import { app, nosend, ear, stars, grow, book, system, pay, fine, clause, play } from './ep3_cards.js';
+export const SHORT = V && !/full/.test(location.search);   // the 4-minute Reels cut; ?full=1 gives the whole episode in 9:16, timed like the 16:9 one
+// shots that only the long 9:16 version shows: stand further back so nobody is cut off at the sides
+const ROOM = { '11f0': .8, '3k': .86, '5g': .86 }; function roomy(id, c) { const k = V && !SHORT && ROOM[id]; return k ? [c[0], c[1], c[2], [c[3][0], c[3][1] * k], c[4]] : c; }
 BF.tahanan = [1080, .47]; BF.silid = [1080, .47]; BF.bintana = [1080, .5]; BF.nursery = [1080, .47];
 Object.assign(LOOK, { tahanan: { bl: 2.6, rim: ['#ffd9a0', 0, -6], sh: '50,36,40' }, silid: { bl: 2.6, rim: ['#ffcf90', 6, -3], sh: '28,34,72', top: [.5, 3.55] }, bintana: { bl: 2, rim: ['#ffb868', 6, -3], sh: '20,28,66' }, nursery: { bl: 2.6, rim: ['#ffe2b0', 6, -3], sh: '24,32,70', top: [.5, 3.6] } });
 const Z = { bintana: 3.6, silid: 4, tahanan: 4, abroad: 3, nursery: 4.1, lobby: 6.7, eskinita: 4.6 };
@@ -31,7 +34,7 @@ const wordsIn = (s) => s.replace(/\[[^\]]*\]/g, '').trim().split(/\s+/).filter(w
 export const SHOTS = [];
 const GAP = .36, LEAD = (a) => a > .5 ? a * .8 : .16,   // pace: the picture cuts into the line and out right after it; only marked pauses breathe
   span = (id, ln) => VO[id] ? VO[id][0] : .25 + wordsIn(ln) / 2.6 + (/…/.test(ln) ? .35 : 0), hold = (d, a, l) => Math.max(d, +(a + l + .4).toFixed(1));   // recorded speed of Episode 2
-const F = (id, set, cam, sp, ln, act_, who, o = {}) => { const [x, h, q, s, xv] = Array.isArray(cam) ? cam : CAM[set][cam], at0 = LEAD(o.at ?? .5), len = ln ? span(id, ln) : 0, d = o.d ? hold(+(o.d * (V ? .72 : .8)).toFixed(1), ln ? at0 : 0, len) : ln ? +(at0 + len + (o.pad ?? 1.15) * (V ? .34 : .76) + (V ? 0 : .16)).toFixed(1) : V ? 2.4 : 3;
+const F = (id, set, cam, sp, ln, act_, who, o = {}) => { const [x, h, q, s, xv] = roomy(id, Array.isArray(cam) ? cam : CAM[set][cam]), at0 = LEAD(o.at ?? .5), len = ln ? span(id, ln) : 0, d = o.d ? hold(+(o.d * (SHORT ? .72 : .8)).toFixed(1), ln ? at0 : 0, len) : ln ? +(at0 + len + (o.pad ?? 1.15) * (SHORT ? .34 : .76) + (SHORT ? 0 : .16)).toFixed(1) : SHORT ? 2.4 : 3;
   const list = Object.entries(who), z = Z[set], me = (sp || '').toLowerCase(), tk = sp && who[me] ? [at0, at0 + len] : null;
   SHOTS.push({ id, sp: sp || null, ln: ln || null, at: at0, len, act_, v: o.v || {}, over: o.over, post: o.post, fi: o.fi, fo: o.fo, st: o.st, ...shot(set, z, { x, h, q, s, xv, push: o.push ?? 1.1 }, { d, act: (t) => (g) => { for (const [w, a] of list) { const [px, pz] = POS[set][w] || [0, z], sit = SIT[set]?.[w]; A(g, w, a.px ?? px, a.pz ?? pz, t, { pose: IDLE[w], look: TURN[set + ':' + w] ?? LOOKTO[w], tab: w === 'vera', ...(sit ? { legs: 'sit' } : {}), ...(me === w ? { talk: tk } : {}), ...a }); } for (const [k, x, y, dz] of o.prop || []) held(g, k, x, y, z - (dz ?? .16), t); } }) }); const S = SHOTS[SHOTS.length - 1]; S.i = SHOTS.length; camera(S, { x, h, q, s, xv, push: o.push ?? 1.1, name: Array.isArray(cam) ? 'two' : cam }, z, who[me] ? me : null, x); };
 // an insert or a text card; a line here is heard over the picture
@@ -295,7 +298,7 @@ C('11z', words([['Sino ang nagsabi ng “mahal kita”', .2, [.4, .41], [72, 56]
 
 const RIDS = '1a 1b 1c 1e 1f 1g 1h 1i 1k 1o 2g 2h 2h1 2l 2m 2n 2o 2p 2q 3f 3g 3k 3l 3m 5b 5c 5d 5g 6a 6b 6c 6d 6e 6h 7e 7f 7g 7m 7m1 7m2 7m3 8b 8d 8e 8f 8g 8h 8j 8l 8m 8n 8q 9f 9g 9i 9l 9n 9o 9p 9r 10d 10e 10f 10k 10m 11c 11d 11f2 11f3 11f 11g 11g1 11z'.split(' ');
 for (const s of SHOTS) s.R = RIDS.includes(s.id) ? 1 : 0; for (const k of RIDS) if (!SHOTS.find(s => s.id === k)) throw 'no ' + k;
-export const CUT = SHOTS.filter(s => V ? s.R : !s.Ronly); let acc = 0; for (const s of CUT) { s.t0 = acc; acc += s.d; } export const TOTAL = acc; export const BY = Object.fromEntries(SHOTS.map(s => [s.id, s]));
+export const CUT = SHOTS.filter(s => SHORT ? s.R : !s.Ronly); let acc = 0; for (const s of CUT) { s.t0 = acc; acc += s.d; } export const TOTAL = acc; export const BY = Object.fromEntries(SHOTS.map(s => [s.id, s]));
 const KIDS = { 1: [92, 110], 2: [96, 114], 3: [100, 118], 4: [104, 122] }, live = (g) => { rect(g, 6, -41, 24, 5.4, '#0a0e14'); };
 export function frame(g, id, i, fps = 60) { const s = BY[id], t = i / fps, T = (s.t0 || 0) + t; if (s.ln && VO[id]) { if (s.mouthAt !== s.at) { s.mouthAt = s.at; s.vo = [...Array(Math.round(s.at * 50)).fill(0), ...VO[id][1]]; } speak(id, s.vo); } else speak(null); for (const k in VAR) delete VAR[k]; Object.assign(VAR, s.v || {}); if (/^11[a-g]/.test(id)) VAR.door = 1; if (VAR.scr) VAR.scr = live; if (VAR.vig) VAR.vigil = vigil; [CAST.lia.h, CAST.ino.h] = KIDS[VAR.y || 4]; CAST.mila.ear = VAR.on ? '#ff5f7a' : /^(7[f-m]|9k|10|11)/.test(id) ? null : '#4a4e58'; CAST.grace.hair = VAR.y === 1 || /^2/.test(id) || /^3[b-e]$/.test(id) ? 'long' : 'pixie'; MOVE.mate = MOVE.earOn = false; VAR.soft = 1; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none'; g.globalCompositeOperation = 'source-over';
   if (s.card) { MOVE.x = MOVE.y = MOVE.hy = MOVE.cx = MOVE.z = null; MOVE.f = 1; s.card(g, t, s.d); } else { drawScene(g, s, t, T, Math.round(T * fps)); tilt(g, s.roll); grade2(g, s.pal); } if (s.over) s.over(g, t, s.d); if (s.post) glitch(g, T, s.post(t));
