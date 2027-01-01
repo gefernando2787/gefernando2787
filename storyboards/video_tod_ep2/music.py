@@ -1,0 +1,77 @@
+# Score of Time of Death: Tomorrow, Episode 2. The trailer's four-note theme (A C B G#, never resolved) on sampled orchestra (FluidR3_GM.sf2, Frank Wen, MIT licence) + own synthesis.
+# Every scene has a mood; moods cross-fade slowly and ring on in one hall, so nothing starts or stops with a click. usage: music.py -> music.wav (timing from timeline_169.json)
+import json, os, subprocess, mido, numpy as np, scipy.io.wavfile as w
+from scipy.signal import butter, sosfilt, fftconvolve, oaconvolve
+from scipy.ndimage import uniform_filter1d, maximum_filter1d
+os.chdir(os.path.dirname(os.path.abspath(__file__))); J = json.load(open('timeline_169.json')); SH = J['shots']; S = {s['id']: s for s in SH}; sr = 48000; N = int((J['total'] + .5) * sr); R = np.random.default_rng(7); IDS = [s['id'] for s in SH]
+MAP = """1a-1d low|1e rise|1f title|2a-2g office|2h-2i warm|2i1-2i2 uneasy|2j-2l3 case|2m none|2n-2o dread|2p none|2q-2v2 low|2w-2x dread|2y-2z uneasy
+3a-3e warm|3f-3h dread|3i-3k case|3l warm|3m-3m2 uneasy|3m3-3m4 memory|3m5-3m7 uneasy|3n-3o low|3p-3q dread|3r sad|3s-3t dread
+4a-4d low|4e-4i uneasy|4j-4j2 warm|4j3 none|4k-4m sad|4n-4o dread|4p-4r1 low|4r2-4s sad|4t none|4u-4v uneasy|4w-4y sad
+5a-5d low|5e-5g sad|5h-5h2 uneasy|5i dread|5j-5m low|5n-5p uneasy|5q-5q2 low|5r none|5s-5v build
+6a-6a3 case|6b sad|6c-6d memory|6e none|6f-6l low|6m dread|6n none|6o-7b build|7c none|7d-7i uneasy|7j-7k low|7l dread
+8a-8b uneasy|8c none|8d-8e dread|8f-8i2 low|8j-8k uneasy|8l-8m none|8n-8n1 uneasy|8n2-8n3 sad|8n4-8o build|8p rise|8p1-8q sad|8r none|8r1-8r3 dread|8s warm
+9a none|9b-9c low|9d rise|9e-9f none|9g-9h dread|9i none|9j-9j2 sad|9j3-9j6 uneasy|9k-9l build|9m none|9n-9o dread|9p none|9q-9r dread|9s none"""
+CUES = []
+for p in MAP.replace('\n', '|').split('|'):
+    r, m = p.split(); a, b = (r.split('-') + [r])[:2]; CUES.append((m, S[a]['start'], S[b]['start'] + S[b]['dur'], IDS.index(a), IDS.index(b)))
+assert all(x[4] + 1 == y[3] for x, y in zip(CUES, CUES[1:])) and CUES[0][3] == 0 and CUES[-1][4] == len(IDS) - 1, [(x, y) for x, y in zip(CUES, CUES[1:]) if x[4] + 1 != y[3]]
+AM, FA, DM, E, CM = ((57, 60, 64), 33), ((57, 60, 65), 29), ((57, 62, 65), 26), ((56, 59, 64), 28), ((55, 60, 64), 36); TH = (69, 72, 71, 68); f = lambda q: 440 * 2 ** ((q - 69) / 12)
+NT = dict(pad=[], ost=[], pno=[], brs=[], prc=[], box=[]); floor = []; subs = []; risers = []; gates = []
+def chords(a, b, L, bar, v):
+    k = 0; out = []
+    while a + k * bar < b - .4:
+        c, r = L[k % len(L)]; t = a + k * bar; d = min(bar, b - t); k += 1; out.append((t, d, c, r)); NT['pad'] += [(t - .1, d + .7, q, v, i) for q in c for i in (0, 1)] + [(t - .1, d + .6, r + 12, v, 2)]; floor.append((t, d, r if r > 30 else r + 12))
+    return out
+def theme(t, q, v, o=0, k='pno', ch=0): [NT[k].append((t + i * q, q * (2.4 if i == 3 else 1.3), p + o, v + 2 * i, ch)) for i, p in enumerate(TH)]
+def hitb(t, v): NT['brs'] += [(t, 1.2, p, v, c) for p, c in ((33, 2), (45, 1), (52, 0))]; NT['prc'] += [(t, .8, 36, v, 0), (t, .9, 33, v - 10, 1)]; subs.append((t, v / 120))
+lev = dict(clock=.75, rise=.72, title=1, office=.42, uneasy=.55, dread=.78, sad=.62, case=.66, memory=.6, low=.6, warm=.55, chase=1, build=.85, none=0)
+for m, a, b, i0, i1 in CUES:
+    d = b - a; gates.append((a, b, lev[m]))
+    if m == 'office': chords(a, b, [AM, CM, FA, E], 5, 48); [NT['pno'].append((t, .5, (57, 64, 60, 64, 57, 65, 60, 64)[i % 8] + 12, 50 + 8 * (i % 4 == 0), 0)) for i, t in enumerate(np.arange(a + .3, b - .6, .6))]
+    elif m == 'uneasy': chords(a, b, [AM, E], 6.5, 52); [theme(t, 1.1, 50, 12) for t in np.arange(a + .8, b - 4, 9)]
+    elif m == 'dread': chords(a, b, [AM, E, DM, E], 5, 62); [theme(t, 1., 62, 0) for t in np.arange(a + .6, b - 3.6, 7)]; [NT['prc'].append((t, .8, 33, 58, 1)) for t in np.arange(a + .3, b - .5, 2.5)]
+    elif m == 'sad': chords(a, b, [AM, FA, CM, E], 4.4, 60); [NT['pno'].append((t, 1.9, (69, 72, 76, 74, 72, 71, 69, 68)[i % 8], 60, 0)) for i, t in enumerate(np.arange(a + .4, b - .8, 1.1))]
+    elif m == 'warm': chords(a, b, [FA, CM, DM, AM], 4.6, 54); [NT['pno'].append((t, 2., (65, 72, 69, 76, 74, 72, 69, 67)[i % 8], 56, 0)) for i, t in enumerate(np.arange(a + .3, b - .8, 1.15))]
+    elif m == 'memory': chords(a, b, [FA, CM], 5, 50); [NT['box'].append((t, 1.4, (72, 76, 79, 77, 76, 72, 74, 71)[i % 8] + 12, 62, 0)) for i, t in enumerate(np.arange(a + .3, b - .6, .9))]
+    elif m == 'low': chords(a, b, [AM, E], 7, 54); [NT['prc'].append((t, .8, 33, 46, 1)) for t in np.arange(a + .8, b - .5, 3.5)]
+    elif m in ('case', 'build', 'clock', 'chase', 'rise'):
+        C = chords(a, b, [AM, FA, DM, E] if m != 'clock' else [AM, E], {'chase': 2, 'rise': 9}.get(m, 4), {'case': 54, 'clock': 50, 'build': 66, 'chase': 80, 'rise': 80}[m]); q = {'case': .3, 'build': .25, 'clock': .5, 'chase': .167, 'rise': .167}[m]
+        for i, t in enumerate(np.arange(a + .02, b - .1, q)):
+            k = (t - a) / d; c, r = next((c, r) for x, y, c, r in reversed(C) if x <= t + 1e-6); u = 45 if r == 33 else r + 12 if r + 12 >= 38 else r + 24; ac = i % 8 in (0, 3, 6); v0 = {'case': 52, 'build': 62, 'clock': 46, 'chase': 84, 'rise': 70}[m]
+            NT['ost'].append((t, q * .7, (u, u, c[2] - 12, u, u, c[1] - 12, u, c[2] - 12)[i % 8], v0 + 20 * ac + 16 * k, 0))
+            if m in ('chase', 'build', 'rise') and i % 2 == 0: NT['ost'].append((t, q * .7, c[(i // 2) % 3] + 12, v0 - 14 + 24 * k, 1))
+            if m in ('chase', 'build', 'rise') and ac: NT['prc'].append((t, .5, 36 if i % 8 == 0 else 43, (60 if m == 'build' else 84) + 24 * k, 0))
+        if m == 'case': [theme(t, 1.2, 64) for t in np.arange(a + 1.2, b - 4, 9.6)]
+        if m in ('build', 'rise', 'chase'): risers.append((max(a, b - 7), b, 1 if m == 'rise' else .6))
+    elif m == 'title': chords(a, b, [AM, E], d / 2, 84); [hitb(a + o, v) for o, v in ((.35, 100), (1.15, 106), (1.95, 118))]; theme(a + 2.1, .5, 92, -12, 'brs', 0); theme(a + 2.1, .5, 88, 0)
+for t, v in ((S['2o']['start'] + .2, 84), (S['2x']['start'] + .2, 78), (S['3f']['start'] + 1.6, 80), (S['3p']['start'] + .5, 88), (S['4n']['start'], 78), (S['5i']['start'] + .2, 86), (S['5r']['start'] + .1, 96), (S['6m']['start'] + .2, 78), (S['7l']['start'] + .8, 104), (S['8e']['start'], 108), (S['8p1']['start'] + .1, 92), (S['8r2']['start'] + .2, 84), (S['9e']['start'] + .2, 108), (S['9n']['start'] + .1, 110), (S['9o']['start'] + .2, 96), (S['9q']['start'] + .6, 112), (S['9r']['start'] + .1, 100), (S['9r']['start'] + 1.2, 108), (S['9r']['start'] + 2.4, 116)): hitb(t, v)
+TMP = os.environ.get('TMPDIR', '/tmp') + '/tod_ep2_music'; os.makedirs(TMP, exist_ok=True)
+def play(name, inst, notes):      # notes: (time, length, pitch, velocity, player)
+    mid = mido.MidiFile(ticks_per_beat=960); tr = mido.MidiTrack(); mid.tracks.append(tr); tr.append(mido.MetaMessage('set_tempo', tempo=1000000)); ev = []
+    for i, (p, pan) in enumerate(inst): tr += [mido.Message('program_change', channel=i, program=p), mido.Message('control_change', channel=i, control=7, value=110), mido.Message('control_change', channel=i, control=10, value=pan)]
+    for t, d, p, v, c in notes: j = max(0, t + R.normal(0, .004)); ev += [(j, 1, mido.Message('note_on', channel=c, note=int(p), velocity=int(np.clip(v * R.uniform(.9, 1.06), 1, 127)))), (j + d, 0, mido.Message('note_off', channel=c, note=int(p)))]
+    now = 0
+    for t, _, x in sorted(ev, key=lambda e: e[:2]): k = round(t * 960); tr.append(x.copy(time=max(0, k - now))); now = max(now, k)
+    mid.save(f'{TMP}/{name}.mid'); subprocess.run(['fluidsynth', '-ni', '-q', '-r', '48000', '-g', '.3', '-R', '0', '-C', '0', '-o', 'synth.polyphony=512', '-F', f'{TMP}/{name}.wav', '/usr/share/sounds/sf2/FluidR3_GM.sf2', f'{TMP}/{name}.mid'], check=True)
+    y = w.read(f'{TMP}/{name}.wav')[1][:N].astype(np.float32) / 32768; y = np.pad(y, ((0, max(0, N - len(y))), (0, 0))); e = np.abs(y).max(1) > .02 * np.abs(y).max(); return y / (np.sqrt((y[e] ** 2).mean()) + 1e-9)
+flt = lambda x, c, k='low', o=2: sosfilt(butter(o, c, k, fs=sr, output='sos'), x, axis=0).astype(np.float32)
+INST = dict(pad=[(49, 50), (48, 78), (43, 64)], ost=[(48, 44), (48, 88)], pno=[(0, 64)], brs=[(60, 56), (58, 70), (48, 60)], prc=[(116, 60), (47, 66)], box=[(10, 76)]); LP = dict(pad=5000, ost=4600, pno=5200, brs=2800, prc=3600, box=6000); GN = dict(pad=.34, ost=.42, pno=.40, brs=.52, prc=.55, box=.16)
+mix = np.zeros((N, 2), np.float32)
+for k in NT: mix += flt(play(k, INST[k], NT[k]), LP[k]) * GN[k]
+bass = np.full(N, f(33), np.float32)
+for t, d, r in sorted(floor): bass[int(max(0, t) * sr):] = f(r)
+bass = uniform_filter1d(bass, int(.08 * sr)); ph = np.cumsum(bass.astype(float)) / sr; fl = flt(sum(2 * ((ph * z) % 1) - 1 for z in (1, 1.003, .997)), 140) + .6 * np.sin(2 * np.pi * ph).astype(np.float32); mix += (fl * .24)[:, None]
+for a, b, g in risers:      # Shepard climb: always rising, never arriving
+    x = np.arange(int((b - a) * sr)) / sr; y = np.zeros(len(x))
+    for q in range(7): p = (q + x / 6) % 7; y += np.sin(2 * np.pi * np.cumsum(55 * 2 ** p) / sr) * np.exp(-((p - 3.1) / 1.25) ** 2)
+    i = int(a * sr); mix[i:i + len(y)] += (y * (x / (b - a)) ** 1.5 * np.minimum(1, (b - a - x) / .04) * .22 * g).astype(np.float32)[:len(mix) - i, None]
+for t, g in subs: x = np.arange(int(2.4 * sr)) / sr; i = int(t * sr); y = g * .7 * np.sin(2 * np.pi * (34 * x + 5.5 * (1 - np.exp(-x * 9)))) * np.exp(-x * 1.7) * np.minimum(1, x / .004); mix[i:i + len(y)] += y.astype(np.float32)[:N - i, None]
+g = np.zeros(N, np.float32)
+for a, b, l in gates: g[int(a * sr):int(b * sr)] = l
+k = int(1.1 * sr); g = np.clip(fftconvolve(np.pad(g, k, 'edge'), np.hanning(k) / np.hanning(k).sum(), 'same')[k:-k], 0, 1)
+for m, a, b, *_ in CUES:      # silences fall quickly and really are silent
+    if m == 'none': i, j = int(a * sr), int(b * sr); z = int(.3 * sr); g[max(0, i - z // 3):i - z // 3 + z] *= np.linspace(1, 0, z)[:len(g[max(0, i - z // 3):i - z // 3 + z])]; g[i - z // 3 + z:max(i, j - z)] = 0; g[max(i - z // 3 + z, j - z):j + z] *= np.linspace(0, 1, len(g[max(i - z // 3 + z, j - z):j + z]))
+mix *= g[:, None].astype(np.float32)
+L = int(3 * sr); x = np.arange(L) / sr; ir = np.stack([flt(flt(R.standard_normal(L), 160, 'high'), 4200) * np.exp(-x * 2.4) for _ in (0, 1)], 1); ir[:int(.018 * sr)] = 0; ir /= np.sqrt((ir ** 2).sum(0)); mix += .6 * np.stack([oaconvolve(mix[:, i], ir[:, i].astype(np.float32))[:N] for i in (0, 1)], 1).astype(np.float32)
+mix /= np.percentile(np.abs(mix[::7]), 99.7) / .55; pk = maximum_filter1d(np.abs(mix).max(1), int(.012 * sr)); mix *= uniform_filter1d(np.minimum(1, .8 / (pk + 1e-9)), int(.01 * sr))[:, None]; w.write('music.wav', sr, (np.clip(mix, -1, 1) * 32767).astype(np.int16))
+db = lambda y: round(20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-6)); print(' '.join(f"{IDS[c[3]]}:{c[0]}{db(mix[int(c[1] * sr):int(c[2] * sr)])}" for c in CUES)); print('largest sample jump', np.abs(np.diff(mix.mean(1))).max().round(3))
