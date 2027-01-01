@@ -1,5 +1,5 @@
 {
- "total": 869.4,
+ "total": 869,
  "shots": [
   {
    "id": "1a",
@@ -1869,19 +1869,19 @@
   },
   {
    "id": "8l",
-   "dur": 4.2,
+   "dur": 4,
    "start": 708.8,
    "seq": 8,
    "sp": "ISKO",
-   "ln": "[whisper] 'Yung guwardiya. Yuko. Huwag kang hihinga.",
+   "ln": "[low voice] Ang guwardiya. Yumuko ka. Huwag kang hihinga.",
    "at": 0.3,
-   "len": 3.68,
+   "len": 3.5,
    "act": "Pinatay nila ang flashlight. Dilim."
   },
   {
    "id": "8m",
    "dur": 3.4,
-   "start": 713,
+   "start": 712.8,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1893,7 +1893,7 @@
   {
    "id": "8n",
    "dur": 2.8,
-   "start": 716.4,
+   "start": 716.2,
    "seq": 8,
    "sp": "INES",
    "ln": "[letting her breath go] Wala na. … Siyam pa.",
@@ -1904,7 +1904,7 @@
   {
    "id": "8n1",
    "dur": 2.1,
-   "start": 719.2,
+   "start": 719,
    "seq": 8,
    "sp": "INESV",
    "ln": "[remembering] \"Tingnan mo sa ilalim.\"",
@@ -1915,7 +1915,7 @@
   {
    "id": "8n2",
    "dur": 4,
-   "start": 721.3,
+   "start": 721.1,
    "seq": 8,
    "sp": "INES",
    "ln": "[confused, reading] \"Salamat po.\"",
@@ -1927,7 +1927,7 @@
   {
    "id": "8n3",
    "dur": 3.2,
-   "start": 725.3,
+   "start": 725.1,
    "seq": 8,
    "sp": "ISKO",
    "ln": "[lost] Nagpapasalamat? Sa libing niya?",
@@ -1938,7 +1938,7 @@
   {
    "id": "8n4",
    "dur": 3.7,
-   "start": 728.5,
+   "start": 728.3,
    "seq": 8,
    "sp": "INES",
    "ln": "[alive, urgent] Buksan po natin lahat. Tingnan n'yo sa ilalim ng unan.",
@@ -1949,7 +1949,7 @@
   {
    "id": "8o",
    "dur": 3.4,
-   "start": 732.2,
+   "start": 732,
    "seq": 8,
    "sp": "INES",
    "ln": "[counting, faster, disbelieving] Wala. … Wala rin. … Lahat sila.",
@@ -1960,7 +1960,7 @@
   {
    "id": "8p",
    "dur": 4.4,
-   "start": 735.6,
+   "start": 735.4,
    "seq": 8,
    "sp": null,
    "ln": null,
@@ -1972,7 +1972,7 @@
   {
    "id": "8p1",
    "dur": 8.6,
-   "start": 740,
+   "start": 739.8,
    "seq": 8,
    "sp": "INESV",
    "ln": "[precise, overwhelmed] Sampung sulat. Sampung magkakaibang kamay. … Ang kamay, hindi nagsisinungaling.",
@@ -1984,7 +1984,7 @@
   {
    "id": "8p2",
    "dur": 5.5,
-   "start": 748.6,
+   "start": 748.4,
    "seq": 8,
    "sp": "INES",
    "ln": "[realizing] Sinulat nila 'to. Mismo. … Buhay sila no'ng isinulat nila 'to.",
@@ -1995,7 +1995,7 @@
   {
    "id": "8q",
    "dur": 6.7,
-   "start": 754.1,
+   "start": 753.9,
    "seq": 8,
    "sp": "INESV",
    "ln": "[awed, slow] Sampung kabaong. Sampung pangalan. Ni isang patay, wala.",
@@ -2006,7 +2006,7 @@
   {
    "id": "8r",
    "dur": 5,
-   "start": 760.8,
+   "start": 760.6,
    "seq": 8,
    "sp": "ISKO",
    "ln": "[afraid to ask] Ma'am… kung wala sila rito… nasaan sila?",
@@ -2017,7 +2017,7 @@
   {
    "id": "8r1",
    "dur": 3.2,
-   "start": 765.8,
+   "start": 765.6,
    "seq": 8,
    "sp": "INES",
    "ln": "[counting again] May isa pa. 'Yung ikalabing-isa.",
@@ -2028,7 +2028,7 @@
   {
    "id": "8r2",
    "dur": 4.8,
-   "start": 769,
+   "start": 768.8,
    "seq": 8,
    "sp": "ISKO",
    "ln": "[uneasy, touching the lid] Ma'am. … Hindi akin ang mga pakong 'to. Bago.",
@@ -2039,7 +2039,7 @@
   {
    "id": "8r3",
    "dur": 3.8,
-   "start": 773.8,
+   "start": 773.6,
    "seq": 8,
    "sp": "INES",
    "ln": "[dread] May nagbukas na nito. Bago tayo.",
@@ -2050,7 +2050,7 @@
   {
    "id": "8s",
    "dur": 4.5,
-   "start": 777.6,
+   "start": 777.4,
    "seq": 8,
    "sp": "INES",
    "ln": "[a sudden, fragile hope] Ka Isko… paano kung walang namatay?",
@@ -2061,7 +2061,7 @@
   {
    "id": "9a",
    "dur": 4.6,
-   "start": 782.1,
+   "start": 781.9,
    "seq": 9,
    "sp": "ISKO",
    "ln": "[terrified whisper] Ma'am… hindi akin 'yang tumutunog.",
@@ -2073,7 +2073,7 @@
   {
    "id": "9b",
    "dur": 3.3,
-   "start": 786.7,
+   "start": 786.5,
    "seq": 9,
    "sp": "ISKO",
    "ln": "[begging] Huwag na, Ma'am. Isara na natin.",
@@ -2084,7 +2084,7 @@
   {
    "id": "9c",
    "dur": 4.9,
-   "start": 790,
+   "start": 789.8,
    "seq": 9,
    "sp": "INES",
    "ln": "[barely a whisper] Dalawang taon na raw siyang nakalibing. … Pero bago ang baterya.",
@@ -2095,7 +2095,7 @@
   {
    "id": "9d",
    "dur": 2.6,
-   "start": 794.9,
+   "start": 794.7,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -2107,7 +2107,7 @@
   {
    "id": "9e",
    "dur": 3.8,
-   "start": 797.5,
+   "start": 797.3,
    "seq": 9,
    "sp": "INES",
    "ln": "[stunned] Pangalan ko.",
@@ -2119,7 +2119,7 @@
   {
    "id": "9f",
    "dur": 2.4,
-   "start": 801.3,
+   "start": 801.1,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -2131,7 +2131,7 @@
   {
    "id": "9g",
    "dur": 2.8,
-   "start": 803.7,
+   "start": 803.5,
    "seq": 9,
    "sp": "BOSES",
    "ln": "[woman, whispering through a phone] Tigilan mo ang paghahanap sa 'min.",
@@ -2142,7 +2142,7 @@
   {
    "id": "9h",
    "dur": 2.1,
-   "start": 806.5,
+   "start": 806.3,
    "seq": 9,
    "sp": "INES",
    "ln": "[barely breathing] Sino 'to?",
@@ -2153,7 +2153,7 @@
   {
    "id": "9i",
    "dur": 3.8,
-   "start": 808.6,
+   "start": 808.4,
    "seq": 9,
    "sp": "BOSES",
    "ln": "[whispering through a phone, sad] Sabi mo po… walang mangyayari sa 'kin.",
@@ -2164,7 +2164,7 @@
   {
    "id": "9j",
    "dur": 2.6,
-   "start": 812.4,
+   "start": 812.2,
    "seq": 9,
    "sp": "INES",
    "ln": "[breaking] … Celia?",
@@ -2175,7 +2175,7 @@
   {
    "id": "9j1",
    "dur": 2.5,
-   "start": 815,
+   "start": 814.8,
    "seq": 9,
    "sp": "BOSES",
    "ln": "[woman, whispering through a phone, tender] Salamat po sa kape.",
@@ -2186,7 +2186,7 @@
   {
    "id": "9j2",
    "dur": 6,
-   "start": 817.5,
+   "start": 817.3,
    "seq": 9,
    "sp": "INES",
    "ln": "[crying, angry, relieved] Buhay ka. … Akala ko nababaliw na 'ko. Nasaan ka?",
@@ -2197,7 +2197,7 @@
   {
    "id": "9j3",
    "dur": 3.8,
-   "start": 823.5,
+   "start": 823.3,
    "seq": 9,
    "sp": "BOSES",
    "ln": "[woman, whispering through a phone, frightened] Ligtas kami. … Hanggang hinanap mo kami.",
@@ -2208,7 +2208,7 @@
   {
    "id": "9j4",
    "dur": 3.9,
-   "start": 827.3,
+   "start": 827.1,
    "seq": 9,
    "sp": "INES",
    "ln": "[pleading] Bakit ako? Bakit pirma ko ang nasa papel?",
@@ -2219,7 +2219,7 @@
   {
    "id": "9j5",
    "dur": 4.2,
-   "start": 831.2,
+   "start": 831,
    "seq": 9,
    "sp": "BOSES",
    "ln": "[woman, whispering through a phone, torn] Kasi… ikaw lang ang pinagkatiwalaan niya.",
@@ -2230,7 +2230,7 @@
   {
    "id": "9j6",
    "dur": 2.3,
-   "start": 835.4,
+   "start": 835.2,
    "seq": 9,
    "sp": "INES",
    "ln": "[a breath] Sino'ng \"niya\"?",
@@ -2240,19 +2240,19 @@
   },
   {
    "id": "9k",
-   "dur": 2.8,
-   "start": 837.7,
+   "dur": 2.6,
+   "start": 837.5,
    "seq": 9,
    "sp": "BOSES",
-   "ln": "[whispering through a phone, urgent] Tingnan mo ang screen. Bilis.",
+   "ln": "[whispering through a phone, urgent] Tingnan mo ang screen. Bilisan mo.",
    "at": 0.3,
-   "len": 2.35,
+   "len": 2.16,
    "act": "Ibinaba niya ang telepono mula sa tainga."
   },
   {
    "id": "9l",
    "dur": 7,
-   "start": 840.5,
+   "start": 840.1,
    "seq": 9,
    "sp": "INESV",
    "ln": "[faster, horrified] Kanina… sa munisipyo. Sa San Roque. Kay Inay. … Dito.",
@@ -2264,7 +2264,7 @@
   {
    "id": "9m",
    "dur": 2.1,
-   "start": 847.5,
+   "start": 847.1,
    "seq": 9,
    "sp": "BOSES",
    "ln": "[woman, urgent whisper through a phone] May sumusunod sa 'yo.",
@@ -2275,7 +2275,7 @@
   {
    "id": "9n",
    "dur": 2.8,
-   "start": 849.6,
+   "start": 849.2,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -2287,7 +2287,7 @@
   {
    "id": "9o",
    "dur": 3.6,
-   "start": 852.4,
+   "start": 852,
    "seq": 9,
    "sp": "ISKO",
    "ln": "[very low] Ma'am… may kasama ba kayo?",
@@ -2299,7 +2299,7 @@
   {
    "id": "9p",
    "dur": 1.6,
-   "start": 856,
+   "start": 855.6,
    "seq": 9,
    "sp": "INES",
    "ln": "[no voice left] Wala.",
@@ -2310,7 +2310,7 @@
   {
    "id": "9q",
    "dur": 2.6,
-   "start": 857.6,
+   "start": 857.2,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -2322,7 +2322,7 @@
   {
    "id": "9r",
    "dur": 4.8,
-   "start": 860.2,
+   "start": 859.8,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -2334,7 +2334,7 @@
   {
    "id": "9s",
    "dur": 4.4,
-   "start": 865,
+   "start": 864.6,
    "seq": 9,
    "sp": null,
    "ln": null,

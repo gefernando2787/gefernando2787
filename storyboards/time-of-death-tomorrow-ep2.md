@@ -263,7 +263,7 @@ Walang bangkay, sugat o pananakit na ipapakita. Kathang-isip ang opisina, mga ta
 | **165** | 11:32<br>6.1 s | Ipinatong niya ang kamay sa takip, katabi ng kamay ng matanda. | **INES:** Kung wala po tayong gagawin… walang makakaalam kung sino ang totoo. |
 | **166** | 11:38<br>4.1 s | Ikalawang binuksan: Mara Gatdula. Bakante. | **INES (isip):** Mara. "Walang naghahabol sa patay." |
 | **167** | 11:42<br>2.4 s | Sa malayo, may gumagalaw na ilaw sa pagitan ng mga nitso. | **ISKO:** Sandali. May ilaw. |
-| **168** | 11:45<br>3.4 s | Pinatay nila ang flashlight. Dilim. | **ISKO:** 'Yung guwardiya. Yuko. Huwag kang hihinga. |
+| **168** | 11:45<br>3.4 s | Pinatay nila ang flashlight. Dilim. | **ISKO:** Ang guwardiya. Yumuko ka. Huwag kang hihinga. |
 | **169** | 11:48<br>3.4 s | Yabag sa graba. Palapit… palapit… tapos lumayo. | *(walang boses)* |
 | **170** | 11:52<br>2.9 s | Bumukas ulit ang flashlight. | **INES:** Wala na. Siyam pa. |
 | **171** | 11:55<br>2.6 s | Tumingin siya sa unan. | **INES (isip):** "Tingnan mo sa ilalim." |
@@ -301,7 +301,7 @@ Walang bangkay, sugat o pananakit na ipapakita. Kathang-isip ang opisina, mga ta
 | **198** | 13:41<br>4.2 s | Labindalawang papel. Iisang tanong. | **INES:** Bakit ako? Bakit pirma ko ang nasa papel? |
 | **199** | 13:46<br>4.3 s | Katahimikan. | **BOSES (telepono):** Kasi… ikaw lang ang pinagkatiwalaan niya. |
 | **200** | 13:50<br>2.4 s | Walang sagot. May kaluskos sa kabilang linya. | **INES:** Sino'ng "niya"? |
-| **201** | 13:52<br>2.8 s | Ibinaba niya ang telepono mula sa tainga. | **BOSES (telepono):** Tingnan mo ang screen. Bilis. |
+| **201** | 13:52<br>2.8 s | Ibinaba niya ang telepono mula sa tainga. | **BOSES (telepono):** Tingnan mo ang screen. Bilisan mo. |
 | **202** | 13:55<br>7.0 s | Apat na litrato ni Ines, buong araw. Sa bawat isa, may bilog na pula: iisang lalaki sa likod niya. | **INES (isip):** Kanina… sa munisipyo. Sa San Roque. Kay Inay. Dito. |
 | **203** | 14:02<br>2.6 s | Tumigil ang hininga niya. | **BOSES (telepono):** May sumusunod sa 'yo. |
 | **204** | 14:05<br>2.8 s | Ikalimang litrato. NGAYON. Kuha mula sa likod nila. 9:16 PM. | *(walang boses)* |
