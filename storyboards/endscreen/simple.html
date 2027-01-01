@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Mi;font-weight:400;src:url(../images_terms/2d/fonts/misans/MiSansLatin-Normal.woff2)}
+@font-face{font-family:Mi;font-weight:700;src:url(../images_terms/2d/fonts/misans/MiSansLatin-Demibold.woff2)}
+@font-face{font-family:Cinzel;font-weight:900;src:url(../images_terms/2d/fonts/cinzel-latin-900-normal.woff2)}
+body{margin:0;background:#000}</style><canvas id="c"></canvas><script type="module">
+// Simple end screen (8 s). ?ar=169|916 &o=1 (plain dark) | 2 (episode picture) | 3 (light). 16:9 keeps the right side free for one YouTube video element.
+const q = new URLSearchParams(location.search), V = q.get('ar') === '916', O = +(q.get('o') || 1), W = V ? 1080 : 1920, H = V ? 1920 : 1080, c = document.getElementById('c'); c.width = W; c.height = H; const g = c.getContext('2d');
+const cl = x => Math.max(0, Math.min(1, x)), E = (s, a, d = .7) => { const t = cl((s - a) / d); return t * t * (3 - 2 * t); };
+function turtle(x, y, s, sec) { g.save(); g.translate(x, y); g.scale(s, s); g.lineWidth = 7; g.strokeStyle = '#2b4a1a'; const st = Math.sin(sec * 9) * 8;
+  g.fillStyle = '#9bd36a'; for (const [fx, fy, p] of [[-95, 40, 1], [95, 40, -1], [-55, 62, -1], [55, 62, 1]]) { g.beginPath(); g.ellipse(fx + st * p, fy, 30, 20, 0, 0, 7); g.fill(); g.stroke(); }
+  g.beginPath(); g.arc(150, -10 + Math.sin(sec * 9) * 3, 50, 0, 7); g.fill(); g.stroke();
+  g.fillStyle = '#2b2b2b'; g.beginPath(); g.arc(162, -22, 7, 0, 7); g.fill(); g.beginPath(); g.arc(138, -22, 7, 0, 7); g.fill();
+  g.beginPath(); g.arc(150, -2, 16, .2, Math.PI - .2); g.stroke(); g.fillStyle = 'rgba(255,120,140,.5)'; g.beginPath(); g.arc(178, -2, 9, 0, 7); g.fill();
+  g.fillStyle = '#5aa13a'; g.beginPath(); g.ellipse(0, 0, 130, 95, 0, Math.PI, 0); g.lineTo(130, 20); g.lineTo(-130, 20); g.closePath(); g.fill(); g.stroke();
+  g.fillStyle = '#7cc24f'; for (const [hx, hy] of [[0, -50], [-62, -22], [62, -22]]) { g.beginPath(); for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; g.lineTo(hx + 30 * Math.cos(a), hy + 26 * Math.sin(a)); } g.closePath(); g.fill(); g.stroke(); }
+  g.restore(); }
+const img = new Image(); if (O === 2) { img.src = `bg${q.get('ar')}.jpg`; await img.decode(); }
+for (const f of ['400 40px Mi', '700 40px Mi', '900 40px Cinzel']) await document.fonts.load(f);
+const B = V ? 'Follow' : 'Subscribe', X = V ? 540 : 560, AL = 'center';
+const tx = (s, x, y, z, col, k, f = '700 ZZpx Mi', ls = 0) => { g.save(); g.globalAlpha = k; g.font = f.replace('ZZ', z); g.letterSpacing = ls + 'px'; g.textAlign = AL; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(s, x, y + (1 - k) * 14); g.restore(); };
+const pill = (s, x, y, w, h, fill, col, k, line) => { g.save(); g.globalAlpha = k; g.beginPath(); g.roundRect(x - w / 2, y - h / 2 + (1 - k) * 14, w, h, h / 2); if (fill) { g.fillStyle = fill; g.fill(); } if (line) { g.strokeStyle = line; g.lineWidth = 3; g.stroke(); } g.restore(); tx(s, x, y + 2, h * .42, col, k); };
+const slot = (k, col, line) => { if (V) return; g.save(); g.globalAlpha = k; g.beginPath(); g.roundRect(1080, 338, 720, 405, 22); g.fillStyle = col; g.fill(); g.strokeStyle = line; g.lineWidth = 2; g.stroke(); g.restore(); };
+window.frame = (s) => {
+  const a = E(s, .2), b = E(s, .7), d = E(s, 1.2), out = 1 - E(s, 7.4, .5); g.globalAlpha = 1; g.fillStyle = O === 3 ? '#f6efe2' : '#07080c'; g.fillRect(0, 0, W, H);
+  if (O === 1) { const y = V ? 820 : 400; tx('Thank you for watching', X, y, V ? 82 : 72, '#f4f5f7', a); pill(B, X, y + (V ? 190 : 160), V ? 420 : 360, V ? 116 : 98, '#e62117', '#fff', b); tx('KwentongPagong', X, y + (V ? 340 : 280), V ? 40 : 34, '#8d93a0', d, '400 ZZpx Mi', 2); slot(d, '#0e1016', '#23262f'); }
+  if (O === 2) { const z = 1.06 + .02 * s / 8; g.save(); g.filter = 'blur(9px) brightness(.85)'; g.translate(W / 2, H / 2); g.scale(z, z); g.drawImage(img, -W / 2, -H / 2, W, H); g.restore(); const r = g.createLinearGradient(0, 0, 0, H); r.addColorStop(0, 'rgba(4,6,14,.3)'); r.addColorStop(1, 'rgba(4,6,14,.55)'); g.fillStyle = r; g.fillRect(0, 0, W, H);
+    const y = V ? 800 : 400; tx('THANK YOU', X, y, V ? 128 : 112, '#fff', a, '900 ZZpx Cinzel'); tx('FOR WATCHING', X, y + (V ? 116 : 100), V ? 84 : 73, '#fff', a, '900 ZZpx Cinzel'); pill(B, X, y + (V ? 290 : 250), V ? 420 : 340, V ? 112 : 92, '#e62117', '#fff', b); slot(d, 'rgba(4,6,14,.55)', 'rgba(255,255,255,.28)'); }
+  if (O === 3) { const y = V ? 700 : 330; g.save(); g.globalAlpha = a; turtle(X - 10, y, V ? 1.15 : .95, 0); g.restore(); tx('Thank you for watching', X, y + (V ? 220 : 185), V ? 80 : 68, '#2b3a22', a); pill(B, X, y + (V ? 390 : 335), V ? 400 : 330, V ? 112 : 92, '#3f7d3a', '#fff', b); tx('KwentongPagong', X, y + (V ? 530 : 455), V ? 40 : 34, '#7d8a6c', d, '400 ZZpx Mi', 2); slot(d, '#ebe2d0', '#d8ccb4'); }
+  if (out < 1) { g.globalAlpha = 1 - out; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.globalAlpha = 1; } return c.toDataURL('image/png'); };
+window.frame(4); window.DONE = true;
+</script>
