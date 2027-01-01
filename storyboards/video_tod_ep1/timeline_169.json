@@ -1,5 +1,5 @@
 {
- "total": 838.8,
+ "total": 838.6,
  "shots": [
   {
    "id": "1a",
@@ -1919,19 +1919,19 @@
   },
   {
    "id": "9a",
-   "dur": 6.3,
+   "dur": 6.1,
    "start": 598.2,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[tired, official] Celia Manalo. Namatay kagabi. Nasunog ang kotse.",
    "at": 0.9,
-   "len": 4.67,
+   "len": 4.52,
    "act": "Tabing-daan, madaling-araw. Sunog na kotse, dilaw na tape, umiikot na ilaw ng pulis."
   },
   {
    "id": "9b",
    "dur": 3.3,
-   "start": 604.5,
+   "start": 604.3,
    "seq": 9,
    "sp": "INES",
    "ln": "[shaking her head] Hindi siya 'yan. Wala siyang kotse.",
@@ -1942,7 +1942,7 @@
   {
    "id": "9c",
    "dur": 4.1,
-   "start": 607.8,
+   "start": 607.6,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[gentle, tired] Hindi na po makilala, Ma'am. Ito lang po ang naiwan.",
@@ -1953,7 +1953,7 @@
   {
    "id": "9d",
    "dur": 2.8,
-   "start": 611.9,
+   "start": 611.7,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -1964,7 +1964,7 @@
   {
    "id": "9e",
    "dur": 3.2,
-   "start": 614.7,
+   "start": 614.5,
    "seq": 9,
    "sp": "INESV",
    "ln": "[breaking] \"Hinding-hindi ko 'to hinuhubad.\"",
@@ -1975,7 +1975,7 @@
   {
    "id": "9f",
    "dur": 2,
-   "start": 617.9,
+   "start": 617.7,
    "seq": 9,
    "sp": "INES",
    "ln": "[dreading the answer] Anong oras?",
@@ -1986,7 +1986,7 @@
   {
    "id": "9g",
    "dur": 2.4,
-   "start": 619.9,
+   "start": 619.7,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[reading his notes] Nine fourteen.",
@@ -1997,7 +1997,7 @@
   {
    "id": "9h",
    "dur": 4.2,
-   "start": 622.3,
+   "start": 622.1,
    "seq": 9,
    "sp": "INES",
    "ln": "[breathless, insisting] Imposible. Nagkakape siya sa harap ko no'n.",
@@ -2008,7 +2008,7 @@
   {
    "id": "9i",
    "dur": 4,
-   "start": 626.5,
+   "start": 626.3,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[patient] Huminto po ang relo ng kotse, Ma'am. Nine fourteen.",
@@ -2019,7 +2019,7 @@
   {
    "id": "9i1",
    "dur": 6.7,
-   "start": 630.5,
+   "start": 630.3,
    "seq": 9,
    "sp": "INESV",
    "ln": "[mind racing] Nine fourteen, nagdilim. Nine fifteen, nasa harap ko siya. … Isang minuto.",
@@ -2030,7 +2030,7 @@
   {
    "id": "9i2",
    "dur": 2.8,
-   "start": 637.2,
+   "start": 637,
    "seq": 9,
    "sp": "INESV",
    "ln": "[small, horrified] Sino'ng kasama ko sa dilim?",
@@ -2041,7 +2041,7 @@
   {
    "id": "9j",
    "dur": 4.7,
-   "start": 640,
+   "start": 639.8,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[careful, watching her] Kasama n'yo po siya kagabi? May makakapagpatunay po ba?",
@@ -2052,7 +2052,7 @@
   {
    "id": "9j1",
    "dur": 2.7,
-   "start": 644.7,
+   "start": 644.5,
    "seq": 9,
    "sp": "INES",
    "ln": "[honest] No'ng isang araw ko lang siya nakilala.",
@@ -2063,7 +2063,7 @@
   {
    "id": "9j2",
    "dur": 4.3,
-   "start": 647.4,
+   "start": 647.2,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[skeptical] Pinatulog n'yo po sa bahay n'yo… ang hindi n'yo kilala?",
@@ -2074,7 +2074,7 @@
   {
    "id": "9k",
    "dur": 4.3,
-   "start": 651.7,
+   "start": 651.5,
    "seq": 9,
    "sp": "INES",
    "ln": "[grasping for it] May litrato. May litrato kami, nine seventeen.",
@@ -2085,7 +2085,7 @@
   {
    "id": "9l",
    "dur": 2.8,
-   "start": 656,
+   "start": 655.8,
    "seq": 9,
    "sp": null,
    "ln": null,
@@ -2097,7 +2097,7 @@
   {
    "id": "9m",
    "dur": 3.3,
-   "start": 658.8,
+   "start": 658.6,
    "seq": 9,
    "sp": "INES",
    "ln": "[barely audible] Nandito 'yon. … Nandito 'yon.",
@@ -2108,7 +2108,7 @@
   {
    "id": "9n",
    "dur": 4.8,
-   "start": 662.1,
+   "start": 661.9,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[lowering his voice] Ma'am… may death certificate na po siya. Rehistrado na.",
@@ -2119,7 +2119,7 @@
   {
    "id": "9n1",
    "dur": 3.9,
-   "start": 666.9,
+   "start": 666.7,
    "seq": 9,
    "sp": "INES",
    "ln": "[confused] Ilang oras pa lang siyang patay. Paano nagkaroon?",
@@ -2130,7 +2130,7 @@
   {
    "id": "9o",
    "dur": 2,
-   "start": 670.8,
+   "start": 670.6,
    "seq": 9,
    "sp": "INES",
    "ln": "[realizing] Kailan nairehistro?",
@@ -2141,7 +2141,7 @@
   {
    "id": "9p",
    "dur": 4.4,
-   "start": 672.8,
+   "start": 672.6,
    "seq": 9,
    "sp": "PULIS",
    "ln": "[disturbed] No'ng isang araw po. … Bago siya namatay.",
@@ -2152,7 +2152,7 @@
   {
    "id": "10a",
    "dur": 6.1,
-   "start": 677.2,
+   "start": 677,
    "seq": 10,
    "sp": "INES",
    "ln": "[out of breath] 'Yung babaeng naka-dilaw. Dito mismo. Nakita mo siya, 'di ba?",
@@ -2163,7 +2163,7 @@
   {
    "id": "10a1",
    "dur": 4,
-   "start": 683.3,
+   "start": 683.1,
    "seq": 10,
    "sp": "KLERK",
    "ln": "[nervous] Ma'am, basa po kayo. Ano po'ng nangyari?",
@@ -2174,7 +2174,7 @@
   {
    "id": "10a2",
    "dur": 4.8,
-   "start": 687.3,
+   "start": 687.1,
    "seq": 10,
    "sp": "INES",
    "ln": "[impatient, desperate] 'Yung babae! Biniro mo pa siya. \"Multo na po pala kayo.\"",
@@ -2185,7 +2185,7 @@
   {
    "id": "10b",
    "dur": 5.3,
-   "start": 692.1,
+   "start": 691.9,
    "seq": 10,
    "sp": "KLERK",
    "ln": "[unsure, embarrassed] May kausap po kayo, Ma'am. Pero… hindi ko na po matandaan ang mukha.",
@@ -2196,7 +2196,7 @@
   {
    "id": "10c",
    "dur": 3.2,
-   "start": 697.4,
+   "start": 697.2,
    "seq": 10,
    "sp": "INES",
    "ln": "[turning, hopeful] 'Nay! Kayo ang nauna sa kaniya sa pila.",
@@ -2207,7 +2207,7 @@
   {
    "id": "10d",
    "dur": 4.7,
-   "start": 700.6,
+   "start": 700.4,
    "seq": 10,
    "sp": "LOLA",
    "ln": "[old woman, soft, calm] Sino, hija? … Ikaw lang ang nakita ko.",
@@ -2218,7 +2218,7 @@
   {
    "id": "10e",
    "dur": 4.4,
-   "start": 705.3,
+   "start": 705.1,
    "seq": 10,
    "sp": "INESV",
    "ln": "[unsettled] Hindi ko alam kung bakit… ako ang natakot.",
@@ -2229,7 +2229,7 @@
   {
    "id": "10e1",
    "dur": 3.9,
-   "start": 709.7,
+   "start": 709.5,
    "seq": 10,
    "sp": "INESV",
    "ln": "[breathless] 'Yung form niya. May sulat-kamay siya roon.",
@@ -2240,7 +2240,7 @@
   {
    "id": "10e2",
    "dur": 2.4,
-   "start": 713.6,
+   "start": 713.4,
    "seq": 10,
    "sp": "INES",
    "ln": "[opening it, stunned] Wala.",
@@ -2251,7 +2251,7 @@
   {
    "id": "10e3",
    "dur": 4.9,
-   "start": 716,
+   "start": 715.8,
    "seq": 10,
    "sp": "DIZON",
    "ln": "[quiet, behind her] Hinahanap mo ba siya… o hinahanap mo ang Tatay mo?",
@@ -2262,7 +2262,7 @@
   {
    "id": "10e4",
    "dur": 5.3,
-   "start": 720.9,
+   "start": 720.7,
    "seq": 10,
    "sp": "INES",
    "ln": "[hurt, defensive] Hindi 'to tungkol kay Tatay. … May camera sa lobby. Tingnan natin.",
@@ -2273,7 +2273,7 @@
   {
    "id": "10f",
    "dur": 3.4,
-   "start": 726.2,
+   "start": 726,
    "seq": 10,
    "sp": "DIZON",
    "ln": "[calm, regretful] Sira ang camera tres, hija. Marso pa.",
@@ -2284,7 +2284,7 @@
   {
    "id": "10g",
    "dur": 2.4,
-   "start": 729.6,
+   "start": 729.4,
    "seq": 10,
    "sp": null,
    "ln": null,
@@ -2296,7 +2296,7 @@
   {
    "id": "10h",
    "dur": 4.2,
-   "start": 732,
+   "start": 731.8,
    "seq": 10,
    "sp": "INES",
    "ln": "[pleading, angry] Sir, nasa bahay ko siya kagabi! Buhay siya!",
@@ -2307,7 +2307,7 @@
   {
    "id": "10i",
    "dur": 3.3,
-   "start": 736.2,
+   "start": 736,
    "seq": 10,
    "sp": "DIZON",
    "ln": "[very gentle] Kailan ka huling nakatulog, Ines?",
@@ -2318,7 +2318,7 @@
   {
    "id": "10i0",
    "dur": 4.8,
-   "start": 739.5,
+   "start": 739.3,
    "seq": 10,
    "sp": "DIZON",
    "ln": "[soft, coaxing] Kung buhay siya, hija… sabihin mo sa 'kin kung nasaan.",
@@ -2329,7 +2329,7 @@
   {
    "id": "10i3",
    "dur": 2.2,
-   "start": 744.3,
+   "start": 744.1,
    "seq": 10,
    "sp": "INES",
    "ln": "[breaking] Hindi ko alam.",
@@ -2340,7 +2340,7 @@
   {
    "id": "10i1",
    "dur": 4.1,
-   "start": 746.5,
+   "start": 746.3,
    "seq": 10,
    "sp": "DIZON",
    "ln": "[regretful, official] Magpahinga ka muna. … Iwan mo sa 'kin ang ID mo.",
@@ -2351,7 +2351,7 @@
   {
    "id": "10i2",
    "dur": 2.9,
-   "start": 750.6,
+   "start": 750.4,
    "seq": 10,
    "sp": "INES",
    "ln": "[betrayed, quiet] Labing-isang taon, Sir.",
@@ -2362,7 +2362,7 @@
   {
    "id": "10j",
    "dur": 5,
-   "start": 753.5,
+   "start": 753.3,
    "seq": 10,
    "sp": "INESV",
    "ln": "[small, doubting] Kung wala siyang litrato… walang nakakita… walang papel…",
@@ -2373,7 +2373,7 @@
   {
    "id": "10k",
    "dur": 2.9,
-   "start": 758.5,
+   "start": 758.3,
    "seq": 10,
    "sp": "INESV",
    "ln": "[barely a whisper] …may Celia ba talaga?",
@@ -2384,7 +2384,7 @@
   {
    "id": "11a",
    "dur": 3.8,
-   "start": 761.4,
+   "start": 761.2,
    "seq": 11,
    "sp": "PULIS",
    "ln": "[official, uneasy] Ma'am Robles. May itatanong lang po kami.",
@@ -2395,7 +2395,7 @@
   {
    "id": "11b",
    "dur": 4.4,
-   "start": 765.2,
+   "start": 765,
    "seq": 11,
    "sp": "PULIS",
    "ln": "[puzzled, suspicious] E, Ma'am… bakit kayo ang nakapirmang testigo?",
@@ -2406,7 +2406,7 @@
   {
    "id": "11c",
    "dur": 3.4,
-   "start": 769.6,
+   "start": 769.4,
    "seq": 11,
    "sp": null,
    "ln": null,
@@ -2418,7 +2418,7 @@
   {
    "id": "11d",
    "dur": 4.7,
-   "start": 773,
+   "start": 772.8,
    "seq": 11,
    "sp": "INES",
    "ln": "[shaking] Hindi. … Wala 'to no'ng isang araw.",
@@ -2429,7 +2429,7 @@
   {
    "id": "11d1",
    "dur": 2.4,
-   "start": 777.7,
+   "start": 777.5,
    "seq": 11,
    "sp": "PULIS",
    "ln": "[firm, not unkind] Kayo po ba ang pumirma, Ma'am?",
@@ -2440,7 +2440,7 @@
   {
    "id": "11e",
    "dur": 3.1,
-   "start": 780.1,
+   "start": 779.9,
    "seq": 11,
    "sp": "DIZON",
    "ln": "[soft, wounded] Ines… ano'ng ginawa mo?",
@@ -2451,7 +2451,7 @@
   {
    "id": "11e1",
    "dur": 5.5,
-   "start": 783.2,
+   "start": 783,
    "seq": 11,
    "sp": "INES",
    "ln": "[begging him to believe] Sir, kilala n'yo ako. Hindi ako pumipirma ng hindi totoo.",
@@ -2462,7 +2462,7 @@
   {
    "id": "11f",
    "dur": 3.6,
-   "start": 788.7,
+   "start": 788.5,
    "seq": 11,
    "sp": "INESV",
    "ln": "[steadying herself] Isa lang ang alam kong hindi nagsisinungaling.",
@@ -2473,7 +2473,7 @@
   {
    "id": "11g",
    "dur": 5,
-   "start": 792.3,
+   "start": 792.1,
    "seq": 11,
    "sp": "TATAY",
    "ln": "[gentle, echoing, far away] Ang kamay, 'nak… hindi nagsisinungaling.",
@@ -2485,7 +2485,7 @@
   {
    "id": "11h",
    "dur": 4.4,
-   "start": 797.3,
+   "start": 797.1,
    "seq": 11,
    "sp": "INES",
    "ln": "[whisper, chilled] Hindi ako 'to. … Pero sulat ko 'to.",
@@ -2496,7 +2496,7 @@
   {
    "id": "11h1",
    "dur": 2.8,
-   "start": 801.7,
+   "start": 801.5,
    "seq": 11,
    "sp": null,
    "ln": null,
@@ -2507,7 +2507,7 @@
   {
    "id": "11h2",
    "dur": 3.2,
-   "start": 804.5,
+   "start": 804.3,
    "seq": 11,
    "sp": "PULIS",
    "ln": "[careful] Huwag po muna kayong aalis ng bayan.",
@@ -2518,7 +2518,7 @@
   {
    "id": "11h3",
    "dur": 5.5,
-   "start": 807.7,
+   "start": 807.5,
    "seq": 11,
    "sp": "INESV",
    "ln": "[remembering, hardening] \"Kahit sabihin ng lahat na patay na ako?\" … Lalo na kapag gano'n.",
@@ -2529,7 +2529,7 @@
   {
    "id": "11h4",
    "dur": 3.2,
-   "start": 813.2,
+   "start": 813,
    "seq": 11,
    "sp": "INES",
    "ln": "[calm command] Hanapin mo 'yung doktor. Villareal.",
@@ -2540,7 +2540,7 @@
   {
    "id": "11i",
    "dur": 4.4,
-   "start": 816.4,
+   "start": 816.2,
    "seq": 11,
    "sp": "KLERK",
    "ln": "[frightened, staring at the screen] Ma'am… hinanap ko po 'yung doktor. Hindi lang po siya.",
@@ -2551,7 +2551,7 @@
   {
    "id": "11j",
    "dur": 5.8,
-   "start": 820.8,
+   "start": 820.6,
    "seq": 11,
    "sp": "KLERK",
    "ln": "[slow, afraid] Labindalawa po sila. … At iisa ang testigo.",
@@ -2563,7 +2563,7 @@
   {
    "id": "11k",
    "dur": 3,
-   "start": 826.6,
+   "start": 826.4,
    "seq": 11,
    "sp": null,
    "ln": null,
@@ -2575,7 +2575,7 @@
   {
    "id": "11l",
    "dur": 4.8,
-   "start": 829.6,
+   "start": 829.4,
    "seq": 11,
    "sp": null,
    "ln": null,
@@ -2587,7 +2587,7 @@
   {
    "id": "11m",
    "dur": 4.4,
-   "start": 834.4,
+   "start": 834.2,
    "seq": 11,
    "sp": null,
    "ln": null,
