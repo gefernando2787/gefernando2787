@@ -48,5 +48,20 @@
   "voice": "Aling Loleng - Confident",
   "voice_id": "Jod6zH469kvE2qsQFKvp",
   "status": "chosen by owner"
+ },
+ "RITA": {
+  "voice": "Maria - Friendly, Warm",
+  "voice_id": "lFCOuzIb9hJoQutHWXC0",
+  "status": "chosen by owner"
+ },
+ "MARA": {
+  "voice": "Camille - Warm & Conversational",
+  "voice_id": "BtcCEANLn920ZIoN9grW",
+  "status": "suggested"
+ },
+ "NESTOR": {
+  "voice": "Noel Urbano - Best Storyteller",
+  "voice_id": "xk0YQH4VnJhJ44RGrzas",
+  "status": "suggested"
  }
 }
