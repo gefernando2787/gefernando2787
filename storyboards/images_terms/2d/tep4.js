@@ -11,7 +11,7 @@ import './tep2_sets.js';
 import './tep3_sets.js';
 import './tep2_libing.js';
 import './tep4_sets.js';
-import { siwang, aparador, peke, routine, presyo, magkaibigan, liham, lapis, pinto17, bata, tinta } from './tep4_cards.js';
+import { siwang, aparador, peke, routine, presyo, magkaibigan, liham, lapis, pinto17, bata, tinta, bukasin } from './tep4_cards.js';
 import { supotsulat, walanglitrato, kandila12, paano, mangkok, dahilan, tatlo, naputol, silip3, tawag3 } from './tep3_cards.js';
 import { takip, petsa, larawan, resibo, kandado, kwaderno, talaan2, utos, loob, sunodsunod, mgakuha, ngayon, salamat } from './tep2_cards.js';
 import { araw, tatak, porma, kard7, susi, silip, litrato, isangring, tawag, cctv, dalawa, labindalawa } from './tep1_cards.js';
@@ -216,7 +216,7 @@ F('9b', 'kubo', 'xinay', null, null, 'TATLONG KATOK. Hindi siya huminga.', { ina
 F('9c', 'kubo', [.62, 1.36, [.42, .41], [860, 700]], 'INAY', '[fierce, terrified] Sino \'yan? May itak ako rito!', 'Tumayo siya. Wala siyang itak. Sandok ang hawak niya.', { inay: { ...UP, pz: 4, ex: 'shout', look: -.9, pose: 'chest' }, _: 1 }, { v: { gabi: 1 }, pad: .5 });
 F('9d', 'kubo', Object.assign([-1.6, 1.2, [.46, .45], [480, 440], -2], { wide: 1 }), 'MARA', '[through the door, a child\'s voice] \'Nay. … Ako po.', 'Ang pinto. Limang kandado.', { _: 1 }, { v: { gabi: 1 }, pad: .9 });
 F('9e', 'kubo', [.62, 1.38, [.42, .41], [1180, 920]], null, null, 'Nahulog ang sandok.', { inay: { ...UP, pz: 4, ex: 'stunned', look: -.8, pose: 'mouth' }, _: 1 }, { d: 2.2, v: { gabi: 1 }, st: 1.2 });
-C('9f', kandado, null, null, 'Isa-isang bumukas ang limang kandado. Nagmamadali ang mga daliri niya.', { d: 3, st: 2 });
+C('9f', bukasin, null, null, 'Isa-isang bumukas ang limang kandado. Nagmamadali ang mga daliri niya.', { d: 3, st: 2 });
 F('9g', 'kubo', 'two', 'INAY', '[no voice left] … Mara.', 'Nasa harap niya ang anak na dalawang beses na niyang ipinagluksa.', { inay: { ...UP, px: .45, pz: 4, ex: 'cry', look: -.7, pose: 'offerL', drip: [[1, .5]] }, mara: { ...UP, px: -.4, pz: 4, ex: 'cry', look: .7, drip: [[-1, .9]] }, _: 1 }, { v: { gabi: 1 }, at: .9, pad: .6 });
 F('9h', 'kubo', [-.4, 1.4, [.42, .41], [1180, 920]], 'MARA', '[crying, apologizing] Nena na po ako ngayon, \'Nay.', 'Yumuko siya.', { mara: { ...UP, px: -.4, pz: 4, ex: 'cry', look: .6, pose: 'clasp', drip: [[1, .6]] }, _: 1 }, { v: { gabi: 1 }, pad: .4 });
 F('9i', 'kubo', [.45, 1.3, [.42, .41], [1180, 920]], 'INAY', '[scolding through tears] Wala akong pakialam kung ano\'ng pangalan mo. … Kumain ka na ba?', 'Hinawakan niya ang mukha ng anak.', { inay: { ...UP, px: .45, pz: 4, ex: 'laughcry', look: -.6, pose: 'offerL', drip: [[1, .5]] }, _: 1 }, { v: { gabi: 1 }, pad: .7 });
