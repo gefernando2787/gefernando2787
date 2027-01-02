@@ -2,8 +2,8 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **12:55** | 166 |
-| **FB Reels** | 9:16 | **12:55** | 166 |
+| **YouTube** | 16:9 | **12:57** | 166 |
+| **FB Reels** | 9:16 | **12:57** | 166 |
 
 **May SPOILER ang file na ito.** Isang recording para sa dalawang bersyon: `time-of-death-tomorrow-ep5_dialogue_part*.txt`. Tantiya pa ang mga oras; susunod ito sa totoong boses.
 **Engine:** `images_terms/2d/tep5.js` (shots), `tep5_sets.js` (bagong set: ilog, lumang sinehan, silid-dalawan), `tep5_cards.js` (inserts). `AR=169|916 node tep5.cjs <dir>`, tapos `python3 images_tod_ep5/build_docs.py <a> <b>` at `node images_tod_ep5/pages.cjs <a> <b>`.
@@ -197,107 +197,107 @@ Walang pananakit, sugat o bangkay na ipapakita. Anino lang ang ina sa alaala. An
 | **88** | 6:38<br>2.8 s | Umupo siya. Inayos niya ang tasa para tumapat sa gilid ng mesa. | **DIZON:** Pain 'to, 'di ba? |
 | **89** | 6:41<br>1.8 s | Hindi siya umiwas. | **INES:** Opo. |
 | **90** | 6:42<br>7.9 s | Uminom siya ng kape. | **DIZON:** Wala kang testigo. Wala kang kaso. At bukas… wala ka na rin sa record. |
-| **91** | 6:50<br>7.6 s | Itinulak niya ang isang papel sa gitna ng mesa. | **INES:** May isa lang po akong hindi maintindihan. 'Yung listahan n'yo. Si Luz… pitumpung libo? |
-| **92** | 6:58<br>2.5 s | Kumunot ang noo niya. | **DIZON:** Isandaan at dalawampu. |
-| **93** | 7:00<br>2.9 s | Nasa tabi ng papel ang pulang bolpen. | **INES:** Pitumpu po ang nakasulat. |
-| **94** | 7:03<br>4.6 s | Hindi niya matiis. Ginuhitan niya ang mali, isinulat ang tama, at pinirmahan: R.D. | **DIZON (boses):** Mali ang papel. |
-| **95** | 7:08<br>4.7 s | Kinuha niya ang papel. | **INES:** Ang kamay, Sir… hindi nagsisinungaling. |
-| **96** | 7:13<br>3.7 s | Tumingin siya sa relo niya. | **DIZON:** Magaling. Pero sino'ng titestigo? Ikaw? |
-| **97** | 7:16<br>6.5 s | Ang orasan: 9:13… 9:14. | **DIZON (boses):** Nine fourteen na, hija. Patay ka na. |
-| **98** | 7:23<br>5.0 s | Hindi siya kumurap. | **INES:** Opo. Kaya hindi ako ang testigo. |
-| **99** | 7:28<br>4.0 s | KLAK. Umilaw ang projector. Nakaupo sa likod nila ang LABING-ISANG tao. Nakatingin kay Dizon. | *(walang boses)* |
-| **100** | 7:32<br>2.9 s | Tumayo si Nestor. | **NESTOR:** Nestor Abad. Buhay. |
-| **101** | 7:35<br>2.5 s | Tumayo si Celia. | **CELIA:** Celia Manalo. Buhay. |
-| **102** | 7:37<br>3.5 s | Tumayo si Mara. Katabi niya ang nanay niya. | **MARA:** Mara Gatdula! Buhay po! |
-| **103** | 7:41<br>5.7 s | Isa-isang tumayo ang iba. | **INES:** Allan Cordero. Joy Dimalanta. Leo Fajardo. Ben Hizon. Tess Ilagan. |
-| **104** | 7:46<br>3.3 s | Unang beses lumakas ang boses niya. | **DIZON:** Patay silang lahat. Nasa record. |
-| **105** | 7:50<br>4.8 s | Inilatag niya ang makapal na folder. | **INES:** Nasa record nga po. Kahapon, binura n'yo. |
-| **106** | 7:55<br>4.7 s | Labindalawang papel. BUHAY. BUHAY. BUHAY. Lahat, pirmado ni R. Dizon. | **INES (isip):** Labindalawa. Pirma n'yo. Routine lang. |
-| **107** | 7:59<br>2.6 s | Nakita niya ang sarili niyang pirma. Tumagilid ang kurbata niya. Hindi niya inayos. | *(walang boses)* |
-| **108** | 8:02<br>4.4 s | Lumabas ang pulis mula sa gilid ng tabing. | **PULIS:** May maisasampa na po ako, Ma'am. |
-| **109** | 8:06<br>2.8 s | Hindi siya lumingon. | **DIZON:** Ang pinto. Ngayon na. |
-| **110** | 8:09<br>4.5 s | Ikinandado ni Ka Isko ang pinto. Sanay siya. | **ISKO:** Sarado na, Sir. Alas-sais lang ang dalaw. |
+| **91** | 6:50<br>9.3 s | Itinulak niya ang isang papel sa gitna ng mesa. | **INES:** May isa lang po akong hindi maintindihan. 'Yung listahan n'yo ng mga ibinenta n'yo. Si Luz… pitumpung libo? |
+| **92** | 7:00<br>2.5 s | Kumunot ang noo niya. | **DIZON:** Isandaan at dalawampu. |
+| **93** | 7:02<br>2.9 s | Nasa tabi ng papel ang pulang bolpen. | **INES:** Pitumpu po ang nakasulat. |
+| **94** | 7:05<br>4.6 s | Hindi niya matiis. Ginuhitan niya ang mali, isinulat ang tama, at pinirmahan: R.D. | **DIZON (boses):** Mali ang papel. |
+| **95** | 7:10<br>4.7 s | Kinuha niya ang papel. | **INES:** Ang kamay, Sir… hindi nagsisinungaling. |
+| **96** | 7:14<br>3.7 s | Tumingin siya sa relo niya. | **DIZON:** Magaling. Pero sino'ng titestigo? Ikaw? |
+| **97** | 7:18<br>6.5 s | Ang orasan: 9:13… 9:14. | **DIZON (boses):** Nine fourteen na, hija. Patay ka na. |
+| **98** | 7:25<br>5.0 s | Hindi siya kumurap. | **INES:** Opo. Kaya hindi ako ang testigo. |
+| **99** | 7:30<br>4.0 s | KLAK. Umilaw ang projector. Nakaupo sa likod nila ang LABING-ISANG tao. Nakatingin kay Dizon. | *(walang boses)* |
+| **100** | 7:34<br>2.9 s | Tumayo si Nestor. | **NESTOR:** Nestor Abad. Buhay. |
+| **101** | 7:36<br>2.5 s | Tumayo si Celia. | **CELIA:** Celia Manalo. Buhay. |
+| **102** | 7:39<br>3.5 s | Tumayo si Mara. Katabi niya ang nanay niya. | **MARA:** Mara Gatdula! Buhay po! |
+| **103** | 7:42<br>5.7 s | Isa-isang tumayo ang iba. | **INES:** Allan Cordero. Joy Dimalanta. Leo Fajardo. Ben Hizon. Tess Ilagan. |
+| **104** | 7:48<br>3.3 s | Unang beses lumakas ang boses niya. | **DIZON:** Patay silang lahat. Nasa record. |
+| **105** | 7:51<br>4.8 s | Inilatag niya ang makapal na folder. | **INES:** Nasa record nga po. Kahapon, binura n'yo. |
+| **106** | 7:56<br>4.7 s | Labindalawang papel. BUHAY. BUHAY. BUHAY. Lahat, pirmado ni R. Dizon. | **INES (isip):** Labindalawa. Pirma n'yo. Routine lang. |
+| **107** | 8:01<br>2.6 s | Nakita niya ang sarili niyang pirma. Tumagilid ang kurbata niya. Hindi niya inayos. | *(walang boses)* |
+| **108** | 8:04<br>4.4 s | Lumabas ang pulis mula sa gilid ng tabing. | **PULIS:** May maisasampa na po ako, Ma'am. |
+| **109** | 8:08<br>2.8 s | Hindi siya lumingon. | **DIZON:** Ang pinto. Ngayon na. |
+| **110** | 8:11<br>4.5 s | Ikinandado ni Ka Isko ang pinto. Sanay siya. | **ISKO:** Sarado na, Sir. Alas-sais lang ang dalaw. |
 
-### 9 · ANG IKALABINTATLO (8:14)
-
-| Shot | Oras | Eksena | Linya |
-|---|---|---|---|
-| **111** | 8:14<br>3.3 s | Humarap si Ines sa lalaking naka-stripes. Walang gumalaw. | **INES:** Ano'ng pangalan mo? |
-| **112** | 8:17<br>2.4 s | Ngayon lang siya natakot. | **DIZON:** Huwag mong sasagutin. |
-| **113** | 8:19<br>8.0 s | Kilala niya ang ganitong tingin. Labindalawang beses na niya itong nakita. | **INES:** Matagal na siyang sumusunod sa 'yo. Ni minsan… hindi mo siya tinawag sa pangalan. |
-| **114** | 8:27<br>4.2 s | Parang matagal na niya itong hindi nasasabi. | **DANILO:** … Danilo. Danilo po. |
-| **115** | 8:31<br>8.3 s | Siya ang ikalabintatlo. | **DANILO:** Sabi niya, patay na raw ako sa papel. Kapag umalis ako… wala na akong babalikan. |
-| **116** | 8:40<br>3.6 s | Tinawag niya ito sa pangalan. | **INES:** Sino'ng kumatok kay Rita, Danilo? |
-| **117** | 8:43<br>5.2 s | Inilahad niya ang dalawang kamay sa pulis. | **DANILO:** Ako po. Siya ang nagbigay ng pangalan. |
-| **118** | 8:49<br>5.3 s | Dalawang gabi siyang naghintay na masabi ito. | **PULIS:** Ramon Dizon. Inaaresto kita… para kay Rita Buenaflor. |
-| **119** | 8:54<br>6.1 s | Kinuha niya sa loob ng jacket ang litrato. | **DIZON:** Magaling ka, hija. Pero may isang pekeng hindi mo nakita. |
-| **120** | 9:00<br>5.4 s | Inilagay niya ito sa kamay ni Ines. | **DIZON:** Tanungin mo siya… kung sino ang nasa litrato. |
-| **121** | 9:05<br>4.7 s | Ang likod ng litrato. Sulat ni Teo. | **INES (isip):** "Ines. Apat na taon. Paalam, anak." |
-
-### 10 · LATE REGISTRATION (9:10)
+### 9 · ANG IKALABINTATLO (8:15)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **122** | 9:10<br>3.0 s | Umalis na ang lahat. Naiwan ang apat na kandila. At silang dalawa. | *(walang boses)* |
-| **123** | 9:13<br>5.4 s | Ito ang trabaho niya. Hindi siya puwedeng magkamali. | **INES:** 'Yung birth certificate ko, 'Tay. Lumang papel. Bagong tinta. |
-| **124** | 9:18<br>4.4 s | Labindalawang papel. Hindi pala iyon ang una. | **TATAY:** 'Yan ang una kong peke. |
-| **125** | 9:23<br>2.2 s | Batang nakadilaw. | **INES:** Sino siya? |
-| **126** | 9:25<br>7.5 s | Hindi niya ito kailanman nasabi nang malakas. | **TATAY:** Ang anak ko. Si Ines. May sunog. Apat na taon lang siya. |
-| **127** | 9:33<br>8.4 s | Tiningnan niya ang sariling kamay. | **TATAY:** Ako ang registrar. Ako ang dapat magsulat na wala na siya. Ayaw ng kamay ko. |
-| **128** | 9:41<br>6.7 s | ALAALA. Ulan. Bintana 3. Inilagay ng babae ang bata sa ibabaw ng counter. | **TATAY:** Isang gabi, may babaeng tumakbo sa Window 3. Basang-basa. May dalang bata. |
-| **129** | 9:48<br>6.3 s | Lumayo sa ulan ang babae. Naiwan ang bata. | **TATAY:** "May humahabol sa 'min. Itago mo siya." Hindi na siya bumalik. |
-| **130** | 9:54<br>6.6 s | Ganoon lang kasimple. Ganoon lang kabigat. | **TATAY:** May papel akong walang bata. At may batang walang papel. |
-| **131** | 10:01<br>3.4 s | Hinawakan niya ang sariling mukha. | **INES:** … Ako. |
-| **132** | 10:04<br>7.0 s | Walang litrato bago mag-apat. Nasunog daw. | **INES:** Labing-isang taon akong naghahanap ng peke. Hindi ko nakita ang sarili ko. |
-| **133** | 10:11<br>3.2 s | Ito lang ang gusto niyang malaman. | **INES:** Ano'ng pangalan ko, 'Tay? |
-| **134** | 10:14<br>5.0 s | Umiling siya. | **TATAY:** Hindi ko alam. Tatlong araw kang hindi nagsalita. |
-| **135** | 10:19<br>5.8 s | Iyon ang pinakamasaya niyang araw. | **TATAY:** Sa ikaapat na araw… tinawag mo akong 'Tay. |
-| **136** | 10:25<br>5.0 s | Natatakot siya sa sagot. | **INES:** Minahal mo ba ako… kasi kapalit ako? |
-| **137** | 10:30<br>7.0 s | Hinawakan niya ang kamay nito, gaya noong tinuturuan niya itong sumulat. | **TATAY:** Pangalan lang niya ang hiniram mo. 'Yung pagmamahal, sa 'yo talaga. |
-| **138** | 10:37<br>4.4 s | Niyakap niya ang tanging ama na nakilala niya. | **INES:** 'Tay… |
-| **139** | 10:41<br>3.8 s | Kanina pa siya naghihintay sa pinto. | **PULIS:** Sir Teo. Kailangan na po. |
-| **140** | 10:45<br>7.9 s | Ngumiti siya. May tinta pa rin ang mga daliri. | **TATAY:** Handa na ako. Ako na ang susulat ng statement. Maganda ang sulat ko. |
+| **111** | 8:15<br>3.3 s | Humarap si Ines sa lalaking naka-stripes. Walang gumalaw. | **INES:** Ano'ng pangalan mo? |
+| **112** | 8:19<br>2.4 s | Ngayon lang siya natakot. | **DIZON:** Huwag mong sasagutin. |
+| **113** | 8:21<br>8.0 s | Kilala niya ang ganitong tingin. Labindalawang beses na niya itong nakita. | **INES:** Matagal na siyang sumusunod sa 'yo. Ni minsan… hindi mo siya tinawag sa pangalan. |
+| **114** | 8:29<br>4.2 s | Parang matagal na niya itong hindi nasasabi. | **DANILO:** … Danilo. Danilo po. |
+| **115** | 8:33<br>8.3 s | Siya ang ikalabintatlo. | **DANILO:** Sabi niya, patay na raw ako sa papel. Kapag umalis ako… wala na akong babalikan. |
+| **116** | 8:41<br>3.6 s | Tinawag niya ito sa pangalan. | **INES:** Sino'ng kumatok kay Rita, Danilo? |
+| **117** | 8:45<br>5.2 s | Inilahad niya ang dalawang kamay sa pulis. | **DANILO:** Ako po. Siya ang nagbigay ng pangalan. |
+| **118** | 8:50<br>5.3 s | Dalawang gabi siyang naghintay na masabi ito. | **PULIS:** Ramon Dizon. Inaaresto kita… para kay Rita Buenaflor. |
+| **119** | 8:56<br>6.1 s | Kinuha niya sa loob ng jacket ang litrato. | **DIZON:** Magaling ka, hija. Pero may isang pekeng hindi mo nakita. |
+| **120** | 9:02<br>5.4 s | Inilagay niya ito sa kamay ni Ines. | **DIZON:** Tanungin mo siya… kung sino ang nasa litrato. |
+| **121** | 9:07<br>4.7 s | Ang likod ng litrato. Sulat ni Teo. | **INES (isip):** "Ines. Apat na taon. Paalam, anak." |
 
-### 11 · MAY NAGHAHANAP NA (10:53)
+### 10 · LATE REGISTRATION (9:12)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **141** | 10:53<br>7.4 s | Tatlong buwan ang lumipas. San Lazaro, hapon. Maliwanag. | **ISKO:** Ngayon, Ma'am, mabigat na silang lahat. May pangalan na ang iba. |
-| **142** | 11:00<br>4.0 s | Bagong lapida. RITA BUENAFLOR. Puno ng bulaklak. | **RITA (alaala):** Ang ganda ko pa rin. |
-| **143** | 11:04<br>5.6 s | Dumating ang pulis, may dalang notebook. | **PULIS:** Natagpuan po namin si Omar at si Ada. Buhay po. |
-| **144** | 11:10<br>2.1 s | Hawak niya ang huling kandila. | **INES:** Si Pia? |
-| **145** | 11:12<br>5.6 s | Isinara niya ang notebook. Hindi niya ito itinapon. | **PULIS:** Hinahanap pa po. Pero ngayon, may naghahanap na. |
-| **146** | 11:18<br>6.6 s | Bahay ni Inay. Bukas ang pinto. Nagtatawanan sila ni Mara. | **INES (isip):** Wala nang kandado ang pinto ni Inay. Tatlo na ang plato. |
+| **122** | 9:12<br>3.0 s | Umalis na ang lahat. Naiwan ang apat na kandila. At silang dalawa. | *(walang boses)* |
+| **123** | 9:15<br>5.4 s | Ito ang trabaho niya. Hindi siya puwedeng magkamali. | **INES:** 'Yung birth certificate ko, 'Tay. Lumang papel. Bagong tinta. |
+| **124** | 9:20<br>4.4 s | Labindalawang papel. Hindi pala iyon ang una. | **TATAY:** 'Yan ang una kong peke. |
+| **125** | 9:25<br>2.2 s | Batang nakadilaw. | **INES:** Sino siya? |
+| **126** | 9:27<br>7.5 s | Hindi niya ito kailanman nasabi nang malakas. | **TATAY:** Ang anak ko. Si Ines. May sunog. Apat na taon lang siya. |
+| **127** | 9:34<br>8.4 s | Tiningnan niya ang sariling kamay. | **TATAY:** Ako ang registrar. Ako ang dapat magsulat na wala na siya. Ayaw ng kamay ko. |
+| **128** | 9:43<br>6.7 s | ALAALA. Ulan. Bintana 3. Inilagay ng babae ang bata sa ibabaw ng counter. | **TATAY:** Isang gabi, may babaeng tumakbo sa Window 3. Basang-basa. May dalang bata. |
+| **129** | 9:49<br>6.3 s | Lumayo sa ulan ang babae. Naiwan ang bata. | **TATAY:** "May humahabol sa 'min. Itago mo siya." Hindi na siya bumalik. |
+| **130** | 9:56<br>6.6 s | Ganoon lang kasimple. Ganoon lang kabigat. | **TATAY:** May papel akong walang bata. At may batang walang papel. |
+| **131** | 10:02<br>3.4 s | Hinawakan niya ang sariling mukha. | **INES:** … Ako. |
+| **132** | 10:06<br>7.0 s | Walang litrato bago mag-apat. Nasunog daw. | **INES:** Labing-isang taon akong naghahanap ng peke. Hindi ko nakita ang sarili ko. |
+| **133** | 10:13<br>3.2 s | Ito lang ang gusto niyang malaman. | **INES:** Ano'ng pangalan ko, 'Tay? |
+| **134** | 10:16<br>5.0 s | Umiling siya. | **TATAY:** Hindi ko alam. Tatlong araw kang hindi nagsalita. |
+| **135** | 10:21<br>5.8 s | Iyon ang pinakamasaya niyang araw. | **TATAY:** Sa ikaapat na araw… tinawag mo akong 'Tay. |
+| **136** | 10:27<br>5.0 s | Natatakot siya sa sagot. | **INES:** Minahal mo ba ako… kasi kapalit ako? |
+| **137** | 10:32<br>7.0 s | Hinawakan niya ang kamay nito, gaya noong tinuturuan niya itong sumulat. | **TATAY:** Pangalan lang niya ang hiniram mo. 'Yung pagmamahal, sa 'yo talaga. |
+| **138** | 10:39<br>4.4 s | Niyakap niya ang tanging ama na nakilala niya. | **INES:** 'Tay… |
+| **139** | 10:43<br>3.8 s | Kanina pa siya naghihintay sa pinto. | **PULIS:** Sir Teo. Kailangan na po. |
+| **140** | 10:47<br>7.9 s | Ngumiti siya. May tinta pa rin ang mga daliri. | **TATAY:** Handa na ako. Ako na ang susulat ng statement. Maganda ang sulat ko. |
 
-### 12 · KASUNOD NA PAHINA (11:24)
+### 11 · MAY NAGHAHANAP NA (10:55)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **147** | 11:24<br>4.8 s | Silid-dalawan. Linggo ng umaga. Payat si Teo, pero magaan ang mukha. | **TATAY:** Ano'ng pangalan ang isinulat mo sa logbook? |
-| **148** | 11:29<br>2.5 s | Iyon lang ang sigurado siya. | **INES:** "Anak." |
-| **149** | 11:32<br>5.9 s | Dala niya ang lumang birth certificate. | **INES:** 'Tay… 'yung babae sa Window 3. May sinulat ba siya? |
-| **150** | 11:38<br>8.2 s | Dala niya ito sa loob ng tatlumpung taon. | **TATAY:** Oo. Sa ibabaw ng mga porma ko. Pero nabasa ng ulan. Hindi ko na nabasa. |
-| **151** | 11:46<br>4.7 s | Dahan-dahan niya itong tinanong. | **INES:** 'Yung papel ko po… saan n'yo kinuha? |
-| **152** | 11:50<br>4.3 s | Nagkatinginan sila. | **TATAY:** 'Yung… kasunod na pahina. |
-| **153** | 11:55<br>3.1 s | Kinuha ni Ines ang lapis. | **INES:** Tingnan mo sa ilalim. |
-| **154** | 11:58<br>8.5 s | Lapis sa likod ng papel. Lumitaw ang sulat ng isang babae. Tumigil ang lapis sa huling linya. | **INES (isip):** "Itago mo po siya. Mahal na mahal ko siya. Ang pangalan niya ay" |
-| **155** | 12:06<br>3.9 s | Nabasa na niya. Hindi natin nakita. | **INES:** … 'Nay. |
+| **141** | 10:55<br>7.4 s | Tatlong buwan ang lumipas. San Lazaro, hapon. Maliwanag. | **ISKO:** Ngayon, Ma'am, mabigat na silang lahat. May pangalan na ang iba. |
+| **142** | 11:02<br>4.0 s | Bagong lapida. RITA BUENAFLOR. Puno ng bulaklak. | **RITA (alaala):** Ang ganda ko pa rin. |
+| **143** | 11:06<br>5.6 s | Dumating ang pulis, may dalang notebook. | **PULIS:** Natagpuan po namin si Omar at si Ada. Buhay po. |
+| **144** | 11:12<br>2.1 s | Hawak niya ang huling kandila. | **INES:** Si Pia? |
+| **145** | 11:14<br>5.6 s | Isinara niya ang notebook. Hindi niya ito itinapon. | **PULIS:** Hinahanap pa po. Pero ngayon, may naghahanap na. |
+| **146** | 11:19<br>6.6 s | Bahay ni Inay. Bukas ang pinto. Nagtatawanan sila ni Mara. | **INES (isip):** Wala nang kandado ang pinto ni Inay. Tatlo na ang plato. |
 
-### 13 · NEXT (12:10)
+### 12 · KASUNOD NA PAHINA (11:26)
 
 | Shot | Oras | Eksena | Linya |
 |---|---|---|---|
-| **156** | 12:10<br>3.6 s | Munisipyo. Umaga. Bagong pintura. Si Jonas na ang nasa Window 3. | **KLERK:** Next. Window 3. |
-| **157** | 12:14<br>2.5 s | Nasa labas ulit siya ng bintana. Iba na ang dahilan. | **INES:** Birth certificate po. |
-| **158** | 12:16<br>2.8 s | Nakangiti na si Jonas. | **KLERK:** Para sa trabaho po? |
-| **159** | 12:19<br>2.7 s | Kinuha niya ang numero niya. | **INES:** Para sa 'kin. |
-| **160** | 12:22<br>3.0 s | Ang lumang monitor. ROBLES, INES. STATUS: DECEASED. | *(walang boses)* |
-| **161** | 12:25<br>5.8 s | Ang parehong linya. Ibang-iba na ang bigat. | **KLERK:** Ma'am… ayon sa papel, patay na po kayo. |
-| **162** | 12:31<br>4.4 s | Hindi siya natatakot. | **INES:** Alam ko. Late registration po. |
-| **163** | 12:35<br>4.3 s | Nakapila si Lola. Ngayon, alam na niya kung ano ang kukunin niya. | **LOLA:** Bilisan mo, anak. Ang haba ng pila. |
-| **164** | 12:39<br>2.4 s | Itinulak niya ang blangkong papel. | **KLERK:** Pangalan po? |
-| **165** | 12:42<br>3.4 s | Blangkong linya. Dumikit ang bolpen sa papel. Sinimulan niya ang unang letra. Itim. | *(walang boses)* |
-| **166** | 12:45<br>2.0 s | Itim. Dalawang segundong hinga bago ang end screen. | *(walang boses)* |
+| **147** | 11:26<br>4.8 s | Silid-dalawan. Linggo ng umaga. Payat si Teo, pero magaan ang mukha. | **TATAY:** Ano'ng pangalan ang isinulat mo sa logbook? |
+| **148** | 11:31<br>2.5 s | Iyon lang ang sigurado siya. | **INES:** "Anak." |
+| **149** | 11:33<br>5.9 s | Dala niya ang lumang birth certificate. | **INES:** 'Tay… 'yung babae sa Window 3. May sinulat ba siya? |
+| **150** | 11:39<br>8.2 s | Dala niya ito sa loob ng tatlumpung taon. | **TATAY:** Oo. Sa ibabaw ng mga porma ko. Pero nabasa ng ulan. Hindi ko na nabasa. |
+| **151** | 11:47<br>4.7 s | Dahan-dahan niya itong tinanong. | **INES:** 'Yung papel ko po… saan n'yo kinuha? |
+| **152** | 11:52<br>4.3 s | Nagkatinginan sila. | **TATAY:** 'Yung… kasunod na pahina. |
+| **153** | 11:56<br>3.1 s | Kinuha ni Ines ang lapis. | **INES:** Tingnan mo sa ilalim. |
+| **154** | 12:00<br>8.5 s | Lapis sa likod ng papel. Lumitaw ang sulat ng isang babae. Tumigil ang lapis sa huling linya. | **INES (isip):** "Itago mo po siya. Mahal na mahal ko siya. Ang pangalan niya ay" |
+| **155** | 12:08<br>3.9 s | Nabasa na niya. Hindi natin nakita. | **INES:** … 'Nay. |
+
+### 13 · NEXT (12:12)
+
+| Shot | Oras | Eksena | Linya |
+|---|---|---|---|
+| **156** | 12:12<br>3.6 s | Munisipyo. Umaga. Bagong pintura. Si Jonas na ang nasa Window 3. | **KLERK:** Next. Window 3. |
+| **157** | 12:16<br>2.5 s | Nasa labas ulit siya ng bintana. Iba na ang dahilan. | **INES:** Birth certificate po. |
+| **158** | 12:18<br>2.8 s | Nakangiti na si Jonas. | **KLERK:** Para sa trabaho po? |
+| **159** | 12:21<br>2.7 s | Kinuha niya ang numero niya. | **INES:** Para sa 'kin. |
+| **160** | 12:24<br>3.0 s | Ang lumang monitor. ROBLES, INES. STATUS: DECEASED. | *(walang boses)* |
+| **161** | 12:27<br>5.8 s | Ang parehong linya. Ibang-iba na ang bigat. | **KLERK:** Ma'am… ayon sa papel, patay na po kayo. |
+| **162** | 12:32<br>4.4 s | Hindi siya natatakot. | **INES:** Alam ko. Late registration po. |
+| **163** | 12:37<br>4.3 s | Nakapila si Lola. Ngayon, alam na niya kung ano ang kukunin niya. | **LOLA:** Bilisan mo, anak. Ang haba ng pila. |
+| **164** | 12:41<br>2.4 s | Itinulak niya ang blangkong papel. | **KLERK:** Pangalan po? |
+| **165** | 12:43<br>3.4 s | Blangkong linya. Dumikit ang bolpen sa papel. Sinimulan niya ang unang letra. Itim. | *(walang boses)* |
+| **166** | 12:47<br>2.0 s | Itim. Dalawang segundong hinga bago ang end screen. | *(walang boses)* |
 
 ---
 

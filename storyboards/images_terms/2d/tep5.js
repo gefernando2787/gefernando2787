@@ -176,7 +176,7 @@ F('8b', 'bulwagan', 'ines', 'INES', '[perfectly calm] Upo kayo, Sir. Mainit pa a
 F('8c', 'bulwagan', 'two', 'DIZON', '[sitting, pleased] Pain \'to, \'di ba?', 'Umupo siya. Inayos niya ang tasa para tumapat sa gilid ng mesa.', { ines: { ex: 'neutral', look: .6 }, dizon: { ex: 'soft' }, _: 1 }, { pad: .1 });
 F('8d', 'bulwagan', 'xines', 'INES', '[simply] Opo.', 'Hindi siya umiwas.', { ines: { ex: 'firm', look: .6 }, _: 1 }, { at: .5, pad: .4 });
 F('8e', 'bulwagan', 'xdizon', 'DIZON', '[kind, certain] Wala kang testigo. Wala kang kaso. At bukas… wala ka na rin sa record.', 'Uminom siya ng kape.', { dizon: { ex: 'smile', look: -.5 }, _: 1 }, { pad: .5 });
-F('8f', 'bulwagan', 'ines', 'INES', '[a humble clerk again] May isa lang po akong hindi maintindihan. \'Yung listahan n\'yo. Si Luz… pitumpung libo?', 'Itinulak niya ang isang papel sa gitna ng mesa.', { ines: { ex: 'worried', look: .5, pose: 'offer' }, _: 1 }, { pad: .2 });
+F('8f', 'bulwagan', 'ines', 'INES', '[a humble clerk again] May isa lang po akong hindi maintindihan. \'Yung listahan n\'yo ng mga ibinenta n\'yo. Si Luz… pitumpung libo?', 'Itinulak niya ang isang papel sa gitna ng mesa.', { ines: { ex: 'worried', look: .5, pose: 'offer' }, _: 1 }, { pad: .2 });
 F('8g', 'bulwagan', 'dizon', 'DIZON', '[instantly, annoyed] Isandaan at dalawampu.', 'Kumunot ang noo niya.', { dizon: { ex: 'firm', look: -.1 }, _: 1 }, { at: .3, pad: .2 });
 F('8h', 'bulwagan', 'xines', 'INES', '[innocent] Pitumpu po ang nakasulat.', 'Nasa tabi ng papel ang pulang bolpen.', { ines: { ex: 'neutral', look: .4 }, _: 1 }, { pad: .2 });
 C('8i', pagtama, 'DIZONV', '[irritated, writing] Mali ang papel.', 'Hindi niya matiis. Ginuhitan niya ang mali, isinulat ang tama, at pinirmahan: R.D.', { at: .5, d: 4.6, st: 4 });
