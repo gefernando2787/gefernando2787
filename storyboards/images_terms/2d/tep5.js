@@ -79,7 +79,7 @@ F('1d', 'munisipyo', 'klerk', 'KLERK', '[slowly looking up, pale] Ma\'am… ayon
 F('1e', 'munisipyo', 'xlabas', 'INES', '[whisper, already knowing] Kailan?', 'Hindi siya nagulat. Iyon ang nakakatakot.', { _: 1, ines: { px: .2, pz: 4.55, ex: 'firm', look: .5 } }, { v: { oras: [4, 27] }, at: .6, pad: .5 });
 C('1f', sertipiko({ at: 'araw', n: 'Ines Robles', sanhi: '(walang nakasulat)', gabi: 1 }), 'KLERK', '[frightened whisper] Bukas.', 'Ang death certificate ni INES ROBLES. DATE OF DEATH: BUKAS. 9:14 PM.', { at: 2.2, d: 4, st: 3 });
 F('1g', 'munisipyo', 'dizon', null, null, 'Sa dulo ng pasilyo, nakatayo si Dizon. Nakita niya ang lahat.', { dizon: { ex: 'neutral', look: .7 }, _: 1 }, { d: 2.2, v: { oras: [4, 27] }, st: 1.3 });
-C('1h', pamagat('Episode 5 · Late Registration'), null, null, 'PAMAGAT: TIME OF DEATH: TOMORROW. Episode 5 · Late Registration. Huling episode.', { d: 4.2, st: 3 });
+C('1h', pamagat('Episode 5 (Finale) · Late Registration'), null, null, 'PAMAGAT: TIME OF DEATH: TOMORROW. Episode 5 · Late Registration. Huling episode.', { d: 4.2, st: 3 });
 
 // ---- 2 · SA ILALIM
 F('2a', 'imprenta', 'two', 'TATAY', '[whisper, strangely calm] Huwag kang sasagot.', 'Labing-apat na oras bago nito. Katatapos lang ng tatlong katok.', { ines: { px: -.1, ex: 'shock', look: .7, pose: 'heart' }, tatay: { px: .6, ex: 'worried', look: -.5 }, _: 1 }, { v: { labas: 1 }, fi: .4, at: 1.6, pad: .3, over: lugar('Labing-apat na oras bago nito · 2:46 AM') });

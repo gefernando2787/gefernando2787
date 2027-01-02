@@ -2,12 +2,12 @@
 
 ## YouTube title
 ```
-TIME OF DEATH: TOMORROW Episode 5: LATE REGISTRATION | Siya Naman ang Patay… Bukas
+TIME OF DEATH: TOMORROW Episode 5 FINALE: LATE REGISTRATION | Siya Naman ang Patay… Bukas
 ```
 
 ## YouTube description
 ```
-TIME OF DEATH: TOMORROW | Episode 5: LATE REGISTRATION (Huling Episode)
+TIME OF DEATH: TOMORROW | Episode 5 FINALE: LATE REGISTRATION
 
 "Pangalan po ng namatay?" "Ines Robles." "Kailan?" "Bukas."
 
@@ -54,14 +54,14 @@ Balikan n'yo ang unang linya ng Episode 1, tapos ang huling eksena nito. 👀 An
 "Pangalan po ng namatay?" "Ines Robles."
 "Kailan?" "Bukas." 🕘
 
-TIME OF DEATH: TOMORROW, Episode 5: Late Registration. Ang huling episode.
+TIME OF DEATH: TOMORROW, Episode 5 FINALE: Late Registration.
 
 #TimeOfDeathTomorrow #PinoyMystery #KwentongPagong
 ```
 
 ## Shorts caption (teaser)
 ```
-Patay na siya… bukas. 🕘😨 Huling episode, nasa channel na. #TimeOfDeathTomorrow #PinoyMystery #Shorts
+Patay na siya… bukas. 🕘😨 FINALE, nasa channel na. #TimeOfDeathTomorrow #PinoyMystery #Shorts
 ```
 
 Sa YouTube end screen, ilagay ang playlist at Subscribe sa huling 8 segundo.
