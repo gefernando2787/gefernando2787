@@ -1,0 +1,72 @@
+{
+ "INES": {
+  "voice": "Carmela - Serious and Natural",
+  "voice_id": "uB4mdw2feSGsIhOhlVRR",
+  "status": "chosen by owner"
+ },
+ "CELIA": {
+  "voice": "Liza - Soft and Sincere",
+  "voice_id": "N7i46dewZVCb3btZskAp",
+  "status": "chosen by owner"
+ },
+ "DIZON": {
+  "voice": "Ramon - Steady and Heartfelt",
+  "voice_id": "amWkAwuLby5AbYoVjuYw",
+  "status": "chosen by owner"
+ },
+ "KA ISKO": {
+  "voice": "Lolo Tanda - Old Storyteller",
+  "voice_id": "iljmMN0zl5ceRGcDsC6h",
+  "status": "chosen by owner"
+ },
+ "PULIS": {
+  "voice": "Kalbong Pinoy - Calm",
+  "voice_id": "Y4fj21seM9UBKpHrz28R",
+  "status": "chosen by owner"
+ },
+ "KLERK": {
+  "voice": "Papacoy - Friendly",
+  "voice_id": "4RDo9HA0CfaEBwutX76M",
+  "status": "chosen by owner"
+ },
+ "TATAY": {
+  "voice": "Rhonn Mercene - Conversational",
+  "voice_id": "BEdKH7cUaEChKVy1nHhI",
+  "status": "chosen by owner"
+ },
+ "LOLA": {
+  "voice": "Grandma Sela Tanda - Old Storyteller",
+  "voice_id": "S0erf8BY5pzZPCxzCfku",
+  "status": "chosen by owner"
+ },
+ "BIYUDA": {
+  "voice": "Lola Basyang - Oldest Storyteller",
+  "voice_id": "S9EY1qVDizdxKWghP5FL",
+  "status": "chosen by owner"
+ },
+ "INAY": {
+  "voice": "Aling Loleng - Confident",
+  "voice_id": "Jod6zH469kvE2qsQFKvp",
+  "status": "chosen by owner"
+ },
+ "RITA": {
+  "voice": "Maria - Friendly, Warm",
+  "voice_id": "lFCOuzIb9hJoQutHWXC0",
+  "status": "chosen by owner"
+ },
+ "MARA": {
+  "voice": "Camille - Warm & Conversational",
+  "voice_id": "BtcCEANLn920ZIoN9grW",
+  "status": "chosen by owner"
+ },
+ "NESTOR": {
+  "voice": "Lloydie - Storyteller",
+  "voice_id": "GBLq5KEVoXiHmEQngxLF",
+  "status": "chosen by owner"
+ },
+ "DANILO": {
+  "voice": "Kalma - Calm & Deep",
+  "voice_id": "pdyi3luhbIqZo983cuhK",
+  "status": "chosen by owner"
+ }
+}

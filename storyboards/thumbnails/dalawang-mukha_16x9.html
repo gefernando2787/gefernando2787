@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail for "Dalawang Mukha": Carlo at the office (bright, Employee of the Year) vs. the same Carlo at night with the locked alter account.
+// No explicit imagery: the alter account is only a locked, blurred tile.
+import { drawChar, glow } from '../images_alter/2d/gfx.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const shot = await load('../images_alter/2d/out/1a.png');
+const half = (pts, fn) => { g.save(); g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.clip(); fn(); g.restore(); };
+// left: bright office day
+half([[0, 0], [1010, 0], [910, 1080], [0, 1080]], () => {
+  const gr = g.createLinearGradient(0, 0, 0, 1080); gr.addColorStop(0, '#e9f5ff'); gr.addColorStop(1, '#bfe0f7'); g.fillStyle = gr; g.fillRect(0, 0, 1010, 1080);
+  g.save(); g.translate(330, 520); for (let i = 0; i < 24; i++) { g.rotate(Math.PI / 12); if (i % 2) { g.beginPath(); g.moveTo(0, 0); g.lineTo(1500, -160); g.lineTo(1500, 160); g.closePath(); g.fillStyle = 'rgba(255,255,255,.4)'; g.fill(); } } g.restore();
+  g.save(); g.translate(720, 470); g.rotate(-.08); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; g.save(); g.rotate(-.045); g.beginPath(); g.roundRect(-128, -262, 256, 520, 26); g.restore(); g.clip(); g.drawImage(shot, 40, 400, 500, 990, -150, -300, 300, 594); g.restore();
+  drawChar(g, { who: 'carloW', x: 330, y: 1330, s: 1180, ex: 'happy', pose: 'fists', look: .3, shadow: false });
+});
+// right: the same man at night
+half([[1010, 0], [1920, 0], [1920, 1080], [910, 1080]], () => {
+  const gr = g.createLinearGradient(0, 0, 0, 1080); gr.addColorStop(0, '#0b1024'); gr.addColorStop(1, '#1b2340'); g.fillStyle = gr; g.fillRect(900, 0, 1020, 1080);
+  glow(g, 1600, 560, 520, '#5a7dff', .35);
+  g.save(); g.translate(1190, 470); g.rotate(.07); g.shadowColor = 'rgba(90,125,255,.6)'; g.shadowBlur = 40; g.save(); g.rotate(.06); g.beginPath(); g.roundRect(-128, -260, 256, 520, 26); g.restore(); g.clip(); g.drawImage(shot, 530, 555, 520, 985, -155, -295, 310, 588); g.restore();
+  drawChar(g, { who: 'carloHome', x: 1600, y: 1330, s: 1180, ex: 'tired', pose: 'phoneFace', hold: 'phone', look: -.3, shadow: false });
+  g.fillStyle = 'rgba(20,30,80,.25)'; g.fillRect(900, 0, 1020, 1080);
+});
+// crack divider
+g.save(); g.beginPath(); g.moveTo(1000, 0); g.lineTo(1022, 0); g.lineTo(985, 260); g.lineTo(1000, 300); g.lineTo(950, 620); g.lineTo(965, 660); g.lineTo(922, 1080); g.lineTo(898, 1080); g.lineTo(940, 650); g.lineTo(925, 610); g.lineTo(975, 290); g.lineTo(960, 250); g.closePath();
+g.fillStyle = '#fffaf0'; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 20; g.fill(); g.restore();
+// hook lines
+const tag = (t, x, y, bg, fg, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.font = '700 50px Fredoka'; const w = g.measureText(t).width + 60;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -45, w, 90, 45); g.fill(); g.shadowBlur = 0; g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 4); g.restore(); };
+tag('Sa opisina: PERPEKTO 🏆', 440, 95, '#ffffff', '#091730', -.03);
+tag('Sa X: walang nakakakilala 🔒', 1450, 95, '#091730', '#ffffff', .03);
+// title band
+g.save(); g.translate(960, 900); g.rotate(-.035); g.fillStyle = '#fffaf0'; g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 30; g.fillRect(-1100, -105, 2200, 210); g.shadowBlur = 0;
+g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '230px Bebas';
+g.fillStyle = '#091730'; g.fillText('DALAWANG', -260, 12); g.fillStyle = '#e8505b'; g.fillText('MUKHA', 470, 12); g.restore();
+window.DONE = true;
+</script></body></html>

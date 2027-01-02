@@ -1,0 +1,3 @@
+// node pages.cjs <dir> ...   every *_pageN.html in the folders -> pageN jpg next to this file
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
+(async () => { const b = await chromium.launch(), J = process.argv.slice(2).flatMap(d => fs.readdirSync(d).filter(f => /_page\d+\.html$/.test(f)).map(f => path.resolve(d, f))); await Promise.all([0, 1, 2].map(async () => { while (J.length) { const f = J.shift(), p = await b.newPage({ viewport: { width: 2300, height: 1200 } }); await p.goto('file://' + f, { waitUntil: 'load' }); await (await p.$('.s')).screenshot({ path: path.join(__dirname, "doc", path.basename(f, '.html') + '.jpg'), type: 'jpeg', quality: 84 }); await p.close(); } })); await b.close(); })();

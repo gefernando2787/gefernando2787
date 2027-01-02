@@ -1,0 +1,315 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bebas Neue,130,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,2,0,1,6,4,5,40,40,0,1
+Style: Logo,Bebas Neue,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
+Style: Bar,Bebas Neue,10,&H000FD8F2,&H000FD8F2,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cta,Bebas Neue,78,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100,100,2,0,3,18,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:05:02.53,Bar,,0,0,0,,{\fad(200,1200)\p1\pos(30,73)}m 0 0 l 20 0 20 174 0 174{\p0}
+Dialogue: 1,0:00:00.05,0:05:02.53,Logo,,0,0,0,,{\fad(0,1200)\clip(50,0,1080,400)\move(-502,160,98,160,0,450)}KWENTONGPAGONG
+Dialogue: 3,0:00:01.30,0:00:01.99,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ALAS-DOS NG
+Dialogue: 3,0:00:01.99,0:00:02.78,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MADALING-ARAW.
+Dialogue: 3,0:00:02.78,0:00:03.96,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG DAPAT
+Dialogue: 3,0:00:03.96,0:00:04.41,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}GISING…
+Dialogue: 3,0:00:04.41,0:00:05.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA BARANGAY
+Dialogue: 3,0:00:05.48,0:00:06.06,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PAG-ASA.
+Dialogue: 3,0:00:07.30,0:00:07.92,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG INA.
+Dialogue: 3,0:00:07.92,0:00:09.04,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG BATA.
+Dialogue: 3,0:00:09.04,0:00:10.09,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG BAG.
+Dialogue: 3,0:00:10.09,0:00:11.14,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALA NANG
+Dialogue: 3,0:00:11.14,0:00:11.50,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IBA.
+Dialogue: 3,0:00:12.20,0:00:12.96,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NUMBER SEVEN
+Dialogue: 3,0:00:12.96,0:00:13.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO.
+Dialogue: 3,0:00:13.27,0:00:14.50,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'YUNG WALANG
+Dialogue: 3,0:00:14.50,0:00:15.20,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKATIRA.
+Dialogue: 3,0:00:15.90,0:00:16.29,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MISS…
+Dialogue: 3,0:00:16.29,0:00:17.31,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PITONG TAON
+Dialogue: 3,0:00:17.31,0:00:17.91,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NANG SARADO
+Dialogue: 3,0:00:17.91,0:00:18.31,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'YAN.
+Dialogue: 3,0:00:19.42,0:00:20.22,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SINO'NG NAGSABI
+Dialogue: 3,0:00:20.22,0:00:20.58,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA 'YO
+Dialogue: 3,0:00:20.58,0:00:21.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NG NUMBER
+Dialogue: 3,0:00:21.07,0:00:21.55,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SEVEN?!
+Dialogue: 3,0:00:22.57,0:00:23.68,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG KAIBIGAN
+Dialogue: 3,0:00:23.68,0:00:24.15,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO.
+Dialogue: 3,0:00:25.37,0:00:26.19,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAY ITINATAGO
+Dialogue: 3,0:00:26.19,0:00:26.86,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG BABAENG
+Dialogue: 3,0:00:26.86,0:00:27.22,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ITO.
+Dialogue: 3,0:00:27.22,0:00:28.24,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT NASA
+Dialogue: 3,0:00:28.24,0:00:28.60,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LOOB…
+Dialogue: 3,0:00:28.60,0:00:29.21,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NG BAG
+Dialogue: 3,0:00:29.21,0:00:29.65,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA.
+Dialogue: 3,0:00:36.70,0:00:37.45,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KINABUKASAN,
+Dialogue: 3,0:00:37.45,0:00:37.96,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BAGO PA
+Dialogue: 3,0:00:37.96,0:00:38.62,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LUMAMIG ANG
+Dialogue: 3,0:00:38.62,0:00:38.97,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAPE…
+Dialogue: 3,0:00:38.97,0:00:39.78,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KALAT NA
+Dialogue: 3,0:00:39.78,0:00:40.57,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG BALITA.
+Dialogue: 3,0:00:41.27,0:00:41.83,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ALAM N'YO
+Dialogue: 3,0:00:41.83,0:00:42.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NA BA?
+Dialogue: 3,0:00:42.48,0:00:43.20,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAY LUMIPAT
+Dialogue: 3,0:00:43.20,0:00:43.72,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA NUMBER
+Dialogue: 3,0:00:43.72,0:00:44.18,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SEVEN!
+Dialogue: 3,0:00:44.87,0:00:45.65,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NUMBER SEVEN?
+Dialogue: 3,0:00:45.65,0:00:46.61,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AYAW NGANG
+Dialogue: 3,0:00:46.61,0:00:47.21,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IPAUPA NI
+Dialogue: 3,0:00:47.21,0:00:47.88,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BABY 'YON…
+Dialogue: 3,0:00:47.88,0:00:48.75,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAHIT KANINO!
+Dialogue: 3,0:00:49.47,0:00:50.37,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAGBAYAD SIYA.
+Dialogue: 3,0:00:50.37,0:00:51.28,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TAPOS ANG
+Dialogue: 3,0:00:51.28,0:00:51.90,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}USAPAN.
+Dialogue: 3,0:00:52.60,0:00:53.57,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PERO BAKIT…
+Dialogue: 3,0:00:53.57,0:00:54.34,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NANGINGINIG ANG
+Dialogue: 3,0:00:54.34,0:00:54.79,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAMAY NI
+Dialogue: 3,0:00:54.79,0:00:55.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ALING BABY?
+Dialogue: 3,0:00:56.73,0:00:57.33,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BUONG GABI
+Dialogue: 3,0:00:57.33,0:00:57.99,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYANG HINDI
+Dialogue: 3,0:00:57.99,0:00:59.01,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKATULOG.
+Dialogue: 3,0:00:59.01,0:00:59.47,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SINO ANG
+Dialogue: 3,0:00:59.47,0:01:00.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAIBIGANG 'YON…
+Dialogue: 3,0:01:00.27,0:01:01.09,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT PAANO
+Dialogue: 3,0:01:01.09,0:01:01.86,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA NALAMAN?
+Dialogue: 3,0:01:02.80,0:01:03.22,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA SI
+Dialogue: 3,0:01:03.22,0:01:03.53,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LIRA.
+Dialogue: 3,0:01:03.53,0:01:04.08,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT ANG
+Dialogue: 3,0:01:04.08,0:01:04.67,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK NIYANG
+Dialogue: 3,0:01:04.67,0:01:05.19,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SI POPOY.
+Dialogue: 3,0:01:05.19,0:01:05.95,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALONG TAONG
+Dialogue: 3,0:01:05.95,0:01:06.41,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}GULANG.
+Dialogue: 3,0:01:07.10,0:01:07.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HOY,
+Dialogue: 3,0:01:07.49,0:01:07.98,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}POGI!
+Dialogue: 3,0:01:07.98,0:01:09.20,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANO'NG PANGALAN
+Dialogue: 3,0:01:09.20,0:01:09.57,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MO?
+Dialogue: 3,0:01:10.27,0:01:11.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI SUMAGOT
+Dialogue: 3,0:01:11.02,0:01:11.67,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG BATA.
+Dialogue: 3,0:01:12.90,0:01:13.66,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PASENSYA NA
+Dialogue: 3,0:01:13.66,0:01:14.19,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO.
+Dialogue: 3,0:01:14.19,0:01:14.89,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI PO
+Dialogue: 3,0:01:14.89,0:01:15.24,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA…
+Dialogue: 3,0:01:15.24,0:01:16.11,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAGSASALITA.
+Dialogue: 3,0:01:16.80,0:01:18.19,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI NAGSASALITA…
+Dialogue: 3,0:01:18.19,0:01:19.09,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}O AYAW
+Dialogue: 3,0:01:19.09,0:01:20.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MONG PAGSALITAIN?
+Dialogue: 3,0:01:21.97,0:01:22.73,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PUMASOK SILA.
+Dialogue: 3,0:01:22.73,0:01:23.64,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT NI-LOCK
+Dialogue: 3,0:01:23.64,0:01:24.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NI LIRA
+Dialogue: 3,0:01:24.07,0:01:25.11,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG PINTO…
+Dialogue: 3,0:01:25.11,0:01:25.96,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TATLONG BESES.
+Dialogue: 3,0:01:27.60,0:01:28.38,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}DOON NAGSIMULA
+Dialogue: 3,0:01:28.38,0:01:28.80,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG MGA
+Dialogue: 3,0:01:28.80,0:01:29.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TANONG.
+Dialogue: 3,0:01:29.27,0:01:30.33,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BAKIT LAGING
+Dialogue: 3,0:01:30.33,0:01:30.89,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SARADO ANG
+Dialogue: 3,0:01:30.89,0:01:31.53,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KURTINA?
+Dialogue: 3,0:01:32.23,0:01:33.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BAKIT LAGING
+Dialogue: 3,0:01:33.02,0:01:33.53,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}CASH ANG
+Dialogue: 3,0:01:33.53,0:01:34.12,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BAYAD…
+Dialogue: 3,0:01:34.12,0:01:34.68,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT WALANG
+Dialogue: 3,0:01:34.68,0:01:35.63,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAIPAKITANG ID?
+Dialogue: 3,0:01:36.87,0:01:37.45,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT BAKIT
+Dialogue: 3,0:01:37.45,0:01:38.01,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TUWING MAY
+Dialogue: 3,0:01:38.01,0:01:39.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}DUMADAANG MOTOR…
+Dialogue: 3,0:01:39.27,0:01:40.13,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAGTATAGO SILA?
+Dialogue: 3,0:01:41.57,0:01:42.16,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}GABI-GABI…
+Dialogue: 3,0:01:42.16,0:01:42.92,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA LIKOD
+Dialogue: 3,0:01:42.92,0:01:43.47,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NG PINTO
+Dialogue: 3,0:01:43.47,0:01:44.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA NATUTULOG.
+Dialogue: 3,0:01:45.77,0:01:46.75,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KABIT 'YAN.
+Dialogue: 3,0:01:46.75,0:01:47.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIGURADO.
+Dialogue: 3,0:01:48.50,0:01:49.68,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TINATAGUAN SIGURO
+Dialogue: 3,0:01:49.68,0:01:50.37,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG TUNAY
+Dialogue: 3,0:01:50.37,0:01:51.09,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NA ASAWA!
+Dialogue: 3,0:01:51.77,0:01:52.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TITA CORA…
+Dialogue: 3,0:01:52.49,0:01:53.25,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BAKA NAMAN
+Dialogue: 3,0:01:53.25,0:01:53.96,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAY PROBLEMA
+Dialogue: 3,0:01:53.96,0:01:54.60,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LANG SIYA.
+Dialogue: 3,0:01:55.30,0:01:55.76,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKU,
+Dialogue: 3,0:01:55.76,0:01:56.38,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG BATA
+Dialogue: 3,0:01:56.38,0:01:56.86,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MO PA.
+Dialogue: 3,0:01:56.86,0:01:57.87,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KILALA KO
+Dialogue: 3,0:01:57.87,0:01:58.59,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG GANYANG
+Dialogue: 3,0:01:58.59,0:01:59.11,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MUKHA.
+Dialogue: 3,0:02:00.20,0:02:00.90,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG HAPON…
+Dialogue: 3,0:02:00.90,0:02:01.96,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PALIHIM SIYANG
+Dialogue: 3,0:02:01.96,0:02:02.52,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KINUNAN NI
+Dialogue: 3,0:02:02.52,0:02:03.30,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TITA CORA.
+Dialogue: 3,0:02:04.00,0:02:04.44,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PARA SA
+Dialogue: 3,0:02:04.44,0:02:05.17,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KALIGTASAN NG
+Dialogue: 3,0:02:05.17,0:02:05.99,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BARANGAY 'TO.
+Dialogue: 3,0:02:06.73,0:02:07.45,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG VIDEO.
+Dialogue: 3,0:02:07.45,0:02:08.58,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG POST.
+Dialogue: 3,0:02:08.58,0:02:10.05,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG PINDOT.
+Dialogue: 3,0:02:10.97,0:02:11.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA UNANG
+Dialogue: 3,0:02:11.49,0:02:12.21,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PAGKAKATAON…
+Dialogue: 3,0:02:12.21,0:02:13.50,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAY PUMAPANSIN
+Dialogue: 3,0:02:13.50,0:02:14.11,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA KANYA.
+Dialogue: 3,0:02:15.67,0:02:16.30,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI NIYA
+Dialogue: 3,0:02:16.30,0:02:17.16,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ALAM…
+Dialogue: 3,0:02:17.16,0:02:17.67,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KUNG SINO
+Dialogue: 3,0:02:17.67,0:02:18.56,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG NANONOOD.
+Dialogue: 3,0:02:21.30,0:02:21.81,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISA LANG
+Dialogue: 3,0:02:21.81,0:02:22.34,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG HINDI
+Dialogue: 3,0:02:22.34,0:02:23.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKISALI.
+Dialogue: 3,0:02:23.27,0:02:23.70,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SI LOLO
+Dialogue: 3,0:02:23.70,0:02:24.16,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISING.
+Dialogue: 3,0:02:25.10,0:02:25.94,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TATLUMPUNG TAON
+Dialogue: 3,0:02:25.94,0:02:26.37,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NA SIYA
+Dialogue: 3,0:02:26.37,0:02:26.93,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA UPUANG
+Dialogue: 3,0:02:26.93,0:02:27.68,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'YAN.
+Dialogue: 3,0:02:27.68,0:02:28.15,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIRA ULO
+Dialogue: 3,0:02:28.15,0:02:28.68,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}RAW…
+Dialogue: 3,0:02:28.68,0:02:29.32,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SABI NILA.
+Dialogue: 3,0:02:30.23,0:02:30.97,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}UPO KA,
+Dialogue: 3,0:02:30.97,0:02:31.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IHO.
+Dialogue: 3,0:02:31.39,0:02:32.40,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAHABA PA
+Dialogue: 3,0:02:32.40,0:02:33.64,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG HINTAYAN.
+Dialogue: 3,0:02:34.33,0:02:35.04,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG TANONG
+Dialogue: 3,0:02:35.04,0:02:35.88,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SI LOLO.
+Dialogue: 3,0:02:35.88,0:02:36.65,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG HUSGA.
+Dialogue: 3,0:02:37.90,0:02:38.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ALAM MO…
+Dialogue: 3,0:02:38.51,0:02:39.42,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAS BATA
+Dialogue: 3,0:02:39.42,0:02:39.92,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PA SA
+Dialogue: 3,0:02:39.92,0:02:40.44,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'YO ANG
+Dialogue: 3,0:02:40.44,0:02:41.58,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINIHINTAY KO.
+Dialogue: 3,0:02:43.23,0:02:43.84,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TUMINGIN SI
+Dialogue: 3,0:02:43.84,0:02:44.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}POPOY SA
+Dialogue: 3,0:02:44.27,0:02:44.70,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KALSADA.
+Dialogue: 3,0:02:44.70,0:02:46.03,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG DUMARATING.
+Dialogue: 3,0:02:46.03,0:02:46.95,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PERO HINDI
+Dialogue: 3,0:02:46.95,0:02:47.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA UMALIS
+Dialogue: 3,0:02:47.51,0:02:47.91,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA TABI
+Dialogue: 3,0:02:47.91,0:02:48.42,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NI LOLO.
+Dialogue: 3,0:02:50.07,0:02:50.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT SA
+Dialogue: 3,0:02:50.48,0:02:51.58,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}UNANG PAGKAKATAON…
+Dialogue: 3,0:02:51.58,0:02:52.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NGUMITI SI
+Dialogue: 3,0:02:52.49,0:02:53.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}POPOY.
+Dialogue: 3,0:02:54.70,0:02:55.22,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}POPOY!
+Dialogue: 3,0:02:55.22,0:02:56.19,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HALIKA NA!
+Dialogue: 3,0:02:56.90,0:02:57.47,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'WAG N'YO
+Dialogue: 3,0:02:57.47,0:02:58.27,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PONG KAKAUSAPIN
+Dialogue: 3,0:02:58.27,0:02:59.00,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG ANAK
+Dialogue: 3,0:02:59.00,0:02:59.22,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KO.
+Dialogue: 3,0:02:59.22,0:02:59.90,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PAKIUSAP.
+Dialogue: 3,0:03:00.63,0:03:01.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IHA…
+Dialogue: 3,0:03:01.07,0:03:02.47,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG MANANAKIT
+Dialogue: 3,0:03:02.47,0:03:03.04,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA INYO
+Dialogue: 3,0:03:03.04,0:03:03.64,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}RITO.
+Dialogue: 3,0:03:05.00,0:03:05.60,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI GALIT
+Dialogue: 3,0:03:05.60,0:03:06.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG NASA
+Dialogue: 3,0:03:06.02,0:03:06.57,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MUKHA NIYA…
+Dialogue: 3,0:03:06.57,0:03:07.92,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KUNDI TAKOT.
+Dialogue: 3,0:03:09.87,0:03:10.61,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PETISYON ITO.
+Dialogue: 3,0:03:10.61,0:03:11.33,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PARA SA
+Dialogue: 3,0:03:11.33,0:03:12.03,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAPAYAPAAN NG
+Dialogue: 3,0:03:12.03,0:03:12.63,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BARANGAY.
+Dialogue: 3,0:03:13.53,0:03:14.41,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}DALAWAMPU'T TATLO
+Dialogue: 3,0:03:14.41,0:03:15.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG PUMIRMA.
+Dialogue: 3,0:03:15.02,0:03:16.28,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG NAGTANONG…
+Dialogue: 3,0:03:16.28,0:03:17.06,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KUNG BAKIT
+Dialogue: 3,0:03:17.06,0:03:18.16,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA NATATAKOT.
+Dialogue: 3,0:03:19.20,0:03:19.87,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PIRMA NA,
+Dialogue: 3,0:03:19.87,0:03:20.26,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BABY.
+Dialogue: 3,0:03:20.26,0:03:21.00,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IKAW ANG
+Dialogue: 3,0:03:21.00,0:03:21.67,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAY-ARI NG
+Dialogue: 3,0:03:21.67,0:03:22.20,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BAHAY.
+Dialogue: 3,0:03:22.87,0:03:23.59,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BIGYAN N'YO
+Dialogue: 3,0:03:23.59,0:03:24.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AKO NG
+Dialogue: 3,0:03:24.02,0:03:24.79,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG ARAW.
+Dialogue: 3,0:03:25.83,0:03:26.41,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALA AKONG
+Dialogue: 3,0:03:26.41,0:03:26.81,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKITA.
+Dialogue: 3,0:03:26.81,0:03:27.56,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALA AKONG
+Dialogue: 3,0:03:27.56,0:03:28.21,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ALAM.
+Dialogue: 3,0:03:28.21,0:03:28.67,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AALIS NA
+Dialogue: 3,0:03:28.67,0:03:29.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'KO.
+Dialogue: 3,0:03:30.67,0:03:31.68,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TANGHALING-TAPAT,
+Dialogue: 3,0:03:31.68,0:03:32.50,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HUMARAP ANG
+Dialogue: 3,0:03:32.50,0:03:33.28,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BUONG BARANGAY…
+Dialogue: 3,0:03:33.28,0:03:34.04,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SA PINTO
+Dialogue: 3,0:03:34.04,0:03:34.44,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NIYA.
+Dialogue: 3,0:03:35.13,0:03:35.42,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IHA,
+Dialogue: 3,0:03:35.42,0:03:36.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI MAPAKALI
+Dialogue: 3,0:03:36.39,0:03:36.77,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG MGA
+Dialogue: 3,0:03:36.77,0:03:37.08,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TAO.
+Dialogue: 3,0:03:37.08,0:03:37.81,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SAAN KA
+Dialogue: 3,0:03:37.81,0:03:38.30,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BA TALAGA
+Dialogue: 3,0:03:38.30,0:03:38.76,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}GALING?
+Dialogue: 3,0:03:39.77,0:03:40.33,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI KO
+Dialogue: 3,0:03:40.33,0:03:40.97,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO PUWEDENG
+Dialogue: 3,0:03:40.97,0:03:41.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SABIHIN.
+Dialogue: 3,0:03:42.63,0:03:42.93,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}O,
+Dialogue: 3,0:03:42.93,0:03:43.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AYAN!
+Dialogue: 3,0:03:43.39,0:03:44.55,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}MAY TINATAGO
+Dialogue: 3,0:03:44.55,0:03:45.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NGA!
+Dialogue: 3,0:03:45.92,0:03:46.61,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PARANG AWA
+Dialogue: 3,0:03:46.61,0:03:47.15,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}N'YO NA.
+Dialogue: 3,0:03:47.15,0:03:47.74,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALA NA
+Dialogue: 3,0:03:47.74,0:03:48.36,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PO KAMING
+Dialogue: 3,0:03:48.36,0:03:49.69,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IBANG MAPUPUNTAHAN.
+Dialogue: 3,0:03:51.33,0:03:52.84,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG NAGSALITA.
+Dialogue: 3,0:03:52.84,0:03:53.85,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG UMATRAS.
+Dialogue: 3,0:03:55.30,0:03:55.90,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PASENSYA NA,
+Dialogue: 3,0:03:55.90,0:03:56.14,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}IHA.
+Dialogue: 3,0:03:56.14,0:03:57.03,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HANGGANG BUKAS
+Dialogue: 3,0:03:57.03,0:03:57.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NA LANG
+Dialogue: 3,0:03:57.39,0:03:57.99,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAYO RITO.
+Dialogue: 3,0:03:59.63,0:04:00.59,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}KAYA NAG-IMPAKE
+Dialogue: 3,0:04:00.59,0:04:01.56,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA.
+Dialogue: 3,0:04:01.56,0:04:02.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SANAY NA
+Dialogue: 3,0:04:02.07,0:04:03.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SILANG TUMAKAS.
+Dialogue: 3,0:04:04.47,0:04:05.13,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SABI NIYA…
+Dialogue: 3,0:04:05.13,0:04:06.24,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LIGTAS TAYO
+Dialogue: 3,0:04:06.24,0:04:06.65,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}RITO.
+Dialogue: 3,0:04:06.65,0:04:08.05,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAGKAMALI SIYA,
+Dialogue: 3,0:04:08.05,0:04:08.58,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK.
+Dialogue: 3,0:04:11.13,0:04:11.75,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}UMUULAN NA
+Dialogue: 3,0:04:11.75,0:04:12.13,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAMAN…
+Dialogue: 3,0:04:12.13,0:04:13.21,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NANG LISANIN
+Dialogue: 3,0:04:13.21,0:04:13.70,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NILA ANG
+Dialogue: 3,0:04:13.70,0:04:14.50,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NUMBER SEVEN.
+Dialogue: 3,0:04:15.73,0:04:16.48,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKATINGIN LANG
+Dialogue: 3,0:04:16.48,0:04:16.90,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SI ALING
+Dialogue: 3,0:04:16.90,0:04:17.19,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BABY.
+Dialogue: 3,0:04:17.19,0:04:18.18,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}GUSTO NIYANG
+Dialogue: 3,0:04:18.18,0:04:18.80,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PIGILAN SILA.
+Dialogue: 3,0:04:18.80,0:04:19.80,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI NIYA
+Dialogue: 3,0:04:19.80,0:04:20.25,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAGAWA.
+Dialogue: 3,0:04:21.67,0:04:22.28,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PERO HINILA
+Dialogue: 3,0:04:22.28,0:04:22.75,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA NI
+Dialogue: 3,0:04:22.75,0:04:23.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}POPOY…
+Dialogue: 3,0:04:23.39,0:04:23.98,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PABALIK KAY
+Dialogue: 3,0:04:23.98,0:04:24.38,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LOLO.
+Dialogue: 3,0:04:25.22,0:04:26.16,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT NAHULOG…
+Dialogue: 3,0:04:26.16,0:04:26.91,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG BAG.
+Dialogue: 3,0:04:28.53,0:04:29.39,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG LITRATO.
+Dialogue: 3,0:04:29.39,0:04:30.13,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LUMA.
+Dialogue: 3,0:04:30.13,0:04:31.03,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}PUNIT SA
+Dialogue: 3,0:04:31.03,0:04:31.55,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}GITNA.
+Dialogue: 3,0:04:32.70,0:04:33.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG BABAE.
+Dialogue: 3,0:04:33.49,0:04:34.77,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ISANG BATANG
+Dialogue: 3,0:04:34.77,0:04:35.21,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BABAE.
+Dialogue: 3,0:04:35.21,0:04:36.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}AT SA
+Dialogue: 3,0:04:36.07,0:04:36.89,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LIKOD NILA…
+Dialogue: 3,0:04:37.75,0:04:38.49,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANG WAITING
+Dialogue: 3,0:04:38.49,0:04:38.95,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SHED NG
+Dialogue: 3,0:04:38.95,0:04:39.99,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}BARANGAY PAG-ASA.
+Dialogue: 3,0:04:41.73,0:04:42.33,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TUMAYO SI
+Dialogue: 3,0:04:42.33,0:04:43.07,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}LOLO ISING.
+Dialogue: 3,0:04:44.13,0:04:44.97,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}TATLUMPUNG TAON
+Dialogue: 3,0:04:44.97,0:04:45.80,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYANG NAGHINTAY.
+Dialogue: 3,0:04:45.80,0:04:46.62,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NGAYON LANG
+Dialogue: 3,0:04:46.62,0:04:47.46,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA NAGMADALI.
+Dialogue: 3,0:04:48.73,0:04:49.51,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SAAN MO…
+Dialogue: 3,0:04:49.51,0:04:50.81,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}NAKUHA 'TO?
+Dialogue: 3,0:04:52.47,0:04:53.36,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI NAKASAGOT
+Dialogue: 3,0:04:53.36,0:04:53.92,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}SI LIRA.
+Dialogue: 3,0:04:55.37,0:04:56.02,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}ANAK KO
+Dialogue: 3,0:04:56.02,0:04:56.50,Cap,,0,0,0,,{\pos(540,1500)\fad(120,60)\blur8\t(0,140,\blur0)}'YAN!

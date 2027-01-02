@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Bebas Neue,106,&H00E0E8EE,&H00E0E8EE,&H20202020,&H70181818,0,0,0,0,100,100,2,0,1,5,4,5,40,40,0,1
+Style: Logo,Bebas Neue,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,1,0,1,0,2,4,0,0,0,1
+Style: Bar,Bebas Neue,10,&H000FD8F2,&H000FD8F2,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cta,Bebas Neue,64,&H00062A3A,&H00062A3A,&H008AE0FF,&H008AE0FF,0,0,0,0,100,100,2,0,3,16,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:02:51.63,Bar,,0,0,0,,{\fad(200,1200)\p1\pos(40,30)}m 0 0 l 16 0 16 120 0 120{\p0}
+Dialogue: 1,0:00:00.05,0:02:51.63,Logo,,0,0,0,,{\fad(0,1200)\clip(56,0,1920,300)\move(-512,90,88,90,0,450)}KWENTONGPAGONG
+Dialogue: 3,0:00:05.05,0:00:06.81,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}GISING NA SIYA.
+Dialogue: 3,0:00:07.22,0:00:08.87,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}'YUNG BASO.
+Dialogue: 3,0:00:09.28,0:00:10.27,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}MAHUHULOG.
+Dialogue: 3,0:00:17.08,0:00:17.80,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AYAN.
+Dialogue: 3,0:00:17.80,0:00:20.81,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BUMALIK NA ANG POWERS NIYA.
+Dialogue: 3,0:00:21.22,0:00:22.49,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AKO SI ELIAS.
+Dialogue: 3,0:00:22.49,0:00:24.80,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NAKIKITA KO ANG MANGYAYARI…
+Dialogue: 3,0:00:24.80,0:00:27.07,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BAGO PA ITO MANGYARI.
+Dialogue: 3,0:00:29.58,0:00:30.37,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SI MIRA.
+Dialogue: 3,0:00:30.37,0:00:31.29,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}INVISIBLE.
+Dialogue: 3,0:00:31.29,0:00:34.07,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AKO LANG ANG NAKAKAKITA SA KANIYA.
+Dialogue: 3,0:00:34.48,0:00:35.96,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SI DODONG.
+Dialogue: 3,0:00:35.96,0:00:38.34,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI NASASAKTAN.
+Dialogue: 3,0:00:38.75,0:00:40.17,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SI LOLA CHAYONG.
+Dialogue: 3,0:00:40.17,0:00:42.21,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NAKAKAUSAP ANG PATAY.
+Dialogue: 3,0:00:42.62,0:00:43.81,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AT SI TIN.
+Dialogue: 3,0:00:43.81,0:00:46.64,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NABABASA NIYA ANG ISIP KO.
+Dialogue: 3,0:00:47.00,0:00:47.91,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}TEAM, MAY—
+Dialogue: 3,0:00:48.07,0:00:49.46,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}MAY MISSION TAYO.
+Dialogue: 3,0:00:49.46,0:00:51.91,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG UUWI HANGGA'T HINDI TAPOS.
+Dialogue: 3,0:00:52.32,0:00:53.31,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}CHEERS!
+Dialogue: 3,0:00:55.37,0:00:56.67,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HUWAG DIYAN.
+Dialogue: 3,0:00:59.28,0:01:01.04,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}WALANG UUPO RIYAN.
+Dialogue: 3,0:01:03.45,0:01:04.18,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}TEKA.
+Dialogue: 3,0:01:04.18,0:01:06.01,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NASAAN SI OBET?
+Dialogue: 3,0:01:08.62,0:01:10.15,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI SIYA UMALIS.
+Dialogue: 3,0:01:10.15,0:01:11.27,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}KINUHA SIYA.
+Dialogue: 3,0:01:11.27,0:01:12.54,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NG ERASER.
+Dialogue: 3,0:01:12.95,0:01:13.87,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}DODONG.
+Dialogue: 3,0:01:13.87,0:01:15.67,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HANDA KA NA?
+Dialogue: 3,0:01:16.08,0:01:17.47,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}DODONG!
+Dialogue: 3,0:01:21.28,0:01:23.31,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}MAY BATANG MASASAKTAN.
+Dialogue: 3,0:01:23.31,0:01:24.74,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SIX-OH-SIX.
+Dialogue: 3,0:01:28.95,0:01:31.51,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ALAM NA PO NG LAHAT.
+Dialogue: 3,0:01:31.51,0:01:34.94,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SIYA NA LANG ANG HINDI.
+Dialogue: 3,0:01:38.35,0:01:40.11,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SINO SA INYO?!
+Dialogue: 3,0:01:40.52,0:01:42.50,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}LAHAT KAYO, MAY ALAM.
+Dialogue: 3,0:01:42.50,0:01:44.71,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AKO LANG ANG WALA.
+Dialogue: 3,0:01:45.12,0:01:47.21,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}KUYA… ANO 'YON?
+Dialogue: 3,0:01:49.82,0:01:52.74,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}WALA NA TAYO SA BASE.
+Dialogue: 3,0:01:53.00,0:01:53.83,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}MGA BURADOR!
+Dialogue: 3,0:01:53.83,0:01:55.47,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HUWAG KAYONG MAGPAPAHAWAK!
+Dialogue: 3,0:01:55.88,0:01:58.31,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SA LIKOD KO KAYONG LAHAT!
+Dialogue: 3,0:01:58.67,0:02:01.07,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}OKAY… LANG… AKO!
+Dialogue: 3,0:02:01.43,0:02:02.01,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AMBO!
+Dialogue: 3,0:02:02.01,0:02:03.14,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NGAYON NA!
+Dialogue: 3,0:02:05.60,0:02:08.52,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}IISA LANG ANG INIISIP NIYA, KUYA.
+Dialogue: 3,0:02:08.52,0:02:09.47,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}IKAW.
+Dialogue: 3,0:02:12.83,0:02:13.26,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}TIN!
+Dialogue: 3,0:02:13.26,0:02:13.97,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}KALIWA!
+Dialogue: 3,0:02:15.98,0:02:17.17,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}'YUNG BATA!
+Dialogue: 3,0:02:19.28,0:02:21.64,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI AKO… MAKAGALAW.
+Dialogue: 3,0:02:21.90,0:02:22.44,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}BOSS!
+Dialogue: 3,0:02:22.44,0:02:23.45,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}NANDITO KAMI!
+Dialogue: 3,0:02:23.45,0:02:25.31,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}HINDI KA NAMIN BIBITAWAN!
+Dialogue: 3,0:02:31.12,0:02:32.87,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}GOOD EVENING, ELIAS.
+Dialogue: 3,0:02:41.33,0:02:43.17,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}ANONG ORAS NA, ELIAS?
+Dialogue: 3,0:02:43.58,0:02:44.67,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}SIX-OH-SIX.
+Dialogue: 3,0:02:45.08,0:02:46.57,Cap,,0,0,0,,{\pos(960,950)\fad(120,60)\blur8\t(0,140,\blur0)}AT KAHAPON?

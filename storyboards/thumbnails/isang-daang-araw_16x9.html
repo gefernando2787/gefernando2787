@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Lilita;src:url(../posts/fonts/lilita-one-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+// 16:9 thumbnail for "Isang Daang Araw" (1920x1080): Day 1 (kitchen) on the left, Day 101 (sunset, Carla's shadow) on the right, title across the middle.
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+(async () => {
+  await document.fonts.load('80px Lilita'); await document.fonts.load('700 40px Fredoka');
+  const L = await load('../images_100/2d/out/1a.png'), R = await load('../images_100/2d/out/7c.png');
+  g.save(); g.beginPath(); g.moveTo(0, 0); g.lineTo(1010, 0); g.lineTo(910, 1080); g.lineTo(0, 1080); g.closePath(); g.clip();
+  g.drawImage(L, 0, 620, 1080, 1100, -40, -40, 1100, 1120); g.restore();
+  g.save(); g.beginPath(); g.moveTo(1010, 0); g.lineTo(1920, 0); g.lineTo(1920, 1080); g.lineTo(910, 1080); g.closePath(); g.clip();
+  g.drawImage(R, 0, 760, 1080, 1100, 880, -30, 1080, 1100); g.restore();
+  // divider
+  g.save(); g.beginPath(); g.moveTo(995, 0); g.lineTo(1025, 0); g.lineTo(925, 1080); g.lineTo(895, 1080); g.closePath(); g.fillStyle = '#fffaf0'; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 20; g.fill(); g.restore();
+  // title band
+  g.save(); g.translate(960, 820); g.rotate(-.04); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 30; g.fillStyle = '#fffaf0'; g.fillRect(-1100, -95, 2200, 190); g.shadowBlur = 0;
+  g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '150px Lilita'; g.lineJoin = 'round'; g.lineWidth = 16; g.strokeStyle = '#2b1d16'; g.strokeText('ISANG DAANG ARAW', 0, 6); g.fillStyle = '#e8505b'; g.fillText('ISANG DAANG ARAW', 0, 6); g.restore();
+  const tab = (x, y, rot, t) => { g.save(); g.translate(x, y); g.rotate(rot); g.shadowColor = 'rgba(0,0,0,.3)'; g.shadowBlur = 14; g.fillStyle = '#ffd54a'; g.fillRect(-110, -62, 220, 124); g.shadowBlur = 0;
+    g.strokeStyle = '#2b1d16'; g.lineWidth = 5; g.strokeRect(-110, -62, 220, 124); g.fillStyle = '#2b1d16'; g.textAlign = 'center'; g.font = '700 30px Fredoka'; g.fillText('DAY', 0, -16); g.font = '66px Lilita'; g.fillText(t, 0, 44); g.restore(); };
+  tab(160, 110, -.08, '1'); tab(1770, 110, .07, '101');
+  const line = (t, x, y, size) => { g.save(); g.textAlign = 'center'; g.font = `700 ${size}px Fredoka`; g.lineJoin = 'round'; g.lineWidth = 12; g.strokeStyle = 'rgba(20,14,10,.85)'; g.strokeText(t, x, y); g.fillStyle = '#fff'; g.fillText(t, x, y); g.restore(); };
+  line('Binigyan siya ng 100 araw…', 470, 260, 54); line('100 video ang iniwan niya 🥹', 1450, 330, 54);
+  window.DONE = true;
+})();
+</script></body></html>

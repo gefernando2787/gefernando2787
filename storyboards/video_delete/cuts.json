@@ -1,0 +1,1507 @@
+{
+ "1b": [
+  1,
+  0.0,
+  2.52,
+  "MILA",
+  "Nena… nakikiramay kami."
+ ],
+ "1c": [
+  1,
+  2.52,
+  5.07,
+  "NENA",
+  "Salamat po. Kape, gusto n’yo?"
+ ],
+ "1d": [
+  1,
+  5.07,
+  8.79,
+  "NENA",
+  "Mila, may itatanong sana ’ko. Huwag kang matatawa, ha?"
+ ],
+ "1e": [
+  1,
+  8.79,
+  10.36,
+  "NENA",
+  "Sino ba ’yung namatay?"
+ ],
+ "1f": [
+  1,
+  10.36,
+  12.54,
+  "MILA",
+  "…Nena. Asawa mo."
+ ],
+ "1g": [
+  1,
+  12.54,
+  15.22,
+  "NENA",
+  "Wala naman akong asawa."
+ ],
+ "2b": [
+  1,
+  15.22,
+  17.38,
+  "NENA",
+  "Dario! Nasaan ’yung susi ko?"
+ ],
+ "2c": [
+  1,
+  17.38,
+  18.87,
+  "DARIO",
+  "Basahin mo ’yung pinto."
+ ],
+ "2e": [
+  1,
+  18.87,
+  20.62,
+  "NENA",
+  "…Nasa bulsa ko nga."
+ ],
+ "2f": [
+  1,
+  20.62,
+  24.92,
+  "DARIO",
+  "Makakalimutin ka talaga. Isang araw, ako na ang makakalimutan mo."
+ ],
+ "2g": [
+  1,
+  24.92,
+  28.54,
+  "NENA",
+  "Ikaw? Ang hirap mong kalimutan. Ang ingay mo."
+ ],
+ "2g1": [
+  1,
+  28.54,
+  31.89,
+  "DARIO",
+  "Payong. Uulan mamaya. Oo, sigurado ako."
+ ],
+ "2g2": [
+  1,
+  31.89,
+  33.98,
+  "NENA",
+  "Paano ako mabubuhay nang wala ka?"
+ ],
+ "2g3": [
+  1,
+  33.98,
+  35.5,
+  "DARIO",
+  "Kaya nga ako nagsusulat."
+ ],
+ "2i": [
+  1,
+  35.5,
+  37.67,
+  "DARIO",
+  "Love! Ako ang magluluto ngayon."
+ ],
+ "2j": [
+  1,
+  37.67,
+  38.73,
+  "NENA",
+  "Diyos ko."
+ ],
+ "2k": [
+  1,
+  38.73,
+  41.16,
+  "DARIO",
+  "Adobo. Tikman mo. Totoo lang, ha?"
+ ],
+ "2l": [
+  1,
+  41.16,
+  42.92,
+  "NENA",
+  "…Love. Ilang asin ’to?"
+ ],
+ "2m": [
+  1,
+  42.92,
+  44.98,
+  "DARIO",
+  "Asin? Akala ko asukal ’yon."
+ ],
+ "2n": [
+  1,
+  44.98,
+  47.81,
+  "NENA",
+  "Ang alat, Dario! Ang alat-alat!"
+ ],
+ "2o": [
+  1,
+  47.81,
+  49.18,
+  "DARIO",
+  "E ba’t inuubos mo?"
+ ],
+ "2p": [
+  1,
+  49.18,
+  50.66,
+  "NENA",
+  "E ikaw ang nagluto, e."
+ ],
+ "2q": [
+  1,
+  50.66,
+  54.41,
+  "DARIO",
+  "Parang no’ng una tayong nagkita. Binangga mo ang kariton ng taho ko."
+ ],
+ "2r": [
+  1,
+  54.41,
+  55.88,
+  "NENA",
+  "Ikaw kaya ang bumangga!"
+ ],
+ "2s": [
+  1,
+  55.88,
+  58.66,
+  "DARIO",
+  "Labing-isang taon na, hindi ka pa rin umaamin!"
+ ],
+ "2t": [
+  1,
+  58.66,
+  59.9,
+  "NENA",
+  "Kasi ikaw!"
+ ],
+ "2u": [
+  1,
+  59.9,
+  61.8,
+  "NENA",
+  "Ano na naman ’yang isinusulat mo?"
+ ],
+ "2v": [
+  1,
+  61.8,
+  67.03,
+  "DARIO",
+  "Paalala. Makikita mo rin ’yan. … Kapag ikaw na ang naghugas ng plato ko."
+ ],
+ "2w": [
+  1,
+  67.03,
+  71.35,
+  "DARIO",
+  "Lia, ganito. Dila sa ngipin, tapos hihip."
+ ],
+ "2x": [
+  1,
+  71.35,
+  73.17,
+  "LIA",
+  "Hangin lang po, Tito!"
+ ],
+ "2y": [
+  1,
+  73.17,
+  76.69,
+  "DARIO",
+  "Okay lang ’yan. Balang-araw, may lalabas din."
+ ],
+ "3b": [
+  1,
+  76.69,
+  79.03,
+  "NENA",
+  "Walang sipol ngayon? … Dario?"
+ ],
+ "3c": [
+  1,
+  79.03,
+  81.25,
+  "DARIO",
+  "May binata sa kalsada, Nena."
+ ],
+ "3d": [
+  1,
+  81.25,
+  83.4,
+  "NENA",
+  "Umupo ka. Ano’ng nangyari?"
+ ],
+ "3e": [
+  1,
+  83.4,
+  89.32,
+  "DARIO",
+  "Nabangga siya ng van. Nando’n lang ako sa kabila. Sumisigaw ’yung bata. Sumisigaw din ako."
+ ],
+ "3f": [
+  1,
+  89.32,
+  94.81,
+  "DARIO",
+  "Pero ’yung driver… nakangiti. Parang may pinapakinggan siyang magandang kanta."
+ ],
+ "3g": [
+  1,
+  94.81,
+  97.85,
+  "DARIO",
+  "May ilaw siya sa tainga. Kulay orange."
+ ],
+ "3h": [
+  1,
+  97.85,
+  100.04,
+  "NENA",
+  "’Yung bata… buhay ba?"
+ ],
+ "3i": [
+  1,
+  100.04,
+  103.9,
+  "DARIO",
+  "Hinawakan ko ’yung kamay niya. Hanggang sa dumating ’yung ambulansiya."
+ ],
+ "3j": [
+  1,
+  103.9,
+  108.11,
+  "DARIO",
+  "May bilin siya. ‘Pakisabi kay Nanay… pauwi na ’ko.’"
+ ],
+ "3l": [
+  1,
+  108.11,
+  112.44,
+  "DARIO",
+  "Pupunta ako sa pulis bukas. Pagkatapos ng shift. Sasabihin ko lahat."
+ ],
+ "3m": [
+  1,
+  112.44,
+  113.5,
+  "NENA",
+  "Sasama ako."
+ ],
+ "3n": [
+  1,
+  113.5,
+  118.53,
+  "DARIO",
+  "Kapag may nangyari sa ’kin, ikaw ang magsabi, ha? … Isulat mo. Makakalimutin ka, e."
+ ],
+ "3o": [
+  1,
+  118.53,
+  121.39,
+  "NENA",
+  "Hindi ko ’to makakalimutan. Pangako."
+ ],
+ "4c": [
+  1,
+  121.39,
+  123.72,
+  "DARIO",
+  "Love. Overtime ako."
+ ],
+ "4d": [
+  2,
+  0.0,
+  3.1,
+  "NENA",
+  "Na naman? Akala ko pupunta tayo sa pulis."
+ ],
+ "4e": [
+  2,
+  3.1,
+  5.7,
+  "DARIO",
+  "Bukas na lang. … Kumain ka na ba?"
+ ],
+ "4f": [
+  2,
+  5.7,
+  8.7,
+  "NENA",
+  "Hinihintay kita, e. Lumamig na ’yung sabaw."
+ ],
+ "4g": [
+  2,
+  8.7,
+  12.78,
+  "DARIO",
+  "Huwag mo munang ibaba. Gusto ko lang marinig kang maghugas ng pinggan."
+ ],
+ "4h": [
+  2,
+  12.78,
+  14.71,
+  "NENA",
+  "Ang weird mo."
+ ],
+ "4i": [
+  2,
+  14.71,
+  17.93,
+  "NENA",
+  "Bukas, ikaw ang maghuhugas, ha?"
+ ],
+ "4j": [
+  2,
+  17.93,
+  20.05,
+  "DARIO",
+  "Oo. Bukas, ako."
+ ],
+ "4k": [
+  2,
+  20.05,
+  21.76,
+  "NENA",
+  "Ba’t ka inuubo?"
+ ],
+ "4l": [
+  2,
+  21.76,
+  25.99,
+  "DARIO",
+  "Alikabok lang. … Nena. Sino’ng bumangga kanino?"
+ ],
+ "4m": [
+  2,
+  25.99,
+  27.2,
+  "NENA",
+  "Ikaw!"
+ ],
+ "4n": [
+  2,
+  27.2,
+  28.77,
+  "DARIO",
+  "…Sige. Ako na."
+ ],
+ "4o": [
+  2,
+  28.77,
+  33.88,
+  "NENA",
+  "Sa wakas! Labing-isang taon! … Love? … Love?"
+ ],
+ "5b": [
+  2,
+  33.88,
+  37.05,
+  "NENA",
+  "Tumakas…? Dario, nasaan ka?"
+ ],
+ "5b1": [
+  2,
+  37.05,
+  41.45,
+  "MILA",
+  "Nena, kumain ka na ba? Tatlong araw ka nang hindi natutulog."
+ ],
+ "5b2": [
+  2,
+  41.45,
+  45.83,
+  "NENA",
+  "Sabi sa balita, si Dario raw ang nagsunog. Tumakas daw siya."
+ ],
+ "5b3": [
+  2,
+  45.83,
+  49.37,
+  "MILA",
+  "Si Dario? Hindi nga makapatay ng ipis ’yon."
+ ],
+ "5b4": [
+  2,
+  49.37,
+  52.89,
+  "NENA",
+  "Hindi tatakas ang asawa ko, Mila. … Uuwi ’yon."
+ ],
+ "5c": [
+  2,
+  52.89,
+  58.45,
+  "ATTY",
+  "Misis, wala pong tao sa loob. Tumakas po ang asawa n’yo. Siya ang hinahanap ng pulis."
+ ],
+ "5d": [
+  2,
+  58.45,
+  61.16,
+  "NENA",
+  "Tumawag po siya sa ’kin. Nando’n siya sa loob."
+ ],
+ "5e": [
+  2,
+  61.16,
+  64.9,
+  "ATTY",
+  "Sarado po ang bodega nang alas-nuwebe. Naka-kandado sa labas."
+ ],
+ "5f": [
+  2,
+  64.9,
+  66.41,
+  "NENA",
+  "…Naka-kandado?"
+ ],
+ "5g": [
+  2,
+  66.41,
+  69.53,
+  "ATTY",
+  "Ang ibig kong sabihin… walang tao sa loob."
+ ],
+ "5i": [
+  2,
+  69.53,
+  75.27,
+  "VERA",
+  "Condolence po, Ma’am Nena. Salita n’yo lang laban sa salita nila. Pero may paraan po."
+ ],
+ "5j": [
+  2,
+  75.27,
+  80.75,
+  "VERA",
+  "Ang alaala n’yo po mismo ang ebidensiya. Makikita ng korte. Maririnig nila siya."
+ ],
+ "5k": [
+  2,
+  80.75,
+  81.69,
+  "NENA",
+  "Magkano po?"
+ ],
+ "5l": [
+  2,
+  81.69,
+  85.13,
+  "VERA",
+  "Libre po para sa mga saksi. May sponsor po kami."
+ ],
+ "5m": [
+  2,
+  85.13,
+  91.53,
+  "VERA",
+  "Isa lang po. Orihinal ang isinusumite. Once makuha namin ang alaala… hindi na ’yon maibabalik."
+ ],
+ "5n": [
+  2,
+  91.53,
+  93.14,
+  "NENA",
+  "Makakalimutan ko?"
+ ],
+ "5o": [
+  2,
+  93.14,
+  97.19,
+  "VERA",
+  "Isang tawag lang po. Delete for everyone. Para walang makapeke."
+ ],
+ "5p": [
+  2,
+  97.19,
+  104.17,
+  "NENA",
+  "’Yon ang huli naming usapan. … Pero mas gusto ko nang ako ang makalimot… kaysa maalala siya ng lahat na masamang tao."
+ ],
+ "5q": [
+  2,
+  104.17,
+  105.56,
+  "NENA",
+  "Isang tawag lang, ha."
+ ],
+ "6b": [
+  2,
+  105.56,
+  107.15,
+  "CION",
+  "Ikaw ba ang susunod?"
+ ],
+ "6c": [
+  2,
+  107.15,
+  108.7,
+  "NENA",
+  "Opo. Kayo po?"
+ ],
+ "6d": [
+  2,
+  108.7,
+  112.0,
+  "CION",
+  "Pagkatapos mo. … Anak ko. Cum laude ’yan."
+ ],
+ "6e": [
+  2,
+  112.0,
+  114.37,
+  "NENA",
+  "Ang guwapo po. Ano po ang nangyari?"
+ ],
+ "6e1": [
+  2,
+  114.37,
+  120.1,
+  "CION",
+  "Pauwi siya no’n. May dalang medalya. Ayaw niyang sabihin sa ’kin sa telepono. Sorpresa raw."
+ ],
+ "6f": [
+  2,
+  120.1,
+  123.76,
+  "CION",
+  "Binangga ng van. Umuulan. Wala raw nakakita."
+ ],
+ "6g": [
+  2,
+  123.76,
+  124.73,
+  "NENA",
+  "…Kailan po?"
+ ],
+ "6h": [
+  2,
+  124.73,
+  127.02,
+  "CION",
+  "Bisperas ng sunog sa bodega."
+ ],
+ "6i": [
+  2,
+  127.02,
+  128.37,
+  "NENA",
+  "May nakakita po."
+ ],
+ "6j": [
+  2,
+  128.37,
+  129.6,
+  "CION",
+  "…Ano’ng sabi mo?"
+ ],
+ "6k": [
+  2,
+  129.6,
+  134.6,
+  "NENA",
+  "’Yung asawa ko po. Hinawakan niya ’yung kamay ng anak n’yo. Hindi po siya umalis."
+ ],
+ "6l": [
+  2,
+  134.6,
+  136.99,
+  "CION",
+  "Hindi… hindi siya nag-isa?"
+ ],
+ "6m": [
+  3,
+  0.0,
+  5.73,
+  "NENA",
+  "Hindi po. At kilala ko kung paano makikilala ’yung driver. May bilin din po sa inyo ang—"
+ ],
+ "6n": [
+  3,
+  5.73,
+  7.63,
+  "VERA",
+  "Ma’am Nena? Tayo na po."
+ ],
+ "6o": [
+  3,
+  7.63,
+  11.28,
+  "NENA",
+  "Pagkatapos ko po rito, ikukuwento ko lahat. Pangako."
+ ],
+ "6p": [
+  3,
+  11.28,
+  13.38,
+  "CION",
+  "Maghihintay ako, hija."
+ ],
+ "7a": [
+  3,
+  13.38,
+  17.18,
+  "HUKOM",
+  "Pamilya Ramos laban sa Norte Storage. Ang saksi."
+ ],
+ "7b": [
+  3,
+  17.18,
+  20.36,
+  "VERA",
+  "Isipin n’yo lang po ang tawag, ma’am. Kami na ang bahala."
+ ],
+ "7c": [
+  3,
+  20.36,
+  24.51,
+  "ATTY",
+  "Objection, Your Honor. Paano natin alam na asawa niya ang tumawag?"
+ ],
+ "7d": [
+  3,
+  24.51,
+  25.77,
+  "NENA",
+  "Boses niya po."
+ ],
+ "7e": [
+  3,
+  25.77,
+  28.61,
+  "HUKOM",
+  "Kailangang patunayan na kilala mo ang boses."
+ ],
+ "7f": [
+  3,
+  28.61,
+  30.94,
+  "VERA",
+  "Ang unang beses n’yo pong narinig siya, ma’am."
+ ],
+ "7g": [
+  3,
+  30.94,
+  32.98,
+  "NENA",
+  "Isang tawag lang po ang usapan."
+ ],
+ "7h": [
+  3,
+  32.98,
+  35.97,
+  "VERA",
+  "Kasama po ang konteksto. Pahina sixty-one."
+ ],
+ "7i": [
+  3,
+  35.97,
+  38.32,
+  "NENA",
+  "…Sige po. Isa lang naman."
+ ],
+ "7j": [
+  3,
+  38.32,
+  41.51,
+  "DARIO",
+  "Aray! Miss! Kariton ’yan, hindi mo nakita?"
+ ],
+ "7k": [
+  3,
+  41.51,
+  43.08,
+  "NENA",
+  "Ikaw kaya ang bumangga!"
+ ],
+ "7l": [
+  3,
+  43.08,
+  46.55,
+  "NENA",
+  "Ay… ako pala. Ako pala talaga ang bumangga."
+ ],
+ "7m": [
+  3,
+  46.55,
+  47.75,
+  "VERA",
+  "Tinatanggap po."
+ ],
+ "7o": [
+  3,
+  47.75,
+  49.23,
+  "NENA",
+  "…Ano ’yung nakakatawa?"
+ ],
+ "7q": [
+  3,
+  49.23,
+  52.3,
+  "ATTY",
+  "Objection. Nasaan ang patunay na kasal sila?"
+ ],
+ "7r": [
+  3,
+  52.3,
+  54.69,
+  "DARIO",
+  "Love. Nakalimutan ko ’yung singsing."
+ ],
+ "7s": [
+  3,
+  54.69,
+  56.25,
+  "NENA",
+  "Nasa bulsa mo."
+ ],
+ "7u": [
+  3,
+  56.25,
+  57.93,
+  "NENA",
+  "Kanino po ’tong singsing?"
+ ],
+ "7v": [
+  3,
+  57.93,
+  59.17,
+  "VERA",
+  "Sa inyo po, ma’am."
+ ],
+ "7w": [
+  3,
+  59.17,
+  62.97,
+  "ATTY",
+  "Objection. Bantay siya ro’n. Baka may susi siya at nakalabas."
+ ],
+ "7x": [
+  3,
+  62.97,
+  68.5,
+  "DARIO",
+  "Love! Tanggap ako sa bodega! Wala raw akong susi, pero may SSS na tayo!"
+ ],
+ "7y": [
+  3,
+  68.5,
+  72.44,
+  "ATTY",
+  "Objection. Baka hindi sila masaya. Baka may dahilan siyang tumakas."
+ ],
+ "7y2": [
+  3,
+  72.44,
+  76.22,
+  "ATTY",
+  "Objection. Paano natin alam na hindi niya kayang iwan ang asawa niya?"
+ ],
+ "7y3": [
+  3,
+  76.22,
+  78.68,
+  "NENA",
+  "Ayoko ng gamot. Mapait."
+ ],
+ "7y4": [
+  3,
+  78.68,
+  82.44,
+  "DARIO",
+  "Huwag matigas ang ulo. Isusulat ko ’to sa dingding, sige ka."
+ ],
+ "7y5": [
+  3,
+  82.44,
+  86.14,
+  "HUKOM",
+  "…Itala. Walang dahilan ang asawa para tumakas."
+ ],
+ "7y6": [
+  3,
+  86.14,
+  88.16,
+  "ATTY",
+  "Objection. Objection, Your Honor."
+ ],
+ "7z1": [
+  3,
+  88.16,
+  90.62,
+  "NENA",
+  "Ma’am… ano po ulit ang pangalan niya?"
+ ],
+ "7z2": [
+  3,
+  90.62,
+  91.67,
+  "VERA",
+  "Dario po."
+ ],
+ "7z3": [
+  3,
+  91.67,
+  94.56,
+  "NENA",
+  "Dario. Dario. Dario. …"
+ ],
+ "7z4": [
+  3,
+  94.56,
+  97.22,
+  "VERA",
+  "Ay, ma’am. Bawal po ang kopya."
+ ],
+ "7z5": [
+  3,
+  97.22,
+  99.98,
+  "CION",
+  "Dario ang pangalan niya, hija! Dario!"
+ ],
+ "7z6": [
+  3,
+  99.98,
+  101.36,
+  "HUKOM",
+  "Tahimik sa korte!"
+ ],
+ "8a": [
+  3,
+  101.36,
+  102.8,
+  "HUKOM",
+  "Nasaan na ang tawag?"
+ ],
+ "8b": [
+  3,
+  102.8,
+  104.32,
+  "VERA",
+  "Handa na po, Your Honor."
+ ],
+ "8b1": [
+  3,
+  104.32,
+  109.69,
+  "VERA",
+  "Labing-apat na tawag po muna, Your Honor. Sa guard. Sa may-ari. Sa bumbero."
+ ],
+ "8b2": [
+  3,
+  109.69,
+  111.31,
+  "HUKOM",
+  "May nagbukas ba ng pinto?"
+ ],
+ "8b3": [
+  3,
+  111.31,
+  115.66,
+  "VERA",
+  "Hindi po sumagot ang may susi. … Ang huling tawag po, sa asawa niya."
+ ],
+ "8c": [
+  3,
+  115.66,
+  117.57,
+  "DARIO",
+  "Love. Overtime ako."
+ ],
+ "8d": [
+  3,
+  117.57,
+  119.08,
+  "NENA",
+  "Ano po ’yung usok?"
+ ],
+ "8e": [
+  3,
+  119.08,
+  122.91,
+  "DARIO",
+  "Huwag mo munang ibaba. Gusto ko lang marinig kang maghugas ng pinggan."
+ ],
+ "8f": [
+  4,
+  0.0,
+  6.84,
+  "NENA",
+  "Naka-kandado siya. … Alam niya. Alam niyang hindi na siya makakauwi. Hindi niya sinabi do’n sa babae."
+ ],
+ "8g": [
+  4,
+  6.84,
+  9.32,
+  "DARIO",
+  "Nena. Sino’ng bumangga kanino?"
+ ],
+ "8h": [
+  4,
+  9.32,
+  12.55,
+  "NENA",
+  "Ano po ’yung tinatanong niya? Bakit siya nakangiti?"
+ ],
+ "8i": [
+  4,
+  12.55,
+  16.3,
+  "CION",
+  "Ikaw ang bumangga, hija. … Sagutin mo siya."
+ ],
+ "8j": [
+  4,
+  16.3,
+  19.32,
+  "NENA",
+  "…Ako raw. Ako raw ang bumangga sa ’yo."
+ ],
+ "8k": [
+  4,
+  19.32,
+  21.04,
+  "DARIO",
+  "…Sige. Ako na."
+ ],
+ "8k1": [
+  4,
+  21.04,
+  24.22,
+  "HUKOM",
+  "Attorney. Sino ang nagkandado ng pinto?"
+ ],
+ "8k2": [
+  4,
+  24.22,
+  29.73,
+  "ATTY",
+  "Patakaran po ’yon gabi-gabi. Para walang magnakaw. … Walang nagbilang kung may tao pa."
+ ],
+ "8k3": [
+  4,
+  29.73,
+  33.95,
+  "ATTY",
+  "Lumang kable po ang sumabog. … Dalawang beses na kaming binalaan."
+ ],
+ "8l": [
+  4,
+  33.95,
+  41.67,
+  "ATTY",
+  "Pero, Your Honor… may binanggit silang pulis. Baka may iba siyang tinatakasan. Kailangan pong… ng konteksto."
+ ],
+ "8m": [
+  4,
+  41.67,
+  45.9,
+  "NENA",
+  "’Yung gabing umuulan? Hindi po puwede ’yon. May pinangakuan ako."
+ ],
+ "8n": [
+  4,
+  45.9,
+  51.5,
+  "VERA",
+  "Kapag kulang po ang konteksto, hindi tatanggapin ang tawag. Uuwi po kayong walang kaso."
+ ],
+ "8o": [
+  4,
+  51.5,
+  55.71,
+  "NENA",
+  "Kahit ’yung isa lang po. Kahit itira n’yo lang ’yung isa."
+ ],
+ "8p": [
+  4,
+  55.71,
+  57.74,
+  "CION",
+  "Hija. … Unahin mo ang asawa mo."
+ ],
+ "8q": [
+  4,
+  57.74,
+  63.53,
+  "NENA",
+  "Nanay! May bilin po siya! ‘Pauwi na raw siya!’ … ‘Pakisabi kay Nanay, pauwi na ’ko!’"
+ ],
+ "9a": [
+  4,
+  63.53,
+  66.22,
+  "HUKOM",
+  "Ang Norte Storage… may sala."
+ ],
+ "9a1": [
+  4,
+  66.22,
+  72.39,
+  "HUKOM",
+  "Hindi tumakas si Dario Ramos. Hindi siya ang nagsunog. Malinis ang pangalan niya."
+ ],
+ "9b": [
+  4,
+  72.39,
+  75.14,
+  "NENA",
+  "Ay, ang galing naman! … Sino po ang nanalo?"
+ ],
+ "9c": [
+  4,
+  75.14,
+  80.11,
+  "HUKOM",
+  "Danyos para sa naiwang asawa, dalawang milyong piso. … Nasaan ang asawa?"
+ ],
+ "9d": [
+  4,
+  80.11,
+  83.5,
+  "VERA",
+  "Ma’am Nena, para po sa rekord. May asawa po ba kayo?"
+ ],
+ "9e": [
+  4,
+  83.5,
+  85.73,
+  "NENA",
+  "Ay, wala po. Dalaga po ako."
+ ],
+ "9f": [
+  4,
+  85.73,
+  88.2,
+  "CION",
+  "Asawa niya ’yon! Nakita n’yong lahat!"
+ ],
+ "9g": [
+  4,
+  88.2,
+  93.19,
+  "HUKOM",
+  "Ang saksi lang po ang makapagsasabi. … Kung walang naghahabol, walang babayaran."
+ ],
+ "9i": [
+  4,
+  93.19,
+  96.69,
+  "ATTY",
+  "Talo kami sa kaso. … Magkano ang utang ko sa inyo?"
+ ],
+ "9j": [
+  4,
+  96.69,
+  100.83,
+  "VERA",
+  "Wala na po, Attorney. Bayad na kayo. Kayo po ang sponsor."
+ ],
+ "9k": [
+  4,
+  100.83,
+  104.69,
+  "VERA",
+  "Natalo po kayo. Pero wala nang naniningil."
+ ],
+ "9m": [
+  4,
+  104.69,
+  106.2,
+  "CION",
+  "Hija. … ’Yung ikukuwento mo."
+ ],
+ "9n": [
+  4,
+  106.2,
+  107.21,
+  "NENA",
+  "Ano po ’yon?"
+ ],
+ "9o": [
+  4,
+  107.21,
+  111.44,
+  "CION",
+  "’Yung driver. Sabi mo, alam mo kung paano siya makikilala."
+ ],
+ "9p": [
+  4,
+  111.44,
+  114.94,
+  "NENA",
+  "Pasensiya na po, Nay. Baka ibang tao po ’yung kausap n’yo."
+ ],
+ "9q": [
+  4,
+  114.94,
+  118.41,
+  "CION",
+  "…Umuwi ka na, hija. Gabi na. Mag-ingat ka."
+ ],
+ "9r": [
+  4,
+  118.41,
+  120.84,
+  "HUKOM",
+  "Susunod na kaso. May saksi po ba?"
+ ],
+ "9s": [
+  4,
+  120.84,
+  122.7,
+  "CION",
+  "…Kanina, mayroon."
+ ],
+ "9t1": [
+  4,
+  122.7,
+  125.38,
+  "CION",
+  "Nand’yan ang mukha ng pumatay sa anak ko."
+ ],
+ "9t2": [
+  4,
+  125.38,
+  128.94,
+  "VERA",
+  "Nand’yan po ang lahat, Aling Cion. Pati po ang amoy ng ulan."
+ ],
+ "9t3": [
+  4,
+  128.94,
+  129.94,
+  "CION",
+  "Buksan mo."
+ ],
+ "9t4": [
+  4,
+  129.94,
+  135.22,
+  "VERA",
+  "Tapos na po ang kaso. Pag-aari na po ng Company. … May mas maganda po akong maiaalok."
+ ],
+ "10a": [
+  4,
+  135.22,
+  137.55,
+  "NENA",
+  "Nasaan na naman ’yung susi ko…"
+ ],
+ "10b": [
+  4,
+  137.55,
+  140.49,
+  "NENA",
+  "…Nasa bulsa ko nga. Sino’ng nagsulat nito?"
+ ],
+ "10c": [
+  4,
+  140.49,
+  143.0,
+  "NENA",
+  "‘Huwag matigas ang ulo.’ … Aba."
+ ],
+ "10d": [
+  4,
+  143.0,
+  145.08,
+  "NENA",
+  "‘Oo, sigurado ako.’"
+ ],
+ "10e": [
+  5,
+  0.0,
+  2.43,
+  "NENA",
+  "Ang daming nag-aalala sa nakatira rito."
+ ],
+ "10e1": [
+  5,
+  2.43,
+  5.26,
+  "LIA",
+  "Tita Nena! Kailan po uuwi si Tito?"
+ ],
+ "10e2": [
+  5,
+  5.26,
+  6.91,
+  "NENA",
+  "Sinong Tito, Lia?"
+ ],
+ "10f": [
+  5,
+  6.91,
+  11.16,
+  "NENA",
+  "‘Tandaan: orange ang ilaw sa tainga.’ … Anong orange?"
+ ],
+ "10g1": [
+  5,
+  11.16,
+  17.36,
+  "NENA",
+  "Hello? … Ma’am, may naiwan po yatang gamit ng dating nakatira rito. Damit po ng lalaki."
+ ],
+ "10g2": [
+  5,
+  17.36,
+  20.02,
+  "NENA",
+  "…Ako po? Labing-isang taon na?"
+ ],
+ "10g3": [
+  5,
+  20.02,
+  22.98,
+  "NENA",
+  "Kung sino ka man… pakikuha na ’yung mga gamit mo."
+ ],
+ "10g4": [
+  5,
+  22.98,
+  24.83,
+  "NENA",
+  "…Pero huwag muna ngayon."
+ ],
+ "10i": [
+  5,
+  24.83,
+  26.95,
+  "MILA",
+  "…Nena. Asawa mo."
+ ],
+ "10j": [
+  5,
+  26.95,
+  29.16,
+  "NENA",
+  "Wala naman akong asawa."
+ ],
+ "10k": [
+  5,
+  29.16,
+  30.52,
+  "GRACE",
+  "Kinuha nila, ’no?"
+ ],
+ "10l": [
+  5,
+  30.52,
+  33.87,
+  "MILA",
+  "Ano po ang gagawin natin? Bawal daw pong ibalik."
+ ],
+ "10m": [
+  5,
+  33.87,
+  36.8,
+  "GRACE",
+  "Ano’ng ginawa mo no’ng walang nagsasabi sa mga anak ko?"
+ ],
+ "10n": [
+  5,
+  36.8,
+  38.23,
+  "MILA",
+  "…Sinabi ko po."
+ ],
+ "10o": [
+  5,
+  38.23,
+  39.61,
+  "GRACE",
+  "E ’di sabihin natin."
+ ],
+ "11a": [
+  5,
+  39.61,
+  42.23,
+  "MILA",
+  "Nena. May itsitsismis kami sa ’yo."
+ ],
+ "11b": [
+  5,
+  42.23,
+  43.02,
+  "NENA",
+  "Sino?"
+ ],
+ "11c": [
+  5,
+  43.02,
+  47.26,
+  "VERA",
+  "Ma’am Mila, paalala lang po. May multa ang pagbabalik ng alaala."
+ ],
+ "11d": [
+  5,
+  47.26,
+  50.1,
+  "MILA",
+  "Hindi po ito alaala, ma’am. … Tsismis po."
+ ],
+ "11e": [
+  5,
+  50.1,
+  55.05,
+  "MILA",
+  "May lalaki rito dati. Mabait. Pero diyos ko, ang pangit magluto."
+ ],
+ "11f": [
+  5,
+  55.05,
+  58.09,
+  "INO",
+  "Nagluto po siya ng pansit. Naging lugaw."
+ ],
+ "11g": [
+  5,
+  58.09,
+  59.14,
+  "NENA",
+  "Guwapo ba?"
+ ],
+ "11h": [
+  5,
+  59.14,
+  60.16,
+  "MILA",
+  "…Mabait."
+ ],
+ "11i": [
+  5,
+  60.16,
+  66.53,
+  "GRACE",
+  "No’ng umalis ako pa-abroad, siya ang nagbuhat ng maleta ko. Umiiyak siya. Hindi naman kami magkaano-ano."
+ ],
+ "11i1": [
+  5,
+  66.53,
+  68.31,
+  "NENA",
+  "Parang ang sarap niyang kasama."
+ ],
+ "11i2": [
+  5,
+  68.31,
+  77.48,
+  "INO",
+  "No’ng wala pa si Mama, siya po ang nag-ayos ng bisikleta ko. Ang sabi niya, madali raw akong matutumba… pero madali rin daw akong babangon."
+ ],
+ "11i3": [
+  5,
+  77.48,
+  83.3,
+  "MILA",
+  "Tapos ’yung misis niya, makakalimutin. Kaya puro papel ang bahay."
+ ],
+ "11j": [
+  5,
+  83.3,
+  84.46,
+  "NENA",
+  "May asawa?"
+ ],
+ "11k": [
+  5,
+  84.46,
+  87.36,
+  "MILA",
+  "Mayroon. … Mahal na mahal niya."
+ ],
+ "11l": [
+  5,
+  87.36,
+  88.98,
+  "NENA",
+  "Suwerte naman niya."
+ ],
+ "11m": [
+  5,
+  88.98,
+  93.85,
+  "LIA",
+  "Tinuruan niya po ’kong sumipol! Hindi ko po nagagawa dati. Ganito po!"
+ ],
+ "11p": [
+  5,
+  93.85,
+  95.84,
+  "NENA",
+  "…Bakit ako kumuha ng plato?"
+ ],
+ "11r": [
+  5,
+  95.84,
+  101.06,
+  "NENA",
+  "‘Sabi ko na nga ba, ikaw rin ang maghuhugas. … Kumain ka na, Nena.’"
+ ],
+ "11s": [
+  5,
+  101.06,
+  104.52,
+  "NENA",
+  "Hindi ko siya maalala. … Pero kilala niya ’ko."
+ ],
+ "11t": [
+  5,
+  104.52,
+  107.75,
+  "NENA",
+  "Ikuwento n’yo pa. … Paano raw sila nagkakilala?"
+ ],
+ "11u": [
+  5,
+  107.75,
+  112.95,
+  "MILA",
+  "Ang kuwento niya, nagtitinda raw siya ng taho. Tapos binangga mo ang kariton niya."
+ ],
+ "11v": [
+  5,
+  112.95,
+  114.44,
+  "NENA",
+  "Siya kaya ang bumangga!"
+ ],
+ "11x": [
+  5,
+  114.44,
+  116.06,
+  "NENA",
+  "…Bakit ko alam ’yon?"
+ ],
+ "11y2": [
+  5,
+  116.06,
+  121.45,
+  "VERA",
+  "Hindi na po natin mapapatunayan, Aling Cion. Pero mapapahingi po namin siya ng tawad."
+ ],
+ "11y3": [
+  5,
+  121.45,
+  122.81,
+  "CION",
+  "Ilang beses?"
+ ],
+ "11y4": [
+  5,
+  122.81,
+  124.19,
+  "VERA",
+  "Hanggang gusto n’yo po."
+ ]
+}

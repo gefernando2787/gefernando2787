@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail for "Utang na Loob": mother and daughter shouting at each other in the dark kitchen, a crack between them,
+// stacked title on the right and the hidden notebook page ("Huwag sabihin kay Rica") as the curiosity inset.
+import { drawChar, glow } from '../images_utang/2d/gfx.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const kitchen = await load('../images_utang/2d/out/4a.png'), page = await load('../images_utang/2d/out/5g.png');
+g.save(); g.filter = 'blur(12px) brightness(.75)'; g.drawImage(kitchen, 0, 300, 1080, 608, -60, -40, 2040, 1160); g.restore();
+const wash = g.createLinearGradient(0, 0, 1920, 0); wash.addColorStop(0, 'rgba(30,40,80,.35)'); wash.addColorStop(.55, 'rgba(60,20,30,.35)'); wash.addColorStop(1, 'rgba(25,8,12,.92)');
+g.fillStyle = wash; g.fillRect(0, 0, 1920, 1080);
+glow(g, 330, 420, 420, '#7fb0ff', .35); glow(g, 860, 420, 420, '#ff8a6a', .35);
+// the two of them, nose to nose
+drawChar(g, { who: 'rica', x: 330, y: 1500, s: 1200, ex: 'shout', pose: 'pointAngry', fx: ['tear1'], look: 1, shadow: false });
+drawChar(g, { who: 'mamaL', x: 880, y: 1500, s: 1200, ex: 'shout', pose: 'fists', fx: ['tear1'], look: -1, flip: true, shadow: false });
+// crack down the middle
+g.save(); g.strokeStyle = '#fff'; g.lineWidth = 10; g.lineJoin = 'round'; g.shadowColor = 'rgba(255,255,255,.8)'; g.shadowBlur = 16;
+g.beginPath(); [[610, 0], [585, 140], [630, 260], [592, 400], [640, 540], [600, 690], [648, 830], [612, 1080]].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); g.restore();
+// speech tags
+function tag(t, x, y, r, bg, fg) { g.save(); g.translate(x, y); g.rotate(r); g.font = '700 50px Fredoka'; const w = g.measureText(t).width + 50;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -45, w, 90, 22); g.fill(); g.shadowBlur = 0;
+  g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 3); g.restore(); }
+tag('"Ma, hindi ako ATM!"', 330, 120, -.04, '#ffffff', '#1b2a55');
+tag('"Wala kang utang na loob!"', 900, 210, .04, '#d62d2d', '#ffffff');
+// title
+g.textAlign = 'left'; g.textBaseline = 'alphabetic'; const X = 1250;
+g.font = '700 44px Fredoka'; g.fillStyle = '#ffd0c0'; g.fillText('Bago mo siya sigawan…', X, 150);
+g.font = '210px Bebas'; g.fillStyle = '#fff'; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 18; g.fillText('UTANG', X, 350);
+g.fillText('NA', X, 525); g.shadowBlur = 0;
+g.save(); g.translate(X - 18, 550); g.rotate(-.03); g.fillStyle = '#d62d2d'; g.fillRect(0, 0, 520, 195); g.restore();
+g.fillStyle = '#fff'; g.fillText('LOOB', X, 725);
+// the notebook page inset
+g.save(); g.translate(1660, 925); g.rotate(.05); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 20; g.fillStyle = '#fff'; g.fillRect(-212, -112, 424, 224); g.shadowBlur = 0;
+g.drawImage(page, 100, 150, 900, 450, -204, -104, 408, 208); g.restore();
+g.save(); g.translate(1340, 935); g.rotate(-.04); g.font = '700 38px Fredoka'; g.fillStyle = '#ffe08a'; g.textAlign = 'center'; g.fillText('Ang itinago', 0, -10); g.fillText('ni Mama…', 0, 36); g.restore();
+window.DONE = true;
+</script></body></html>

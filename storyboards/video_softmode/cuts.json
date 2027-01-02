@@ -1,0 +1,968 @@
+{
+"1b": [
+1,
+0.0,
+2.19,
+"ALMA",
+"I'm okay, love. Kain ka na."
+],
+"1c": [
+1,
+2.19,
+4.1,
+"REY",
+"Ang swerte ko talaga sa 'yo."
+],
+"1e": [
+1,
+4.15,
+7.8,
+"ALMA",
+"Rey… hindi ako okay. Matagal na."
+],
+"1f": [
+1,
+7.8,
+9.71,
+"REY",
+"Ano'ng… sinabi mo?"
+],
+"2p2": [
+1,
+9.71,
+12.2,
+"ALMA",
+"Rey, ang liit ng kusina!"
+],
+"2p3": [
+1,
+12.2,
+15.7,
+"REY",
+"Ayos nga. Kahit pabulong ka lang… maririnig kita."
+],
+"2p4": [
+1,
+15.7,
+18.55,
+"ALMA",
+"Reklamadora ako, ha. Araw-araw ’to."
+],
+"2p5": [
+1,
+18.55,
+21.37,
+"REY",
+"E di araw-araw akong makikinig. Pangako."
+],
+"2b": [
+1,
+21.37,
+26.04,
+"ALMA",
+"Tatlong buwan nang overdue 'yung kuryente, Rey! Kailan mo balak sabihin sa 'kin?"
+],
+"2c": [
+1,
+26.04,
+28.64,
+"REY",
+"Sasabihin ko naman! Kapag naayos ko na!"
+],
+"2d": [
+1,
+28.64,
+30.69,
+"ALMA",
+"Kailan? Kapag madilim na tayo?"
+],
+"2e": [
+1,
+30.69,
+35.06,
+"REY",
+"Buong araw akong nagtatrabaho! Pag-uwi ko, ito pa rin ang maririnig ko?"
+],
+"2f": [
+1,
+35.06,
+37.17,
+"ALMA",
+"Kasi hindi ka nakikinig!"
+],
+"2h": [
+1,
+37.17,
+41.3,
+"ALMA",
+"Minsan… iniisip ko kung tama bang ikaw ang pinakasalan ko."
+],
+"2j1": [
+1,
+41.3,
+43.31,
+"REY",
+"Alma… sorry."
+],
+"2k": [
+1,
+43.31,
+48.91,
+"VERA",
+"Pagod ka na bang masaktan? Hindi mo kailangang umalis. Hindi mo kailangang magbago."
+],
+"3b": [
+1,
+48.91,
+51.48,
+"VERA",
+"Good morning, sir. Ikaw lang ba ang mag-a-avail?"
+],
+"3c": [
+1,
+51.48,
+53.52,
+"REY",
+"Kailangan ba… dalawa kami?"
+],
+"3d": [
+1,
+53.52,
+57.07,
+"VERA",
+"Hindi po. Isa lang ang kailangan. 'Yung nasasaktan."
+],
+"3e": [
+1,
+57.07,
+63.52,
+"VERA",
+"Ito po ang Soft Mode. Lahat ng masakit na salita, papalitan namin ng malambing. Boses pa rin niya."
+],
+"3f": [
+1,
+63.52,
+66.7,
+"REY",
+"E, 'yung totoong sinabi niya? Saan napupunta?"
+],
+"3g": [
+1,
+66.7,
+70.98,
+"VERA",
+"Naka-save po. Sakaling gusto n’yong balikan. … Wala pa pong bumalik."
+],
+"3h": [
+1,
+70.98,
+72.47,
+"REY",
+"Paano kung mag-text siya?"
+],
+"3i": [
+1,
+72.47,
+75.86,
+"VERA",
+"Text at tawag, kasama na po. Para walang butas."
+],
+"3h1": [
+1,
+75.86,
+78.67,
+"VERA",
+"Kailan po kayo huling tumawa… nang magkasama?"
+],
+"3j": [
+1,
+78.67,
+80.58,
+"REY",
+"May… side effect ba?"
+],
+"3k": [
+1,
+80.58,
+82.2,
+"VERA",
+"Magiging masaya kayo."
+],
+"3l": [
+1,
+82.2,
+84.78,
+"VERA",
+"Nasa terms po lahat. Gusto n’yo bang basahin?"
+],
+"3m": [
+1,
+84.78,
+88.26,
+"REY",
+"Hindi na. Gusto ko lang umuwi… nang hindi natatakot."
+],
+"4a": [
+1,
+88.26,
+91.28,
+"ALMA",
+"Good morning, love! Ang bango naman ng medyas mo."
+],
+"4b": [
+1,
+91.28,
+93.15,
+"REY",
+"Ha? Grabe ka, love!"
+],
+"4d": [
+1,
+93.15,
+94.96,
+"REY",
+"O, ayan. Napatawa rin kita."
+],
+"4e": [
+1,
+94.96,
+97.92,
+"ALMA",
+"Ang init ng pagmamahal mo, love!"
+],
+"4f": [
+1,
+97.92,
+99.11,
+"REY",
+"Love you too!"
+],
+"4f4": [
+1,
+99.11,
+101.65,
+"ALMA",
+"Love, panoorin natin ’yung bagong series!"
+],
+"4f5": [
+1,
+101.65,
+103.83,
+"REY",
+"Sige! Ako na’ng bahala sa popcorn."
+],
+"4f1": [
+1,
+103.83,
+106.06,
+"ALMA",
+"Ang sexy mo lalo, love."
+],
+"4f2": [
+1,
+106.06,
+107.78,
+"REY",
+"Nag-gym ako kahapon!"
+],
+"4h": [
+1,
+107.78,
+111.25,
+"REY",
+"Happy anniversary, love. Isang taon na tayong walang away."
+],
+"4i": [
+1,
+111.25,
+112.88,
+"ALMA",
+"Ang saya ko, love."
+],
+"4j": [
+1,
+112.88,
+117.16,
+"REY",
+"Dati, takot akong umuwi. Ngayon… nagmamadali na ’ko."
+],
+"4l1": [
+1,
+117.16,
+119.8,
+"ALMA",
+"Love, may nakita akong magandang kurtina!"
+],
+"4l2": [
+1,
+119.8,
+122.54,
+"REY",
+"Go, love! Bilhin mo na! Deserve mo ’yan."
+],
+"4m": [
+1,
+122.54,
+124.43,
+"REY",
+"Love, may check-up ka pala?"
+],
+"4n": [
+1,
+124.43,
+126.39,
+"ALMA",
+"Oo, love. Okay naman lahat!"
+],
+"4o": [
+1,
+126.39,
+129.02,
+"REY",
+"Hay, buti naman. Kinabahan ako ro’n."
+],
+"4p": [
+1,
+129.02,
+130.84,
+"REY",
+"O… ba’t ka umiiyak?"
+],
+"4q": [
+1,
+130.84,
+132.94,
+"ALMA",
+"Napuwing lang ako, love."
+],
+"4q1": [
+1,
+132.94,
+135.38,
+"REY",
+"Love… nasaan na pala ’yung kurtina?"
+],
+"5b": [
+1,
+135.38,
+137.55,
+"ALMA",
+"I'm okay, love. Kain ka na."
+],
+"5d": [
+1,
+137.55,
+140.78,
+"ALMA",
+"Rey… hindi ako okay. Matagal na."
+],
+"5e": [
+1,
+140.78,
+142.59,
+"REY",
+"Ano'ng… sinabi mo?"
+],
+"5f": [
+1,
+142.59,
+144.31,
+"ALMA",
+"Narinig mo… 'yon?"
+],
+"5g": [
+1,
+144.31,
+147.0,
+"REY",
+"Love, bakit… bakit gan'yan ang boses mo?"
+],
+"5i": [
+1,
+147.0,
+149.93,
+"ALMA",
+"Ganito ang boses ko, Rey. Dalawang taon na."
+],
+"5k": [
+1,
+149.93,
+152.34,
+"REY",
+"Ano pa… ano pa ang hindi ko narinig?"
+],
+"5l": [
+1,
+152.34,
+154.93,
+"ALMA",
+"Nand'yan lang. Sa ilalim ng plato mo."
+],
+"5m": [
+1,
+154.93,
+157.6,
+"REY",
+"Marso?… Love… Enero na."
+],
+"5n": [
+1,
+157.6,
+159.12,
+"REY",
+"Bakit hindi mo sinabi?"
+],
+"5o": [
+1,
+159.12,
+161.24,
+"ALMA",
+"Sinabi ko. … Araw-araw."
+],
+"5p": [
+1,
+161.24,
+162.66,
+"REY",
+"No’ng anniversary…"
+],
+"5q": [
+1,
+162.66,
+163.97,
+"ALMA",
+"No’ng anniversary."
+],
+"5r": [
+2,
+0.0,
+1.92,
+"REY",
+"’Yung… kurtina?"
+],
+"5s": [
+2,
+1.92,
+3.73,
+"ALMA",
+"Anong kurtina, Rey?"
+],
+"6b": [
+2,
+3.73,
+7.66,
+"DOKTOR",
+"Sir, matagal na po ito. Bakit ngayon lang kayo pumunta?"
+],
+"6c": [
+2,
+7.66,
+9.8,
+"ALMA",
+"Pumunta po ako. Mag-isa."
+],
+"6d": [
+2,
+9.8,
+14.21,
+"DOKTOR",
+"Gagawin po namin ang lahat. Pero… sana po, mas maaga."
+],
+"6f": [
+2,
+14.21,
+15.52,
+"ALMA",
+"Bakit mo ginawa?"
+],
+"6g": [
+2,
+15.52,
+21.45,
+"REY",
+"No'ng brownout… sinabi mong baka mali na ako ang pinakasalan mo. Natakot akong marinig ulit 'yon."
+],
+"6h": [
+2,
+21.45,
+27.75,
+"ALMA",
+"Natakot din ako. Kaya ako sumisigaw. Akala ko… mas maririnig mo."
+],
+"7a": [
+2,
+27.75,
+29.25,
+"REY",
+"Ano'ng kinuha n'yo sa 'kin?!"
+],
+"7b": [
+2,
+29.25,
+31.82,
+"VERA",
+"Wala po, sir. Kayo po ang nagbigay."
+],
+"7c": [
+2,
+31.82,
+34.6,
+"REY",
+"Sinabi niyang may sakit siya! Pinalitan n’yo!"
+],
+"7d": [
+2,
+34.6,
+39.27,
+"VERA",
+"Sir, ang hiningi n'yo po, 'yung walang masakit. … Masakit po 'yon."
+],
+"7d1": [
+2,
+39.27,
+41.13,
+"REY",
+"Bakit hindi n’yo sinabi sa ’kin?"
+],
+"7d2": [
+2,
+41.13,
+44.24,
+"VERA",
+"Sinabi po namin. Page two hundred fourteen."
+],
+"7d3": [
+2,
+44.24,
+46.03,
+"REY",
+"Ibalik n’yo ’yung dalawang taon."
+],
+"7d4": [
+2,
+46.03,
+48.41,
+"VERA",
+"Boses lang po ang kaya naming ibalik."
+],
+"7f": [
+2,
+48.41,
+53.47,
+"VERA",
+"Naka-save po lahat. Two hundred thirteen recordings. Kayo po ang unang bumalik."
+],
+"8b": [
+2,
+53.47,
+56.52,
+"ALMA",
+"Hindi ka na naman naglaba? Ang baho ng medyas mo!"
+],
+"8d": [
+2,
+56.52,
+59.48,
+"ALMA",
+"Rey! 'Yung kawali, nasusunog! REY!"
+],
+"8e": [
+2,
+59.48,
+64.14,
+"ALMA",
+"Ang saya mo, Rey. Kailan mo ba ako huling tinanong… kung kumusta ako?"
+],
+"8f": [
+2,
+64.14,
+67.66,
+"ALMA",
+"Rey… may nakapa ako rito. Natatakot ako."
+],
+"8g": [
+2,
+67.66,
+70.44,
+"REY",
+"Go, love! Bilhin mo na! Deserve mo 'yan."
+],
+"8j": [
+2,
+70.44,
+76.83,
+"ALMA",
+"Rey, nasa clinic ako. Ayokong pumasok nang mag-isa. Puntahan mo naman ako… please."
+],
+"8k": [
+2,
+76.83,
+78.94,
+"REY",
+"I love you too, love! Ingat pauwi!"
+],
+"8l": [
+2,
+78.94,
+80.78,
+"LORNA",
+"Miss… may kasama ka ba?"
+],
+"8m": [
+2,
+80.78,
+84.0,
+"ALMA",
+"Meron po. … Nasa bahay. Masaya."
+],
+"8m1": [
+2,
+84.0,
+88.91,
+"LORNA",
+"Sige lang, iiyak mo. … Ako rin, araw-araw. Trabaho ko kasi."
+],
+"8m2": [
+2,
+88.91,
+93.61,
+"ALMA",
+"Kailangan daw ng pirma mo. At pera. Hindi ko kaya nang mag-isa, Rey."
+],
+"8m3": [
+2,
+93.61,
+95.72,
+"REY",
+"Sige, love. Date tayo sa Sabado!"
+],
+"8o": [
+2,
+95.72,
+99.28,
+"ALMA",
+"Paano ko ba sasabihin… nang hindi ka masasaktan?"
+],
+"8o1": [
+2,
+99.28,
+102.38,
+"ALMA",
+"Rey. … Rey… Rey."
+],
+"8r": [
+2,
+102.38,
+107.96,
+"ALMA",
+"Nakita ko ’yung kontrata mo. Akala ko, ayaw mo lang makinig. … Hindi mo pala ako naririnig."
+],
+"8s": [
+2,
+107.96,
+111.82,
+"ALMA",
+"Gigisingin sana kita. Sisigawan sana kita."
+],
+"8s1": [
+2,
+111.82,
+114.86,
+"ALMA",
+"Pumunta ako ro’n kanina. Ipapa-off ko na sana."
+],
+"8s3": [
+2,
+114.86,
+117.83,
+"ALMA",
+"Patayin n’yo ’yung sa asawa ko. Kailangan niya ’kong marinig."
+],
+"8s4": [
+2,
+117.83,
+121.96,
+"VERA",
+"Puwede po. Isang pindot lang. Maririnig na niya… lahat."
+],
+"8s5": [
+2,
+121.96,
+124.88,
+"VERA",
+"Tanong lang po, ma’am. Masaya po ba siya ngayon?"
+],
+"8s6": [
+2,
+124.88,
+125.78,
+"ALMA",
+"… Oo."
+],
+"8t": [
+2,
+125.78,
+130.18,
+"ALMA",
+"Pero nakangiti ka. Ang tagal na kitang hindi nakitang natulog nang gan’yan."
+],
+"8u": [
+2,
+130.18,
+133.94,
+"ALMA",
+"Kaya bukas na lang. Bukas… sasabihin ko ulit."
+],
+"8w": [
+2,
+133.94,
+134.79,
+"REY",
+"Alam mo…"
+],
+"9p2": [
+2,
+134.79,
+138.37,
+"ALMA",
+"Rey, hinihiwalay ang puti! Ilang beses ko nang sinabi!"
+],
+"9p3": [
+2,
+138.37,
+139.16,
+"REY",
+"Ulit nga?"
+],
+"9p4": [
+2,
+139.16,
+141.42,
+"ALMA",
+"Ay, sira. Kumain ka na nga!"
+],
+"9p5": [
+2,
+141.42,
+142.43,
+"REY",
+"Ang alat."
+],
+"9p6": [
+2,
+142.43,
+145.04,
+"ALMA",
+"Sobra. … Pero ubusin natin."
+],
+"9p7": [
+2,
+145.04,
+148.28,
+"ALMA",
+"Rey. Gising ka pa? … Masakit."
+],
+"9p8": [
+2,
+148.28,
+150.32,
+"REY",
+"Saan? Sabihin mo sa ’kin."
+],
+"9b": [
+2,
+150.32,
+151.53,
+"REY",
+"Pagalitan mo ’ko."
+],
+"9c": [
+2,
+151.53,
+152.24,
+"ALMA",
+"Ha?"
+],
+"9d": [
+2,
+152.24,
+154.93,
+"REY",
+"Kahit ano. ’Yung totoo. Makikinig ako."
+],
+"9e": [
+2,
+154.93,
+157.03,
+"ALMA",
+"Ang baho pa rin ng medyas mo."
+],
+"9f": [
+2,
+157.03,
+158.31,
+"REY",
+"Ano pa?"
+],
+"9g": [
+2,
+158.31,
+164.09,
+"ALMA",
+"Ang alat ng luto mo. Ang lakas mong humilik. Lagi mong iniiwang bukas ang ilaw."
+],
+"9h": [
+2,
+164.09,
+167.2,
+"ALMA",
+"At natatakot ako, Rey. Takot na takot."
+],
+"9i": [
+2,
+167.2,
+168.13,
+"REY",
+"Ako rin."
+],
+"9j": [
+2,
+168.13,
+170.84,
+"ALMA",
+"’Yan. ’Yan lang ang gusto kong marinig."
+],
+"9j1": [
+3,
+0.0,
+2.52,
+"ALMA",
+"Ikaw naman. Reklamo mo."
+],
+"9j2": [
+3,
+2.52,
+3.82,
+"REY",
+"Ang bilis."
+],
+"9j3": [
+3,
+3.82,
+4.87,
+"ALMA",
+"Ang alin?"
+],
+"9j4": [
+3,
+4.87,
+6.0,
+"REY",
+"Lahat."
+],
+"9k": [
+3,
+6.0,
+9.03,
+"ALMA",
+"Akin na nga ’yang earpiece. May sasabihin ako."
+],
+"10z2": [
+3,
+9.03,
+11.63,
+"REY",
+"Love… hiwalay na ’yung puti."
+],
+"10b": [
+3,
+11.63,
+15.1,
+"ALMA",
+"Rey. Kumain ka na? … ’Yung totoo, ha."
+],
+"10b1": [
+3,
+15.1,
+18.56,
+"ALMA",
+"Tahimik na siguro r’yan, ’no? … Walang nagrereklamo."
+],
+"10b2": [
+3,
+18.56,
+22.87,
+"ALMA",
+"Huwag mong ipapa-filter ’to, Rey. Kung masakit… pakinggan mo."
+],
+"10b3": [
+3,
+22.87,
+25.55,
+"ALMA",
+"Pangako mo ’yan, ha? Araw-araw."
+],
+"10c": [
+3,
+25.55,
+28.54,
+"REY",
+"Hindi pa, love. … Hindi ako okay."
+],
+"10d": [
+3,
+28.54,
+32.68,
+"VERA",
+"Masakit po ba, sir? Good news. May iiyak para sa ’yo."
+],
+"4w1": [
+4,
+0,
+3.1,
+"BOSS",
+"Rey! Pangatlong maling report mo na ’to ngayong linggo!"
+],
+"4w2": [
+4,
+3.3,
+6.78,
+"BOSS",
+"Rey! Ang galing mo talaga. Idol kita!"
+],
+"4w3": [
+4,
+6.8,
+9.58,
+"REY",
+"Salamat po, sir! Kayo po ang idol ko."
+],
+"4w4": [
+4,
+9.62,
+12.45,
+"MATE",
+"Grabe… hindi man lang siya natinag."
+],
+"4w5": [
+4,
+12.52,
+14.95,
+"DRIVER",
+"Hoy! Tumingin ka naman sa dinadaanan mo!"
+],
+"4w6": [
+4,
+14.98,
+17.38,
+"DRIVER",
+"Good morning, pogi! Ingat ka, ha!"
+],
+"4w7": [
+4,
+17.4,
+19.15,
+"REY",
+"Kayo rin po, manong!"
+]
+}

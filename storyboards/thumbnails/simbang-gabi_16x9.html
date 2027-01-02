@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail for "Simbang Gabi kasama si Lolo": left, Lolo with his flashlight waking Andrei (warm, 3:30 AM);
+// right, the ninth night: Lolo on the sofa, dressed for mass, eyes closed (cold). Short text only, no title.
+import { drawChar, glow } from '../images_simbang/2d/gfx.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const night = await load('../images_simbang/2d/out/3c.png'), dusk = await load('../images_simbang/2d/out/5c.png');
+function half(x0, bg, tint, filt, draw) {
+  g.save(); g.beginPath(); g.rect(x0, 0, 960, 1080); g.clip();
+  g.filter = filt; g.drawImage(bg, 0, 300, 1080, 1100, x0 - 60, -60, 1080, 1200); g.filter = 'none';
+  g.fillStyle = tint; g.fillRect(x0, 0, 960, 1080);
+  const c = document.createElement('canvas'); c.width = 1920; c.height = 1080; draw(c.getContext('2d')); g.drawImage(c, 0, 0); g.restore();
+}
+half(0, night, 'rgba(255,170,80,.16)', 'blur(10px) brightness(.8)', h => {
+  glow(h, 470, 470, 460, '#ffcf8a', .4);
+  drawChar(h, { who: 'lolo', x: 470, y: 1560, s: 1130, ex: 'soft', pose: 'hold', hold: 'flashlightOn', look: 1, shadow: false });
+});
+half(960, dusk, 'rgba(20,30,70,.5)', 'blur(10px) brightness(.55)', h => {
+  glow(h, 1450, 470, 430, '#8fb4ff', .22);
+  drawChar(h, { who: 'lolo', x: 1450, y: 1560, s: 1130, ex: 'closed', pose: 'hold', hold: 'flashlight', look: -1, shadow: false });
+});
+// crack
+g.save(); g.strokeStyle = '#fff'; g.lineWidth = 10; g.lineJoin = 'round'; g.shadowColor = 'rgba(255,255,255,.8)'; g.shadowBlur = 16;
+g.beginPath(); [[960, 0], [935, 150], [985, 290], [940, 440], [990, 600], [945, 760], [985, 900], [955, 1080]].forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke(); g.restore();
+// the shout, as a tag on the left
+function tag(t, x, y, r, bg, fg, size = 46) { g.save(); g.translate(x, y); g.rotate(r); g.font = `700 ${size}px Fredoka`; const w = g.measureText(t).width + 50;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -size * .9, w, size * 1.8, 20); g.fill(); g.shadowBlur = 0;
+  g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 3); g.restore(); }
+tag('"Andrei… gising na."', 360, 985, -.04, '#ffffff', '#b8641f', 50);
+tag('IKASIYAM NA GABI', 1450, 985, .03, '#1d2440', '#cfe0ff', 46);
+// clock inset (3:30) on the left
+g.save(); g.translate(185, 400); g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 16;
+g.fillStyle = '#6b4a2b'; g.beginPath(); g.arc(0, 0, 105, 0, 7); g.fill(); g.shadowBlur = 0;
+g.fillStyle = '#fbf7ef'; g.beginPath(); g.arc(0, 0, 90, 0, 7); g.fill();
+g.strokeStyle = '#222'; g.lineCap = 'round'; g.lineWidth = 10; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(.26) * 52, Math.sin(.26) * 52); g.stroke();
+g.lineWidth = 7; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, 72); g.stroke();
+g.fillStyle = '#c0392b'; g.beginPath(); g.arc(0, 0, 9, 0, 7); g.fill();
+g.restore();
+// folded paper inset on the right
+g.save(); g.translate(1770, 760); g.rotate(.08); g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 20;
+g.fillStyle = '#fff6df'; g.fillRect(-140, -95, 280, 190); g.shadowBlur = 0;
+g.strokeStyle = 'rgba(0,0,0,.15)'; g.lineWidth = 3; g.beginPath(); g.moveTo(-140, 0); g.lineTo(140, 0); g.stroke();
+g.textAlign = 'center'; g.fillStyle = '#3a2a1a'; g.font = '700 36px Fredoka'; g.fillText('Para kay', 0, -32); g.fillText('Andrei', 0, 52);
+g.restore();
+// the short text
+g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+g.save(); g.translate(960, 205); g.rotate(-.02);
+const A = 'SIYA ANG ', B = 'HINDI NAGISING.';
+g.font = '170px Bebas'; const w = g.measureText(A + B).width;
+g.fillStyle = 'rgba(10,10,20,.8)'; g.beginPath(); g.roundRect(-w / 2 - 40, -160, w + 80, 200, 26); g.fill();
+g.fillStyle = '#fff'; g.fillText(A, -w / 2 + g.measureText(A).width / 2, 0);
+g.fillStyle = '#ffd23f'; g.fillText(B, w / 2 - g.measureText(B).width / 2, 0);
+g.restore();
+window.DONE = true;
+</script></body></html>

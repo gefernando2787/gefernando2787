@@ -1,0 +1,15 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: K,Montserrat,58,&H006ACFFF,&H00FFFFFF,&H00100A08,&H80000000,1,1,4,2,2,60,60,120
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.30,0:00:05.53,K,{\fad(400,300)\1c&HFFFFFF&}♪ Ulan, ulan, pantay kawayan ♪
+Dialogue: 0,0:00:05.56,0:00:11.00,K,{\k12}{\k34}Di{\k34}to {\k34}ka {\k102}lang, {\k34}ba{\k34}ba{\k34}li{\k34}kan {\k34}ki{\k70}ta
+Dialogue: 0,0:00:11.02,0:00:16.45,K,{\k12}{\k34}U{\k34}mu{\k34}lan {\k68}man, {\k34}bu{\k34}mag{\k34}yo, {\k34}ha{\k34}ha{\k34}na{\k34}pin {\k34}ki{\k70}ta
+Dialogue: 0,0:00:16.47,0:00:21.91,K,{\k12}{\k34}Ka{\k34}hit {\k34}i{\k34}lang {\k34}ta{\k102}on, {\k34}ka{\k34}hit {\k34}ma{\k34}tan{\k34}da {\k70}na
+Dialogue: 0,0:00:21.93,0:00:27.36,K,{\k12}{\k34}Di{\k34}to {\k34}lang {\k34}a{\k68}ko, {\k34}ba{\k34}ba{\k34}li{\k34}kan {\k34}ki{\k70}ta

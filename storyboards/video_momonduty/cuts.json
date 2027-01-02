@@ -1,0 +1,1332 @@
+{
+"1b": [
+1,
+0.0,
+3.48,
+"LIA",
+"Mamila! Good night na ba, sabi ni Mama?"
+],
+"1c": [
+1,
+3.48,
+10.03,
+"MILA",
+"Sabi ni Mama… mahal na mahal niya kayo. Higit pa sa lahat ng eroplano sa langit."
+],
+"1d": [
+1,
+10.03,
+11.63,
+"GRACE",
+"Ang laki na nila."
+],
+"1e": [
+1,
+11.63,
+13.07,
+"LIA",
+"Sabi nino?"
+],
+"1f": [
+1,
+13.07,
+14.49,
+"MILA",
+"Sabi ni Mama."
+],
+"1h": [
+1,
+14.49,
+16.19,
+"GRACE",
+"Sabi ni Mama…?"
+],
+"1k": [
+1,
+16.19,
+20.02,
+"GRACE",
+"Wala akong sinabi. … Wala akong ipinadala ngayong gabi."
+],
+"2b": [
+1,
+20.02,
+24.0,
+"LIA",
+"Mama, uwi ka na. Bukas ka na ba uuwi?"
+],
+"2c": [
+1,
+24.0,
+26.62,
+"GRACE",
+"Malapit na, anak. … Malapit na."
+],
+"2d": [
+1,
+26.62,
+28.69,
+"INO",
+"’Yan din po ang sabi n’yo kahapon."
+],
+"2e": [
+1,
+28.69,
+33.79,
+"VERA",
+"Kapag tumatawag po kayo, umiiyak sila nang dalawang araw. Tama po ba, Ma’am Grace?"
+],
+"2f": [
+1,
+33.79,
+35.62,
+"GRACE",
+"…Minsan po, tatlo."
+],
+"2g": [
+1,
+35.62,
+44.27,
+"VERA",
+"Kayo ang magsasalita rito. Si Mila ang magsasalita roon. Parehong salita, parehong segundo. At mayroon siyang wala ang cellphone."
+],
+"2h": [
+1,
+44.27,
+45.04,
+"GRACE",
+"Ano po?"
+],
+"2h1": [
+1,
+45.04,
+46.31,
+"VERA",
+"Dalawang braso."
+],
+"2i": [
+1,
+46.31,
+48.2,
+"GRACE",
+"Paano kung malimutan nila ’ko?"
+],
+"2j": [
+1,
+48.2,
+54.57,
+"VERA",
+"Kaya nga po may ganito. Isang bilin lang: huwag na po kayong tatawag nang diretso. Nakakalito sa bata."
+],
+"2l": [
+1,
+54.57,
+56.19,
+"INO",
+"Hindi ikaw si Mama."
+],
+"2m": [
+1,
+56.19,
+58.8,
+"INO",
+"Sige nga. Ano’ng paborito kong ulam?"
+],
+"2n": [
+1,
+58.8,
+61.98,
+"GRACE",
+"Hotdog. Pero sinasabi mong sinigang…"
+],
+"2o": [
+1,
+61.98,
+63.34,
+"MILA",
+"…para matuwa ako."
+],
+"2p": [
+1,
+63.34,
+64.03,
+"INO",
+"…Ma?"
+],
+"2q": [
+1,
+64.03,
+65.14,
+"LIA",
+"Mama!"
+],
+"2r": [
+1,
+65.14,
+66.95,
+"GRACE",
+"Mahal na mahal ko kayo."
+],
+"2s": [
+1,
+66.95,
+68.92,
+"MILA",
+"Mahal na mahal ko kayo."
+],
+"2t": [
+1,
+68.92,
+70.19,
+"LIA",
+"Sabi nino?"
+],
+"2u": [
+1,
+70.19,
+72.14,
+"MILA",
+"Sabi… ni Mama."
+],
+"2w": [
+1,
+72.14,
+76.83,
+"GRACE",
+"Ikalawang gabi: si Ino, kunwari tulog. Kilitiin mo ang talampakan."
+],
+"2x": [
+1,
+76.83,
+81.5,
+"INO",
+"Ay! Si Mama nga ’to! Si Mama lang ang may alam niyan!"
+],
+"2y": [
+1,
+81.5,
+85.97,
+"GRACE",
+"Parang nando’n lang ako. … Salamat, Mila."
+],
+"3b": [
+1,
+85.97,
+88.64,
+"NOAH",
+"Grace? Did my mommy say good night?"
+],
+"3c": [
+1,
+88.64,
+91.53,
+"GRACE",
+"…She did, sweetheart. She said she loves you."
+],
+"3d": [
+1,
+91.53,
+93.08,
+"NOAH",
+"She really said that?"
+],
+"3e": [
+1,
+93.08,
+94.5,
+"GRACE",
+"Really, really."
+],
+"3f": [
+1,
+94.5,
+98.7,
+"GRACE",
+"Ino, Lia… pagod si Mama ngayon. Matulog na kayo, ha?"
+],
+"3g": [
+1,
+98.7,
+102.97,
+"MILA",
+"Sabi ni Mama, ang unang pumikit, may pancake bukas!"
+],
+"3h": [
+1,
+102.97,
+105.2,
+"LIA",
+"Ako! Nakapikit na ’ko!"
+],
+"3i": [
+1,
+105.2,
+106.81,
+"INO",
+"Nagsasalita ka pa, e."
+],
+"3j": [
+1,
+106.81,
+109.64,
+"LIA",
+"Mamila! Natanggal na ang ngipin ko!"
+],
+"3k": [
+1,
+109.64,
+114.12,
+"MILA",
+"Patingin! … Sabi ni Mama, ang ganda mo raw, kahit bungi."
+],
+"3l": [
+1,
+114.12,
+117.58,
+"INO",
+"Ang bilis sumagot ni Mama. Madaling-araw ro’n, ’di ba?"
+],
+"3m": [
+1,
+117.58,
+120.86,
+"MILA",
+"Ay… gising pa siya. Alam mo naman ’yon."
+],
+"3n": [
+1,
+120.86,
+123.86,
+"INO",
+"Mamila, bakit laging kulubot ang kamay n’yo?"
+],
+"3o": [
+1,
+123.86,
+125.33,
+"MILA",
+"Mahilig akong maglaba."
+],
+"3p": [
+1,
+125.33,
+126.78,
+"INO",
+"Ng damit po ng iba?"
+],
+"3p1": [
+1,
+126.78,
+134.22,
+"LIA",
+"Ang Nanay Ko. Ang nanay ko po ay nasa malayo. Ang nanay ko po ay boses."
+],
+"3p2": [
+1,
+134.22,
+138.84,
+"MILA",
+"Maganda, ’nak. … Dagdagan mo. May mukha rin siya. Ayan, o."
+],
+"3p3": [
+2,
+0.0,
+3.13,
+"LIA",
+"Ang nanay ko po ay boses… at picture."
+],
+"3p4": [
+2,
+3.13,
+5.88,
+"INO",
+"Mamila, huwag n’yo pong bibitawan!"
+],
+"3p5": [
+2,
+5.88,
+7.93,
+"MILA",
+"Kanina pa ’ko bumitaw, ’nak!"
+],
+"3p6": [
+2,
+7.93,
+9.65,
+"INO",
+"Nakita po kaya ni Mama?"
+],
+"3p7": [
+2,
+9.65,
+10.81,
+"MILA",
+"…Nakita niya."
+],
+"3p8": [
+2,
+10.81,
+15.65,
+"NENA",
+"Mila! Ulam, o. Si Dario ang nagluto. Kinakabahan nga ’ko."
+],
+"3p9": [
+2,
+15.65,
+17.88,
+"MILA",
+"Ang suwerte mo sa asawa mo, Nena."
+],
+"3p91": [
+2,
+17.88,
+22.09,
+"NENA",
+"Sampung taon na. Kahit kailan, hindi ko ’yan makakalimutan."
+],
+"3q": [
+2,
+22.09,
+23.52,
+"LIA",
+"Five stars ulit!"
+],
+"3s": [
+2,
+23.52,
+27.35,
+"GRACE",
+"Ang saya na nila, ’no? … Parang hindi na nila ’ko hinihintay."
+],
+"3s1": [
+2,
+27.35,
+35.59,
+"GRACE",
+"Mga anak, may ipon na si Mama. Limang daan at apatnapu’t anim na libo. Magtitindahan tayo. Hindi na ulit ako aalis."
+],
+"3s3": [
+2,
+35.59,
+41.15,
+"GRACE",
+"Ma’am Vera, puwede po ba akong tumawag sa kanila? Kahit isang beses lang. Birthday ni Lia."
+],
+"3s4": [
+2,
+41.15,
+45.93,
+"VERA",
+"Puwede naman po. Pero ang saya nila ngayon, ma’am. Gusto n’yo po bang umiyak ulit sila?"
+],
+"3s5": [
+2,
+45.93,
+47.87,
+"GRACE",
+"…Hindi na po. Salamat."
+],
+"3t": [
+2,
+47.87,
+50.95,
+"MILA",
+"Wish na, bilis! Natutunaw ang kandila!"
+],
+"3u": [
+2,
+50.95,
+55.16,
+"LIA",
+"Sana po… marinig ko si Mama. ’Yung totoong boses niya."
+],
+"3w": [
+2,
+55.16,
+57.28,
+"LIA",
+"Mamila, bukas ulit, ha?"
+],
+"4b": [
+2,
+57.28,
+61.26,
+"GRACE",
+"I’m going home, Noah. To my own kids. It’s a surprise."
+],
+"4c": [
+2,
+61.26,
+64.17,
+"NOAH",
+"Then who’s going to tell me what Mommy says?"
+],
+"4f": [
+2,
+64.17,
+67.39,
+"GRACE",
+"…Ask her, okay? Ask Mommy to tell you herself."
+],
+"5a1": [
+2,
+67.39,
+73.05,
+"GRACE",
+"Mga anak, nandito na si Mama. … Hindi. Lia, Ino, ako ’to. … Hindi."
+],
+"5b": [
+2,
+73.05,
+74.36,
+"LIA",
+"Sino po sila?"
+],
+"5c": [
+2,
+74.36,
+76.82,
+"GRACE",
+"Lia… anak. Si Mama ’to."
+],
+"5d": [
+2,
+76.82,
+78.92,
+"LIA",
+"Mahaba po ang buhok ni Mama."
+],
+"5f": [
+2,
+78.92,
+81.63,
+"GRACE",
+"Pinagupitan ko na, anak. … Dalawang taon na."
+],
+"5g": [
+2,
+81.63,
+82.95,
+"LIA",
+"Mamila!"
+],
+"5h": [
+2,
+82.95,
+86.77,
+"MILA",
+"Lia… siya ’yon. Siya ’yung laging nagsasabi."
+],
+"5i": [
+2,
+86.77,
+88.8,
+"INO",
+"Hindi man lang po kayo nagsabi."
+],
+"5j": [
+2,
+88.8,
+90.36,
+"GRACE",
+"Sorpresa, anak!"
+],
+"5k": [
+2,
+90.36,
+91.83,
+"INO",
+"Nagulat nga po kami."
+],
+"5l": [
+2,
+91.83,
+94.31,
+"GRACE",
+"O, hotdog! Paborito mo, ’di ba?"
+],
+"5m": [
+2,
+94.31,
+97.25,
+"INO",
+"Hindi na po ako kumakain niyan. … Matagal na."
+],
+"5n": [
+2,
+97.25,
+100.56,
+"GRACE",
+"Lia, may damit ako para sa ’yo! Isukat mo, dali."
+],
+"5o": [
+2,
+100.56,
+103.64,
+"LIA",
+"Ang ganda po… Para po ba ’to sa manika?"
+],
+"5p": [
+2,
+103.64,
+105.92,
+"GRACE",
+"Oo, anak. … Para sa manika."
+],
+"5q": [
+2,
+105.92,
+107.81,
+"LIA",
+"Kailan po kayo babalik do’n?"
+],
+"5r": [
+2,
+107.81,
+109.52,
+"GRACE",
+"Hindi na ako babalik, anak."
+],
+"5s": [
+2,
+109.52,
+110.61,
+"LIA",
+"Sabi nino?"
+],
+"5t": [
+2,
+110.61,
+112.06,
+"GRACE",
+"Sabi… ko."
+],
+"6a": [
+2,
+112.06,
+113.75,
+"GRACE",
+"Mahal na mahal ko kayo."
+],
+"6b": [
+2,
+113.75,
+114.87,
+"LIA",
+"Mali po."
+],
+"6c": [
+2,
+114.87,
+120.38,
+"LIA",
+"May ‘higit pa sa lahat ng eroplano sa langit.’ Tapos noo, ilong, noo."
+],
+"6d": [
+2,
+120.38,
+122.2,
+"GRACE",
+"Sino’ng nagturo sa inyo niyan?"
+],
+"6e": [
+2,
+122.2,
+123.04,
+"LIA",
+"Kayo po."
+],
+"6h": [
+2,
+123.04,
+125.94,
+"GRACE",
+"Hindi ko ’yon sinabi. … Kahit kailan."
+],
+"7a": [
+2,
+125.94,
+128.91,
+"GRACE",
+"Ano pa ang sinabi mo sa kanila na hindi ko sinabi?"
+],
+"7b": [
+2,
+128.91,
+132.44,
+"MILA",
+"Dinagdagan ko lang po, ma’am. Kapag… kulang."
+],
+"7c": [
+3,
+0.0,
+6.63,
+"GRACE",
+"Alam mo ba kung ilang birthday ang pinanood ko sa cellphone? Binilang ko ang bawat gabi, Mila. Bawat isa."
+],
+"7d": [
+3,
+6.63,
+9.58,
+"MILA",
+"Ako rin po, ma’am. Binilang ko rin po."
+],
+"7e": [
+3,
+9.58,
+14.71,
+"GRACE",
+"Anak ko sila, Mila! Kinuha kita para maging boses ko. Hindi para palitan ako!"
+],
+"7f": [
+3,
+14.71,
+17.68,
+"MILA",
+"Kahit minsan po, hindi ko sinabing ako."
+],
+"7g": [
+3,
+17.68,
+20.09,
+"GRACE",
+"Umalis ka na. Tapos na ang duty mo."
+],
+"7h": [
+3,
+20.09,
+27.32,
+"MILA",
+"Nando’n po sa logbook ang lahat. … Kapag kumulog, huwag n’yo pong bubuksan ang ilaw. Hawakan n’yo lang po ang paa ni Lia."
+],
+"7k": [
+3,
+27.32,
+29.57,
+"LIA",
+"Mamila! Huwag po!"
+],
+"7m": [
+3,
+29.57,
+32.3,
+"MILA",
+"Sabi ni Mama… magpakabait kayo, ha?"
+],
+"7m1": [
+3,
+32.3,
+34.42,
+"LIA",
+"Bakit n’yo po pinaalis si Mama?"
+],
+"7m2": [
+3,
+34.42,
+36.7,
+"GRACE",
+"Anak… ako ang mama mo."
+],
+"7m3": [
+3,
+36.7,
+39.41,
+"LIA",
+"Hindi po. Boses lang po kayo."
+],
+"8a": [
+3,
+39.41,
+42.34,
+"LIA",
+"Mamila! Mamila!"
+],
+"8b": [
+3,
+42.34,
+45.48,
+"GRACE",
+"Mila, naririnig mo ba ’ko? Ano’ng ginagawa mo kapag ganito?"
+],
+"8c": [
+3,
+45.48,
+47.11,
+"INO",
+"Hindi po ’yan gagana."
+],
+"8d": [
+3,
+47.11,
+48.74,
+"INO",
+"Patay po ang ilaw niyan."
+],
+"8e": [
+3,
+48.74,
+49.73,
+"GRACE",
+"…Kailan pa?"
+],
+"8f": [
+3,
+49.73,
+52.44,
+"INO",
+"Mula po no’ng bagyo. Ika-apat na gabi."
+],
+"8g": [
+3,
+52.44,
+54.69,
+"GRACE",
+"Ino… tatlong taon na ’yon."
+],
+"8h": [
+3,
+54.69,
+56.4,
+"INO",
+"Opo. Alam ko po."
+],
+"8j": [
+3,
+56.4,
+57.98,
+"GRACE",
+"Bakit hindi mo sinabi?"
+],
+"8l": [
+3,
+57.98,
+62.47,
+"INO",
+"Kasi kapag sinabi ko po… wala nang magsasabi kay Lia na mahal n’yo siya."
+],
+"8m": [
+3,
+62.47,
+63.68,
+"INO",
+"Tsaka sa ’kin."
+],
+"8n2": [
+3,
+63.68,
+67.47,
+"LIA",
+"Malamig po ang kamay n’yo. Mainit po ’yung kay Mamila."
+],
+"8n3": [
+3,
+67.47,
+70.7,
+"GRACE",
+"Iinit din ’yan, anak. … Hindi ko bibitawan."
+],
+"8o": [
+3,
+70.7,
+78.52,
+"MILA",
+"Ika-apat na gabi. Nawala po ang signal. Tinanong ni Lia kung ano’ng sabi n’yo. … Hindi ko po kayang sabihing wala."
+],
+"8o1": [
+3,
+78.52,
+84.69,
+"MILA",
+"Kapag tahimik si Ino, doon po siya umiiyak. Huwag n’yo pong tatanungin. Tabihan n’yo lang."
+],
+"8p": [
+3,
+84.69,
+91.99,
+"MILA",
+"Natutong magbisikleta si Ino. Hinahanap niya kayo sa gilid ng daan. Ni-record ko po ang tawa niya, para sa inyo."
+],
+"8p1": [
+3,
+91.99,
+97.38,
+"MILA",
+"Ino, dahan-dahan! … Ma’am, naririnig n’yo po? ’Yan po ang tawa niya!"
+],
+"8q": [
+3,
+97.38,
+102.87,
+"MILA",
+"Ma’am… sana po umuwi na kayo. Nauubusan na po ako ng sasabihin n’yo."
+],
+"9a": [
+3,
+102.87,
+105.08,
+"GRACE",
+"Tatlong taon kaming walang signal!"
+],
+"9b": [
+3,
+105.08,
+108.83,
+"VERA",
+"Opo. Dahil po sa bagyo. Naka-schedule na po ang repair."
+],
+"9b1": [
+3,
+108.83,
+112.76,
+"MILA",
+"Ma’am Vera, tatlong taon na po ’yung ‘three to five business days.’"
+],
+"9c": [
+3,
+112.76,
+115.13,
+"GRACE",
+"Nakalagay sa app ko, naiparating!"
+],
+"9d": [
+3,
+115.13,
+118.11,
+"VERA",
+"‘Estimated’ po ang nakalagay, ma’am. Maliit lang po."
+],
+"9f": [
+3,
+118.11,
+120.08,
+"GRACE",
+"Bakit walang nagsabi sa ’kin?"
+],
+"9g": [
+3,
+120.08,
+124.75,
+"VERA",
+"Five stars po gabi-gabi, ma’am. Bakit po namin aayusin ang walang nagrereklamo?"
+],
+"9g1": [
+3,
+124.75,
+130.44,
+"VERA",
+"Masaya ang mga bata. Panatag kayo. ’Yon po ang produkto, ma’am. Hindi po ’yung boses."
+],
+"9g2": [
+3,
+130.44,
+134.74,
+"GRACE",
+"Gabi-gabi akong nagsasalita. Akala ko, may nakikinig."
+],
+"9h": [
+3,
+134.74,
+137.66,
+"GRACE",
+"Si Mila? … Sinuwelduhan n’yo naman siya?"
+],
+"9i": [
+3,
+137.66,
+141.4,
+"VERA",
+"Per message delivered po ang bayad niya. Zero po ang delivered."
+],
+"9l": [
+4,
+0.0,
+5.29,
+"VERA",
+"May multa pa nga po siya. One thousand ninety-two counts… of unauthorized affection."
+],
+"9m": [
+4,
+5.29,
+10.21,
+"VERA",
+"‘In the absence of signal, the Proxy shall remain silent.’ Pahina eighty-eight po."
+],
+"9n": [
+4,
+10.21,
+13.45,
+"VERA",
+"Nagmahal po siya, ma’am. Nang walang pahintulot n’yo."
+],
+"9o": [
+4,
+13.45,
+14.47,
+"GRACE",
+"Magkano?"
+],
+"9p": [
+4,
+14.47,
+16.99,
+"VERA",
+"Five hundred forty-six thousand pesos po."
+],
+"9r": [
+4,
+16.99,
+20.13,
+"GRACE",
+"’Yan ang buong ipon ko. … Kunin n’yo."
+],
+"9r1": [
+4,
+20.13,
+26.88,
+"VERA",
+"Thank you po! Kasama na rito ang mga mensahe n’yo. One thousand ninety-two. Kumpleto po. Wala lang pong nakarinig."
+],
+"9r2": [
+4,
+26.88,
+32.51,
+"VERA",
+"Ay, tatlong taon din po pala kayong nag-alaga ng bata. Five stars din. Hiring po kami, ma’am."
+],
+"9s": [
+4,
+32.51,
+39.06,
+"VERA",
+"Kung gusto n’yo po, may bago kami. Buburahin natin si Mila sa alaala ng mga bata. Parang walang nangyari."
+],
+"9t": [
+4,
+39.06,
+40.31,
+"GRACE",
+"Subukan n’yo."
+],
+"9u": [
+4,
+40.31,
+42.33,
+"VERA",
+"Reason for cancellation po, ma’am?"
+],
+"9v": [
+4,
+42.33,
+43.91,
+"GRACE",
+"Nakauwi na ang nanay."
+],
+"10a1": [
+4,
+43.91,
+48.47,
+"MILA",
+"Ma’am? Si Lia po? Kumulog kagabi. Nakatulog po ba siya?"
+],
+"10a2": [
+4,
+48.47,
+51.4,
+"GRACE",
+"Hinawakan ko ang paa niya. Gaya ng sabi mo."
+],
+"10b": [
+4,
+51.4,
+53.4,
+"GRACE",
+"Tatlong taon kang walang suweldo."
+],
+"10c": [
+4,
+53.4,
+55.08,
+"MILA",
+"May labada naman po."
+],
+"10d": [
+4,
+55.08,
+57.95,
+"GRACE",
+"Bakit, Mila? … Puwede ka namang tumigil."
+],
+"10e": [
+4,
+57.95,
+64.45,
+"MILA",
+"Nag-abroad din po ang nanay ko. Labing-apat na taon. Tuwing tinatanong ko ang tita ko, ‘Ano’ng sabi ni Nanay?’…"
+],
+"10f": [
+4,
+64.45,
+66.89,
+"MILA",
+"ang sagot po niya lagi: ‘Wala.’"
+],
+"10f1": [
+4,
+66.89,
+73.81,
+"MILA",
+"No’ng namatay siya, may ipinadala silang kahon. Puro sulat. Para sa ’kin. … Wala lang siyang pambayad ng selyo."
+],
+"10f2": [
+4,
+73.81,
+76.38,
+"MILA",
+"Mahal pala niya ’ko. Walang nagsabi."
+],
+"10g": [
+4,
+76.38,
+79.89,
+"MILA",
+"Kaya no’ng si Lia na po ang nagtanong… hindi ko po kinaya."
+],
+"10g1": [
+4,
+79.89,
+82.84,
+"MILA",
+"Ma’am? … Ma’am Grace? Nand’yan pa po ba kayo?"
+],
+"10g2": [
+4,
+82.84,
+85.38,
+"LIA",
+"Mamila? Ano’ng sabi ni Mama?"
+],
+"10g3": [
+4,
+85.38,
+92.6,
+"MILA",
+"Sabi ni Mama… mahal na mahal niya kayo. Higit pa sa… lahat ng eroplano sa langit."
+],
+"10h": [
+4,
+92.6,
+101.14,
+"GRACE",
+"May inaalagaan din akong bata ro’n. Gabi-gabi, sinasabi ko, mahal siya ng mommy niya. … Wala ring nag-utos sa ’kin."
+],
+"10h1": [
+4,
+101.14,
+104.37,
+"GRACE",
+"Sinigawan kita. … Patawad, Mila."
+],
+"10h2": [
+4,
+104.37,
+107.78,
+"MILA",
+"Nanay po kayo. Dapat lang po kayong magalit."
+],
+"10k": [
+4,
+107.78,
+111.94,
+"GRACE",
+"Bakit laging ‘sabi ni Mama’? Puwede mo namang sabihing ikaw."
+],
+"10m": [
+4,
+111.94,
+116.09,
+"MILA",
+"Kapag sinabi ko pong ako… sino na lang po ang hihintayin nila?"
+],
+"10p": [
+4,
+116.09,
+117.58,
+"GRACE",
+"Turuan mo ’ko."
+],
+"10q": [
+4,
+117.58,
+118.67,
+"MILA",
+"Ng ano po?"
+],
+"10x": [
+4,
+118.67,
+121.06,
+"GRACE",
+"Kung paano ’ko maging si Mama."
+],
+"10y": [
+4,
+121.06,
+124.03,
+"GRACE",
+"Ino… ano na ang paborito mong ulam ngayon?"
+],
+"10y1": [
+4,
+124.03,
+126.85,
+"INO",
+"Sinigang po. … Totoo na po ngayon."
+],
+"10y2": [
+4,
+126.85,
+130.6,
+"LIA",
+"Mama, dito ka! Ikaw naman ang guguhitan namin!"
+],
+"11a": [
+4,
+130.6,
+134.15,
+"GRACE",
+"Noo… ilong… noo. Tama na ba?"
+],
+"11b": [
+4,
+134.15,
+136.12,
+"LIA",
+"Four stars po."
+],
+"11c": [
+4,
+136.12,
+138.74,
+"GRACE",
+"Ino? Lia? … Naririnig n’yo ba si Mama?"
+],
+"11d": [
+4,
+138.74,
+139.47,
+"LIA",
+"…Opo."
+],
+"11f0": [
+4,
+139.47,
+142.08,
+"MILA",
+"Sige po, ma’am. Tapos na po ang duty ko."
+],
+"11f01": [
+4,
+142.08,
+146.52,
+"INO",
+"Mamila… alam ko pong patay ang ilaw. Mula pa no’ng una."
+],
+"11f02": [
+4,
+146.52,
+147.57,
+"MILA",
+"…Alam mo?"
+],
+"11f03": [
+5,
+0.0,
+3.82,
+"INO",
+"Nakita ko pong namatay. Pero hindi po kayo tumigil."
+],
+"11f1": [
+5,
+3.82,
+6.42,
+"LIA",
+"Mamila! May nakalimutan ka."
+],
+"11f2": [
+5,
+6.42,
+8.57,
+"MILA",
+"Mahal na mahal kayo ni—"
+],
+"11f": [
+5,
+8.57,
+10.49,
+"MILA",
+"Mahal na mahal ko kayo."
+],
+"11g": [
+5,
+10.49,
+11.81,
+"LIA",
+"Sabi nino?"
+],
+"11g1": [
+5,
+11.81,
+14.08,
+"MILA",
+"Sabi… ni Mila."
+],
+"11g2": [
+5,
+14.08,
+15.43,
+"LIA",
+"Five stars."
+],
+"11g3": [
+5,
+15.43,
+19.93,
+"GRACE",
+"Bukas, Mila. Alas-otso. Hindi duty. … Hapunan."
+],
+"11g4": [
+5,
+19.93,
+23.86,
+"INO",
+"Mama, nauna na po akong makinig. Paano na ’yung tindahan?"
+],
+"11g5": [
+5,
+23.86,
+27.2,
+"GRACE",
+"Magsisimula tayo sa labada. Magaling daw akong magkusot."
+],
+"11g6": [
+5,
+27.2,
+28.53,
+"MILA",
+"Hindi po, ma’am."
+],
+"11i": [
+5,
+28.53,
+29.91,
+"GRACE",
+"Sino’ng namatay?"
+],
+"11j": [
+5,
+29.91,
+35.08,
+"MILA",
+"’Yung asawa po ni Nena. … Pero sabi niya, wala naman daw siyang asawa."
+]
+}

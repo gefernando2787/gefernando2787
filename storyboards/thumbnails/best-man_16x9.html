@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail for "Magkaibigan" (Ang Best Man Kong Maranao): the same bench and the same pandesal, Grade 3 (2003) vs. the wedding (2026).
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const kid = await load('../images_magkaibigan/2d/out/2f.png'), men = await load('../images_magkaibigan/2d/out/6a.png');
+const half = (pts, fn) => { g.save(); g.beginPath(); pts.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.closePath(); g.clip(); fn(); g.restore(); };
+half([[0, 0], [990, 0], [930, 1080], [0, 1080]], () => g.drawImage(kid, 40, 700, 900, 1013, 0, -40, 990, 1114));
+half([[990, 0], [1920, 0], [1920, 1080], [930, 1080]], () => g.drawImage(men, 60, 700, 920, 1035, 930, -40, 990, 1114));
+// divider
+g.save(); g.beginPath(); g.moveTo(980, 0); g.lineTo(1000, 0); g.lineTo(940, 1080); g.lineTo(920, 1080); g.closePath(); g.fillStyle = '#fffaf0'; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 20; g.fill(); g.restore();
+const tag = (t, x, y, bg, fg, rot) => { g.save(); g.translate(x, y); g.rotate(rot); g.font = '700 54px Fredoka'; const w = g.measureText(t).width + 64;
+  g.fillStyle = bg; g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 14; g.beginPath(); g.roundRect(-w / 2, -48, w, 96, 48); g.fill(); g.shadowBlur = 0; g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(t, 0, 4); g.restore(); };
+tag('2003 · Grade 3 🍞', 470, 100, '#ffffff', '#091730', -.03);
+tag('2026 · Ang kasal ko 💍', 1450, 100, '#091730', '#ffffff', .03);
+// title band
+g.save(); g.translate(960, 905); g.rotate(-.03); g.fillStyle = '#fffaf0'; g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 30; g.fillRect(-1100, -110, 2200, 220); g.shadowBlur = 0;
+g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '190px Bebas';
+const a = 'ANG BEST MAN KONG ', b = 'MARANAO'; const wa = g.measureText(a).width, wb = g.measureText(b).width, x0 = -(wa + wb) / 2;
+g.textAlign = 'left'; g.fillStyle = '#091730'; g.fillText(a, x0, 12); g.fillStyle = '#1f8a5b'; g.fillText(b, x0 + wa, 12); g.restore();
+window.DONE = true;
+</script></body></html>

@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Corm;src:url(../fonts/cormorant-garamond-latin-600-italic.woff2);font-style:italic;font-weight:600}
+@font-face{font-family:Titan;src:url(../fonts/titan-one-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script type="module">
+// Movie-poster thumbnail for "Ang Lihim na Sulat ni Lola": Lola's huge, softly glowing face over a night sky; the whole family
+// below at the wake (Ben and Lorna turned away from each other, Mama crying, Gab in front holding the tin with the letter glowing),
+// tagline on top, serif + gold title, billing block at the bottom. ?f=916 for 9:16.
+const V = new URLSearchParams(location.search).get('f') === '916';
+const W = V ? 1080 : 1920, H = V ? 1920 : 1080;
+const CV = document.getElementById('c'); CV.width = W; CV.height = H; const g = CV.getContext('2d');
+const { drawChar, glow } = await import('../../images_lola/2d/gfx.js');
+const load = s => new Promise((r, e) => { const i = new Image(); i.onload = () => r(i); i.onerror = e; i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('italic 600 80px Corm'); await document.fonts.load('80px Titan'); await document.fonts.load('700 40px Fredoka');
+// --- background: the wake at night, blurred and graded teal/navy with warm candlelight at the bottom
+const bg = await load('../../images_lola/2d/out/5a.png'), K = bg.width / 1080;
+g.filter = 'blur(9px) brightness(1.05) saturate(1.5)';
+if (V) g.drawImage(bg, 0, 200 * K, 1080 * K, 1720 * K, -40, -40, W + 80, H + 80); else g.drawImage(bg, 0, 500 * K, 1080 * K, 610 * K, -40, -40, W + 80, H + 80);
+g.filter = 'none';
+let gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, 'rgba(255,180,70,.22)'); gr.addColorStop(1, 'rgba(110,45,10,.45)'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+for (const [x, y, r, a] of (V ? [[540, 700, 700, .5], [880, 300, 500, .4], [200, 400, 420, .3]] : [[520, 380, 620, .5], [1500, 220, 520, .4], [1300, 700, 420, .3]])) glow(g, x, y, r, '#ffc26b', a);
+for (let i = 0; i < 34; i++) { const x = (i * 571) % W, y = 40 + (i * 137) % (V ? 900 : 420), r = 14 + (i % 4) * 9;
+  const c = ['255,210,120', '255,140,90', '255,235,170'][i % 3]; const bk = g.createRadialGradient(x, y, 0, x, y, r); bk.addColorStop(0, `rgba(${c},.5)`); bk.addColorStop(1, `rgba(${c},0)`); g.fillStyle = bk; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+// --- Lola's huge face, a soft memory in the sky
+const off = (draw) => { const t = document.createElement('canvas'); t.width = W; t.height = H; draw(t.getContext('2d')); return t; };
+const LS = V ? 1700 : 1500, LX = V ? W / 2 : 520, LY = V ? 1880 : 1600;
+const lola = off(h => drawChar(h, { who: 'lolaP', x: LX, y: LY, s: LS, ex: 'soft', shadow: false, pose: 'none' }));
+// fade her out toward the bottom so she melts into the sky
+const fade = off(h => { h.drawImage(lola, 0, 0); h.globalCompositeOperation = 'destination-in'; const f = h.createLinearGradient(0, 0, 0, H);
+  f.addColorStop(0, 'rgba(0,0,0,1)'); f.addColorStop(V ? .30 : .50, 'rgba(0,0,0,1)'); f.addColorStop(V ? .42 : .78, 'rgba(0,0,0,0)'); h.fillStyle = f; h.fillRect(0, 0, W, H); });
+glow(g, LX, V ? 480 : 420, V ? 650 : 600, '#ffd98a', .35);
+g.save(); g.filter = 'blur(30px)'; g.globalAlpha = .55; g.globalCompositeOperation = 'lighter'; g.drawImage(fade, 0, 0); g.restore();
+g.save(); g.globalAlpha = .82; g.drawImage(fade, 0, 0); g.restore();
+// --- the family at the wake
+const fam = V ? { y: 1560, s: 600, ben: 165, lorna: 915, mama: 385, gab: 640, gs: 700, gy: 1620 } : { y: 1000, s: 430, ben: 1060, lorna: 1720, mama: 1250, gab: 1470, gs: 500, gy: 1040 };
+glow(g, fam.gab, fam.gy - fam.gs * .55, V ? 520 : 440, '#ffb45a', .55);   // candlelight / the letter's light
+function person(c) { const t = off(h => drawChar(h, { shadow: false, pose: 'none', ...c })); g.save(); g.filter = 'blur(14px) brightness(1.6) sepia(1) saturate(3)'; g.globalAlpha = .55; g.globalCompositeOperation = 'lighter'; g.drawImage(t, 0, 0); g.restore(); g.drawImage(t, 0, 0); }
+person({ who: 'benT', x: fam.ben, y: fam.y, s: fam.s, ex: 'angry', flip: true, look: -1 });
+person({ who: 'lornaT', x: fam.lorna, y: fam.y, s: fam.s, ex: 'angry', look: 1 });
+person({ who: 'rosa', x: fam.mama, y: fam.y + 20, s: fam.s * .95, ex: 'cry', fx: ['tear1'], look: 1 });
+person({ who: 'gabBlack', x: fam.gab, y: fam.gy, s: fam.gs, ex: 'cry', fx: ['tear1'], pose: 'hold', hold: 'tin' });
+// the letter rising out of the tin with light rays
+const lx = V ? fam.gab : 880, ly = V ? fam.gy - fam.gs * 1.28 : 560;
+g.save(); g.translate(lx, ly); g.globalCompositeOperation = 'lighter';
+for (let i = 0; i < 14; i++) { const a = -Math.PI / 2 + (i - 6.5) * .17; g.fillStyle = `rgba(255,214,140,${.035 + (i % 2) * .03})`; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(a - .05) * 700, Math.sin(a - .05) * 700); g.lineTo(Math.cos(a + .05) * 700, Math.sin(a + .05) * 700); g.fill(); }
+g.restore(); glow(g, lx, ly, 200, '#fff0c0', .8);
+g.save(); g.translate(lx, ly); g.rotate(-.08); const ps = V ? 1 : .85; g.scale(ps, ps);
+g.shadowColor = 'rgba(255,200,90,.9)'; g.shadowBlur = 40; g.fillStyle = '#fff8e2'; g.fillRect(-120, -80, 240, 160); g.shadowBlur = 0;
+g.strokeStyle = '#c9a033'; g.lineWidth = 4; g.strokeRect(-120, -80, 240, 160); g.beginPath(); g.moveTo(-120, -80); g.lineTo(0, 10); g.lineTo(120, -80); g.stroke();
+g.fillStyle = '#b23a3a'; g.beginPath(); g.arc(0, 10, 16, 0, 7); g.fill();
+g.fillStyle = '#5a3a1a'; g.font = 'italic 600 30px Corm'; g.textAlign = 'center'; g.fillText('Para sa mga anak ko', 0, 60); g.restore();
+g.save(); g.globalCompositeOperation = 'soft-light'; g.fillStyle = 'rgba(255,150,40,.45)'; g.fillRect(0, 0, W, H); g.restore();
+const CX = V ? W / 2 : 1400, SH = V ? 1350 : 0;
+if (V) { gr = g.createLinearGradient(0, SH, 0, H); gr.addColorStop(0, 'rgba(40,15,0,0)'); gr.addColorStop(1, 'rgba(40,15,0,.7)'); g.fillStyle = gr; g.fillRect(0, SH, W, H - SH); }
+else { gr = g.createLinearGradient(820, 0, 1920, 0); gr.addColorStop(0, 'rgba(40,15,0,0)'); gr.addColorStop(.35, 'rgba(40,15,0,.25)'); gr.addColorStop(1, 'rgba(40,15,0,.35)'); g.fillStyle = gr; g.fillRect(820, 0, 1100, H); }
+// title: same as the storybook posters (Titan One condensed .86, deep brown extrude, dark outline, orange glow, cream / gold)
+function title(t, y, size, top, bot, maxW) {
+  g.save(); g.font = `${size}px Titan`; g.textAlign = 'center'; g.lineJoin = 'round';
+  const w = g.measureText(t).width * .86, k = Math.min(1, maxW / w); g.translate(CX, y); g.scale(.86 * k, k);
+  for (let d = size * .13; d > 0; d -= 1.5) { g.lineWidth = size * .13; g.strokeStyle = '#2b1004'; g.strokeText(t, 0, d); }
+  g.shadowColor = 'rgba(255,150,40,.85)'; g.shadowBlur = 40; g.lineWidth = size * .11; g.strokeStyle = '#4a1e06'; g.strokeText(t, 0, 0); g.shadowBlur = 0;
+  const tg = g.createLinearGradient(0, -size * .75, 0, 0); tg.addColorStop(0, top); tg.addColorStop(1, bot); g.fillStyle = tg; g.fillText(t, 0, 0); g.restore(); }
+const KK = 'Bago siya nagpaalam, may sulat siyang iniwan…';
+g.save(); g.font = `700 ${V ? 46 : 44}px Fredoka`; g.textAlign = 'center'; g.lineWidth = 10; g.lineJoin = 'round'; g.strokeStyle = '#3a1604';
+const ky = V ? 1450 : 150; g.strokeText(KK, CX, ky); g.fillStyle = '#fff3d6'; g.fillText(KK, CX, ky); g.restore();
+if (V) { title('ANG LIHIM NA', 1610, 150, '#fffbea', '#f6dca0', 1000); title('SULAT NI LOLA', 1790, 175, '#fff27a', '#f0a000', 1000); }
+else { title('ANG LIHIM NA', 320, 160, '#fffbea', '#f6dca0', 960); title('SULAT NI LOLA', 500, 190, '#fff27a', '#f0a000', 960); }
+window.DONE = true;
+</script></body></html>

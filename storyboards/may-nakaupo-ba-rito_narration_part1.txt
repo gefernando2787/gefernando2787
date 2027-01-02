@@ -1,0 +1,123 @@
+[elderly mother, 68] [tenderly, singing softly] Happy birthday to you…
+
+[cheerful nosy aunt, 60] [singing off-key] Happy birthday, happy birthday…
+
+[elderly mother, 68] [tenderly] Happy birthday, Andoy.
+
+[softly] Ayaw niyang hipan. Nestor, ikaw na.
+
+[man, 37, quiet and deadpan] [flatly] Happy birthday, Kuya.
+
+[cheerful nosy aunt, 60] [cheerfully] Ang bait talaga ni Andoy. Walong taon nang upuan, ni minsan hindi nagreklamo.
+
+[elderly mother, 68] [proudly] Hindi rin umaalis ng bahay.
+
+[cheerful nosy aunt, 60] [sweetly] Ikaw, Nestor? Kailan ka mag-aasawa?
+
+[man, 37, quiet and deadpan] [quietly] Thirty-six pa lang po ako.
+
+[cheerful nosy aunt, 60] [helpfully] Hanggang alas-dose.
+
+[tired older clerk, man, 60] [tired, official] Magandang gabi po. Nestor Dimaano? Thirty-seven na po kayo.
+
+[reading a form] Kasal? May kasintahan? May kinakausap?
+
+[man, 37, quiet and deadpan] [honestly] Si Kuya po. Minsan.
+
+[tired older clerk, man, 60] [writing] …Single.
+
+[elderly mother, 68] [lovingly] Anak. Kung hindi ka palarin… 'yung may armrest ang piliin mo.
+
+[polite cheerful woman, 58] [bright, rehearsed] Maligayang pagdating sa Sentro ng Pagtatambal! Ilan po kayo?
+
+[man, 37, quiet and deadpan] [flatly] Isa po.
+
+[polite cheerful woman, 58] [with deep sympathy] Ay. [bright again] Okay lang po iyan. Dalawampu't isang araw lang naman.
+
+[reading] Single, hiwalay, o biyudo?
+
+[man, 37, quiet and deadpan] [quietly] Paano po kung… masaya naman ako?
+
+[polite cheerful woman, 58] [kindly] Walang ganyang kahon.
+
+[holding out a tray] Pakilagay po rito ang lahat ng pang-isa. Isang kutsara. Isang unan. Isang ticket sa sine.
+
+[man, 37, quiet and deadpan] [holding on to it] Maganda po 'yung sine.
+
+[polite cheerful woman, 58] [explaining, cheerful] Simple lang po. Hanap kayo ng pares. Kakanta kayo, dalawa. Kapag umabot ng nobenta ang iskor, kasal na kayo.
+
+[man, 37, quiet and deadpan] [carefully] At kapag natapos po ang dalawampu't isang araw?
+
+[polite cheerful woman, 58] [tenderly, as if it were good news] Magiging upuan po kayo.
+
+[man, 37, quiet and deadpan] [small voice] Masakit po ba?
+
+[polite cheerful woman, 58] [thinking, then sincerely] Wala pa pong upuang nagreklamo.
+
+[pen ready] Sakali lang po. May armrest, o wala?
+
+[man, 37, quiet and deadpan] [resigned] May armrest po. Sabi ni Nanay.
+
+[polite cheerful woman, 58] [off-screen, over a speaker] Paalala. Ang kalahati ng kama ay para sa darating. Huwag pong hihigaan.
+
+[very loud friendly man, 40] [loud, friendly] GARDO! Pang-apat na balik ko na rito! Sikreto? LAKAS!
+
+[man, 37, quiet and deadpan] [politely] Nestor. Nag-aayos ng bentilador.
+
+[gentle elderly man, 62] [gently] Berting. Dalawampu't siyam na taon akong may asawa.
+
+[man, 37, quiet and deadpan] [confused] Eh bakit po kayo nandito?
+
+[gentle elderly man, 62] [simply] Namatay si Norma noong Marso. Noong Abril, single na raw ako.
+
+[very loud friendly man, 40] [trying to whisper, still loud] Condolence, 'Tay.
+
+[screaming in his sleep] IKAAAW!
+
+[man, 37, quiet and deadpan] [whispering] Gabi-gabi po ba siyang ganiyan?
+
+[gentle elderly man, 62] [fondly] Humihina na nga. Kinakabahan na ako para sa kaniya.
+
+[in the dark, quietly] Kahit noong buhay pa si Norma… kalahati lang talaga ang tinutulugan ko.
+
+[game show host, man, 44] [game-show host] Magandang umaga, mga kalahati! Praktis tayo! Kailan ka mag-aasawa?
+
+[very loud friendly man, 40] [shouting proudly] MALAPIT NA PO!
+
+[game show host, man, 44] [coaching] Ngiti. Huwag magpapaliwanag. Kapag nagpaliwanag, dadami ang tanong.
+
+[man, 37, quiet and deadpan] [practising, stiff] Malapit na po.
+
+[very loud friendly man, 40] [screaming a love song off-key] IKAW! ANG AKING! MAHAAAL!
+
+[game show host, man, 44] [ecstatic] NINETY-EIGHT!
+
+[very loud friendly man, 40] [loud, moved] MAHAL NA KITA! Ano nga ulit ang pangalan mo?
+
+[very loud happy woman, 39] [shouting happily] HA?
+
+[polite cheerful woman, 58] [proudly] Kasal na po kayo. Pakikuha ang bentilador.
+
+[woman, 34, warm and dry] [plain, warm voice] May nakaupo ba rito?
+
+[man, 37, quiet and deadpan] [surprised to be asked] Wala. Wala pa.
+
+[woman, 34, warm and dry] [looking at the stage] Sino'ng may sakit?
+
+[man, 37, quiet and deadpan] [deadpan] Ikinasal sila.
+
+[woman, 34, warm and dry] [one short laugh, then covers her mouth] Sorry.
+
+[calm] Nabasa mo 'yung karatula?
+
+[man, 37, quiet and deadpan] [factual] Dalawa naman tayo.
+
+[woman, 34, warm and dry] [matter-of-fact] Ligaya. Boses ako ng terminal.
+
+[perfect announcer voice] Ang bus papuntang Dagupan… aalis na. [normal] Ako 'yon.
+
+[man, 37, quiet and deadpan] [amazed] Ikaw 'yon? Dalawampung taon na kitang naririnig.
+
+[woman, 34, warm and dry] [wry, a little sad] Recorded na ako ngayon. Kahit wala ako roon… umaalis pa rin ang bus.
+
+[man, 37, quiet and deadpan] [curious] Paano ka napunta rito?

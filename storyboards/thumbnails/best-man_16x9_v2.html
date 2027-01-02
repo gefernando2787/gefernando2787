@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(../poster_voicemsg/fonts/bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:Fredoka;src:url(../posts/fonts/fredoka-latin-700-normal.woff2);font-weight:700}
+body{margin:0}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas>
+<script type="module">
+// 16:9 thumbnail v2 for "Ang Best Man Kong Maranao": big close-up of Ben and Nico at the wedding over a blurred church,
+// stacked title on the right, and a round "2003" inset of the two boys with their pandesal.
+import { drawChar, glow } from '../images_magkaibigan/2d/gfx.js';
+const g = document.getElementById('c').getContext('2d');
+const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
+await document.fonts.load('100px Bebas'); await document.fonts.load('700 40px Fredoka');
+const church = await load('../images_magkaibigan/2d/out/5a.png'), kid = await load('../images_magkaibigan/2d/out/2f.png');
+// blurred church, warm wash
+g.save(); g.filter = 'blur(14px) brightness(1.05)'; g.drawImage(church, 0, 300, 1080, 608, -60, -40, 2040, 1160); g.restore();
+const wash = g.createLinearGradient(0, 0, 1920, 0); wash.addColorStop(0, 'rgba(255,214,140,.25)'); wash.addColorStop(.55, 'rgba(255,200,120,.35)'); wash.addColorStop(1, 'rgba(12,40,30,.88)');
+g.fillStyle = wash; g.fillRect(0, 0, 1920, 1080);
+glow(g, 620, 420, 620, '#ffe2a0', .55);
+// the two men, big
+drawChar(g, { who: 'benIBarong', x: 380, y: 1560, s: 1300, ex: 'laughcry', pose: 'holdHigh', hold: 'pandesal', look: .25, shadow: false });
+drawChar(g, { who: 'nicoFormal', x: 900, y: 1560, s: 1300, ex: 'happy', pose: 'pat', look: -.25, flip: true, shadow: false });
+// stacked title
+g.textBaseline = 'alphabetic'; g.textAlign = 'left';
+const X = 1210;
+g.font = '700 46px Fredoka'; g.fillStyle = '#ffe08a'; g.fillText('9 na taon kaming hindi nagkita…', X, 175);
+g.font = '200px Bebas'; g.fillStyle = '#ffffff'; g.shadowColor = 'rgba(0,0,0,.45)'; g.shadowBlur = 18;
+g.fillText('ANG BEST', X, 380); g.fillText('MAN KONG', X, 560);
+g.save(); g.translate(X - 18, 600); g.rotate(-.03); g.fillStyle = '#ffd23f'; g.fillRect(0, 0, 690, 190); g.restore();
+g.shadowBlur = 0; g.fillStyle = '#0d3b2a'; g.fillText('MARANAO', X, 760);
+// 2003 inset
+g.save(); g.translate(1450, 920); g.beginPath(); g.arc(0, 0, 135, 0, 7); g.fillStyle = '#fff'; g.shadowColor = 'rgba(0,0,0,.4)'; g.shadowBlur = 20; g.fill(); g.shadowBlur = 0;
+g.beginPath(); g.arc(0, 0, 122, 0, 7); g.clip(); g.drawImage(kid, 60, 880, 860, 860, -122, -122, 244, 244); g.restore();
+g.save(); g.translate(1745, 935); g.rotate(-.05); g.font = '700 50px Fredoka'; g.fillStyle = '#fff'; g.textAlign = 'center';
+g.fillText('2003', 0, -10); g.font = '700 34px Fredoka'; g.fillStyle = '#ffe08a'; g.fillText('🍞 Grade 3', 0, 40); g.restore();
+// little arrow from the inset to the men
+g.save(); g.strokeStyle = '#ffe08a'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(1310, 960); g.quadraticCurveTo(1220, 1010, 1150, 930); g.stroke();
+g.beginPath(); g.moveTo(1150, 930); g.lineTo(1178, 932); g.moveTo(1150, 930); g.lineTo(1160, 956); g.stroke(); g.restore();
+window.DONE = true;
+</script></body></html>
