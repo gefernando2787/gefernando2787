@@ -281,7 +281,7 @@ Walang bangkay, pagkahulog, sugat o pananakit na ipapakita: bakanteng kuwarto at
 | **177** | 13:21<br>3.9 s | Idinikit niya ang cellphone sa tainga. | **BOSES (telepono):** Ines, huwag mong buksan ang pinto! |
 | **178** | 13:25<br>4.0 s | Sumilip siya ulit. Nakangiti pa rin si Dizon. Sa dulo ng pasilyo, sa likod niya: ang lalaking naka-stripes. | **INES (isip):** May kasama siya. |
 | **179** | 13:29<br>2.8 s | Dahan-dahang gumalaw ang kandado. Mula sa labas. Itim. | *(walang boses)* |
-| **181** | 13:37<br>2.0 s | Itim. Dalawang segundong hinga bago ang end screen. | *(walang boses)* |
+| **180** | 13:37<br>2.0 s | Itim. Dalawang segundong hinga bago ang end screen. | *(walang boses)* |
 
 ---
 
