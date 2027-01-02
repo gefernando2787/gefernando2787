@@ -11,7 +11,7 @@ MAP = """1a-1b warm|1c none|1d-1e uneasy|1f rise|1g title|2a-2b dread|2c-2d buil
 6a uneasy|6b-6c sad|6d low|6e-6f2 sad|6g-6i low|6j-6l case|6m-6o dread|6p none|7a-7e warm|7f-7g low|7h none|7i-7k dread|7l none|7m dread|7n-7o build|7p-7q none
 8a-8d uneasy|8e-8f low|8g-8i dread|8j-8k low|8l-8n none|8o-8p dread|8q-8r build|8s none|8t dread|8u-8v sad|8w-8z case|8z1-8z3 uneasy|8z4-8z5 low|8z6 none|8z7-8z8 dread
 9a-9e sad|9f-9h uneasy|9i-9j dread|9j1-9j4 sad|9k build|9l none|9m low|9n-9n1 dread|9n2-9n6 none|9n7 low|9o-9p sad
-10a-10b case|10b1 low|10b2-10b3 memory|10b4 dread|10c none|10d-10f uneasy|10g dread|10h none|10i-10k rise|10l dread|10m none"""
+10a-10b case|10b1 low|10b2-10b3 memory|10b4 dread|10c none|10d-10f uneasy|10g dread|10h none|10i-10k rise|10m none"""
 CUES = []
 for p in MAP.replace('\n', '|').split('|'):
     r, m = p.split(); a, b = (r.split('-') + [r])[:2]; CUES.append((m, S[a]['start'], S[b]['start'] + S[b]['dur'], IDS.index(a), IDS.index(b)))
@@ -45,7 +45,7 @@ for m, a, b, i0, i1 in CUES:
         if m == 'case': [theme(t, 1.2, 64) for t in np.arange(a + 1.2, b - 4, 9.6)]
         if m in ('build', 'rise', 'chase'): risers.append((max(a, b - 7), b, 1 if m == 'rise' else .6))
     elif m == 'title': chords(a, b, [AM, E], d / 2, 84); [hitb(a + o, v) for o, v in ((.35, 100), (1.15, 106), (1.95, 118))]; theme(a + 2.1, .5, 92, -12, 'brs', 0); theme(a + 2.1, .5, 88, 0)
-for t, v in ((S['2b']['start'] + 0.2, 80), (S['2e']['start'] + 0.1, 100), (S['3m']['start'] + 3.1, 74), (S['6p']['start'] + 1.9, 80), (S['7g']['start'] + 3.6, 78), (S['7i']['start'] + 0.2, 92), (S['7l']['start'] + 2.1, 104), (S['7n']['start'] + 0.2, 88), (S['7p']['start'] + 0.8, 110), (S['8b']['start'] + 2.9, 64), (S['8c']['start'] + 0.3, 80), (S['8l']['start'] + 1.9, 104), (S['8o']['start'] + 2.6, 86), (S['8s']['start'] + 3.5, 92), (S['8t']['start'] + 1.0, 96), (S['8z7']['start'] + 0.4, 104), (S['9i']['start'] + 1.6, 82), (S['9l']['start'] + 0, 90), (S['9n']['start'] + 1.3, 90), (S['9n2']['start'] + 0.3, 108), (S['10c']['start'] + 0.3, 104), (S['10g']['start'] + 0.2, 96), (S['10h']['start'] + 0, 100), (S['10j']['start'] + 1.5, 116), (S['10l']['start'] + 0.1, 100), (S['10l']['start'] + 1.2, 108)): hitb(t, v)
+for t, v in ((S['2b']['start'] + 0.2, 80), (S['2e']['start'] + 0.1, 100), (S['3m']['start'] + 3.1, 74), (S['6p']['start'] + 1.9, 80), (S['7g']['start'] + 3.6, 78), (S['7i']['start'] + 0.2, 92), (S['7l']['start'] + 2.1, 104), (S['7n']['start'] + 0.2, 88), (S['7p']['start'] + 0.8, 110), (S['8b']['start'] + 2.9, 64), (S['8c']['start'] + 0.3, 80), (S['8l']['start'] + 1.9, 104), (S['8o']['start'] + 2.6, 86), (S['8s']['start'] + 3.5, 92), (S['8t']['start'] + 1.0, 96), (S['8z7']['start'] + 0.4, 104), (S['9i']['start'] + 1.6, 82), (S['9l']['start'] + 0, 90), (S['9n']['start'] + 1.3, 90), (S['9n2']['start'] + 0.3, 108), (S['10c']['start'] + 0.3, 104), (S['10g']['start'] + 0.2, 96), (S['10h']['start'] + 0, 100), (S['10j']['start'] + 1.5, 116)): hitb(t, v)
 TMP = os.environ.get('TMPDIR', '/tmp') + '/tod_ep3_music'; os.makedirs(TMP, exist_ok=True)
 def play(name, inst, notes):      # notes: (time, length, pitch, velocity, player)
     mid = mido.MidiFile(ticks_per_beat=960); tr = mido.MidiTrack(); mid.tracks.append(tr); tr.append(mido.MetaMessage('set_tempo', tempo=1000000)); ev = []

@@ -2,8 +2,8 @@
 
 | Bersyon | Laki | Haba (kasama ang 8 s end screen) | Shots |
 |---|---|---|---|
-| **YouTube** | 16:9 | **13:47** | 181 |
-| **FB Reels** | 9:16 | **13:47** | 181 |
+| **YouTube** | 16:9 | **13:25** | 180 |
+| **FB Reels** | 9:16 | **13:25** | 180 |
 
 **May SPOILER ang file na ito.** Isang recording para sa dalawang bersyon: `time-of-death-tomorrow-ep3_dialogue_part*.txt`. Tantiya pa ang mga oras; susunod ito sa totoong boses.
 **Engine:** `images_terms/2d/tep3.js` (shots), `tep3_sets.js` (bagong set: loob ng van, panaderya, silid sa likod ng pugon, kuwarto ni Rita), `tep3_cards.js` (inserts). `AR=169|916 node tep3.cjs <dir>`, tapos `python3 images_tod_ep3/build_docs.py <a> <b>` at `node images_tod_ep3/pages.cjs <a> <b>`.
@@ -211,7 +211,7 @@ Walang bangkay, pagkahulog, sugat o pananakit na ipapakita: bakanteng kuwarto at
 | **117** | 8:49<br>3.2 s | Umaasa siya. | **INES:** Sino po'ng hahawak ng kaso? |
 | **118** | 8:53<br>6.9 s | Isinara niya ang folder. | **PULIS:** Wala po, Ma'am. Hindi po tumatanggap ang system ng taong… patay na. |
 | **119** | 8:59<br>6.2 s | Lumalayo ang camera sa pader ng mga papel. | **INES (isip):** Paano mo hahanapin ang pumatay… sa taong matagal nang patay? |
-| **120** | 9:06<br>5.0 s | Itim. Tatlong pangungusap, isa-isang lumilitaw. | **INES (isip):** Walang maghahanap. Walang kaso. Walang krimen. |
+| **120** | 9:06<br>5.0 s | Ang pader ng mga papel. Isa-isang dumidilim ang mga bahagi nito, kasabay ng bawat pangungusap. | **INES (isip):** Walang maghahanap. Walang kaso. Walang krimen. |
 | **121** | 9:11<br>4.5 s | Humarap siya sa pader. Naintindihan na niya. | **INES:** May pumapatay… sa mga patay. |
 | **122** | 9:15<br>5.5 s | 9:30 AM. Ang kuwarto ni Rita. Dilaw na tape sa pinto. Maliwanag. Tahimik. | **PULIS:** Limang minuto lang po, Ma'am. Wala po talaga tayo rito. |
 | **123** | 9:21<br>3.4 s | Huminga siya nang malalim. | **INES (isip):** Huwag kang umiyak. Tumingin ka. |
@@ -281,7 +281,6 @@ Walang bangkay, pagkahulog, sugat o pananakit na ipapakita: bakanteng kuwarto at
 | **177** | 13:21<br>3.9 s | Idinikit niya ang cellphone sa tainga. | **BOSES (telepono):** Ines, huwag mong buksan ang pinto! |
 | **178** | 13:25<br>4.0 s | Sumilip siya ulit. Nakangiti pa rin si Dizon. Sa dulo ng pasilyo, sa likod niya: ang lalaking naka-stripes. | **INES (isip):** May kasama siya. |
 | **179** | 13:29<br>2.8 s | Dahan-dahang gumalaw ang kandado. Mula sa labas. Itim. | *(walang boses)* |
-| **180** | 13:32<br>4.8 s | KARD: May pumapatay sa mga patay. At kilala niya ang mga kumakatok. Susunod: Episode 4, ANG 7 NA MAY GUHIT. | *(walang boses)* |
 | **181** | 13:37<br>2.0 s | Itim. Dalawang segundong hinga bago ang end screen. | *(walang boses)* |
 
 ---

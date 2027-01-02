@@ -1,5 +1,5 @@
 {
- "total": 802.4,
+ "total": 797.6,
  "shots": [
   {
    "id": "1a",
@@ -1336,10 +1336,10 @@
    "seq": 8,
    "sp": "INESV",
    "ln": "[cold, measured] Walang maghahanap. … Walang kaso. … Walang krimen.",
-   "st": 4,
+   "st": 2.2,
    "at": 0.3,
    "len": 4.25,
-   "act": "Itim. Tatlong pangungusap, isa-isang lumilitaw."
+   "act": "Ang pader ng mga papel. Isa-isang dumidilim ang mga bahagi nito, kasabay ng bawat pangungusap."
   },
   {
    "id": "8t",
@@ -2007,21 +2007,9 @@
    "act": "Dahan-dahang gumalaw ang kandado. Mula sa labas. Itim."
   },
   {
-   "id": "10l",
-   "dur": 4.8,
-   "start": 795.6,
-   "seq": 10,
-   "sp": null,
-   "ln": null,
-   "st": 3.4,
-   "at": 0.3,
-   "len": 0,
-   "act": "KARD: May pumapatay sa mga patay. At kilala niya ang mga kumakatok. Susunod: Episode 4, ANG 7 NA MAY GUHIT."
-  },
-  {
    "id": "10m",
    "dur": 2,
-   "start": 800.4,
+   "start": 795.6,
    "seq": 10,
    "sp": null,
    "ln": null,

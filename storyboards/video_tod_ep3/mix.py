@@ -53,7 +53,7 @@ x = T(S['9n']['dur']); add(at('9n'), F(R.standard_normal(len(x)), [60, 500]) * n
 iron(at('9n2', .3), .42); heart(at('9n3', .1), end('9n3'), .28); heart(at('9n5', .1), at('9n6', 1), .3); steps(at('9n6', .7), end('9n6'), .62, .05, .5); thud(at('9n7', .2), .2, .6)
 nib(at('10a', .6), at('10b', 2.2)); paper(at('10b2', .3), .08); paper(at('10b3', .3), .08); paper(at('10b3', 2.6), .08); knock(at('10c', .3), .6); steps(at('10d', .6), at('10e', .5), .7, .06); heart(at('10g', .2), at('10h') - .2, .3)
 ring(at('10h'), end('10h'), .17); buzz(at('10h', .05), .1, 1); add(at('10i', .1), np.sin(2 * np.pi * 1200 * T(.06)) * np.hanning(int(.06 * sr)), .09); heart(at('10j', .1), at('10k', 1), .34)
-creak(at('10k', .5), .9, .18); lock(at('10k', 1.1), .42); lock(at('10k', 1.9), .5); thud(at('10k', 2.4), .9, 2.); [thud(at('10l', o), .45) for o in (.1, 1.2, 2.4)]
+creak(at('10k', .5), .9, .18); lock(at('10k', 1.1), .42); lock(at('10k', 1.9), .5); thud(at('10k', 2.4), .9, 2.)
 L = int(1.6 * sr); x = np.arange(L) / sr; ir = np.stack([F(R.standard_normal(L), [200, 4000]) * np.exp(-x * 5) for _ in (0, 1)], 1); ir /= np.sqrt((ir ** 2).sum(0)); ir = ir.astype(np.float32); fx += .35 * np.stack([oaconvolve(fx[:, i], ir[:, i])[:N] for i in (0, 1)], 1)
 # --- voices: same loudness for every line, whispers a little under, soft edges, no room effect
 PHONE = {'2b', '10i'}; REC = {s['id']: (320, 3200) for s in SH if s['sp'] == 'BOSES' or s['id'] in PHONE}; SOFT = {s['id'] for s in SH if s['ln'] and 'whisper' in (re.match(r'\[([^\]]*)', s['ln']) or [''])[0]}; vo = np.zeros(N, np.float32); on = np.zeros(N, np.float32)
